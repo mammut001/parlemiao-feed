@@ -1,0 +1,1612 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-29T12:41:27Z",
+  "items": [
+    {
+      "postId": "2126662532597199116",
+      "url": "https://x.com/CitImmCanFR/status/2126662532597199116",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-11-28T13:00:33Z",
+      "excerpt": "Présentez une demande complète, gagnez du temps et évitez les retards inutiles en suivant ces conseils : • Présentez votre demande en ligne lorsque cela est possible afin d’éviter des retards inutiles. • Répondez à toutes les questions de façon complète et exacte. Inscrivez « S.O. » (sans objet) lorsque nécessaire. • Joignez tous les documents requis (lien vers la page Web des documents) afin d’éviter des retards de traitement.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部提醒：提交完整申请可节省时间。建议尽量在线申请，完整准确回答所有问题，不适用处填“S.O.”，并附上所有要求的文件。",
+      "summaryEn": "IRCC tips for a complete application: apply online when possible, answer every question fully and accurately, write \"N/A\" where needed and attach all required documents.",
+      "vocab": [
+        {
+          "fr": "présenter une demande",
+          "zh": "提交申请",
+          "en": "to submit an application"
+        },
+        {
+          "fr": "un retard",
+          "zh": "延误",
+          "en": "delay"
+        },
+        {
+          "fr": "joindre",
+          "zh": "附上",
+          "en": "to attach"
+        },
+        {
+          "fr": "requis",
+          "zh": "所要求的",
+          "en": "required"
+        },
+        {
+          "fr": "sans objet",
+          "zh": "不适用",
+          "en": "not applicable"
+        }
+      ],
+      "question": {
+        "prompt": "Que faut-il inscrire quand une question ne vous concerne pas ?",
+        "choices": [
+          "Rien du tout",
+          "Un point d’interrogation",
+          "« S.O. » (sans objet)",
+          "Votre numéro de dossier"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 Inscrivez « S.O. » (sans objet) lorsque nécessaire，不适用时写 S.O.。"
+      },
+      "explain": {
+        "styleZh": "政府实用指南：第一句是总述（祈使句+现在分词 en suivant），后面每个圆点是一条建议，全部用命令式（vous 形式）直接对读者说话。",
+        "sentences": [
+          {
+            "fr": "Présentez une demande complète, gagnez du temps et évitez les retards inutiles en suivant ces conseils :",
+            "zh": "按照以下建议，提交一份完整的申请，节省时间，避免不必要的延误：",
+            "structureZh": "三个并列的命令式（vous 形式）：Présentez、gagnez、évitez，直接给读者下指令。en suivant 是副动词（gérondif，en + 现在分词），表示方式：“通过遵循……”。冒号引出后面的建议清单。",
+            "points": [
+              {
+                "fr": "présenter une demande",
+                "zh": "提交申请（加拿大官方常用说法）"
+              },
+              {
+                "fr": "gagner du temps",
+                "zh": "节省时间（gagner 在这里不是“赢”）"
+              },
+              {
+                "fr": "en + participe présent（gérondif）",
+                "zh": "副动词，表示方式或同时：en suivant 通过遵循"
+              },
+              {
+                "fr": "un retard",
+                "zh": "延误，迟到"
+              }
+            ]
+          },
+          {
+            "fr": "• Présentez votre demande en ligne lorsque cela est possible afin d’éviter des retards inutiles.",
+            "zh": "• 尽可能在线提交申请，以避免不必要的延误。",
+            "structureZh": "• 是原文列表符号。主干是命令式 Présentez votre demande。lorsque cela est possible 是时间/条件从句，“在可能的时候”。afin d’ + 不定式 表示目的，d’ 是 de 在元音前的省音。",
+            "points": [
+              {
+                "fr": "en ligne",
+                "zh": "在线，网上"
+              },
+              {
+                "fr": "lorsque cela est possible",
+                "zh": "在可能的情况下"
+              },
+              {
+                "fr": "afin de + inf.",
+                "zh": "为了做某事（比 pour 更书面）"
+              }
+            ]
+          },
+          {
+            "fr": "• Répondez à toutes les questions de façon complète et exacte.",
+            "zh": "• 完整、准确地回答所有问题。",
+            "structureZh": "命令式 Répondez，répondre 后接 à + 名词（répondre à qch），所以是 à toutes les questions。de façon + 形容词 相当于副词，等于 complètement et exactement。",
+            "points": [
+              {
+                "fr": "répondre à qch",
+                "zh": "回答某事（必须带 à）"
+              },
+              {
+                "fr": "de façon + adjectif",
+                "zh": "以……的方式，相当于副词"
+              }
+            ]
+          },
+          {
+            "fr": "Inscrivez « S.O. » (sans objet) lorsque nécessaire.",
+            "zh": "必要时填写“S.O.”（不适用）。",
+            "structureZh": "命令式 Inscrivez（inscrire 写上、填写）。« » 是法语引号。lorsque nécessaire 是省略句，完整说法是 lorsque c’est nécessaire。S.O. 是 sans objet 的缩写，表格中表示“不适用”，相当于英语的 N/A。",
+            "points": [
+              {
+                "fr": "inscrire qch",
+                "zh": "写上，填入（表格）"
+              },
+              {
+                "fr": "sans objet (S.O.)",
+                "zh": "不适用（表格用语，英语 N/A）"
+              },
+              {
+                "fr": "lorsque nécessaire",
+                "zh": "必要时（省略了 c’est）"
+              }
+            ]
+          },
+          {
+            "fr": "• Joignez tous les documents requis (lien vers la page Web des documents) afin d’éviter des retards de traitement.",
+            "zh": "• 附上所有要求的文件（附有文件网页的链接），以避免处理延误。",
+            "structureZh": "命令式 Joignez 来自 joindre（附上），变位特殊：nous joignons, vous joignez。requis 是 requérir 的过去分词，作形容词修饰 documents，“所要求的”。括号里原本是一个链接的提示。",
+            "points": [
+              {
+                "fr": "joindre qch（vous joignez）",
+                "zh": "附上（文件）；变位 vous joignez"
+              },
+              {
+                "fr": "requis",
+                "zh": "所要求的（requérir 的过去分词）"
+              },
+              {
+                "fr": "le traitement d’une demande",
+                "zh": "申请的处理"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126360615945916722",
+      "url": "https://x.com/CitImmCanFR/status/2126360615945916722",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-11-27T17:00:51Z",
+      "excerpt": "Attention aux arnaques! Il n’existe aucune loterie, aucun raccourci ni aucun programme secret qui vous garantisse d’être sélectionné pour immigrer au Canada. Personne ne peut vous garantir que vous immigrerez au Canada. Personne ne peut accélérer le traitement de votre demande ni vous offrir un traitement prioritaire. Si c’est trop beau pour être vrai, c’est probablement le cas.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部提醒小心诈骗：不存在保证被选中的抽签、捷径或秘密项目，没人能保证您移民成功或加快处理；好得不真实的事多半是骗局。",
+      "summaryEn": "IRCC warns about scams: no lottery, shortcut or secret program guarantees selection; nobody can guarantee immigration or speed up processing. If it seems too good to be true, it probably is.",
+      "vocab": [
+        {
+          "fr": "une arnaque",
+          "zh": "诈骗",
+          "en": "scam"
+        },
+        {
+          "fr": "un raccourci",
+          "zh": "捷径",
+          "en": "shortcut"
+        },
+        {
+          "fr": "garantir",
+          "zh": "保证",
+          "en": "to guarantee"
+        },
+        {
+          "fr": "accélérer",
+          "zh": "加快",
+          "en": "to speed up"
+        },
+        {
+          "fr": "prioritaire",
+          "zh": "优先的",
+          "en": "priority"
+        }
+      ],
+      "question": {
+        "prompt": "Selon IRCC, qui peut accélérer le traitement de votre demande ?",
+        "choices": [
+          "Personne",
+          "Un consultant payé",
+          "Un programme secret",
+          "Une loterie spéciale"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文 Personne ne peut accélérer le traitement de votre demande，任何人都不能加快。"
+      },
+      "explain": {
+        "styleZh": "防诈骗提醒：短感叹句开头吸引注意，接着用否定句（aucun、personne ne）层层排除幻想，最后用一句俗语收尾。",
+        "sentences": [
+          {
+            "fr": "Attention aux arnaques!",
+            "zh": "小心诈骗！",
+            "structureZh": "省略句，相当于 Faites attention aux arnaques。attention à + 名词 表示“小心……”，aux = à + les 的缩合。",
+            "points": [
+              {
+                "fr": "attention à qch",
+                "zh": "小心某事"
+              },
+              {
+                "fr": "une arnaque",
+                "zh": "诈骗，骗局（口语常用）"
+              }
+            ]
+          },
+          {
+            "fr": "Il n’existe aucune loterie, aucun raccourci ni aucun programme secret qui vous garantisse d’être sélectionné pour immigrer au Canada.",
+            "zh": "不存在任何抽签、捷径或秘密项目能保证您被选中移民加拿大。",
+            "structureZh": "Il n’existe aucun… 是无人称句“不存在任何……”，aucun 与 ne 搭配，ni 连接最后一项否定。关系从句 qui vous garantisse 用虚拟式（garantir 的虚拟式现在时），因为先行词是被否定、不存在的事物。garantir à qn de + inf. 保证某人……",
+            "points": [
+              {
+                "fr": "il n’existe aucun + nom",
+                "zh": "不存在任何……"
+              },
+              {
+                "fr": "aucun …, aucun … ni aucun …",
+                "zh": "任何……都没有（ni 连接最后一项否定）"
+              },
+              {
+                "fr": "un raccourci",
+                "zh": "捷径"
+              },
+              {
+                "fr": "garantir à qn de + inf.",
+                "zh": "保证某人做成某事"
+              },
+              {
+                "fr": "qui vous garantisse（subjonctif）",
+                "zh": "否定先行词后，关系从句用虚拟式"
+              }
+            ]
+          },
+          {
+            "fr": "Personne ne peut vous garantir que vous immigrerez au Canada.",
+            "zh": "没有人能向您保证您一定能移民加拿大。",
+            "structureZh": "Personne ne … 是否定代词作主语，“没有人”，注意不再加 pas。que 从句用简单将来时 immigrerez（immigrer 的将来时），表示将来的结果。",
+            "points": [
+              {
+                "fr": "personne ne + verbe",
+                "zh": "没有人……（不加 pas）"
+              },
+              {
+                "fr": "immigrer",
+                "zh": "移民（迁入）；futur : vous immigrerez"
+              }
+            ]
+          },
+          {
+            "fr": "Personne ne peut accélérer le traitement de votre demande ni vous offrir un traitement prioritaire.",
+            "zh": "没有人能加快您申请的处理，也没有人能为您提供优先处理。",
+            "structureZh": "同样是 Personne ne peut… 结构，ni 连接两个不定式 accélérer 和 offrir，都是被否定的动作。vous 是间接宾语，offrir qch à qn。",
+            "points": [
+              {
+                "fr": "accélérer qch",
+                "zh": "加快某事"
+              },
+              {
+                "fr": "offrir qch à qn",
+                "zh": "向某人提供某物"
+              },
+              {
+                "fr": "prioritaire",
+                "zh": "优先的"
+              }
+            ]
+          },
+          {
+            "fr": "Si c’est trop beau pour être vrai, c’est probablement le cas.",
+            "zh": "如果好得令人难以置信，那很可能就是假的。",
+            "structureZh": "Si 引导条件从句，用直陈式现在时，主句也用现在时，表示普遍道理。trop … pour + inf. 意为“太……以至于不能……”。c’est probablement le cas 字面是“很可能确实如此”，即“确实好得不真实”，也就是骗局。",
+            "points": [
+              {
+                "fr": "trop + adj. + pour + inf.",
+                "zh": "太……而不能……"
+              },
+              {
+                "fr": "c’est probablement le cas",
+                "zh": "很可能就是这样（这里指确实是骗局）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126697474492424667",
+      "url": "https://x.com/Sciences_Avenir/status/2126697474492424667",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-11-28T15:19:24Z",
+      "excerpt": "Chez la quasi-totalité des mammifères, la capacité à digérer le lactose disparaît après le sevrage. Or, en Europe et dans certaines régions d’Afrique, 70 à 90% des adultes ont toujours cette capacité. Une exception biologique frappante… et récente.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "《科学与未来》：几乎所有哺乳动物断奶后都失去消化乳糖的能力，但欧洲和非洲部分地区70%至90%的成年人仍保有这种能力，这是一个新近出现的生物学例外。",
+      "summaryEn": "Sciences et Avenir: almost all mammals lose the ability to digest lactose after weaning, yet 70–90% of adults in Europe and parts of Africa keep it, a striking and recent exception.",
+      "vocab": [
+        {
+          "fr": "le sevrage",
+          "zh": "断奶",
+          "en": "weaning"
+        },
+        {
+          "fr": "digérer",
+          "zh": "消化",
+          "en": "to digest"
+        },
+        {
+          "fr": "le lactose",
+          "zh": "乳糖",
+          "en": "lactose"
+        },
+        {
+          "fr": "un mammifère",
+          "zh": "哺乳动物",
+          "en": "mammal"
+        },
+        {
+          "fr": "frappant",
+          "zh": "惊人的",
+          "en": "striking"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle proportion d’adultes digèrent encore le lactose en Europe ?",
+        "choices": [
+          "10 à 20%",
+          "Moins de la moitié",
+          "Presque aucun",
+          "70 à 90%"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文 70 à 90% des adultes ont toujours cette capacité。"
+      },
+      "explain": {
+        "styleZh": "科普导语：先陈述一般规律，再用 Or 引出例外，最后一个名词短语作点评，留下悬念。",
+        "sentences": [
+          {
+            "fr": "Chez la quasi-totalité des mammifères, la capacité à digérer le lactose disparaît après le sevrage.",
+            "zh": "几乎所有哺乳动物在断奶后都会失去消化乳糖的能力。",
+            "structureZh": "主干 la capacité disparaît，直陈式现在时表示普遍规律。chez + 生物/人 表示“在……身上”。la capacité à + 不定式 表示“做……的能力”。après le sevrage 是时间状语。",
+            "points": [
+              {
+                "fr": "chez + nom d’être vivant",
+                "zh": "在……身上，在……中"
+              },
+              {
+                "fr": "la quasi-totalité de",
+                "zh": "几乎全部"
+              },
+              {
+                "fr": "la capacité à + inf.",
+                "zh": "做某事的能力"
+              },
+              {
+                "fr": "le sevrage",
+                "zh": "断奶"
+              }
+            ]
+          },
+          {
+            "fr": "Or, en Europe et dans certaines régions d’Afrique, 70 à 90% des adultes ont toujours cette capacité.",
+            "zh": "然而在欧洲和非洲部分地区，70% 到 90% 的成年人仍然具有这种能力。",
+            "structureZh": "Or 是逻辑连接词，表示“然而，可是”，引出与上一句相反的事实，不是名词“黄金”。主干 70 à 90% des adultes ont cette capacité。toujours 在这里是“仍然”，不是“总是”。",
+            "points": [
+              {
+                "fr": "Or, en Europe",
+                "zh": "or 是连词“然而”，引出相反事实，不是“黄金”"
+              },
+              {
+                "fr": "toujours = encore",
+                "zh": "仍然"
+              },
+              {
+                "fr": "70 à 90% des adultes",
+                "zh": "百分之七十到九十的成年人"
+              }
+            ]
+          },
+          {
+            "fr": "Une exception biologique frappante… et récente.",
+            "zh": "一个惊人的生物学例外……而且是最近才出现的。",
+            "structureZh": "省略句，没有动词，相当于 C’est une exception…。省略号制造停顿，et récente 补充出人意料的信息：这种能力在进化上出现得很晚。frappant 是现在分词作形容词，“引人注目的”。",
+            "points": [
+              {
+                "fr": "frappant",
+                "zh": "惊人的，引人注目的"
+              },
+              {
+                "fr": "une exception",
+                "zh": "例外"
+              },
+              {
+                "fr": "récent",
+                "zh": "最近的，新近的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126994516368375859",
+      "url": "https://x.com/Sciences_Avenir/status/2126994516368375859",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-11-29T10:59:45Z",
+      "excerpt": "Lors d’une blessure, le corps des mammifères active un processus de cicatrisation, mais deux molécules suffiraient pour le forcer à régénérer les tissus, comme c’est le cas de certains reptiles.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "《科学与未来》：哺乳动物受伤后身体会启动愈合（结疤）过程，但研究显示两种分子或许足以迫使身体让组织再生，就像某些爬行动物一样。",
+      "summaryEn": "Sciences et Avenir: after an injury, mammals heal by scarring, but two molecules might be enough to force the body to regenerate tissue, as some reptiles do.",
+      "vocab": [
+        {
+          "fr": "une blessure",
+          "zh": "伤口，受伤",
+          "en": "injury"
+        },
+        {
+          "fr": "la cicatrisation",
+          "zh": "愈合",
+          "en": "healing, scarring"
+        },
+        {
+          "fr": "régénérer",
+          "zh": "再生",
+          "en": "to regenerate"
+        },
+        {
+          "fr": "un tissu",
+          "zh": "组织",
+          "en": "tissue"
+        },
+        {
+          "fr": "un reptile",
+          "zh": "爬行动物",
+          "en": "reptile"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de molécules suffiraient pour régénérer les tissus ?",
+        "choices": [
+          "Une seule",
+          "Deux",
+          "Dix",
+          "Plusieurs centaines"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 deux molécules suffiraient，两种分子即可。"
+      },
+      "explain": {
+        "styleZh": "科普导语：一句长句，用 mais 对比身体的常规反应与新发现，条件式 suffiraient 表示研究结果尚待确认。",
+        "sentences": [
+          {
+            "fr": "Lors d’une blessure, le corps des mammifères active un processus de cicatrisation, mais deux molécules suffiraient pour le forcer à régénérer les tissus, comme c’est le cas de certains reptiles.",
+            "zh": "受伤时，哺乳动物的身体会启动愈合过程，但据称两种分子就足以迫使它让组织再生，就像某些爬行动物那样。",
+            "structureZh": "两个分句由 mais 连接：前句 le corps active un processus（现在时，常规事实）；后句 deux molécules suffiraient 用条件式现在时，表示“据研究称”，媒体用来报道未完全证实的信息。le 指 le corps。forcer qn à + inf. 迫使……做。comme c’est le cas de 意为“就像……的情况”。",
+            "points": [
+              {
+                "fr": "lors de + nom",
+                "zh": "在……时候"
+              },
+              {
+                "fr": "la cicatrisation",
+                "zh": "伤口愈合，结疤"
+              },
+              {
+                "fr": "conditionnel de l’information（suffiraient）",
+                "zh": "条件式表示消息未经证实：据说足以"
+              },
+              {
+                "fr": "forcer qn à + inf.",
+                "zh": "迫使某人/某物做某事"
+              },
+              {
+                "fr": "régénérer qch",
+                "zh": "使再生"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126678823760490836",
+      "url": "https://x.com/Sciences_Avenir/status/2126678823760490836",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-11-28T14:05:18Z",
+      "excerpt": "Les émissions sibériennes de ce puissant gaz à effet de serre ont doublé en seulement 13 ans. Elles représentent désormais environ 10 % de celles des zones humides dans le monde. On sait désormais qu’elles proviennent de deux phénomènes distincts.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "《科学与未来》：西伯利亚这种强效温室气体的排放量13年内翻倍，现约占全球湿地排放的10%，研究发现其来源是两种不同的现象。",
+      "summaryEn": "Sciences et Avenir: Siberian emissions of this potent greenhouse gas doubled in just 13 years, now about 10% of global wetland emissions, and come from two distinct phenomena.",
+      "vocab": [
+        {
+          "fr": "un gaz à effet de serre",
+          "zh": "温室气体",
+          "en": "greenhouse gas"
+        },
+        {
+          "fr": "doubler",
+          "zh": "翻倍",
+          "en": "to double"
+        },
+        {
+          "fr": "une zone humide",
+          "zh": "湿地",
+          "en": "wetland"
+        },
+        {
+          "fr": "provenir de",
+          "zh": "来源于",
+          "en": "to come from"
+        },
+        {
+          "fr": "distinct",
+          "zh": "不同的",
+          "en": "distinct"
+        }
+      ],
+      "question": {
+        "prompt": "En combien de temps les émissions sibériennes ont-elles doublé ?",
+        "choices": [
+          "3 ans",
+          "30 ans",
+          "13 ans",
+          "130 ans"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 ont doublé en seulement 13 ans。"
+      },
+      "explain": {
+        "styleZh": "科普导语：三句递进，先给出增长数据，再给出占比，最后用 On sait désormais 引出研究的新发现。",
+        "sentences": [
+          {
+            "fr": "Les émissions sibériennes de ce puissant gaz à effet de serre ont doublé en seulement 13 ans.",
+            "zh": "西伯利亚这种强效温室气体的排放量在短短 13 年里翻了一番。",
+            "structureZh": "主干 Les émissions ont doublé，复合过去时表示已完成的变化。ce puissant gaz 用指示形容词 ce，指文章配图或标题中提到的气体（帖子本身没点名，原文章讲的是甲烷）。en + 时间 表示“在……时间内”。",
+            "points": [
+              {
+                "fr": "un gaz à effet de serre",
+                "zh": "温室气体"
+              },
+              {
+                "fr": "doubler",
+                "zh": "翻一番，增加一倍"
+              },
+              {
+                "fr": "en seulement + durée",
+                "zh": "在仅仅……时间内"
+              },
+              {
+                "fr": "sibérien",
+                "zh": "西伯利亚的"
+              }
+            ]
+          },
+          {
+            "fr": "Elles représentent désormais environ 10 % de celles des zones humides dans le monde.",
+            "zh": "它们现在约占全球湿地排放量的 10%。",
+            "structureZh": "Elles 指上一句的 les émissions。celles 是指示代词，代替 les émissions，避免重复：celles des zones humides = 湿地的排放。désormais 意为“从此、如今”。représenter 在这里表示“占（比例）”。",
+            "points": [
+              {
+                "fr": "représenter + pourcentage",
+                "zh": "占……比例"
+              },
+              {
+                "fr": "désormais",
+                "zh": "如今，从此以后"
+              },
+              {
+                "fr": "celles de",
+                "zh": "……的那些（指示代词，代替阴性复数名词）"
+              },
+              {
+                "fr": "une zone humide",
+                "zh": "湿地"
+              }
+            ]
+          },
+          {
+            "fr": "On sait désormais qu’elles proviennent de deux phénomènes distincts.",
+            "zh": "现在我们知道，这些排放来自两种不同的现象。",
+            "structureZh": "On 泛指“人们、我们”。主句 On sait，que 引导宾语从句，qu’ 是省音。elles 仍指 les émissions。provenir de 表示“来源于”，直陈式现在时。",
+            "points": [
+              {
+                "fr": "provenir de qch",
+                "zh": "来源于，出自"
+              },
+              {
+                "fr": "distinct",
+                "zh": "不同的，有区别的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126707840349823161",
+      "url": "https://x.com/StatCan_fra/status/2126707840349823161",
+      "author": "StatCan_fra",
+      "postedAt": "2026-11-28T16:00:36Z",
+      "excerpt": "Le Canada est l’un des plus grands producteurs de légumineuses au monde. Et pour ce qui est des pois secs et des lentilles, nous sommes le premier exportateur sur les marchés mondiaux. Nouvel épisode de balado à ce sujet :",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "加拿大统计局：加拿大是世界上最大的豆类生产国之一，干豌豆和扁豆的出口量居全球第一，并推出相关新一期播客。",
+      "summaryEn": "Statistics Canada: Canada is one of the world's largest pulse producers and the top exporter of dry peas and lentils; a new podcast episode covers the topic.",
+      "vocab": [
+        {
+          "fr": "les légumineuses",
+          "zh": "豆类",
+          "en": "pulses"
+        },
+        {
+          "fr": "une lentille",
+          "zh": "扁豆",
+          "en": "lentil"
+        },
+        {
+          "fr": "un exportateur",
+          "zh": "出口国",
+          "en": "exporter"
+        },
+        {
+          "fr": "un balado",
+          "zh": "播客",
+          "en": "podcast"
+        },
+        {
+          "fr": "pour ce qui est de",
+          "zh": "至于",
+          "en": "as for"
+        }
+      ],
+      "question": {
+        "prompt": "Pour quels produits le Canada est-il le premier exportateur mondial ?",
+        "choices": [
+          "Le blé et le maïs",
+          "Les pommes de terre",
+          "Le sirop d’érable",
+          "Les pois secs et les lentilles"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文 pour ce qui est des pois secs et des lentilles, nous sommes le premier exportateur。"
+      },
+      "explain": {
+        "styleZh": "统计局推广帖：先给出国际地位，再用 pour ce qui est de 聚焦两种作物，最后一句宣传播客新集。",
+        "sentences": [
+          {
+            "fr": "Le Canada est l’un des plus grands producteurs de légumineuses au monde.",
+            "zh": "加拿大是世界上最大的豆类生产国之一。",
+            "structureZh": "主干 Le Canada est l’un des…，l’un des + 最高级 + 复数名词 表示“最……之一”。au monde 意为“在世界上”。",
+            "points": [
+              {
+                "fr": "l’un des plus + adj. + nom pluriel",
+                "zh": "最……之一"
+              },
+              {
+                "fr": "les légumineuses",
+                "zh": "豆类作物（豌豆、扁豆等）"
+              },
+              {
+                "fr": "au monde",
+                "zh": "在世界上"
+              }
+            ]
+          },
+          {
+            "fr": "Et pour ce qui est des pois secs et des lentilles, nous sommes le premier exportateur sur les marchés mondiaux.",
+            "zh": "至于干豌豆和扁豆，我们是全球市场上的第一大出口国。",
+            "structureZh": "pour ce qui est de 是固定短语“至于、就……而言”，des = de + les。主句 nous sommes le premier exportateur，nous 指加拿大（统计局以国家口吻说话）。",
+            "points": [
+              {
+                "fr": "pour ce qui est de qch",
+                "zh": "至于，就……而言"
+              },
+              {
+                "fr": "un pois sec / une lentille",
+                "zh": "干豌豆 / 扁豆"
+              },
+              {
+                "fr": "un exportateur",
+                "zh": "出口国，出口商"
+              }
+            ]
+          },
+          {
+            "fr": "Nouvel épisode de balado à ce sujet :",
+            "zh": "关于这个话题的新一期播客：",
+            "structureZh": "省略句，没有动词，相当于 Voici un nouvel épisode…。nouvel 是 nouveau 在元音开头的阳性名词前的形式。balado 是加拿大法语的“播客”，法国多说 podcast。冒号原本引出链接。",
+            "points": [
+              {
+                "fr": "nouvel + nom masculin à voyelle",
+                "zh": "nouveau 的变体：nouvel épisode"
+              },
+              {
+                "fr": "un balado",
+                "zh": "播客（加拿大法语）"
+              },
+              {
+                "fr": "à ce sujet",
+                "zh": "关于这个话题"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126905493251879140",
+      "url": "https://x.com/ONU_fr/status/2126905493251879140",
+      "author": "ONU_fr",
+      "postedAt": "2026-11-29T05:06:00Z",
+      "excerpt": "Samedi est la Journée internationale du jaguar. Le nombre de jaguars dans le monde a considérablement diminué en raison de la perte d'habitat, du braconnage & du commerce illégal.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "联合国：周六是国际美洲豹日。由于栖息地丧失、偷猎和非法贸易，全世界美洲豹数量大幅减少。",
+      "summaryEn": "UN: Saturday is International Jaguar Day. Jaguar numbers worldwide have fallen sharply due to habitat loss, illegal hunting and illegal trade.",
+      "vocab": [
+        {
+          "fr": "le braconnage",
+          "zh": "偷猎",
+          "en": "illegal hunting"
+        },
+        {
+          "fr": "l'habitat",
+          "zh": "栖息地",
+          "en": "habitat"
+        },
+        {
+          "fr": "diminuer",
+          "zh": "减少",
+          "en": "to decrease"
+        },
+        {
+          "fr": "illégal",
+          "zh": "非法的",
+          "en": "illegal"
+        },
+        {
+          "fr": "en raison de",
+          "zh": "由于",
+          "en": "because of"
+        }
+      ],
+      "question": {
+        "prompt": "Lequel de ces facteurs n’est PAS cité comme cause du déclin des jaguars ?",
+        "choices": [
+          "Le changement de couleur de leur pelage",
+          "La perte d'habitat",
+          "Le braconnage",
+          "Le commerce illégal"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文列出栖息地丧失、偷猎和非法贸易三个原因，没有提到皮毛颜色。"
+      },
+      "explain": {
+        "styleZh": "国际日宣传帖：先点明纪念日，再用 en raison de 列出物种减少的三个原因。",
+        "sentences": [
+          {
+            "fr": "Samedi est la Journée internationale du jaguar.",
+            "zh": "周六是国际美洲豹日。",
+            "structureZh": "简单的主系表结构，Samedi 作主语，不加冠词表示“这个周六”。du = de + le 的缩合。",
+            "points": [
+              {
+                "fr": "une journée internationale",
+                "zh": "国际日（纪念日）"
+              },
+              {
+                "fr": "le jaguar",
+                "zh": "美洲豹"
+              }
+            ]
+          },
+          {
+            "fr": "Le nombre de jaguars dans le monde a considérablement diminué en raison de la perte d'habitat, du braconnage & du commerce illégal.",
+            "zh": "由于栖息地丧失、偷猎和非法贸易，全世界美洲豹的数量大幅减少。",
+            "structureZh": "主干 Le nombre a diminué，复合过去时表示已发生的变化，副词 considérablement 放在助动词和过去分词之间。en raison de 引出原因，后面三个名词并列，du = de + le。& 原文代替 et。",
+            "points": [
+              {
+                "fr": "considérablement",
+                "zh": "大幅地，显著地"
+              },
+              {
+                "fr": "en raison de qch",
+                "zh": "由于（书面）"
+              },
+              {
+                "fr": "la perte d'habitat",
+                "zh": "栖息地丧失"
+              },
+              {
+                "fr": "le braconnage",
+                "zh": "偷猎"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126941735385260515",
+      "url": "https://x.com/ONUinfo/status/2126941735385260515",
+      "author": "ONUinfo",
+      "postedAt": "2026-11-29T07:30:01Z",
+      "excerpt": "VIH/Sida : les coupes budgétaires menacent de balayer des décennies de progrès Le financement international de la riposte a chuté de 18 %, et il manque 4,3 milliards de dollars par an pour atteindre les objectifs de 2030",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "联合国新闻：预算削减可能让抗击艾滋病几十年的进展付诸东流；国际防治资金下降18%，每年还缺43亿美元才能实现2030年目标。",
+      "summaryEn": "UN News: budget cuts threaten to wipe out decades of progress against HIV/AIDS; international funding fell 18% and $4.3 billion a year is missing to reach the 2030 goals.",
+      "vocab": [
+        {
+          "fr": "une coupe budgétaire",
+          "zh": "预算削减",
+          "en": "budget cut"
+        },
+        {
+          "fr": "la riposte",
+          "zh": "应对行动",
+          "en": "response"
+        },
+        {
+          "fr": "chuter",
+          "zh": "下降",
+          "en": "to fall"
+        },
+        {
+          "fr": "il manque",
+          "zh": "缺少",
+          "en": "is missing"
+        },
+        {
+          "fr": "un objectif",
+          "zh": "目标",
+          "en": "goal"
+        }
+      ],
+      "question": {
+        "prompt": "De combien le financement international de la riposte a-t-il chuté ?",
+        "choices": [
+          "4,3 %",
+          "18 %",
+          "30 %",
+          "2030 %"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 a chuté de 18 %；4,3 是每年缺口（十亿美元）。"
+      },
+      "explain": {
+        "styleZh": "新闻标题加导语：第一句是带冒号的标题式句子，第二句用具体数字说明资金缺口。",
+        "sentences": [
+          {
+            "fr": "VIH/Sida : les coupes budgétaires menacent de balayer des décennies de progrès",
+            "zh": "艾滋病毒/艾滋病：预算削减可能抹去几十年来取得的进展",
+            "structureZh": "标题式句子：冒号前是话题 VIH/Sida，冒号后是完整句子。主干 les coupes menacent de balayer…，menacer de + 不定式 表示“有……的危险，可能会”。balayer 原义“扫”，引申为“一扫而光”。",
+            "points": [
+              {
+                "fr": "menacer de + inf.",
+                "zh": "有可能……，威胁要……"
+              },
+              {
+                "fr": "une coupe budgétaire",
+                "zh": "预算削减"
+              },
+              {
+                "fr": "balayer qch",
+                "zh": "扫除，一笔勾销"
+              },
+              {
+                "fr": "des décennies de",
+                "zh": "几十年的"
+              }
+            ]
+          },
+          {
+            "fr": "Le financement international de la riposte a chuté de 18 %, et il manque 4,3 milliards de dollars par an pour atteindre les objectifs de 2030",
+            "zh": "国际防治资金下降了 18%，每年还缺 43 亿美元才能实现 2030 年目标",
+            "structureZh": "前半句 Le financement a chuté de 18 %，复合过去时，chuter de + 数字 表示下降的幅度。后半句 il manque … 是无人称结构，“缺少……”，真正的主语是 4,3 milliards de dollars。注意法语用逗号作小数点：4,3 = 4.3。pour + 不定式 表示目的。",
+            "points": [
+              {
+                "fr": "la riposte",
+                "zh": "应对，防治行动（此处指抗艾行动）"
+              },
+              {
+                "fr": "chuter de + pourcentage",
+                "zh": "下降……%"
+              },
+              {
+                "fr": "il manque + nom",
+                "zh": "缺少……（无人称）"
+              },
+              {
+                "fr": "4,3 milliards",
+                "zh": "43 亿（法语逗号为小数点）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2127009383372783883",
+      "url": "https://x.com/LeTemps/status/2127009383372783883",
+      "author": "LeTemps",
+      "postedAt": "2026-11-29T11:58:49Z",
+      "excerpt": "La fonderie Swiss Typefaces a dessiné Swiss Post Sans, la nouvelle typographie du géant jaune. Trois ans de travail ont été nécessaires pour trouver la police qui assure à l’institution du changement dans la continuité",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "《时报》：字体公司Swiss Typefaces为瑞士邮政设计了新字体Swiss Post Sans，历时三年，目标是在延续中求变化。",
+      "summaryEn": "Le Temps: the Swiss Typefaces foundry designed Swiss Post Sans, the postal giant's new typeface, after three years of work to find change within continuity.",
+      "vocab": [
+        {
+          "fr": "une fonderie",
+          "zh": "字体公司",
+          "en": "type foundry"
+        },
+        {
+          "fr": "la typographie",
+          "zh": "字体",
+          "en": "typography"
+        },
+        {
+          "fr": "la police",
+          "zh": "字体",
+          "en": "font"
+        },
+        {
+          "fr": "la continuité",
+          "zh": "延续性",
+          "en": "continuity"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de temps a-t-il fallu pour créer la nouvelle police ?",
+        "choices": [
+          "Trois mois",
+          "Trois ans",
+          "Un an",
+          "Dix ans"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 Trois ans de travail ont été nécessaires。"
+      },
+      "explain": {
+        "styleZh": "文化报道导语：第一句介绍事实并用同位语解释，第二句用被动意味的 ont été nécessaires 强调工作量，并以对立概念收尾。",
+        "sentences": [
+          {
+            "fr": "La fonderie Swiss Typefaces a dessiné Swiss Post Sans, la nouvelle typographie du géant jaune.",
+            "zh": "字体公司 Swiss Typefaces 设计了 Swiss Post Sans，这是这家“黄色巨头”的新字体。",
+            "structureZh": "主干 La fonderie a dessiné Swiss Post Sans，复合过去时。逗号后的 la nouvelle typographie… 是同位语，解释 Swiss Post Sans。le géant jaune 是瑞士邮政的代称（其标志色为黄色）。fonderie 原义“铸造厂”，在字体行业指字体公司（来自铅字铸造）。",
+            "points": [
+              {
+                "fr": "une fonderie (typographique)",
+                "zh": "字体公司（原义铸造厂）"
+              },
+              {
+                "fr": "la typographie",
+                "zh": "字体，排版"
+              },
+              {
+                "fr": "le géant jaune",
+                "zh": "黄色巨头，指瑞士邮政"
+              }
+            ]
+          },
+          {
+            "fr": "Trois ans de travail ont été nécessaires pour trouver la police qui assure à l’institution du changement dans la continuité",
+            "zh": "花了三年时间，才找到一种既能为这家机构带来变化、又能保持延续性的字体",
+            "structureZh": "主干 Trois ans de travail ont été nécessaires，复合过去时，nécessaires 与 ans 配合用复数。pour + 不定式 表示目的。qui 引导关系从句修饰 la police。assurer qch à qn 意为“为某人确保某物”。la police 在这里是“字体”，不是“警察”，是常见的一词多义。",
+            "points": [
+              {
+                "fr": "la police (de caractères)",
+                "zh": "字体（一词多义，不是警察）"
+              },
+              {
+                "fr": "assurer qch à qn",
+                "zh": "为某人确保某物"
+              },
+              {
+                "fr": "le changement dans la continuité",
+                "zh": "在延续中求变化"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126395680084103594",
+      "url": "https://x.com/PMcanadien/status/2126395680084103594",
+      "author": "PMcanadien",
+      "postedAt": "2026-11-27T19:20:11Z",
+      "excerpt": "Le premier ministre Carney inscrit la route de la vallée du Mackenzie comme projet d’intérêt national afin de relier et de transformer le Nord du Canada.",
+      "level": "B2",
+      "topic": "transport",
+      "summaryZh": "加拿大总理办公室：总理卡尼将麦肯齐河谷公路列为国家利益项目，以连接并改变加拿大北部。",
+      "summaryEn": "Prime Minister's Office: PM Carney lists the Mackenzie Valley Highway as a project of national interest to connect and transform Canada's North.",
+      "vocab": [
+        {
+          "fr": "un projet d'intérêt national",
+          "zh": "国家利益项目",
+          "en": "project of national interest"
+        },
+        {
+          "fr": "relier",
+          "zh": "连接",
+          "en": "to connect"
+        },
+        {
+          "fr": "une vallée",
+          "zh": "河谷",
+          "en": "valley"
+        },
+        {
+          "fr": "le Nord",
+          "zh": "北部",
+          "en": "the North"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est l’objectif annoncé de la route de la vallée du Mackenzie ?",
+        "choices": [
+          "Relier et transformer le Nord du Canada",
+          "Réduire le tourisme",
+          "Remplacer les avions",
+          "Fermer des villages"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文 afin de relier et de transformer le Nord du Canada。"
+      },
+      "explain": {
+        "styleZh": "政府公告：一句话交代决定，用 afin de 说明目的，两个不定式并列。",
+        "sentences": [
+          {
+            "fr": "Le premier ministre Carney inscrit la route de la vallée du Mackenzie comme projet d’intérêt national afin de relier et de transformer le Nord du Canada.",
+            "zh": "总理卡尼将麦肯齐河谷公路列为国家利益项目，以连接并改变加拿大北部。",
+            "structureZh": "主干 Le premier ministre inscrit la route…，直陈式现在时用于公告，表示刚作出的决定。inscrire qch comme… 意为“把……列为……”。afin de 引出目的，后接两个并列不定式 relier 和 transformer，de 要重复。d’intérêt national 是名词补语，“具有国家利益的”。",
+            "points": [
+              {
+                "fr": "inscrire qch comme + nom",
+                "zh": "把……列为……"
+              },
+              {
+                "fr": "un projet d’intérêt national",
+                "zh": "国家利益项目"
+              },
+              {
+                "fr": "afin de + inf.",
+                "zh": "为了……"
+              },
+              {
+                "fr": "relier qch",
+                "zh": "连接"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126693588205531308",
+      "url": "https://x.com/franceinfo/status/2126693588205531308",
+      "author": "franceinfo",
+      "postedAt": "2026-11-28T15:03:58Z",
+      "excerpt": "Et si les arbres avaient un sens caché ? Pour pouvoir pousser vers le haut, et toujours droit, le règne végétal utilise la proprioception. Un système qui permet à un arbre ou à une plante de percevoir sa propre forme, la courbure de son tronc ou bien de ses branches dans l'espace, sans système nerveux ni cerveau. L’être humain, possède aussi ce sixième sens : nous leur ressemblons finalement bien plus que nous ne le pensions.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "franceinfo科普视频：法国INRAE研究发现，杨树在消除光照和重力影响后仍会自己挺直；它们靠“应拉木”像肌肉一样收缩，具有类似本体感觉的能力。",
+      "summaryEn": "franceinfo science video: INRAE researchers found poplars straighten themselves even without light or gravity cues, using tension wood that acts like muscles: a form of proprioception.",
+      "vocab": [
+        {
+          "fr": "la proprioception",
+          "zh": "本体感觉",
+          "en": "proprioception"
+        },
+        {
+          "fr": "un peuplier",
+          "zh": "杨树",
+          "en": "poplar"
+        },
+        {
+          "fr": "le tronc",
+          "zh": "树干",
+          "en": "trunk"
+        },
+        {
+          "fr": "se redresser",
+          "zh": "挺直",
+          "en": "to straighten up"
+        },
+        {
+          "fr": "le bois de tension",
+          "zh": "应拉木",
+          "en": "tension wood"
+        },
+        {
+          "fr": "l'apanage",
+          "zh": "专利，特权",
+          "en": "preserve"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'ont fait les peupliers dans l'appareil sans lumière ni gravité dominantes ?",
+        "choices": [
+          "Ils se sont redressés d'eux-mêmes",
+          "Ils ont perdu leurs feuilles",
+          "Ils ont arrêté de pousser",
+          "Ils se sont courbés vers le bas"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频说 les peupliers se sont tous redressés d'eux-mêmes，杨树全都自己挺直了。"
+      },
+      "explain": {
+        "styleZh": "科普短视频文案：以 Et si 问句开头制造悬念，接着解释概念 proprioception，最后把植物与人类对比收尾。",
+        "sentences": [
+          {
+            "fr": "Et si les arbres avaient un sens caché ?",
+            "zh": "如果树木拥有一种隐藏的感官呢？",
+            "structureZh": "Et si + 未完成过去时 是常见的提议/假设问句，“要是……呢？”，主句被省略。avaient 是 avoir 的未完成过去时，用于 si 假设。",
+            "points": [
+              {
+                "fr": "Et si les arbres avaient… ?",
+                "zh": "Et si + 未完成过去时：要是……呢？（提出假设）"
+              },
+              {
+                "fr": "un sens caché",
+                "zh": "隐藏的感官（sens 此处指感觉器官）"
+              }
+            ]
+          },
+          {
+            "fr": "Pour pouvoir pousser vers le haut, et toujours droit, le règne végétal utilise la proprioception.",
+            "zh": "为了能向上生长，而且总是笔直地长，植物界利用了本体感觉。",
+            "structureZh": "主干 le règne végétal utilise la proprioception。句首 Pour pouvoir + 不定式 表示目的。et toujours droit 是插入的补充，droit 在这里是副词“笔直地”，不变化。le règne végétal 是“植物界”。",
+            "points": [
+              {
+                "fr": "pour pouvoir + inf.",
+                "zh": "为了能够……"
+              },
+              {
+                "fr": "pousser",
+                "zh": "（植物）生长；也有“推”的意思"
+              },
+              {
+                "fr": "le règne végétal",
+                "zh": "植物界"
+              },
+              {
+                "fr": "la proprioception",
+                "zh": "本体感觉"
+              }
+            ]
+          },
+          {
+            "fr": "Un système qui permet à un arbre ou à une plante de percevoir sa propre forme, la courbure de son tronc ou bien de ses branches dans l'espace, sans système nerveux ni cerveau.",
+            "zh": "这是一种让树或植物在没有神经系统和大脑的情况下，感知自身形状、树干或枝条在空间中弯曲程度的系统。",
+            "structureZh": "省略句：没有主句动词，Un système 是对上一句 proprioception 的解释（同位）。qui 引导关系从句，permettre à qn de + inf. 表示“使某人能够”。percevoir 后接三个宾语。sans … ni … 表示“既没有……也没有……”。",
+            "points": [
+              {
+                "fr": "permettre à qn de + inf.",
+                "zh": "使某人能够做某事"
+              },
+              {
+                "fr": "percevoir qch",
+                "zh": "感知，察觉"
+              },
+              {
+                "fr": "la courbure",
+                "zh": "弯曲度"
+              },
+              {
+                "fr": "sans … ni …",
+                "zh": "既没有……也没有……"
+              }
+            ]
+          },
+          {
+            "fr": "L’être humain, possède aussi ce sixième sens : nous leur ressemblons finalement bien plus que nous ne le pensions.",
+            "zh": "人类也拥有这种第六感：说到底，我们和它们的相似程度远超我们原先的想象。",
+            "structureZh": "原文主语后的逗号不规范，照录。冒号后是解释。ressembler à qn 的间接宾语用 leur（= aux plantes）。比较句 plus que nous ne le pensions 中，ne 是赘词（虚词，不表否定），le 指代前面整句内容，pensions 是未完成过去时，表示过去的看法。",
+            "points": [
+              {
+                "fr": "ressembler à qn",
+                "zh": "像某人；代词形式 leur ressembler"
+              },
+              {
+                "fr": "le sixième sens",
+                "zh": "第六感"
+              },
+              {
+                "fr": "plus que + ne explétif",
+                "zh": "比较句中的赘词 ne，不表示否定"
+              },
+              {
+                "fr": "finalement",
+                "zh": "说到底，最终"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126904384483205417",
+      "url": "https://x.com/franceinfo/status/2126904384483205417",
+      "author": "franceinfo",
+      "postedAt": "2026-11-29T05:01:35Z",
+      "excerpt": "Dans la jungle, tous les tigres sont verts. Oui, même avec leur magnifique pelage orangé ! On pourrait croire que ce n'est pas la couleur idéale pour passer inaperçu au milieu de la végétation et tendre une embuscade. Et pourtant, le tigre est parfaitement camouflé dans la forêt. C'est ce qu'ont démontré des chercheurs de l'université de Bristol. Mais alors, comment un pelage orange peut-il se fondre dans un décor vert ? La réponse tient à la façon dont ses proies voient le monde…",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "franceinfo科普视频：老虎的猎物多为二色视觉，分不清绿色和橙色，所以橙色老虎在它们眼中几乎是“绿色”的；视频还提到一个世纪里野生老虎数量减少了95%。",
+      "summaryEn": "franceinfo science video: tigers' prey are mostly dichromats and can't tell orange from green, so the orange tiger is camouflaged; tiger numbers fell 95% in a century.",
+      "vocab": [
+        {
+          "fr": "le pelage",
+          "zh": "皮毛",
+          "en": "fur, coat"
+        },
+        {
+          "fr": "une proie",
+          "zh": "猎物",
+          "en": "prey"
+        },
+        {
+          "fr": "camouflé",
+          "zh": "伪装的",
+          "en": "camouflaged"
+        },
+        {
+          "fr": "dichromate",
+          "zh": "二色视觉的",
+          "en": "dichromat"
+        },
+        {
+          "fr": "se fondre dans",
+          "zh": "融入",
+          "en": "to blend into"
+        },
+        {
+          "fr": "un récepteur",
+          "zh": "感受器",
+          "en": "receptor"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi les proies du tigre ne le voient-elles pas bien ?",
+        "choices": [
+          "Parce que le tigre chasse seulement la nuit",
+          "Parce que le tigre est vraiment vert",
+          "Parce que la forêt est trop sombre",
+          "Parce qu'elles ne distinguent pas l'orange du vert"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频说大多数哺乳动物是二色视觉，分不清绿色、红色和橙色。"
+      },
+      "explain": {
+        "styleZh": "科普短视频文案：先抛出反常识的说法，再用 Et pourtant 转折、用问句制造悬念，最后一句留白引向视频。",
+        "sentences": [
+          {
+            "fr": "Dans la jungle, tous les tigres sont verts.",
+            "zh": "在丛林里，所有的老虎都是绿色的。",
+            "structureZh": "简单主系表句，直陈式现在时表示（看似）普遍事实。这是故意反常识的开头，吸引读者。tous les tigres 中 tous 与复数名词配合。",
+            "points": [
+              {
+                "fr": "la jungle",
+                "zh": "丛林"
+              },
+              {
+                "fr": "tous les + nom pluriel",
+                "zh": "所有的……"
+              }
+            ]
+          },
+          {
+            "fr": "Oui, même avec leur magnifique pelage orangé !",
+            "zh": "是的，即使它们有一身漂亮的橙色皮毛！",
+            "structureZh": "省略句，没有动词，承接上一句，相当于 Oui, ils sont verts même avec…。même 在这里是副词“即使、甚至”。orangé 意为“带橙色的”。",
+            "points": [
+              {
+                "fr": "le pelage",
+                "zh": "（动物的）皮毛"
+              },
+              {
+                "fr": "même avec qch",
+                "zh": "即使有……"
+              },
+              {
+                "fr": "orangé",
+                "zh": "橙色的，带橙色的"
+              }
+            ]
+          },
+          {
+            "fr": "On pourrait croire que ce n'est pas la couleur idéale pour passer inaperçu au milieu de la végétation et tendre une embuscade.",
+            "zh": "人们可能会以为，这不是在植被中不被发现、伺机伏击的理想颜色。",
+            "structureZh": "On pourrait croire 用条件式现在时（pouvoir），表示一种可能的、但其实错误的想法。que 引导宾语从句。pour 后面两个并列不定式 passer inaperçu 和 tendre une embuscade 表示目的。",
+            "points": [
+              {
+                "fr": "on pourrait croire que",
+                "zh": "人们可能会以为（条件式，暗示其实不然）"
+              },
+              {
+                "fr": "passer inaperçu",
+                "zh": "不被注意到"
+              },
+              {
+                "fr": "tendre une embuscade",
+                "zh": "设下埋伏"
+              },
+              {
+                "fr": "au milieu de qch",
+                "zh": "在……中间"
+              }
+            ]
+          },
+          {
+            "fr": "Et pourtant, le tigre est parfaitement camouflé dans la forêt.",
+            "zh": "然而，老虎在森林里伪装得非常完美。",
+            "structureZh": "Et pourtant 表示强烈转折，“然而”。camouflé 是过去分词作表语，“被伪装的”，与 le tigre 配合。",
+            "points": [
+              {
+                "fr": "et pourtant",
+                "zh": "然而，可是"
+              },
+              {
+                "fr": "camouflé",
+                "zh": "伪装的"
+              }
+            ]
+          },
+          {
+            "fr": "C'est ce qu'ont démontré des chercheurs de l'université de Bristol.",
+            "zh": "这是布里斯托大学的研究人员证明的。",
+            "structureZh": "C'est ce que… 强调结构，“这正是……”。关系从句里主谓倒装：ont démontré 在前，主语 des chercheurs 在后，因为主语较长，常见于书面语。复合过去时表示已完成的研究。",
+            "points": [
+              {
+                "fr": "ce qu'ont démontré des chercheurs",
+                "zh": "关系从句中主谓倒装：动词在前，长主语在后"
+              },
+              {
+                "fr": "démontrer qch",
+                "zh": "证明某事"
+              }
+            ]
+          },
+          {
+            "fr": "Mais alors, comment un pelage orange peut-il se fondre dans un décor vert ?",
+            "zh": "那么，橙色的皮毛怎么能融入绿色的环境呢？",
+            "structureZh": "复合倒装疑问句：名词主语 un pelage orange 放前面，再用代词 il 倒装 peut-il，这是书面问句的典型结构。se fondre dans 意为“融入”。",
+            "points": [
+              {
+                "fr": "un pelage orange peut-il… ?",
+                "zh": "复合倒装疑问：名词主语在前，再用 il 倒装"
+              },
+              {
+                "fr": "se fondre dans qch",
+                "zh": "融入，与……融为一体"
+              },
+              {
+                "fr": "un décor",
+                "zh": "环境，背景"
+              }
+            ]
+          },
+          {
+            "fr": "La réponse tient à la façon dont ses proies voient le monde…",
+            "zh": "答案在于它的猎物看世界的方式……",
+            "structureZh": "tenir à qch 在这里意为“取决于、在于”，不是“珍惜”。dont 引导关系从句，相当于 de laquelle，因为 la façon de + 动作。ses 指老虎。省略号引向视频内容。",
+            "points": [
+              {
+                "fr": "tenir à qch（la réponse tient à）",
+                "zh": "在于，取决于"
+              },
+              {
+                "fr": "la façon dont + proposition",
+                "zh": "……的方式（dont 代替 de）"
+              },
+              {
+                "fr": "une proie",
+                "zh": "猎物"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126352677231538241",
+      "url": "https://x.com/LeTemps/status/2126352677231538241",
+      "author": "LeTemps",
+      "postedAt": "2026-11-27T16:29:18Z",
+      "excerpt": "SpaceX obtient le feu vert pour déployer un million de ses datacenters Starmind dans l’espace. La guerre économique de l’espace s’accélère. Décryptage des rapports de force en orbite et de la place de la Suisse face à Elon Musk.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "《时报》视频（节选前61秒）：自1957年以来已有28570颗卫星升空，马斯克的星链独占约三分之二在轨运行卫星；SpaceX市值超过其余九大航天企业总和，但按营业额排名，国家也加入竞争。",
+      "summaryEn": "Le Temps clip (first 61 s): 28,570 satellites launched since 1957; Starlink holds two of every three active ones; SpaceX is worth more than the next nine space firms combined.",
+      "vocab": [
+        {
+          "fr": "le feu vert",
+          "zh": "许可，绿灯",
+          "en": "green light"
+        },
+        {
+          "fr": "un débris spatial",
+          "zh": "太空碎片",
+          "en": "space debris"
+        },
+        {
+          "fr": "la capitalisation boursière",
+          "zh": "市值",
+          "en": "market capitalisation"
+        },
+        {
+          "fr": "le chiffre d'affaires",
+          "zh": "营业额",
+          "en": "revenue"
+        },
+        {
+          "fr": "en orbite",
+          "zh": "在轨道上",
+          "en": "in orbit"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle part des satellites en fonction appartient à Starlink selon la vidéo ?",
+        "choices": [
+          "Un sur dix",
+          "Deux sur trois",
+          "La moitié",
+          "Un sur trois"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频说星链拥有11176颗在轨运行卫星，soit deux satellites sur trois。"
+      },
+      "explain": {
+        "styleZh": "视频导语：第一句报道事实，第二句是简短判断，第三句是无动词的名词句，预告视频内容。",
+        "sentences": [
+          {
+            "fr": "SpaceX obtient le feu vert pour déployer un million de ses datacenters Starmind dans l’espace.",
+            "zh": "SpaceX获准在太空部署一百万个Starmind数据中心。",
+            "structureZh": "主干 SpaceX obtient le feu vert，现在时用于报道新闻。obtenir le feu vert pour + 不定式 是固定说法“获准做某事”。un million de + 名词 要加 de。",
+            "points": [
+              {
+                "fr": "obtenir le feu vert pour + inf.",
+                "zh": "获准做某事（字面：得到绿灯）"
+              },
+              {
+                "fr": "déployer qch",
+                "zh": "部署，展开"
+              },
+              {
+                "fr": "un million de + nom",
+                "zh": "一百万个……（需加 de）"
+              }
+            ]
+          },
+          {
+            "fr": "La guerre économique de l’espace s’accélère.",
+            "zh": "太空经济战正在加速。",
+            "structureZh": "主干 La guerre s’accélère，代词式动词 s’accélérer 表示主语自身“加快”。la guerre économique 在这里是比喻“经济竞争”，不是真正的战争。",
+            "points": [
+              {
+                "fr": "s’accélérer",
+                "zh": "加速（代词式动词）"
+              },
+              {
+                "fr": "la guerre économique",
+                "zh": "经济战（比喻激烈竞争）"
+              }
+            ]
+          },
+          {
+            "fr": "Décryptage des rapports de force en orbite et de la place de la Suisse face à Elon Musk.",
+            "zh": "解读轨道上的力量对比，以及瑞士面对马斯克所处的位置。",
+            "structureZh": "无动词的名词句，媒体常用来预告内容，相当于 Voici un décryptage de…。décryptage 后有两个 de 补语并列：des rapports de force 和 de la place de la Suisse。face à 意为“面对”。",
+            "points": [
+              {
+                "fr": "un décryptage",
+                "zh": "解读，剖析（媒体常用）"
+              },
+              {
+                "fr": "les rapports de force",
+                "zh": "力量对比"
+              },
+              {
+                "fr": "face à qn",
+                "zh": "面对某人"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2126730585187963017",
+      "url": "https://x.com/tv5mondeinfo/status/2126730585187963017",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-11-28T17:30:58Z",
+      "excerpt": "Le service cloud de l'armée de l'air américaine aurait été la cible d'une cyberattaque. De plus en plus de piratages ciblent des infrastructures stratégiques",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "TV5视频（节选前85秒）：美国空军云服务据称遭网络攻击；近十天联邦调查局、维萨等金融机构的分包商和法新社网站也被攻击，地缘政治紧张和人工智能让攻击加速。",
+      "summaryEn": "TV5 clip (first 85 s): the US Air Force cloud was reportedly hacked; the FBI, a Visa subcontractor and an AFP site were also hit; tense geopolitics and AI speed up attacks.",
+      "vocab": [
+        {
+          "fr": "un piratage",
+          "zh": "黑客攻击",
+          "en": "hack"
+        },
+        {
+          "fr": "une cyberattaque",
+          "zh": "网络攻击",
+          "en": "cyberattack"
+        },
+        {
+          "fr": "une faille de sécurité",
+          "zh": "安全漏洞",
+          "en": "security flaw"
+        },
+        {
+          "fr": "un sous-traitant",
+          "zh": "分包商",
+          "en": "subcontractor"
+        },
+        {
+          "fr": "cibler",
+          "zh": "瞄准",
+          "en": "to target"
+        },
+        {
+          "fr": "tendu",
+          "zh": "紧张的",
+          "en": "tense"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la journaliste, qu'est-ce qui facilite la recherche des failles de sécurité ?",
+        "choices": [
+          "Les centres commerciaux",
+          "Le froid de l'hiver",
+          "L'arrivée de l'intelligence artificielle",
+          "Les compétitions de hockey"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频说 l'arrivée de l'intelligence artificielle facilite la recherche des failles de sécurité。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：第一句用条件式报道未经证实的消息，第二句是没有句号的概括性判断，点出趋势。",
+        "sentences": [
+          {
+            "fr": "Le service cloud de l'armée de l'air américaine aurait été la cible d'une cyberattaque.",
+            "zh": "美国空军的云服务据称遭到了网络攻击。",
+            "structureZh": "主干 Le service cloud aurait été la cible…。aurait été 是条件式过去时（avoir 的条件式 + été），新闻用它表示“据报道、尚未证实”的过去事件。être la cible de qch 意为“成为……的目标”。l'armée de l'air 是“空军”。",
+            "points": [
+              {
+                "fr": "conditionnel passé de l’information（aurait été）",
+                "zh": "条件式过去时：据称曾经……"
+              },
+              {
+                "fr": "l'armée de l'air",
+                "zh": "空军"
+              },
+              {
+                "fr": "être la cible de qch",
+                "zh": "成为……的目标"
+              },
+              {
+                "fr": "une cyberattaque",
+                "zh": "网络攻击"
+              }
+            ]
+          },
+          {
+            "fr": "De plus en plus de piratages ciblent des infrastructures stratégiques",
+            "zh": "越来越多的黑客攻击瞄准战略性基础设施",
+            "structureZh": "主干 De plus en plus de piratages ciblent…，de plus en plus de + 名词 作主语，动词用复数 ciblent。cibler 是 cible 的动词形式，“以……为目标”。原文句末无句号。",
+            "points": [
+              {
+                "fr": "de plus en plus de + nom",
+                "zh": "越来越多的……"
+              },
+              {
+                "fr": "un piratage",
+                "zh": "黑客攻击，盗版"
+              },
+              {
+                "fr": "cibler qch",
+                "zh": "以……为目标"
+              },
+              {
+                "fr": "une infrastructure",
+                "zh": "基础设施"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
