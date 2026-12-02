@@ -1,0 +1,1242 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-02T12:42:06Z",
+  "items": [
+    {
+      "postId": "2127870431101169860",
+      "url": "https://x.com/CitImmCanFR/status/2127870431101169860",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-01T21:00:19Z",
+      "excerpt": "Le Canada recherche des travailleurs qualifiés pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins variés du marché du travail partout au pays. Nous utilisons un système appelé Entrée express pour gérer les demandes et inviter les travailleurs qualifiés dans des catégories prioritaires à présenter une demande de résidence permanente.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部：加拿大正寻找技术工人以应对劳动力短缺，并通过“快速通道”系统邀请优先类别的技术工人申请永久居民。",
+      "summaryEn": "IRCC: Canada is looking for skilled workers to fill labour shortages and uses Express Entry to invite those in priority categories to apply for permanent residence.",
+      "vocab": [
+        {
+          "fr": "un travailleur qualifié",
+          "zh": "技术工人",
+          "en": "skilled worker"
+        },
+        {
+          "fr": "une pénurie de main-d’œuvre",
+          "zh": "劳动力短缺",
+          "en": "labour shortage"
+        },
+        {
+          "fr": "la résidence permanente",
+          "zh": "永久居留",
+          "en": "permanent residence"
+        },
+        {
+          "fr": "présenter une demande",
+          "zh": "提交申请",
+          "en": "to submit an application"
+        },
+        {
+          "fr": "prioritaire",
+          "zh": "优先的",
+          "en": "priority"
+        }
+      ],
+      "question": {
+        "prompt": "À quoi sert le système Entrée express ?",
+        "choices": [
+          "À délivrer des visas de touriste",
+          "À reconnaître automatiquement les diplômes",
+          "À gérer les demandes et inviter des travailleurs qualifiés à demander la résidence permanente",
+          "À trouver un logement au Canada"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：pour gérer les demandes et inviter les travailleurs qualifiés… à présenter une demande de résidence permanente。"
+      },
+      "explain": {
+        "styleZh": "加拿大移民部的政策说明帖：第一句用三个并列的 pour/不定式说明招聘技术工人的目的，第二句介绍工具“快速通道”及其作用，行政用语规范，可直接用于TCF写作。",
+        "sentences": [
+          {
+            "fr": "Le Canada recherche des travailleurs qualifiés pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins variés du marché du travail partout au pays.",
+            "zh": "加拿大正在寻找技术工人，以应对严重的劳动力短缺，加强经济的关键行业，并满足全国各地劳动力市场的多样需求。",
+            "structureZh": "主干 Le Canada recherche des travailleurs qualifiés，现在时表示当前持续的政策。pour 后接三个并列不定式 répondre… renforcer… répondre…，说明目的；只在第一个前写 pour，后面省略。répondre à 要求介词 à，所以 à + les 缩合成 aux（aux pénuries, aux besoins）。",
+            "points": [
+              {
+                "fr": "répondre à qch",
+                "zh": "应对，满足（需求、问题）"
+              },
+              {
+                "fr": "une pénurie de main-d’œuvre",
+                "zh": "劳动力短缺"
+              },
+              {
+                "fr": "un travailleur qualifié",
+                "zh": "技术工人（移民项目术语）"
+              },
+              {
+                "fr": "un secteur clé",
+                "zh": "关键行业，clé 作形容词用"
+              },
+              {
+                "fr": "partout au pays",
+                "zh": "在全国各地（加拿大法语说法）"
+              }
+            ]
+          },
+          {
+            "fr": "Nous utilisons un système appelé Entrée express pour gérer les demandes et inviter les travailleurs qualifiés dans des catégories prioritaires à présenter une demande de résidence permanente.",
+            "zh": "我们使用一个名为“快速通道”的系统来管理申请，并邀请优先类别中的技术工人提交永久居民申请。",
+            "structureZh": "主干 Nous utilisons un système，appelé Entrée express 是过去分词作定语，相当于“被称为……的”。pour 后两个不定式 gérer 和 inviter 并列表示目的。inviter qn à faire qch 是固定结构“邀请某人做某事”，这里 qn 是 les travailleurs qualifiés，à 后接 présenter。",
+            "points": [
+              {
+                "fr": "appelé + nom",
+                "zh": "名为……的（过去分词作定语）"
+              },
+              {
+                "fr": "inviter qn à + inf.",
+                "zh": "邀请某人做某事"
+              },
+              {
+                "fr": "présenter une demande",
+                "zh": "提交申请"
+              },
+              {
+                "fr": "la résidence permanente",
+                "zh": "永久居留，即PR"
+              },
+              {
+                "fr": "une catégorie prioritaire",
+                "zh": "优先类别"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128003256320135474",
+      "url": "https://x.com/CNES/status/2128003256320135474",
+      "author": "CNES",
+      "postedAt": "2026-12-02T05:48:07Z",
+      "excerpt": "Quinze ballons pour mieux comprendre le climat ! À 20 km d’altitude, les ballons de Strateole-2 étudient la vapeur d’eau et les vents au-dessus de l’équateur. Lâchés depuis les Seychelles (les veinards) par le CNES, ils voleront 3 à 4 mois.",
+      "level": "B1",
+      "topic": "météo",
+      "summaryZh": "法国国家空间研究中心从塞舌尔放飞15个Strateole-2气球，在20公里高空研究赤道上空的水蒸气和风，飞行3至4个月。",
+      "summaryEn": "CNES launched 15 Strateole-2 balloons from the Seychelles; at 20 km altitude they study water vapour and winds above the equator and will fly for 3 to 4 months.",
+      "vocab": [
+        {
+          "fr": "l’altitude",
+          "zh": "海拔，高度",
+          "en": "altitude"
+        },
+        {
+          "fr": "la vapeur d’eau",
+          "zh": "水蒸气",
+          "en": "water vapour"
+        },
+        {
+          "fr": "l’équateur",
+          "zh": "赤道",
+          "en": "the equator"
+        },
+        {
+          "fr": "lâcher",
+          "zh": "放飞，释放",
+          "en": "to release"
+        },
+        {
+          "fr": "un veinard",
+          "zh": "幸运儿（口语）",
+          "en": "lucky devil"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de temps les ballons vont-ils voler ?",
+        "choices": [
+          "De 3 à 4 mois",
+          "Deux semaines",
+          "Un an",
+          "20 jours"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：ils voleront 3 à 4 mois，即三到四个月。"
+      },
+      "explain": {
+        "styleZh": "科普机构的推文：感叹句标题吸引注意，接着用一般现在时描述气球的任务，最后用过去分词短语开头、简单将来时预告飞行时长，还夹带一句俏皮的括号评论。",
+        "sentences": [
+          {
+            "fr": "Quinze ballons pour mieux comprendre le climat !",
+            "zh": "十五个气球，帮助更好地了解气候！",
+            "structureZh": "标题式省略句，没有动词：名词 Quinze ballons + 表示目的的 pour + 不定式。社交媒体和新闻标题常省略动词，读的时候可以补成 Il y a quinze ballons pour…。",
+            "points": [
+              {
+                "fr": "pour + inf.",
+                "zh": "为了做某事（表目的）"
+              },
+              {
+                "fr": "mieux comprendre",
+                "zh": "更好地理解，mieux 是 bien 的比较级"
+              }
+            ]
+          },
+          {
+            "fr": "À 20 km d’altitude, les ballons de Strateole-2 étudient la vapeur d’eau et les vents au-dessus de l’équateur.",
+            "zh": "在两万米高空，Strateole-2 项目的气球研究赤道上空的水蒸气和风。",
+            "structureZh": "句首 À 20 km d’altitude 是地点状语，用逗号隔开。主干 les ballons étudient，一般现在时描述正在进行的任务。d’altitude、d’eau、l’équateur 都是省音：de、le 在元音前省略为 d’、l’。",
+            "points": [
+              {
+                "fr": "à 20 km d’altitude",
+                "zh": "在20公里高空"
+              },
+              {
+                "fr": "la vapeur d’eau",
+                "zh": "水蒸气"
+              },
+              {
+                "fr": "au-dessus de qch",
+                "zh": "在……上方"
+              },
+              {
+                "fr": "l’équateur",
+                "zh": "赤道"
+              }
+            ]
+          },
+          {
+            "fr": "Lâchés depuis les Seychelles (les veinards) par le CNES, ils voleront 3 à 4 mois.",
+            "zh": "这些气球由法国国家空间研究中心从塞舌尔放飞（真是幸运儿），它们将飞行三到四个月。",
+            "structureZh": "句首 Lâchés… par le CNES 是过去分词短语，含被动意义，修饰主语 ils（即气球），所以用阳性复数 -és。主句 ils voleront 是简单将来时，预告未来的飞行时长。括号里的 les veinards 是口语“幸运的家伙”，开玩笑说能去塞舌尔的人真幸运。",
+            "points": [
+              {
+                "fr": "lâcher un ballon",
+                "zh": "放飞气球"
+              },
+              {
+                "fr": "être lâché par qn",
+                "zh": "被某人放飞（被动，过去分词配合）"
+              },
+              {
+                "fr": "un veinard",
+                "zh": "口语：幸运儿"
+              },
+              {
+                "fr": "voler",
+                "zh": "飞行（另义为偷）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2127841661850124351",
+      "url": "https://x.com/ONU_fr/status/2127841661850124351",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-01T19:06:00Z",
+      "excerpt": "L’Indice de développement humain mondial mesure les progrès en matière de santé, d’éducation & de revenu. Il est à un niveau historiquement bas, prévient le PNUD. Le seuil de développement humain très élevé serait atteint vers 2060 & non en 2030.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "联合国：衡量健康、教育和收入进步的全球人类发展指数处于历史低位，“极高”发展门槛预计要到2060年左右而非2030年才能达到。",
+      "summaryEn": "UN: the global Human Development Index, which measures progress in health, education and income, is at a historic low; the very-high threshold would be reached around 2060, not 2030.",
+      "vocab": [
+        {
+          "fr": "en matière de",
+          "zh": "在……方面",
+          "en": "in terms of"
+        },
+        {
+          "fr": "historiquement bas",
+          "zh": "历史低位",
+          "en": "historically low"
+        },
+        {
+          "fr": "un seuil",
+          "zh": "门槛",
+          "en": "threshold"
+        },
+        {
+          "fr": "prévenir",
+          "zh": "警告",
+          "en": "to warn"
+        },
+        {
+          "fr": "le revenu",
+          "zh": "收入",
+          "en": "income"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le PNUD, quand le seuil de développement humain très élevé serait-il atteint ?",
+        "choices": [
+          "En 2030",
+          "Vers 2060",
+          "Déjà en 2026",
+          "Jamais"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：serait atteint vers 2060 & non en 2030。"
+      },
+      "explain": {
+        "styleZh": "联合国机构的数据警示：先定义指标，再用“警告”引出坏消息，最后用条件式表达预测，不把话说死。",
+        "sentences": [
+          {
+            "fr": "L’Indice de développement humain mondial mesure les progrès en matière de santé, d’éducation & de revenu.",
+            "zh": "全球人类发展指数衡量的是在健康、教育和收入方面的进步。",
+            "structureZh": "主干 L’Indice… mesure les progrès，一般现在时用于下定义。en matière de 是正式表达“在……方面”，后面三个名词并列，& 代替 et，是社交媒体的写法。",
+            "points": [
+              {
+                "fr": "en matière de qch",
+                "zh": "在……方面（正式）"
+              },
+              {
+                "fr": "l’Indice de développement humain",
+                "zh": "人类发展指数（IDH）"
+              },
+              {
+                "fr": "mesurer les progrès",
+                "zh": "衡量进步"
+              },
+              {
+                "fr": "le revenu",
+                "zh": "收入"
+              }
+            ]
+          },
+          {
+            "fr": "Il est à un niveau historiquement bas, prévient le PNUD.",
+            "zh": "联合国开发计划署警告说，该指数处于历史低位。",
+            "structureZh": "Il 指上一句的 l’Indice。prévient le PNUD 是插入式引述，主谓倒装（动词在主语前），新闻里引用消息来源常这样写。prévenir 这里是“警告、提醒”，不是“预防”。",
+            "points": [
+              {
+                "fr": "être à un niveau historiquement bas",
+                "zh": "处于历史低位"
+              },
+              {
+                "fr": "prévenir",
+                "zh": "警告，提醒（也有预防之意）"
+              },
+              {
+                "fr": "le PNUD",
+                "zh": "联合国开发计划署"
+              },
+              {
+                "fr": "倒装引述：…, prévient X",
+                "zh": "插入语中主谓倒装"
+              }
+            ]
+          },
+          {
+            "fr": "Le seuil de développement humain très élevé serait atteint vers 2060 & non en 2030.",
+            "zh": "“极高人类发展水平”的门槛预计要到2060年左右才能达到，而不是2030年。",
+            "structureZh": "serait atteint 是 être 的条件式现在时 + 过去分词，即被动语态的条件式。这里的条件式不表示假设，而表示“据估计、预测”，说话人不对结果负全责，新闻中很常见。vers 表示“大约在某时”。",
+            "points": [
+              {
+                "fr": "être atteint",
+                "zh": "被达到（被动语态）"
+              },
+              {
+                "fr": "条件式表示推测：serait atteint",
+                "zh": "据预测将……，不确定的信息"
+              },
+              {
+                "fr": "un seuil",
+                "zh": "门槛，阈值"
+              },
+              {
+                "fr": "vers 2060",
+                "zh": "2060年左右"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128073296579055915",
+      "url": "https://x.com/LeTemps/status/2128073296579055915",
+      "author": "LeTemps",
+      "postedAt": "2026-12-02T10:26:26Z",
+      "excerpt": "Après le pic d’inflation de 1,5% sur un an en octobre, l’inflation a légèrement ralenti à 1,4% en novembre. Sur un mois, le renchérissement accuse même un repli de 0,3%, a indiqué mercredi l’Office fédéral de la statistique (OFS)",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "瑞士联邦统计局：通胀率在10月达到同比1.5%的高点后，11月小幅放缓至1.4%，环比甚至下降0.3%。",
+      "summaryEn": "Swiss inflation eased slightly to 1.4% in November after peaking at 1.5% in October; month on month prices even fell 0.3%, the Federal Statistical Office said.",
+      "vocab": [
+        {
+          "fr": "ralentir",
+          "zh": "放缓",
+          "en": "to slow down"
+        },
+        {
+          "fr": "le renchérissement",
+          "zh": "物价上涨",
+          "en": "rise in prices"
+        },
+        {
+          "fr": "un repli",
+          "zh": "回落",
+          "en": "a decline"
+        },
+        {
+          "fr": "sur un an",
+          "zh": "同比",
+          "en": "year on year"
+        },
+        {
+          "fr": "accuser",
+          "zh": "显示出（下降等）",
+          "en": "to show"
+        }
+      ],
+      "question": {
+        "prompt": "Quel était le taux d’inflation sur un an en novembre ?",
+        "choices": [
+          "1,5%",
+          "0,3%",
+          "2,0%",
+          "1,4%"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：l’inflation a légèrement ralenti à 1,4% en novembre；1,5%是10月的数字。"
+      },
+      "explain": {
+        "styleZh": "经济快讯：先用 après 引出对比基准，再给出最新通胀数字，第二句补充月度变化并用倒装引述交代数据来源。",
+        "sentences": [
+          {
+            "fr": "Après le pic d’inflation de 1,5% sur un an en octobre, l’inflation a légèrement ralenti à 1,4% en novembre.",
+            "zh": "继10月同比1.5%的通胀高峰之后，11月通胀率小幅放缓至1.4%。",
+            "structureZh": "句首 Après le pic… 是时间状语，交代比较的起点。主干 l’inflation a légèrement ralenti，复合过去时表示已经公布的结果；ralentir à + 数字 表示“放缓到……”。sur un an 即“同比”。",
+            "points": [
+              {
+                "fr": "ralentir à + chiffre",
+                "zh": "放缓到某数值"
+              },
+              {
+                "fr": "un pic d’inflation",
+                "zh": "通胀高峰"
+              },
+              {
+                "fr": "après le pic de qch",
+                "zh": "在……高峰之后"
+              },
+              {
+                "fr": "légèrement",
+                "zh": "轻微地"
+              }
+            ]
+          },
+          {
+            "fr": "Sur un mois, le renchérissement accuse même un repli de 0,3%, a indiqué mercredi l’Office fédéral de la statistique (OFS)",
+            "zh": "环比来看，物价上涨率甚至回落了0.3%，瑞士联邦统计局周三表示。",
+            "structureZh": "主干 le renchérissement accuse un repli。accuser 在这里不是“指控”，而是“呈现、显示出（下降等）”，是经济新闻用法。renchérissement 是瑞士法语常用词，指物价上涨。句末 a indiqué… l’Office 是倒装引述，复合过去时说明信息来源。",
+            "points": [
+              {
+                "fr": "accuser un repli",
+                "zh": "出现回落（accuser 意为显示出）"
+              },
+              {
+                "fr": "le renchérissement",
+                "zh": "物价上涨（瑞士常用）"
+              },
+              {
+                "fr": "un repli",
+                "zh": "回落，下降"
+              },
+              {
+                "fr": "l’Office fédéral de la statistique",
+                "zh": "瑞士联邦统计局"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128085376694649135",
+      "url": "https://x.com/LeTemps/status/2128085376694649135",
+      "author": "LeTemps",
+      "postedAt": "2026-12-02T11:14:26Z",
+      "excerpt": "Le Grand-Pont sera principalement dédié aux bus, taxis, piétons et cyclistes, dès la mi-janvier. La réaffectation de l’axe emblématique doit permettre d’améliorer la fluidité et la régularité des bus",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "《时报》：从1月中旬起，大桥（Grand-Pont）将主要留给公交、出租车、行人和骑车人，以改善公交的通畅和准点。",
+      "summaryEn": "From mid-January the Grand-Pont will be mainly reserved for buses, taxis, pedestrians and cyclists, to make buses run more smoothly and regularly.",
+      "vocab": [
+        {
+          "fr": "être dédié à",
+          "zh": "专用于",
+          "en": "to be reserved for"
+        },
+        {
+          "fr": "un piéton",
+          "zh": "行人",
+          "en": "pedestrian"
+        },
+        {
+          "fr": "la mi-janvier",
+          "zh": "1月中旬",
+          "en": "mid-January"
+        },
+        {
+          "fr": "la fluidité",
+          "zh": "通畅",
+          "en": "smooth flow"
+        },
+        {
+          "fr": "emblématique",
+          "zh": "标志性的",
+          "en": "iconic"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est l’objectif de ce changement ?",
+        "choices": [
+          "Augmenter le nombre de voitures",
+          "Rendre les bus plus fluides et réguliers",
+          "Fermer le pont aux piétons",
+          "Construire un nouveau pont"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：doit permettre d’améliorer la fluidité et la régularité des bus。"
+      },
+      "explain": {
+        "styleZh": "城市交通新闻：第一句用简单将来时宣布变化，第二句用 devoir + 不定式说明目的和预期效果，结构清楚。",
+        "sentences": [
+          {
+            "fr": "Le Grand-Pont sera principalement dédié aux bus, taxis, piétons et cyclistes, dès la mi-janvier.",
+            "zh": "从1月中旬起，大桥（Grand-Pont）将主要供公交车、出租车、行人和骑车人使用。",
+            "structureZh": "sera dédié 是 être 的简单将来时 + 过去分词，被动语态，表示未来的安排。être dédié à qch 意为“专用于”。à + les 缩合为 aux，后面几个名词共用一个 aux。dès 表示“从……起（就）”。",
+            "points": [
+              {
+                "fr": "être dédié à qch",
+                "zh": "专用于"
+              },
+              {
+                "fr": "principalement",
+                "zh": "主要地"
+              },
+              {
+                "fr": "la mi-janvier",
+                "zh": "1月中旬"
+              },
+              {
+                "fr": "un piéton",
+                "zh": "行人"
+              },
+              {
+                "fr": "un cycliste",
+                "zh": "骑自行车的人"
+              }
+            ]
+          },
+          {
+            "fr": "La réaffectation de l’axe emblématique doit permettre d’améliorer la fluidité et la régularité des bus",
+            "zh": "这条标志性干道用途的调整，应能改善公交的通畅度和准点率。",
+            "structureZh": "主干 La réaffectation doit permettre d’améliorer。devoir 在这里不表示“必须”，而表示预期“应该会”。permettre de + inf. 意为“使得可以”。l’axe 指城市交通干道，emblématique 意为“标志性的”。",
+            "points": [
+              {
+                "fr": "permettre de + inf.",
+                "zh": "使能够做某事"
+              },
+              {
+                "fr": "doit permettre（devoir + inf.）",
+                "zh": "应当能够，devoir 表示预期而非义务"
+              },
+              {
+                "fr": "la réaffectation",
+                "zh": "重新分配用途"
+              },
+              {
+                "fr": "emblématique",
+                "zh": "标志性的"
+              },
+              {
+                "fr": "la régularité",
+                "zh": "准点性，规律性"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128006438798635171",
+      "url": "https://x.com/Sciences_Avenir/status/2128006438798635171",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-02T06:00:46Z",
+      "excerpt": "Stimuler le cerveau avec des impulsions magnétiques est un traitement déjà prouvé, mais cela nécessite presque deux mois. Ce nouveau protocole accéléré parvient à des résultats comparables en à peine cinq jours de traitement",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "《科学与未来》：经颅磁刺激大脑是已证实的疗法，但通常需近两个月；一种新的加速方案仅用五天就取得了相当效果。",
+      "summaryEn": "Sciences et Avenir: magnetic brain stimulation is a proven treatment but takes nearly two months; a new accelerated protocol gets comparable results in just five days.",
+      "vocab": [
+        {
+          "fr": "stimuler",
+          "zh": "刺激",
+          "en": "to stimulate"
+        },
+        {
+          "fr": "une impulsion",
+          "zh": "脉冲",
+          "en": "pulse"
+        },
+        {
+          "fr": "nécessiter",
+          "zh": "需要",
+          "en": "to require"
+        },
+        {
+          "fr": "parvenir à",
+          "zh": "达到",
+          "en": "to achieve"
+        },
+        {
+          "fr": "à peine",
+          "zh": "仅仅",
+          "en": "barely"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de temps dure le nouveau protocole ?",
+        "choices": [
+          "Presque deux mois",
+          "Un an",
+          "Cinq jours à peine",
+          "Deux semaines"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：en à peine cinq jours de traitement；两个月是传统疗程。"
+      },
+      "explain": {
+        "styleZh": "科普期刊推文：第一句用不定式短语作主语并以 mais 转折，第二句介绍新方案的优势，句子信息密集。",
+        "sentences": [
+          {
+            "fr": "Stimuler le cerveau avec des impulsions magnétiques est un traitement déjà prouvé, mais cela nécessite presque deux mois.",
+            "zh": "用磁脉冲刺激大脑是一种已经得到验证的疗法，但需要将近两个月。",
+            "structureZh": "不定式短语 Stimuler le cerveau avec des impulsions magnétiques 作主语，谓语 est 用单数。mais 引出转折，cela 指代前面整个疗法。nécessiter 意为“需要”，一般现在时陈述事实。",
+            "points": [
+              {
+                "fr": "不定式作主语：Stimuler… est…",
+                "zh": "动词不定式短语充当主语"
+              },
+              {
+                "fr": "une impulsion magnétique",
+                "zh": "磁脉冲"
+              },
+              {
+                "fr": "nécessiter qch",
+                "zh": "需要"
+              },
+              {
+                "fr": "un traitement prouvé",
+                "zh": "已证实有效的疗法"
+              }
+            ]
+          },
+          {
+            "fr": "Ce nouveau protocole accéléré parvient à des résultats comparables en à peine cinq jours de traitement",
+            "zh": "这一新的加速方案仅用五天治疗就取得了相当的效果。",
+            "structureZh": "主干 Ce protocole parvient à des résultats。parvenir à qch 意为“达到、取得”。en + 时间 表示完成所需的时间；à peine 意为“仅仅、勉强”，强调时间之短。comparables 指与两个月疗程的效果相当。",
+            "points": [
+              {
+                "fr": "parvenir à qch",
+                "zh": "达到，取得"
+              },
+              {
+                "fr": "en cinq jours（en + durée）",
+                "zh": "在五天之内完成，en 表示所需时间"
+              },
+              {
+                "fr": "à peine",
+                "zh": "仅仅，几乎不"
+              },
+              {
+                "fr": "un protocole",
+                "zh": "（医学）治疗方案"
+              },
+              {
+                "fr": "comparable",
+                "zh": "相当的，可比较的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128066665845842177",
+      "url": "https://x.com/MinistereCC/status/2128066665845842177",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-02T10:00:05Z",
+      "excerpt": "Les 14 et 21 décembre 2026, assistez au concert de Noël de la Maîtrise de l'Opéra de Lyon ! Chaleur, partage, féérie sont quelques-uns des mots de ce programme chanté par des voix enfantines de filles et de garçons.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国文化部推荐：2026年12月14日和21日，里昂歌剧院童声合唱团将举办圣诞音乐会，以温暖、分享和梦幻为主题。",
+      "summaryEn": "The French culture ministry invites you to the Christmas concert of the Lyon Opera children's choir on 14 and 21 December 2026: warmth, sharing and magic sung by young voices.",
+      "vocab": [
+        {
+          "fr": "assister à",
+          "zh": "出席",
+          "en": "to attend"
+        },
+        {
+          "fr": "le partage",
+          "zh": "分享",
+          "en": "sharing"
+        },
+        {
+          "fr": "la féérie",
+          "zh": "梦幻",
+          "en": "enchantment"
+        },
+        {
+          "fr": "enfantin",
+          "zh": "儿童的",
+          "en": "childlike"
+        }
+      ],
+      "question": {
+        "prompt": "Qui chante dans ce concert de Noël ?",
+        "choices": [
+          "Des chanteurs d’opéra adultes",
+          "Un chœur de soldats",
+          "Un groupe de rock",
+          "Des voix d’enfants, filles et garçons"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：chanté par des voix enfantines de filles et de garçons。"
+      },
+      "explain": {
+        "styleZh": "文化部的活动推荐：先用命令式邀请读者参加，再用名词列举营造节日气氛，句末用过去分词短语修饰节目。",
+        "sentences": [
+          {
+            "fr": "Les 14 et 21 décembre 2026, assistez au concert de Noël de la Maîtrise de l'Opéra de Lyon !",
+            "zh": "2026年12月14日和21日，来听里昂歌剧院童声合唱团的圣诞音乐会吧！",
+            "structureZh": "句首日期作时间状语，日期前用定冠词 les。主干是命令式 assistez，对 vous 说话，表示邀请。assister à 是“出席、观看”，à + le 缩合成 au。注意 assister à 是假朋友，不是“协助”。",
+            "points": [
+              {
+                "fr": "assister à qch",
+                "zh": "出席，观看（假朋友，不是协助）"
+              },
+              {
+                "fr": "la Maîtrise",
+                "zh": "（教堂或歌剧院的）童声合唱团"
+              },
+              {
+                "fr": "les 14 et 21 décembre",
+                "zh": "12月14日和21日（日期用定冠词）"
+              }
+            ]
+          },
+          {
+            "fr": "Chaleur, partage, féérie sont quelques-uns des mots de ce programme chanté par des voix enfantines de filles et de garçons.",
+            "zh": "温暖、分享、梦幻，是这套节目的几个关键词，由女孩和男孩的童声演唱。",
+            "structureZh": "三个名词不带冠词并列作主语，这是列举时的修辞，营造节奏感。quelques-uns des mots 意为“其中的几个词”。chanté par… 是过去分词短语，带被动意义，修饰 programme，所以用阳性单数。",
+            "points": [
+              {
+                "fr": "quelques-uns de qch",
+                "zh": "其中的几个"
+              },
+              {
+                "fr": "la féérie",
+                "zh": "梦幻，仙境般的景象"
+              },
+              {
+                "fr": "être chanté par qn",
+                "zh": "由某人演唱（被动）"
+              },
+              {
+                "fr": "une voix enfantine",
+                "zh": "童声"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128096864860008841",
+      "url": "https://x.com/JdeMontreal/status/2128096864860008841",
+      "author": "JdeMontreal",
+      "postedAt": "2026-12-02T12:00:05Z",
+      "excerpt": "Les demandes à Moisson Québec ont plus que doublé depuis la pandémie, passant de 35 000 personnes aidées à plus de 84 000 en six ans",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "《蒙特利尔日报》：自疫情以来，魁北克食物银行Moisson Québec的求助需求翻了一倍多，六年间受助人数从3.5万增至逾8.4万。",
+      "summaryEn": "Requests to food bank Moisson Québec have more than doubled since the pandemic, rising from 35,000 people helped to over 84,000 in six years.",
+      "vocab": [
+        {
+          "fr": "doubler",
+          "zh": "翻倍",
+          "en": "to double"
+        },
+        {
+          "fr": "une demande",
+          "zh": "需求，请求",
+          "en": "request"
+        },
+        {
+          "fr": "la pandémie",
+          "zh": "疫情",
+          "en": "pandemic"
+        },
+        {
+          "fr": "aider",
+          "zh": "帮助",
+          "en": "to help"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes Moisson Québec aide-t-elle aujourd’hui ?",
+        "choices": [
+          "Plus de 84 000",
+          "35 000",
+          "Six mille",
+          "Moins qu’avant"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：passant de 35 000 personnes aidées à plus de 84 000 en six ans。"
+      },
+      "explain": {
+        "styleZh": "魁北克报纸的标题式长句：复合过去时报告变化，现在分词短语补充具体数字。",
+        "sentences": [
+          {
+            "fr": "Les demandes à Moisson Québec ont plus que doublé depuis la pandémie, passant de 35 000 personnes aidées à plus de 84 000 en six ans",
+            "zh": "自疫情以来，向魁北克市食物银行 Moisson Québec 求助的需求增长了一倍多，六年间受助人数从3.5万增至8.4万以上。",
+            "structureZh": "主干 Les demandes ont plus que doublé，复合过去时表示到现在为止的变化，depuis 引出起点。plus que doubler 意为“增长一倍以上”。passant de… à… 是现在分词短语，补充说明数字从多少变到多少，主语仍是 les demandes。aidées 是过去分词，与 personnes 阴性复数配合。",
+            "points": [
+              {
+                "fr": "plus que doubler",
+                "zh": "增长一倍以上"
+              },
+              {
+                "fr": "passer de… à…",
+                "zh": "从……变成……（此处用现在分词 passant）"
+              },
+              {
+                "fr": "depuis la pandémie",
+                "zh": "自疫情以来"
+              },
+              {
+                "fr": "une personne aidée",
+                "zh": "受助者"
+              },
+              {
+                "fr": "Moisson Québec",
+                "zh": "魁北克市的食物银行"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128041981800579460",
+      "url": "https://x.com/CEA_Officiel/status/2128041981800579460",
+      "author": "CEA_Officiel",
+      "postedAt": "2026-12-02T08:22:00Z",
+      "excerpt": "Des supercalculateurs hors normes. Des ordinateurs quantiques. Des équipes qui repoussent les frontières du calcul. Brice nous fait découvrir son quotidien au TGCC. Et si cet environnement de travail devenait le vôtre ?",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "CEA：研究员布里斯介绍TGCC计算中心托管的两台法国量子计算机Lucy和Ruby，以及他在这里的日常工作。",
+      "summaryEn": "CEA: engineer Brice shows the TGCC computing centre, home to two French quantum computers, Lucy (light) and Ruby (neutral atoms), and his daily work there.",
+      "vocab": [
+        {
+          "fr": "un ordinateur quantique",
+          "zh": "量子计算机",
+          "en": "quantum computer"
+        },
+        {
+          "fr": "héberger",
+          "zh": "托管，容纳",
+          "en": "to host"
+        },
+        {
+          "fr": "un atome neutre",
+          "zh": "中性原子",
+          "en": "neutral atom"
+        },
+        {
+          "fr": "en plein essor",
+          "zh": "蓬勃发展",
+          "en": "booming"
+        },
+        {
+          "fr": "hors normes",
+          "zh": "超乎寻常的",
+          "en": "exceptional"
+        }
+      ],
+      "question": {
+        "prompt": "Sur quoi repose la machine Ruby ?",
+        "choices": [
+          "Sur la lumière",
+          "Sur des atomes neutres",
+          "Sur des diamants",
+          "Sur l'électricité solaire"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频：Ruby est une machine qui repose sur des atomes neutres；Lucy 用的是光。"
+      },
+      "explain": {
+        "styleZh": "机构招聘宣传帖：三个无动词的名词短句营造气势，接着用一般现在时介绍视频，最后用 si + 未完成过去时的问句向读者发出邀请。",
+        "sentences": [
+          {
+            "fr": "Des supercalculateurs hors normes. Des ordinateurs quantiques. Des équipes qui repoussent les frontières du calcul.",
+            "zh": "超乎寻常的超级计算机。量子计算机。不断突破计算边界的团队。",
+            "structureZh": "三个省略动词的名词句，像标题一样排列，节奏感强。第三句带关系从句 qui repoussent…，qui 指 des équipes，动词用复数。hors normes 意为“超出常规的”，不变化。",
+            "points": [
+              {
+                "fr": "hors normes",
+                "zh": "超乎寻常的"
+              },
+              {
+                "fr": "repousser les frontières",
+                "zh": "突破边界"
+              },
+              {
+                "fr": "un supercalculateur",
+                "zh": "超级计算机"
+              },
+              {
+                "fr": "un ordinateur quantique",
+                "zh": "量子计算机"
+              }
+            ]
+          },
+          {
+            "fr": "Brice nous fait découvrir son quotidien au TGCC.",
+            "zh": "布里斯带我们了解他在TGCC的日常工作。",
+            "structureZh": "faire + 不定式 是使役结构：faire découvrir qch à qn “让某人发现、了解某物”，这里 nous 是间接宾语，放在 fait 前面。son quotidien 是名词“日常生活”。",
+            "points": [
+              {
+                "fr": "faire découvrir qch à qn",
+                "zh": "带某人了解某物（使役结构）"
+              },
+              {
+                "fr": "le quotidien",
+                "zh": "日常生活（名词）"
+              }
+            ]
+          },
+          {
+            "fr": "Et si cet environnement de travail devenait le vôtre ?",
+            "zh": "如果这个工作环境成为你的工作环境呢？",
+            "structureZh": "Et si + 未完成过去时 单独成句，是一种委婉的建议或邀请，“要不要……？”，不需要主句。le vôtre 是主有代词，指 votre environnement de travail，避免重复。",
+            "points": [
+              {
+                "fr": "Et si… devenait… ?（si + imparfait）",
+                "zh": "要不要……？委婉建议"
+              },
+              {
+                "fr": "le vôtre",
+                "zh": "您的那个（主有代词）"
+              },
+              {
+                "fr": "un environnement de travail",
+                "zh": "工作环境"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2127813670268965285",
+      "url": "https://x.com/franceinfo/status/2127813670268965285",
+      "author": "franceinfo",
+      "postedAt": "2026-12-01T17:14:46Z",
+      "excerpt": "Le pass Navigo mensuel grimpe à 93,40 euros et le ticket de métro à 2,60 euros. Ces nouveaux tarifs seront votés lors du conseil d’administration d’Île-de-France mobilités, le 9 décembre.",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "franceinfo：巴黎大区交通涨价，Navigo月票涨至93.40欧元，年票首超1000欧元，地铁单程票涨至2.60欧元，12月9日表决。",
+      "summaryEn": "franceinfo: Paris-region fares rise; the monthly Navigo pass goes to 93.40 euros, the annual pass tops 1,000 euros and a metro ticket hits 2.60 euros, pending a 9 December vote.",
+      "vocab": [
+        {
+          "fr": "grimper",
+          "zh": "（价格）上涨",
+          "en": "to climb"
+        },
+        {
+          "fr": "débourser",
+          "zh": "掏钱，支付",
+          "en": "to pay out"
+        },
+        {
+          "fr": "un abonnement annuel",
+          "zh": "年票",
+          "en": "annual pass"
+        },
+        {
+          "fr": "majoré de",
+          "zh": "加上，上浮",
+          "en": "plus, increased by"
+        },
+        {
+          "fr": "un tarif",
+          "zh": "票价",
+          "en": "fare"
+        }
+      ],
+      "question": {
+        "prompt": "Combien coûtera le ticket de métro ?",
+        "choices": [
+          "2,10 euros",
+          "14,90 euros",
+          "93,40 euros",
+          "2,60 euros"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：le ticket de métro à 2,60 euros；2,10是公交票，14,90是机场票。"
+      },
+      "explain": {
+        "styleZh": "交通资讯快讯：第一句用 grimper à 报告涨价，第二句用被动语态简单将来时交代后续程序，数字密集。",
+        "sentences": [
+          {
+            "fr": "Le pass Navigo mensuel grimpe à 93,40 euros et le ticket de métro à 2,60 euros.",
+            "zh": "Navigo 月票涨到93.40欧元，地铁单程票涨到2.60欧元。",
+            "structureZh": "主干 Le pass Navigo grimpe à 93,40 euros，现在时表示刚宣布的变化。grimper 本义“攀爬”，在新闻中指价格“上涨”，比 augmenter 更生动。et 后省略了重复的动词 grimpe：le ticket de métro (grimpe) à 2,60 euros。",
+            "points": [
+              {
+                "fr": "grimper à + prix",
+                "zh": "（价格）涨到"
+              },
+              {
+                "fr": "le pass Navigo",
+                "zh": "巴黎大区交通通票"
+              },
+              {
+                "fr": "le ticket de métro",
+                "zh": "地铁票"
+              },
+              {
+                "fr": "省略重复动词：et le ticket… à 2,60 euros",
+                "zh": "并列句中省略相同的动词"
+              }
+            ]
+          },
+          {
+            "fr": "Ces nouveaux tarifs seront votés lors du conseil d’administration d’Île-de-France mobilités, le 9 décembre.",
+            "zh": "这些新票价将在12月9日法兰西岛交通局的董事会会议上表决。",
+            "structureZh": "seront votés 是被动语态的简单将来时（être 将来时 + 过去分词，与 tarifs 阳性复数配合），强调票价“被表决”。lors de 是正式的“在……期间、之际”。d’Île-de-France 中 de 遇元音省音。",
+            "points": [
+              {
+                "fr": "être voté",
+                "zh": "被表决通过（被动）"
+              },
+              {
+                "fr": "lors de qch",
+                "zh": "在……时候（正式）"
+              },
+              {
+                "fr": "le conseil d’administration",
+                "zh": "董事会"
+              },
+              {
+                "fr": "un tarif",
+                "zh": "票价，价目"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2127801925995282745",
+      "url": "https://x.com/tv5mondeinfo/status/2127801925995282745",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-01T16:28:06Z",
+      "excerpt": "Pourquoi envoyer une poutine à bord de la Station spatiale internationale ? L'agence spatiale canadienne a voulu offrir à l'astronaute canadien Joshua Kutryk un goût de chez lui.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "TV5：加拿大航天局把魁北克主厨烹制的冻干纯素肉汁奶酪薯条送上国际空间站，让宇航员库特里克尝尝家乡味。",
+      "summaryEn": "TV5: the Canadian Space Agency sent a freeze-dried vegan poutine by a Quebec chef to the ISS so astronaut Joshua Kutryk could get a taste of home.",
+      "vocab": [
+        {
+          "fr": "à bord de",
+          "zh": "在……上",
+          "en": "aboard"
+        },
+        {
+          "fr": "lyophilisé",
+          "zh": "冻干的",
+          "en": "freeze-dried"
+        },
+        {
+          "fr": "le fromage en grains",
+          "zh": "奶酪粒",
+          "en": "cheese curds"
+        },
+        {
+          "fr": "un assaisonnement",
+          "zh": "调味料",
+          "en": "seasoning"
+        },
+        {
+          "fr": "un goût de chez soi",
+          "zh": "家乡味",
+          "en": "a taste of home"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi le fromage en grains a-t-il été remplacé ?",
+        "choices": [
+          "Parce qu'il est trop lourd",
+          "Parce que l'astronaute est vegan",
+          "Parce qu'il coûte trop cher",
+          "Parce qu'il fond dans la fusée"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频：Joshua Kutryk est vegan，所以奶酪粒换成了大豆奶酪。"
+      },
+      "explain": {
+        "styleZh": "新闻短视频的推文：先用不定式疑问句制造悬念，再用复合过去时给出答案，简短生动。",
+        "sentences": [
+          {
+            "fr": "Pourquoi envoyer une poutine à bord de la Station spatiale internationale ?",
+            "zh": "为什么要把一份肉汁奶酪薯条送上国际空间站？",
+            "structureZh": "没有变位动词的疑问句：Pourquoi + 动词不定式，相当于“为什么要做……”，常用于标题，制造悬念。à bord de 意为“在（交通工具）上”。poutine 是魁北克名菜：薯条配奶酪粒和肉汁。",
+            "points": [
+              {
+                "fr": "Pourquoi + inf. ?",
+                "zh": "为什么要做……？（不定式疑问句）"
+              },
+              {
+                "fr": "à bord de qch",
+                "zh": "在（船、飞机、空间站）上"
+              },
+              {
+                "fr": "une poutine",
+                "zh": "魁北克肉汁奶酪薯条"
+              }
+            ]
+          },
+          {
+            "fr": "L'agence spatiale canadienne a voulu offrir à l'astronaute canadien Joshua Kutryk un goût de chez lui.",
+            "zh": "加拿大航天局想让加拿大宇航员约书亚·库特里克尝到家乡的味道。",
+            "structureZh": "主干 L'agence a voulu offrir，复合过去时 + 不定式，表示过去的意愿。offrir qch à qn 是“送给某人某物”，这里间接宾语 à l'astronaute… 提前，直接宾语 un goût de chez lui 放在后面，因为它较短但是信息重点。chez lui 作名词补语，“他家的”。",
+            "points": [
+              {
+                "fr": "vouloir + inf.",
+                "zh": "想要做某事"
+              },
+              {
+                "fr": "offrir qch à qn",
+                "zh": "给某人送某物"
+              },
+              {
+                "fr": "un goût de chez soi",
+                "zh": "家乡的味道"
+              },
+              {
+                "fr": "l'astronaute",
+                "zh": "宇航员"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128056792433442843",
+      "url": "https://x.com/tv5mondeinfo/status/2128056792433442843",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-02T09:20:51Z",
+      "excerpt": "Longtemps réputée comme la capitale mondiale du diamant, Mbuji-Mayi, en RD Congo, n’est plus que l’ombre d’elle-même. Frappée par l’effondrement des prix et le manque d’acheteurs, la ville voit une partie de ses pierres précieuses s’écouler dans des circuits clandestins.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "TV5：曾经的世界钻石之都、刚果（金）的姆布吉马伊因价格暴跌和缺少正规买家而衰落，手工采矿者收入锐减。",
+      "summaryEn": "TV5: once the world's diamond capital, Mbuji-Mayi in DR Congo is in decline as prices collapse and official buyers vanish, leaving artisanal diggers earning little.",
+      "vocab": [
+        {
+          "fr": "un creuseur artisanal",
+          "zh": "手工采矿者",
+          "en": "artisanal digger"
+        },
+        {
+          "fr": "un acheteur",
+          "zh": "买家",
+          "en": "buyer"
+        },
+        {
+          "fr": "l’effondrement",
+          "zh": "暴跌，崩溃",
+          "en": "collapse"
+        },
+        {
+          "fr": "une gemme de synthèse",
+          "zh": "人造宝石",
+          "en": "synthetic gem"
+        },
+        {
+          "fr": "tourner au ralenti",
+          "zh": "运转缓慢",
+          "en": "to be sluggish"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le reportage, qu'est-ce qui manque à Mbuji-Mayi ?",
+        "choices": [
+          "Des diamants",
+          "Des creuseurs",
+          "Des acheteurs officiels",
+          "De l'eau"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频：ce n'est pas le diamant qui manque, mais les acheteurs, les officiels du moins。"
+      },
+      "explain": {
+        "styleZh": "国际新闻导语：两句都以分词短语开头（réputée、Frappée），先交代背景和原因，再给出主句结论，书面语色彩浓。",
+        "sentences": [
+          {
+            "fr": "Longtemps réputée comme la capitale mondiale du diamant, Mbuji-Mayi, en RD Congo, n’est plus que l’ombre d’elle-même.",
+            "zh": "长期以来被誉为世界钻石之都的刚果（金）城市姆布吉马伊，如今已风光不再。",
+            "structureZh": "句首 Longtemps réputée comme… 是过去分词短语，修饰主语 Mbuji-Mayi（城市名视为阴性，所以 réputée 加 e）。主句 n’est plus que l’ombre d’elle-même 用 ne… plus que 表示“只不过是……了”。être l’ombre de soi-même 是固定说法“今非昔比”。",
+            "points": [
+              {
+                "fr": "être réputé comme qch",
+                "zh": "被誉为，以……著称"
+              },
+              {
+                "fr": "ne… plus que",
+                "zh": "只剩下，只不过是……了"
+              },
+              {
+                "fr": "n’être que l’ombre de soi-même",
+                "zh": "风光不再，今非昔比"
+              },
+              {
+                "fr": "la RD Congo",
+                "zh": "刚果民主共和国"
+              }
+            ]
+          },
+          {
+            "fr": "Frappée par l’effondrement des prix et le manque d’acheteurs, la ville voit une partie de ses pierres précieuses s’écouler dans des circuits clandestins.",
+            "zh": "受到价格暴跌和买家短缺的打击，这座城市的部分宝石流入了地下渠道。",
+            "structureZh": "句首 Frappée par… 是带被动意义的过去分词短语，说明原因，与 la ville 配合。主句 la ville voit… s’écouler 是 voir + 名词 + 不定式 结构，字面是“看着……流走”，实际表示“经历、遭遇”。s’écouler 本义水“流出”，这里指商品“销售、流通”。",
+            "points": [
+              {
+                "fr": "être frappé par qch",
+                "zh": "受到……打击"
+              },
+              {
+                "fr": "l’effondrement des prix",
+                "zh": "价格暴跌"
+              },
+              {
+                "fr": "la ville voit qch + inf.",
+                "zh": "看到某物做某事，引申为遭遇"
+              },
+              {
+                "fr": "s’écouler",
+                "zh": "流出；（商品）销售"
+              },
+              {
+                "fr": "un circuit clandestin",
+                "zh": "地下渠道，非法流通渠道"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
