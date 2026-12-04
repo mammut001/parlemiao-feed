@@ -1,0 +1,1272 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-04T12:36:58Z",
+  "items": [
+    {
+      "postId": "2128776493178200564",
+      "url": "https://x.com/Sciences_Avenir/status/2128776493178200564",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-04T09:00:41Z",
+      "excerpt": "Les Français émettent en moyenne 8,5 tonnes de gaz à effet de serre par an. Mais il y a de grandes disparités entre des catégories de la population suivant le revenu, le lieu d'habitation, les modes de transport.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "《科学与未来》：法国人平均每年排放8.5吨温室气体，但不同人群因收入、居住地和出行方式差异很大。",
+      "summaryEn": "Sciences et Avenir: French people emit 8.5 tonnes of greenhouse gases a year on average, with big gaps by income, place of residence and mode of transport.",
+      "vocab": [
+        {
+          "fr": "émettre",
+          "zh": "排放",
+          "en": "to emit"
+        },
+        {
+          "fr": "les gaz à effet de serre",
+          "zh": "温室气体",
+          "en": "greenhouse gases"
+        },
+        {
+          "fr": "en moyenne",
+          "zh": "平均",
+          "en": "on average"
+        },
+        {
+          "fr": "une disparité",
+          "zh": "差异",
+          "en": "a disparity"
+        },
+        {
+          "fr": "le revenu",
+          "zh": "收入",
+          "en": "income"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le post, de quoi dépendent les émissions de gaz à effet de serre des Français ?",
+        "choices": [
+          "Uniquement de l'âge",
+          "Du revenu, du lieu d'habitation et des modes de transport",
+          "De la météo de l'année",
+          "Du nombre d'enfants par famille"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 suivant le revenu, le lieu d'habitation, les modes de transport 列出三个因素。"
+      },
+      "explain": {
+        "styleZh": "科普媒体的数据型推文：第一句给出平均数，第二句用 Mais 转折，指出平均数背后的差异，并列举三个因素。",
+        "sentences": [
+          {
+            "fr": "Les Français émettent en moyenne 8,5 tonnes de gaz à effet de serre par an.",
+            "zh": "法国人平均每人每年排放8.5吨温室气体。",
+            "structureZh": "主干 Les Français émettent…，直陈式现在时表示普遍事实和统计结果。en moyenne 是插入的状语“平均”。par an 表示“每年”。注意法语小数用逗号：8,5 读作 huit virgule cinq。",
+            "points": [
+              {
+                "fr": "émettre qch",
+                "zh": "排放，发出（émettre 的变位同 mettre）"
+              },
+              {
+                "fr": "en moyenne",
+                "zh": "平均"
+              },
+              {
+                "fr": "le gaz à effet de serre",
+                "zh": "温室气体"
+              },
+              {
+                "fr": "8,5 tonnes par an",
+                "zh": "每年8.5吨（par an 表示“每年”）"
+              }
+            ]
+          },
+          {
+            "fr": "Mais il y a de grandes disparités entre des catégories de la population suivant le revenu, le lieu d'habitation, les modes de transport.",
+            "zh": "但不同人群之间存在很大差异，取决于收入、居住地和出行方式。",
+            "structureZh": "Mais 表示转折，说明平均数掩盖了差别。主干是无人称句型 il y a + 名词。形容词 grandes 放在复数名词前，不定冠词 des 变成 de。suivant 在这里是介词，意为“根据，取决于”，后面并列三个名词，最后一项前省略了 et，是新闻中常见的列举方式。",
+            "points": [
+              {
+                "fr": "il y a de grandes + nom pluriel",
+                "zh": "复数名词前有形容词时 des 变为 de"
+              },
+              {
+                "fr": "une disparité",
+                "zh": "差距，不均等"
+              },
+              {
+                "fr": "suivant qch",
+                "zh": "介词：根据，按照（= selon）"
+              },
+              {
+                "fr": "le lieu d'habitation",
+                "zh": "居住地"
+              },
+              {
+                "fr": "le mode de transport",
+                "zh": "交通方式"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128792539339890986",
+      "url": "https://x.com/LeTemps/status/2128792539339890986",
+      "author": "LeTemps",
+      "postedAt": "2026-12-04T10:04:27Z",
+      "excerpt": "La popularité croissante de LinkedIn en Suisse peut masquer cette réalité: nombre de secteurs et de professionnels y sont peu représentés. En 2026, peut-on s’en passer?",
+      "level": "B2",
+      "topic": "travail",
+      "summaryZh": "《时报》：领英在瑞士越来越流行，但许多行业和从业者在上面很少出现；2026年还能不用领英吗？",
+      "summaryEn": "Le Temps: LinkedIn's growing popularity in Switzerland can hide the fact that many sectors and professionals are barely present on it. Can you do without it in 2026?",
+      "vocab": [
+        {
+          "fr": "la popularité",
+          "zh": "受欢迎程度",
+          "en": "popularity"
+        },
+        {
+          "fr": "croissant",
+          "zh": "日益增长的",
+          "en": "growing"
+        },
+        {
+          "fr": "masquer",
+          "zh": "掩盖",
+          "en": "to hide"
+        },
+        {
+          "fr": "un secteur",
+          "zh": "行业",
+          "en": "a sector"
+        },
+        {
+          "fr": "se passer de",
+          "zh": "不需要",
+          "en": "to do without"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle réalité la popularité de LinkedIn peut-elle masquer ?",
+        "choices": [
+          "LinkedIn va fermer en Suisse",
+          "Tous les Suisses utilisent LinkedIn",
+          "Beaucoup de secteurs et de professionnels y sont peu représentés",
+          "LinkedIn est interdit au travail"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "冒号后：nombre de secteurs et de professionnels y sont peu représentés。"
+      },
+      "explain": {
+        "styleZh": "报纸文章的导语推文：先用冒号揭示一个被忽视的现实，再用倒装疑问句向读者抛出问题，引人点击阅读。",
+        "sentences": [
+          {
+            "fr": "La popularité croissante de LinkedIn en Suisse peut masquer cette réalité: nombre de secteurs et de professionnels y sont peu représentés.",
+            "zh": "领英在瑞士日益流行，这可能掩盖了一个现实：许多行业和从业者在上面很少露面。",
+            "structureZh": "主干 La popularité… peut masquer cette réalité，pouvoir + 不定式表示可能性。croissante 是现在分词转成的形容词（来自 croître），与阴性名词 popularité 配合。冒号后面解释 cette réalité 的内容。nombre de 不加冠词，意为“许多”。代词 y 指代 sur LinkedIn。sont représentés 是被动结构 être + 过去分词。",
+            "points": [
+              {
+                "fr": "croissant, croissante",
+                "zh": "日益增长的（来自 croître）"
+              },
+              {
+                "fr": "masquer qch",
+                "zh": "掩盖，遮住"
+              },
+              {
+                "fr": "nombre de + nom",
+                "zh": "许多……（不加冠词，= beaucoup de）"
+              },
+              {
+                "fr": "y sont peu représentés",
+                "zh": "代词 y 指代前文的地点：在领英上"
+              },
+              {
+                "fr": "être peu représenté",
+                "zh": "代表性不足，很少出现"
+              }
+            ]
+          },
+          {
+            "fr": "En 2026, peut-on s’en passer?",
+            "zh": "到了2026年，我们还能不用它吗？",
+            "structureZh": "主谓倒装疑问句 peut-on，比 est-ce qu'on peut 更书面。on 泛指“人们，我们”。se passer de qch 意为“不用某物也行”，en 代替 de LinkedIn，放在不定式前面。瑞士报刊的问号前常不加空格。",
+            "points": [
+              {
+                "fr": "se passer de qch",
+                "zh": "不需要某物，没有某物也行"
+              },
+              {
+                "fr": "s’en passer",
+                "zh": "代词 en 代替 de + 名词，这里指 de LinkedIn"
+              },
+              {
+                "fr": "peut-on + inf. ?",
+                "zh": "主谓倒装疑问句（书面语）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128823008819020219",
+      "url": "https://x.com/LeTemps/status/2128823008819020219",
+      "author": "LeTemps",
+      "postedAt": "2026-12-04T12:05:31Z",
+      "excerpt": "CHRONIQUE. Il est bien loin le temps où, en changeant de travail, on escomptait une augmentation de rémunération substantielle, remarque notre chroniqueur, chasseur de têtes: nombre d’entreprises souhaitent toujours davantage réduire leur masse salariale",
+      "level": "C1",
+      "topic": "travail",
+      "summaryZh": "《时报》专栏：一位猎头指出，换工作就能大幅加薪的时代已经过去，许多企业越来越想压缩工资总额。",
+      "summaryEn": "Le Temps column: a headhunter notes that the days when changing jobs meant a big pay rise are long gone, as many companies want to cut their payroll ever more.",
+      "vocab": [
+        {
+          "fr": "escompter",
+          "zh": "期待，指望",
+          "en": "to expect"
+        },
+        {
+          "fr": "la rémunération",
+          "zh": "报酬，薪酬",
+          "en": "pay, remuneration"
+        },
+        {
+          "fr": "substantiel",
+          "zh": "可观的",
+          "en": "substantial"
+        },
+        {
+          "fr": "un chasseur de têtes",
+          "zh": "猎头",
+          "en": "a headhunter"
+        },
+        {
+          "fr": "la masse salariale",
+          "zh": "工资总额",
+          "en": "payroll"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le chroniqueur, que veulent faire beaucoup d'entreprises ?",
+        "choices": [
+          "Augmenter fortement tous les salaires",
+          "Réduire leur masse salariale",
+          "Recruter plus de chasseurs de têtes",
+          "Quitter la Suisse"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：nombre d’entreprises souhaitent toujours davantage réduire leur masse salariale。"
+      },
+      "explain": {
+        "styleZh": "报纸专栏的导语：先标出体裁 CHRONIQUE，再用一个长句转述专栏作者（猎头）的观察，冒号后给出原因。",
+        "sentences": [
+          {
+            "fr": "CHRONIQUE.",
+            "zh": "专栏。",
+            "structureZh": "省略句，只有一个名词，用来标明文章体裁：chronique 指报纸上定期发表的评论专栏。",
+            "points": [
+              {
+                "fr": "une chronique",
+                "zh": "专栏，评论文章"
+              }
+            ]
+          },
+          {
+            "fr": "Il est bien loin le temps où, en changeant de travail, on escomptait une augmentation de rémunération substantielle, remarque notre chroniqueur, chasseur de têtes: nombre d’entreprises souhaitent toujours davantage réduire leur masse salariale",
+            "zh": "我们的专栏作者、一位猎头指出：换工作就能期待大幅加薪的时代早已远去，许多企业都越来越想压缩工资总额。",
+            "structureZh": "Il est bien loin le temps où… 是固定说法，主语 le temps 后置以加强语气，où 引出关系从句修饰时间。en changeant 是副动词（en + 现在分词），表示“在换工作时”。escomptait 用未完成过去时，描述过去的普遍情况。remarque notre chroniqueur 是插入的主谓倒装，标明引述来源；chasseur de têtes 是同位语。冒号后说明原因，toujours davantage 意为“越来越多”。",
+            "points": [
+              {
+                "fr": "il est loin le temps où…",
+                "zh": "……的时代已经远去了"
+              },
+              {
+                "fr": "en changeant de travail",
+                "zh": "副动词 en + 现在分词：换工作时"
+              },
+              {
+                "fr": "escompter qch",
+                "zh": "期待，指望（书面语）"
+              },
+              {
+                "fr": "un chasseur de têtes",
+                "zh": "猎头"
+              },
+              {
+                "fr": "la masse salariale",
+                "zh": "工资总额"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128783876080173209",
+      "url": "https://x.com/ONUinfo/status/2128783876080173209",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-04T09:30:01Z",
+      "excerpt": "1,3 milliard de personnes vivent avec un handicap. Plus de 38 millions ont besoin d'aide humanitaire. Malgré les coupes budgétaires, pas question de leur tourner le dos.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "联合国新闻：全球13亿人身有残疾，其中3800多万人需要人道援助；尽管预算削减，也不能抛下他们。",
+      "summaryEn": "UN News: 1.3 billion people live with a disability and more than 38 million need humanitarian aid. Despite budget cuts, turning our backs on them is out of the question.",
+      "vocab": [
+        {
+          "fr": "un handicap",
+          "zh": "残疾",
+          "en": "a disability"
+        },
+        {
+          "fr": "l'aide humanitaire",
+          "zh": "人道主义援助",
+          "en": "humanitarian aid"
+        },
+        {
+          "fr": "une coupe budgétaire",
+          "zh": "预算削减",
+          "en": "a budget cut"
+        },
+        {
+          "fr": "tourner le dos à",
+          "zh": "背弃",
+          "en": "to turn one's back on"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes handicapées ont besoin d'aide humanitaire selon l'ONU ?",
+        "choices": [
+          "1,3 million",
+          "3,8 millions",
+          "Plus de 38 millions",
+          "1,3 milliard"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 Plus de 38 millions ont besoin d'aide humanitaire；1,3 milliard 是残障人士总数。"
+      },
+      "explain": {
+        "styleZh": "联合国新闻的倡议型推文：前两句用数字说明规模，最后一句用 Malgré 引出让步，并用口语化的省略句表态。",
+        "sentences": [
+          {
+            "fr": "1,3 milliard de personnes vivent avec un handicap.",
+            "zh": "全球有13亿人身有残疾。",
+            "structureZh": "主干 1,3 milliard de personnes vivent…，直陈式现在时陈述事实。milliard 是名词，后面接名词要加 de。主语虽然是 milliard，但意义上指“人”，所以动词用复数 vivent。vivre avec un handicap 意为“带着残疾生活”。",
+            "points": [
+              {
+                "fr": "un milliard de + nom",
+                "zh": "十亿……（milliard 是名词，要加 de）"
+              },
+              {
+                "fr": "vivre avec un handicap",
+                "zh": "身有残疾，带着残疾生活"
+              }
+            ]
+          },
+          {
+            "fr": "Plus de 38 millions ont besoin d'aide humanitaire.",
+            "zh": "其中超过3800万人需要人道主义援助。",
+            "structureZh": "主语 Plus de 38 millions 后省略了 de personnes，避免重复。avoir besoin de + 名词 表示需要，名词前不加冠词时表示泛指。",
+            "points": [
+              {
+                "fr": "avoir besoin de qch",
+                "zh": "需要某物"
+              },
+              {
+                "fr": "plus de + nombre",
+                "zh": "超过……"
+              },
+              {
+                "fr": "l'aide humanitaire",
+                "zh": "人道主义援助"
+              }
+            ]
+          },
+          {
+            "fr": "Malgré les coupes budgétaires, pas question de leur tourner le dos.",
+            "zh": "尽管预算被削减，也绝不能对他们置之不理。",
+            "structureZh": "Malgré + 名词 表示让步“尽管”。后半句是省略句，完整说法是 Il n'est pas question de…，意为“绝不可能，绝不允许”。leur 是间接宾语代词，指前面需要帮助的残障人士，放在不定式 tourner 前。",
+            "points": [
+              {
+                "fr": "malgré + nom",
+                "zh": "尽管……（后接名词）"
+              },
+              {
+                "fr": "une coupe budgétaire",
+                "zh": "预算削减"
+              },
+              {
+                "fr": "pas question de + inf.",
+                "zh": "绝不……（Il n'est pas question de 的省略）"
+              },
+              {
+                "fr": "tourner le dos à qn",
+                "zh": "背弃某人，对某人置之不理"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128776335476896249",
+      "url": "https://x.com/ONUinfo/status/2128776335476896249",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-04T09:00:03Z",
+      "excerpt": "Fête viticole française, technique malienne de teinture et danse congolaise au patrimoine immatériel de l’humanité",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "联合国新闻：法国的葡萄酒节庆、马里的染色技艺和刚果的舞蹈入选人类非物质文化遗产。",
+      "summaryEn": "UN News: a French wine festival, a Malian dyeing technique and a Congolese dance join the intangible cultural heritage of humanity.",
+      "vocab": [
+        {
+          "fr": "viticole",
+          "zh": "葡萄种植的",
+          "en": "wine-growing"
+        },
+        {
+          "fr": "la teinture",
+          "zh": "染色",
+          "en": "dyeing"
+        },
+        {
+          "fr": "immatériel",
+          "zh": "非物质的",
+          "en": "intangible"
+        },
+        {
+          "fr": "le patrimoine",
+          "zh": "遗产",
+          "en": "heritage"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle tradition malienne a été ajoutée au patrimoine immatériel ?",
+        "choices": [
+          "Une danse",
+          "Une fête du vin",
+          "Une technique de teinture",
+          "Une recette de cuisine"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 technique malienne de teinture：马里的染色技艺；舞蹈来自刚果，葡萄酒节来自法国。"
+      },
+      "explain": {
+        "styleZh": "新闻标题式推文：没有谓语动词，只用三个名词短语并列，再用 au patrimoine 交代结果，是典型的省略句。",
+        "sentences": [
+          {
+            "fr": "Fête viticole française, technique malienne de teinture et danse congolaise au patrimoine immatériel de l’humanité",
+            "zh": "法国的葡萄酒节、马里的染色技艺和刚果的舞蹈被列入人类非物质文化遗产。",
+            "structureZh": "标题式省略句：省略了动词 sont inscrites（被列入），完整可理解为 … sont inscrites au patrimoine immatériel de l’humanité。三个名词前都省略了冠词，这是标题常见写法。国名形容词 française、malienne、congolaise 放在名词后并与阴性名词配合。au = à + le 的缩合。",
+            "points": [
+              {
+                "fr": "une fête viticole",
+                "zh": "葡萄酒节，葡萄种植节庆"
+              },
+              {
+                "fr": "la teinture",
+                "zh": "染色，染料"
+              },
+              {
+                "fr": "le patrimoine immatériel de l’humanité",
+                "zh": "人类非物质文化遗产"
+              },
+              {
+                "fr": "être inscrit au patrimoine",
+                "zh": "被列入遗产名录（标题中省略了动词）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128772518228140200",
+      "url": "https://x.com/laBnF/status/2128772518228140200",
+      "author": "laBnF",
+      "postedAt": "2026-12-04T08:44:53Z",
+      "excerpt": "Le 12 décembre, notre visite en langue des signes française de l’exposition \"Georges Perec, modes d’emploi\" propose une traversée se focalisant sur les pièces majeures de l’exposition.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国国家图书馆：12月12日将以法语手语导览“乔治·佩雷克：使用说明”展览，重点介绍主要展品。",
+      "summaryEn": "BnF: on 12 December, a tour in French Sign Language of the exhibition 'Georges Perec, modes d'emploi' will focus on its major pieces.",
+      "vocab": [
+        {
+          "fr": "la langue des signes",
+          "zh": "手语",
+          "en": "sign language"
+        },
+        {
+          "fr": "une visite",
+          "zh": "参观，导览",
+          "en": "a tour"
+        },
+        {
+          "fr": "une traversée",
+          "zh": "穿越，一圈游览",
+          "en": "a walk-through"
+        },
+        {
+          "fr": "se focaliser sur",
+          "zh": "聚焦于",
+          "en": "to focus on"
+        }
+      ],
+      "question": {
+        "prompt": "En quelle langue se fait la visite du 12 décembre ?",
+        "choices": [
+          "En anglais",
+          "En langue des signes française",
+          "En braille",
+          "En latin"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 notre visite en langue des signes française：这是法语手语导览。"
+      },
+      "explain": {
+        "styleZh": "图书馆的活动通知：一句话交代时间、活动形式和内容，是典型的文化机构宣传写法。",
+        "sentences": [
+          {
+            "fr": "Le 12 décembre, notre visite en langue des signes française de l’exposition \"Georges Perec, modes d’emploi\" propose une traversée se focalisant sur les pièces majeures de l’exposition.",
+            "zh": "12月12日，我们将为“乔治·佩雷克：使用说明”展览举办法语手语导览，带大家走一遍展览的重点展品。",
+            "structureZh": "句首 Le 12 décembre 是时间状语，日期前用定冠词 le。主干 notre visite… propose une traversée，现在时用于已排定的未来活动。en langue des signes française 说明导览所用的语言。se focalisant 是代词式动词 se focaliser 的现在分词，相当于 qui se focalise，修饰 traversée。",
+            "points": [
+              {
+                "fr": "la langue des signes française (LSF)",
+                "zh": "法语手语"
+              },
+              {
+                "fr": "une exposition",
+                "zh": "展览"
+              },
+              {
+                "fr": "proposer qch",
+                "zh": "提供，推出"
+              },
+              {
+                "fr": "se focaliser sur qch",
+                "zh": "聚焦于，集中在"
+              },
+              {
+                "fr": "une pièce majeure",
+                "zh": "重要展品"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128610357409087501",
+      "url": "https://x.com/StatCan_fra/status/2128610357409087501",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-03T22:00:31Z",
+      "excerpt": "La productivité du travail dans les entreprises canadiennes a diminué de 0,6 % au troisième trimestre de 2026, après avoir progressé de 1,2 % au deuxième trimestre.",
+      "level": "B2",
+      "topic": "travail",
+      "summaryZh": "加拿大统计局：2026年第三季度企业劳动生产率下降0.6%，第二季度曾增长1.2%。",
+      "summaryEn": "Statistics Canada: labour productivity in Canadian businesses fell 0.6% in the third quarter of 2026, after rising 1.2% in the second quarter.",
+      "vocab": [
+        {
+          "fr": "la productivité",
+          "zh": "生产率",
+          "en": "productivity"
+        },
+        {
+          "fr": "diminuer",
+          "zh": "下降",
+          "en": "to decrease"
+        },
+        {
+          "fr": "progresser",
+          "zh": "增长",
+          "en": "to increase"
+        },
+        {
+          "fr": "un trimestre",
+          "zh": "季度",
+          "en": "a quarter"
+        }
+      ],
+      "question": {
+        "prompt": "Comment a évolué la productivité du travail au troisième trimestre 2026 ?",
+        "choices": [
+          "Elle a augmenté de 1,2 %",
+          "Elle est restée stable",
+          "Elle a augmenté de 0,6 %",
+          "Elle a diminué de 0,6 %"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文 a diminué de 0,6 % au troisième trimestre；增长1.2%是第二季度。"
+      },
+      "explain": {
+        "styleZh": "统计局的数据发布：一个长句先给出本季度数据，再用 après avoir + 过去分词 对比上一季度。",
+        "sentences": [
+          {
+            "fr": "La productivité du travail dans les entreprises canadiennes a diminué de 0,6 % au troisième trimestre de 2026, après avoir progressé de 1,2 % au deuxième trimestre.",
+            "zh": "2026年第三季度，加拿大企业的劳动生产率下降了0.6%，而第二季度曾增长1.2%。",
+            "structureZh": "主干 La productivité… a diminué de 0,6 %，复合过去时表示已完成的变化。diminuer de + 数字 表示减少的幅度。après avoir progressé 是不定式过去时，表示主语先前发生的动作，主语与主句相同。季度用 au + 序数词 + trimestre。注意法语百分号前有空格，小数用逗号。",
+            "points": [
+              {
+                "fr": "la productivité du travail",
+                "zh": "劳动生产率"
+              },
+              {
+                "fr": "diminuer de + pourcentage",
+                "zh": "下降了……"
+              },
+              {
+                "fr": "après avoir + participe passé",
+                "zh": "在做完……之后（不定式过去时，主语与主句相同）"
+              },
+              {
+                "fr": "progresser",
+                "zh": "增长，进步"
+              },
+              {
+                "fr": "un trimestre",
+                "zh": "季度"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128806599179252195",
+      "url": "https://x.com/CitImmCanFR/status/2128806599179252195",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-04T11:00:19Z",
+      "excerpt": "Vous prévoyez de visiter le Canada dans les mois à venir? Vérifiez les conditions d’entrée et demandez rapidement votre autorisation de voyage électronique (AVE) ou votre visa pour éviter les retards",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部提醒：计划在未来几个月访问加拿大的人，应核实入境条件并尽早申请电子旅行授权或签证，以免延误。",
+      "summaryEn": "IRCC: planning to visit Canada in the coming months? Check the entry requirements and apply early for your eTA or visa to avoid delays.",
+      "vocab": [
+        {
+          "fr": "prévoir de",
+          "zh": "打算",
+          "en": "to plan to"
+        },
+        {
+          "fr": "les conditions d’entrée",
+          "zh": "入境条件",
+          "en": "entry requirements"
+        },
+        {
+          "fr": "une autorisation de voyage électronique",
+          "zh": "电子旅行授权",
+          "en": "an electronic travel authorization"
+        },
+        {
+          "fr": "éviter les retards",
+          "zh": "避免延误",
+          "en": "to avoid delays"
+        }
+      ],
+      "question": {
+        "prompt": "Que conseille IRCC aux voyageurs ?",
+        "choices": [
+          "De voyager sans document",
+          "De demander leur AVE ou visa rapidement",
+          "D'attendre l'été pour faire une demande",
+          "D'acheter un billet d'avion moins cher"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文 demandez rapidement votre autorisation de voyage électronique (AVE) ou votre visa。"
+      },
+      "explain": {
+        "styleZh": "政府部门的提醒帖：先用语调疑问句询问读者，再用两个命令式给出具体建议，最后用 pour + 不定式 说明目的。",
+        "sentences": [
+          {
+            "fr": "Vous prévoyez de visiter le Canada dans les mois à venir?",
+            "zh": "您打算在未来几个月来加拿大旅游吗？",
+            "structureZh": "语调疑问句，语序与陈述句相同，只靠问号表示疑问。prévoir de + 不定式 表示计划做某事。à venir 作形容词用，意为“将来的”。加拿大法语问号前常不加空格。",
+            "points": [
+              {
+                "fr": "prévoir de + inf.",
+                "zh": "打算，计划做某事"
+              },
+              {
+                "fr": "dans les mois à venir",
+                "zh": "在未来几个月里"
+              }
+            ]
+          },
+          {
+            "fr": "Vérifiez les conditions d’entrée et demandez rapidement votre autorisation de voyage électronique (AVE) ou votre visa pour éviter les retards",
+            "zh": "请核实入境条件，并尽快申请电子旅行授权（eTA）或签证，以免延误。",
+            "structureZh": "两个并列的命令式（vous 人称）：Vérifiez… et demandez…，用于给出建议。AVE 是 autorisation de voyage électronique 的缩写，英文是 eTA。pour + 不定式 éviter 表示目的。注意 demander 在这里是“申请”，不是“提问”。",
+            "points": [
+              {
+                "fr": "les conditions d’entrée",
+                "zh": "入境条件"
+              },
+              {
+                "fr": "demander un visa",
+                "zh": "申请签证（demander 此处意为申请）"
+              },
+              {
+                "fr": "l’autorisation de voyage électronique (AVE)",
+                "zh": "电子旅行授权（英文 eTA）"
+              },
+              {
+                "fr": "pour éviter qch",
+                "zh": "为了避免……"
+              },
+              {
+                "fr": "un retard",
+                "zh": "延误，迟延"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128622160939811033",
+      "url": "https://x.com/EmmanuelMacron/status/2128622160939811033",
+      "author": "EmmanuelMacron",
+      "postedAt": "2026-12-03T22:47:25Z",
+      "excerpt": "Il y a cinq ans, nous faisions le pari de l’avenir en lançant le plan France 2030. Les résultats sont là. Déjà 9 300 projets soutenus, 42,5 milliards d’euros engagés, plus de 7 000 bénéficiaires, dont 56 % de PME et de start-up.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "马克龙：法国2030投资计划推出五年，已支持9300个项目、投入425亿欧元，7000多个受益者中56%是中小企业和初创公司。",
+      "summaryEn": "Emmanuel Macron: five years on, France 2030 has backed 9,300 projects and committed 42.5 billion euros to over 7,000 beneficiaries, 56% of them SMEs and start-ups.",
+      "vocab": [
+        {
+          "fr": "faire le pari de",
+          "zh": "押注于",
+          "en": "to bet on"
+        },
+        {
+          "fr": "soutenir",
+          "zh": "支持",
+          "en": "to support"
+        },
+        {
+          "fr": "engager",
+          "zh": "投入（资金）",
+          "en": "to commit"
+        },
+        {
+          "fr": "un bénéficiaire",
+          "zh": "受益者",
+          "en": "a beneficiary"
+        },
+        {
+          "fr": "une PME",
+          "zh": "中小企业",
+          "en": "an SME"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de projets le plan France 2030 a-t-il déjà soutenus ?",
+        "choices": [
+          "930",
+          "7 000",
+          "9 300",
+          "42 500"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 Déjà 9 300 projets soutenus；7 000 是受益者数量，42,5 是投入的十亿欧元数。"
+      },
+      "explain": {
+        "styleZh": "政府政策总结帖：先用未完成过去时回顾计划的开始，再用短句宣布成果，最后用无动词的数字列举。",
+        "sentences": [
+          {
+            "fr": "Il y a cinq ans, nous faisions le pari de l’avenir en lançant le plan France 2030.",
+            "zh": "五年前，我们推出“法国2030”计划，把赌注押在未来。",
+            "structureZh": "il y a + 时间 表示“……以前”。faisions 是未完成过去时，描述当时的状态和决心。faire le pari de qch 意为“押注于，赌……”。en lançant 是副动词（en + 现在分词），说明方式：通过推出该计划。",
+            "points": [
+              {
+                "fr": "il y a cinq ans",
+                "zh": "五年前（il y a + 时间：……以前）"
+              },
+              {
+                "fr": "faire le pari de qch",
+                "zh": "押注于，下决心赌……"
+              },
+              {
+                "fr": "en lançant",
+                "zh": "副动词：通过推出……"
+              },
+              {
+                "fr": "lancer un plan",
+                "zh": "推出计划"
+              }
+            ]
+          },
+          {
+            "fr": "Les résultats sont là.",
+            "zh": "成果已经显现。",
+            "structureZh": "短句，être là 字面意思是“在这里”，引申为“已经出现，摆在眼前”，口语和演讲中常用来强调成效。",
+            "points": [
+              {
+                "fr": "les résultats sont là",
+                "zh": "成果已经显现（être là 的引申义）"
+              },
+              {
+                "fr": "un résultat",
+                "zh": "结果，成果"
+              }
+            ]
+          },
+          {
+            "fr": "Déjà 9 300 projets soutenus, 42,5 milliards d’euros engagés, plus de 7 000 bénéficiaires, dont 56 % de PME et de start-up.",
+            "zh": "已经支持了9300个项目，投入425亿欧元，受益者超过7000个，其中56%是中小企业和初创公司。",
+            "structureZh": "无动词的列举句：soutenus、engagés 是过去分词作形容词，与名词配合（projets 阳性复数，milliards 阳性复数）。dont 在这里意为“其中”，引出总数中的一部分。PME 是 petites et moyennes entreprises（中小企业）的缩写。",
+            "points": [
+              {
+                "fr": "soutenir un projet",
+                "zh": "支持一个项目"
+              },
+              {
+                "fr": "engager des fonds",
+                "zh": "投入资金"
+              },
+              {
+                "fr": "un bénéficiaire",
+                "zh": "受益者"
+              },
+              {
+                "fr": "dont + nombre",
+                "zh": "其中……"
+              },
+              {
+                "fr": "56 % de PME et de start-up",
+                "zh": "PME 即 petites et moyennes entreprises，中小企业"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128761453427503244",
+      "url": "https://x.com/franceinfo/status/2128761453427503244",
+      "author": "franceinfo",
+      "postedAt": "2026-12-04T08:00:55Z",
+      "excerpt": "En 2014, alors qu’il est encore enfant, Lubin participe au Téléthon pour parler de l’amyotrophie spinale, une maladie neuromusculaire dont il est atteint. Sept ans plus tard, en 2021, il bénéficie d’un traitement qui change sa vie, en lui permettant de regagner en autonomie. Aujourd’hui âgé de 19 ans, il nous raconte sa vie de jeune adulte, entre son métier de photographe, sa colocation avec sa sœur, et ses défis sportifs.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "法国电视台：吕班幼年患脊髓性肌萎缩症，2014年参加 Téléthon；2021年一种新疗法改变了他的生活。如今19岁的他讲述做摄影师、与姐姐合租和挑战运动的生活。",
+      "summaryEn": "franceinfo: Lubin, who has spinal muscular atrophy, appeared on the Téléthon as a child. A 2021 treatment changed his life; now 19, he talks about photography, flat-sharing and sport.",
+      "vocab": [
+        {
+          "fr": "une maladie neuromusculaire",
+          "zh": "神经肌肉疾病",
+          "en": "a neuromuscular disease"
+        },
+        {
+          "fr": "un traitement",
+          "zh": "治疗",
+          "en": "a treatment"
+        },
+        {
+          "fr": "l'autonomie",
+          "zh": "自主能力",
+          "en": "independence"
+        },
+        {
+          "fr": "la colocation",
+          "zh": "合租",
+          "en": "flat-sharing"
+        },
+        {
+          "fr": "accessible",
+          "zh": "无障碍的",
+          "en": "accessible"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est le métier de Lubin aujourd'hui ?",
+        "choices": [
+          "Chercheur en médecine",
+          "Chauffeur de bus",
+          "Cuisinier",
+          "Photographe et vidéaste de sports de combat"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频：je fais de la photo et de la vidéo de sport de combat à plein temps，他是格斗运动摄影师。"
+      },
+      "explain": {
+        "styleZh": "人物故事型推文：按时间顺序分三段（2014年、2021年、今天），用历史现在时叙述过去，使故事更生动。",
+        "sentences": [
+          {
+            "fr": "En 2014, alors qu’il est encore enfant, Lubin participe au Téléthon pour parler de l’amyotrophie spinale, une maladie neuromusculaire dont il est atteint.",
+            "zh": "2014年，还是个孩子的吕班参加了法国电视募捐节目 Téléthon，讲述他所患的脊髓性肌萎缩症，这是一种神经肌肉疾病。",
+            "structureZh": "虽然讲的是2014年的事，却用了直陈式现在时（历史现在时），让叙述更生动。alors que 引出时间从句“那时……”。une maladie neuromusculaire 是同位语，解释前面的病名。dont 代替 de + 先行词，因为 être atteint de qch（患有某病）要求 de。",
+            "points": [
+              {
+                "fr": "alors que + indicatif",
+                "zh": "当……时；而（此处表示时间）"
+              },
+              {
+                "fr": "participer à qch",
+                "zh": "参加某事"
+              },
+              {
+                "fr": "être atteint de + maladie",
+                "zh": "患有某种疾病"
+              },
+              {
+                "fr": "dont",
+                "zh": "关系代词，代替 de + 先行词"
+              },
+              {
+                "fr": "l’amyotrophie spinale",
+                "zh": "脊髓性肌萎缩症"
+              }
+            ]
+          },
+          {
+            "fr": "Sept ans plus tard, en 2021, il bénéficie d’un traitement qui change sa vie, en lui permettant de regagner en autonomie.",
+            "zh": "七年后，即2021年，他接受了一种改变他人生的治疗，使他重新获得了一定的自主能力。",
+            "structureZh": "继续用历史现在时。bénéficier de qch 意为“受益于，得到”。qui change sa vie 是关系从句修饰 traitement。en lui permettant 是副动词（en + 现在分词），说明方式和结果，lui 是间接宾语代词，指 Lubin，因为 permettre à qn de + 不定式。",
+            "points": [
+              {
+                "fr": "plus tard",
+                "zh": "之后，后来"
+              },
+              {
+                "fr": "bénéficier d’un traitement",
+                "zh": "接受治疗，得益于治疗"
+              },
+              {
+                "fr": "permettre à qn de + inf.",
+                "zh": "使某人能够做某事"
+              },
+              {
+                "fr": "regagner en autonomie",
+                "zh": "重新获得自主能力"
+              }
+            ]
+          },
+          {
+            "fr": "Aujourd’hui âgé de 19 ans, il nous raconte sa vie de jeune adulte, entre son métier de photographe, sa colocation avec sa sœur, et ses défis sportifs.",
+            "zh": "如今19岁的他向我们讲述自己作为年轻成年人的生活：摄影师的工作、与姐姐（妹妹）合租，以及他的体育挑战。",
+            "structureZh": "句首 Aujourd’hui âgé de 19 ans 是省略了 étant 的同位语，修饰主语 il。主干 il nous raconte sa vie，nous 是间接宾语代词。entre… et… 在这里不是“在……之间”，而是列举生活中的几个方面：介于工作、合租和运动之间。sœur 法语不区分姐妹长幼。",
+            "points": [
+              {
+                "fr": "Aujourd’hui âgé de 19 ans",
+                "zh": "如今19岁（être âgé de + 数字 + ans）"
+              },
+              {
+                "fr": "raconter qch à qn",
+                "zh": "向某人讲述某事"
+              },
+              {
+                "fr": "la colocation",
+                "zh": "合租"
+              },
+              {
+                "fr": "un défi",
+                "zh": "挑战"
+              },
+              {
+                "fr": "entre… et…",
+                "zh": "列举多个方面：在……和……之间"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128776608920019271",
+      "url": "https://x.com/franceinfo/status/2128776608920019271",
+      "author": "franceinfo",
+      "postedAt": "2026-12-04T09:01:08Z",
+      "excerpt": "Le train Oxygène, destiné à remplacer les anciens trains Corail sur les lignes Intercités Paris-Clermont-Ferrand et Paris-Toulouse, a été dévoilé au public. Il devrait entrer en service à l’été 2027.",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "法国电视台：将取代老式 Corail 列车的“氧气”城际列车亮相，更舒适、空调更好，预计2027年夏天投入巴黎—克莱蒙费朗和巴黎—图卢兹线。",
+      "summaryEn": "franceinfo: the new Oxygène train, set to replace the old Corail trains on two Intercités lines from Paris, was unveiled and should enter service in summer 2027.",
+      "vocab": [
+        {
+          "fr": "dévoiler",
+          "zh": "揭晓，展示",
+          "en": "to unveil"
+        },
+        {
+          "fr": "remplacer",
+          "zh": "取代",
+          "en": "to replace"
+        },
+        {
+          "fr": "entrer en service",
+          "zh": "投入使用",
+          "en": "to enter service"
+        },
+        {
+          "fr": "la climatisation",
+          "zh": "空调",
+          "en": "air conditioning"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, quel avantage les trains Oxygène offrent-ils aux personnes en fauteuil roulant ?",
+        "choices": [
+          "Monter à bord sans avoir besoin de demander de l'aide",
+          "Voyager gratuitement",
+          "Avoir un wagon réservé avec un médecin",
+          "Réserver leur place par téléphone"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频：la possibilité pour les personnes en fauteuil roulant de monter à bord sans avoir besoin de demander de l'aide。"
+      },
+      "explain": {
+        "styleZh": "电视新闻快讯：第一句用插入的同位语交代新火车的用途，主句用被动语态；第二句用条件式给出预计投入使用的时间。",
+        "sentences": [
+          {
+            "fr": "Le train Oxygène, destiné à remplacer les anciens trains Corail sur les lignes Intercités Paris-Clermont-Ferrand et Paris-Toulouse, a été dévoilé au public.",
+            "zh": "“氧气”列车已向公众亮相，它将取代巴黎—克莱蒙费朗和巴黎—图卢兹城际线路上的老式 Corail 列车。",
+            "structureZh": "主干 Le train Oxygène a été dévoilé au public，是复合过去时的被动语态（avoir été + 过去分词），强调火车“被展示”。两个逗号之间是插入成分 destiné à remplacer…，过去分词短语说明用途，相当于 qui est destiné à。anciens 放在名词前意为“旧的，以前的”。",
+            "points": [
+              {
+                "fr": "être destiné à + inf.",
+                "zh": "旨在，用于做某事"
+              },
+              {
+                "fr": "remplacer qch",
+                "zh": "取代，替换"
+              },
+              {
+                "fr": "ancien (avant le nom)",
+                "zh": "旧的，以前的（放在名词前）"
+              },
+              {
+                "fr": "dévoiler qch au public",
+                "zh": "向公众揭晓，首次展示"
+              },
+              {
+                "fr": "a été dévoilé",
+                "zh": "复合过去时被动语态：avoir été + 过去分词"
+              }
+            ]
+          },
+          {
+            "fr": "Il devrait entrer en service à l’été 2027.",
+            "zh": "它预计将于2027年夏天投入运营。",
+            "structureZh": "devrait 是 devoir 的条件式现在时，表示预计、推测，而不是“必须”，新闻中常用来给出尚未确定的时间。entrer en service 意为“投入使用”。à l’été 是“在夏天”，也可说 en été，但具体年份前常用 à l’été。",
+            "points": [
+              {
+                "fr": "devoir au conditionnel (devrait)",
+                "zh": "条件式 devrait：预计，应该会"
+              },
+              {
+                "fr": "entrer en service",
+                "zh": "投入使用，开始运营"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128540407852052666",
+      "url": "https://x.com/OIFrancophonie/status/2128540407852052666",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-03T17:22:34Z",
+      "excerpt": "Retour sur l’intervention de S.E.M. Mark Carney, Premier ministre du Canada, lors de la clôture du 20e Sommet de la Francophonie à Phnom Penh. De la découvrabilité des contenus francophones aux perspectives du prochain Sommet à Ottawa en 2028, il appelle à renforcer la place du français dans l’espace numérique mondial.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法语国家组织：回顾加拿大总理卡尼在金边法语国家峰会闭幕式上的讲话，他呼吁提高法语内容在网络上的可见度，并展望2028年渥太华峰会。",
+      "summaryEn": "OIF: a look back at Canadian PM Mark Carney's speech at the close of the 20th Francophonie Summit in Phnom Penh, calling for a stronger place for French online ahead of Ottawa 2028.",
+      "vocab": [
+        {
+          "fr": "une intervention",
+          "zh": "发言",
+          "en": "a speech"
+        },
+        {
+          "fr": "la clôture",
+          "zh": "闭幕",
+          "en": "the closing"
+        },
+        {
+          "fr": "la découvrabilité",
+          "zh": "可发现性",
+          "en": "discoverability"
+        },
+        {
+          "fr": "renforcer",
+          "zh": "加强",
+          "en": "to strengthen"
+        },
+        {
+          "fr": "le numérique",
+          "zh": "数字领域",
+          "en": "digital"
+        }
+      ],
+      "question": {
+        "prompt": "Quand le prochain Sommet de la Francophonie aura-t-il lieu au Canada ?",
+        "choices": [
+          "En janvier 2027",
+          "En juin 2026",
+          "En décembre 2030",
+          "Les 7 et 8 septembre 2028"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频：J'ai hâte de vous accueillir au Canada le 7 et le 8 septembre 2028；帖子也提到渥太华2028年峰会。"
+      },
+      "explain": {
+        "styleZh": "国际组织的活动回顾帖：第一句是以 Retour sur 开头的省略句，交代讲话人和场合；第二句用 De… aux… 概括讲话内容。",
+        "sentences": [
+          {
+            "fr": "Retour sur l’intervention de S.E.M. Mark Carney, Premier ministre du Canada, lors de la clôture du 20e Sommet de la Francophonie à Phnom Penh.",
+            "zh": "回顾加拿大总理马克·卡尼阁下在金边第20届法语国家峰会闭幕式上的讲话。",
+            "structureZh": "省略句，没有动词，Retour sur… 意为“回顾……”，常用于视频或文章标题。S.E.M. 是 Son Excellence Monsieur 的缩写，即“阁下”。Premier ministre du Canada 是同位语。lors de 意为“在……期间”。",
+            "points": [
+              {
+                "fr": "retour sur qch",
+                "zh": "回顾……（标题常用）"
+              },
+              {
+                "fr": "une intervention",
+                "zh": "发言，讲话"
+              },
+              {
+                "fr": "S.E.M. Mark Carney",
+                "zh": "S.E.M. 即 Son Excellence Monsieur，阁下（外交称谓）"
+              },
+              {
+                "fr": "lors de qch",
+                "zh": "在……时候"
+              },
+              {
+                "fr": "la clôture",
+                "zh": "闭幕"
+              }
+            ]
+          },
+          {
+            "fr": "De la découvrabilité des contenus francophones aux perspectives du prochain Sommet à Ottawa en 2028, il appelle à renforcer la place du français dans l’espace numérique mondial.",
+            "zh": "从法语内容的可发现性，到2028年渥太华下届峰会的展望，他呼吁加强法语在全球数字空间中的地位。",
+            "structureZh": "句首 De… à… 结构表示话题范围“从……到……”，aux = à + les。主干 il appelle à renforcer…，appeler à + 不定式 意为“呼吁做某事”，现在时用于转述讲话内容。découvrabilité 是加拿大和法语国家组织常用的新词，指内容在网上被找到的程度。",
+            "points": [
+              {
+                "fr": "De la découvrabilité… aux perspectives…",
+                "zh": "De… à… 结构：从……到……（列举话题范围）"
+              },
+              {
+                "fr": "la découvrabilité",
+                "zh": "可发现性（内容在网上被看到的程度）"
+              },
+              {
+                "fr": "appeler à + inf.",
+                "zh": "呼吁做某事"
+              },
+              {
+                "fr": "renforcer la place de qch",
+                "zh": "加强……的地位"
+              },
+              {
+                "fr": "l’espace numérique",
+                "zh": "数字空间"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128497304596574220",
+      "url": "https://x.com/tv5mondeinfo/status/2128497304596574220",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-03T14:31:17Z",
+      "excerpt": "Le capitaine du Maroc et joueur cadre du PSG, Achraf Hakimi, a été désigné meilleur joueur africain pour la 2e année consécutive aux CAF Awards Achraf Hakimi a devancé le double lauréat sénégalais Sadio Mané, ainsi que ses compatriotes Ismael Saibari et Brahim Diaz",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "TV5世界台：摩洛哥队长、巴黎圣日耳曼球员哈基米连续第二年当选非洲足联年度最佳球员，力压马内等人。",
+      "summaryEn": "TV5Monde: Morocco captain and PSG star Achraf Hakimi was named African Player of the Year for a second straight year at the CAF Awards, ahead of Sadio Mané.",
+      "vocab": [
+        {
+          "fr": "être désigné",
+          "zh": "被评为",
+          "en": "to be named"
+        },
+        {
+          "fr": "consécutif",
+          "zh": "连续的",
+          "en": "consecutive"
+        },
+        {
+          "fr": "devancer",
+          "zh": "胜过",
+          "en": "to beat, finish ahead of"
+        },
+        {
+          "fr": "un lauréat",
+          "zh": "获奖者",
+          "en": "a winner"
+        },
+        {
+          "fr": "un compatriote",
+          "zh": "同胞",
+          "en": "a compatriot"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de fois de suite Achraf Hakimi a-t-il été désigné meilleur joueur africain ?",
+        "choices": [
+          "Deux fois",
+          "Une seule fois",
+          "Quatre fois",
+          "Cinq fois"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文 pour la 2e année consécutive：连续第二年；四次是亚亚·图雷的纪录。"
+      },
+      "explain": {
+        "styleZh": "体育快讯：第一句是没有句号的标题式长句，交代获奖者和奖项；第二句补充他击败的对手。",
+        "sentences": [
+          {
+            "fr": "Le capitaine du Maroc et joueur cadre du PSG, Achraf Hakimi, a été désigné meilleur joueur africain pour la 2e année consécutive aux CAF Awards",
+            "zh": "摩洛哥队长、巴黎圣日耳曼主力球员阿什拉夫·哈基米在非洲足联颁奖典礼上连续第二年当选非洲最佳球员。",
+            "structureZh": "主干 Achraf Hakimi a été désigné meilleur joueur africain，是复合过去时的被动语态。主语前的 Le capitaine… et joueur cadre du PSG 是同位语，先介绍身份再说名字。être désigné + 名词（不加冠词）表示“被评为”。pour la 2e année consécutive 意为“连续第二年”。原帖此处没有句号，是标题式写法。",
+            "points": [
+              {
+                "fr": "être désigné + titre",
+                "zh": "被评为，被选为（头衔前不加冠词）"
+              },
+              {
+                "fr": "un joueur cadre",
+                "zh": "主力球员，核心球员"
+              },
+              {
+                "fr": "pour la deuxième année consécutive",
+                "zh": "连续第二年"
+              },
+              {
+                "fr": "le capitaine",
+                "zh": "队长"
+              }
+            ]
+          },
+          {
+            "fr": "Achraf Hakimi a devancé le double lauréat sénégalais Sadio Mané, ainsi que ses compatriotes Ismael Saibari et Brahim Diaz",
+            "zh": "哈基米击败了两度获奖的塞内加尔球员萨迪奥·马内，以及他的摩洛哥同胞伊斯梅尔·赛巴里和布拉欣·迪亚斯。",
+            "structureZh": "主干 Achraf Hakimi a devancé…，复合过去时。devancer qn 意为“领先于，胜过某人”。le double lauréat 指“两次获奖者”。ainsi que 意为“以及”，补充其他对手。ses compatriotes 指与哈基米同国籍的人，即摩洛哥球员。",
+            "points": [
+              {
+                "fr": "devancer qn",
+                "zh": "领先于，胜过某人"
+              },
+              {
+                "fr": "un lauréat",
+                "zh": "获奖者"
+              },
+              {
+                "fr": "ainsi que",
+                "zh": "以及，和"
+              },
+              {
+                "fr": "un compatriote",
+                "zh": "同胞"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
