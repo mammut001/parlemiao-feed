@@ -1,0 +1,1310 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T12:39:05Z",
+  "items": [
+    {
+      "postId": "2128912317853147396",
+      "url": "https://x.com/CitImmCanFR/status/2128912317853147396",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-04T18:00:24Z",
+      "excerpt": "Nous avons modifié le système de classement global (SCG) d’Entrée express afin de mieux sélectionner les immigrants qualifiés dont l’expérience et les compétences contribuent à la croissance économique du Canada et répondent aux besoins du marché du travail.",
+      "level": "B2",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部：快速通道综合排名系统（SCG）已修改，以更好地挑选经验和技能有助于经济增长、符合劳动力市场需求的技术移民。",
+      "summaryEn": "IRCC: the Express Entry Comprehensive Ranking System has been changed to better select skilled immigrants whose experience and skills support economic growth and labour market needs.",
+      "vocab": [
+        {
+          "fr": "modifier",
+          "zh": "修改",
+          "en": "to change"
+        },
+        {
+          "fr": "le système de classement global",
+          "zh": "综合排名系统",
+          "en": "Comprehensive Ranking System"
+        },
+        {
+          "fr": "un immigrant qualifié",
+          "zh": "技术移民",
+          "en": "a skilled immigrant"
+        },
+        {
+          "fr": "la croissance économique",
+          "zh": "经济增长",
+          "en": "economic growth"
+        },
+        {
+          "fr": "le marché du travail",
+          "zh": "劳动力市场",
+          "en": "the labour market"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi le système de classement d’Entrée express a-t-il été modifié ?",
+        "choices": [
+          "Pour réduire le nombre total d’immigrants",
+          "Pour supprimer les tests de langue",
+          "Pour mieux sélectionner les immigrants qualifiés utiles à l’économie",
+          "Pour accélérer les demandes de visa touristique"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 afin de mieux sélectionner les immigrants qualifiés…，目的是更好地挑选对经济和劳动力市场有用的技术移民。"
+      },
+      "explain": {
+        "styleZh": "政府部门公告：一个长句，主句用复合过去时宣布已完成的改动，afin de 引出目的，dont 引导的关系从句说明“哪类移民”。",
+        "sentences": [
+          {
+            "fr": "Nous avons modifié le système de classement global (SCG) d’Entrée express afin de mieux sélectionner les immigrants qualifiés dont l’expérience et les compétences contribuent à la croissance économique du Canada et répondent aux besoins du marché du travail.",
+            "zh": "我们修改了快速通道（Entrée express）的综合排名系统（SCG），以便更好地挑选那些经验和技能有助于加拿大经济增长、并能满足劳动力市场需求的技术移民。",
+            "structureZh": "主干 Nous avons modifié le système…，复合过去时，表示改动已经完成、对现在有影响。afin de + 不定式 表示目的（以便）。dont 引导关系从句修饰 les immigrants qualifiés，dont = de ces immigrants，即“这些移民的经验和技能”。从句里两个动词 contribuent à 和 répondent à 并列，主语都是 l’expérience et les compétences，所以用复数。",
+            "points": [
+              {
+                "fr": "afin de + inf.",
+                "zh": "为了，以便（书面语，= pour）"
+              },
+              {
+                "fr": "le système de classement global (SCG)",
+                "zh": "综合排名系统（快速通道的打分体系）"
+              },
+              {
+                "fr": "dont (pronom relatif)",
+                "zh": "关系代词 dont，代替 de + 先行词，此处 = de ces immigrants"
+              },
+              {
+                "fr": "contribuer à qch",
+                "zh": "有助于，为……做贡献"
+              },
+              {
+                "fr": "répondre aux besoins de qch",
+                "zh": "满足……的需求"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129169914737123429",
+      "url": "https://x.com/ONU_fr/status/2129169914737123429",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-05T11:04:00Z",
+      "excerpt": "Près de 95 % de notre alimentation vient des sols. Ces derniers abritent près de 59 % des espèces de la planète. Mais l’érosion, la pollution & l’urbanisation les menacent. Samedi, c'est la Journée mondiale des sols.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "联合国：我们近95%的食物来自土壤，土壤里栖息着近59%的物种，但侵蚀、污染和城市化威胁着土壤。周六是世界土壤日。",
+      "summaryEn": "UN: nearly 95% of our food comes from soils, which host about 59% of species, but erosion, pollution and urbanisation threaten them. Saturday is World Soil Day.",
+      "vocab": [
+        {
+          "fr": "l’alimentation",
+          "zh": "食物，饮食",
+          "en": "food"
+        },
+        {
+          "fr": "le sol",
+          "zh": "土壤",
+          "en": "soil"
+        },
+        {
+          "fr": "abriter",
+          "zh": "容纳，栖息",
+          "en": "to host"
+        },
+        {
+          "fr": "une espèce",
+          "zh": "物种",
+          "en": "a species"
+        },
+        {
+          "fr": "menacer",
+          "zh": "威胁",
+          "en": "to threaten"
+        }
+      ],
+      "question": {
+        "prompt": "D’après le post, quelle part de notre alimentation vient des sols ?",
+        "choices": [
+          "Près de 95 %",
+          "Près de 59 %",
+          "Environ la moitié",
+          "Moins de 20 %"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文第一句：Près de 95 % de notre alimentation vient des sols。59% 指的是物种比例。"
+      },
+      "explain": {
+        "styleZh": "国际组织的节日科普推文：先用两个百分比说明土壤的重要性，再用 Mais 转折指出威胁，最后点出纪念日。",
+        "sentences": [
+          {
+            "fr": "Près de 95 % de notre alimentation vient des sols.",
+            "zh": "我们近95%的食物来自土壤。",
+            "structureZh": "主语是 Près de 95 % de notre alimentation，动词 vient（venir 的直陈式现在时）与 alimentation 配合用单数。venir de 表示“来自”，de + les sols 缩合成 des sols。直陈式现在时陈述普遍事实。",
+            "points": [
+              {
+                "fr": "près de + nombre",
+                "zh": "将近，接近（某数字）"
+              },
+              {
+                "fr": "vient de (venir de qch)",
+                "zh": "来自，源于"
+              },
+              {
+                "fr": "l’alimentation",
+                "zh": "食物，饮食（阴性名词）"
+              }
+            ]
+          },
+          {
+            "fr": "Ces derniers abritent près de 59 % des espèces de la planète.",
+            "zh": "土壤里栖息着地球上近59%的物种。",
+            "structureZh": "Ces derniers 是“后者”，指上一句的 les sols（阳性复数，所以用 derniers）。abriter 意为“为……提供栖身之所”，直陈式现在时表示事实。",
+            "points": [
+              {
+                "fr": "ces derniers",
+                "zh": "后者（指代前面刚提到的阳性复数名词）"
+              },
+              {
+                "fr": "abriter qch",
+                "zh": "庇护，容纳，是……的栖息地"
+              },
+              {
+                "fr": "une espèce",
+                "zh": "物种"
+              }
+            ]
+          },
+          {
+            "fr": "Mais l’érosion, la pollution & l’urbanisation les menacent.",
+            "zh": "但侵蚀、污染和城市化正在威胁着它们。",
+            "structureZh": "Mais 表示转折。三个名词并列作主语，& 在这里等于 et。les 是直接宾语代词，指 les sols，放在动词 menacent 前面，这是法语宾语代词的位置规则。",
+            "points": [
+              {
+                "fr": "menacer qch",
+                "zh": "威胁某物"
+              },
+              {
+                "fr": "l’érosion",
+                "zh": "侵蚀，水土流失"
+              },
+              {
+                "fr": "l’urbanisation",
+                "zh": "城市化"
+              },
+              {
+                "fr": "les menacent (pronom COD + verbe)",
+                "zh": "直接宾语代词放在变位动词前，les 指 les sols"
+              }
+            ]
+          },
+          {
+            "fr": "Samedi, c'est la Journée mondiale des sols.",
+            "zh": "周六是世界土壤日。",
+            "structureZh": "c'est + 名词 用来介绍、点明。Samedi 前不加冠词，指“这个周六”；如果说 le samedi 则是“每个周六”。",
+            "points": [
+              {
+                "fr": "samedi (sans article)",
+                "zh": "不加冠词指“这个周六”，le samedi 表示“每逢周六”"
+              },
+              {
+                "fr": "la Journée mondiale de qch",
+                "zh": "世界……日"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129123619758293165",
+      "url": "https://x.com/MinistereCC/status/2129123619758293165",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-05T08:00:02Z",
+      "excerpt": "Il y a 100 ans, mourait Claude Monet, pionnier de l’impressionnisme et créateur de la série « Les Nymphéas ». Pour l’occasion, plusieurs expositions à découvrir à Paris, aux musées de l’Orangerie et d'Orsay et à Rouen, au musée des Beaux-Arts.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国文化部：100年前的今天，印象派先驱、《睡莲》系列作者莫奈去世。巴黎橘园、奥赛和鲁昂美术馆推出多场纪念展览。",
+      "summaryEn": "French Ministry of Culture: Claude Monet, pioneer of Impressionism and creator of the Water Lilies, died 100 years ago. Exhibitions in Paris and Rouen mark the occasion.",
+      "vocab": [
+        {
+          "fr": "un pionnier",
+          "zh": "先驱",
+          "en": "a pioneer"
+        },
+        {
+          "fr": "l’impressionnisme",
+          "zh": "印象派",
+          "en": "Impressionism"
+        },
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "an exhibition"
+        },
+        {
+          "fr": "pour l’occasion",
+          "zh": "借此机会",
+          "en": "for the occasion"
+        },
+        {
+          "fr": "les Nymphéas",
+          "zh": "《睡莲》",
+          "en": "the Water Lilies"
+        }
+      ],
+      "question": {
+        "prompt": "Où peut-on voir des expositions sur Monet selon le post ?",
+        "choices": [
+          "Seulement à Giverny",
+          "À Lyon et à Marseille",
+          "À Paris et à Bruxelles",
+          "À Paris et à Rouen"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文提到巴黎的橘园和奥赛博物馆，以及鲁昂美术馆（à Paris… et à Rouen）。"
+      },
+      "explain": {
+        "styleZh": "文化部的“历史上的今天”推文：第一句用倒装和未完成过去时纪念莫奈逝世百年，第二句是省略动词的名词句，介绍纪念展览。",
+        "sentences": [
+          {
+            "fr": "Il y a 100 ans, mourait Claude Monet, pionnier de l’impressionnisme et créateur de la série « Les Nymphéas ».",
+            "zh": "100年前，克劳德·莫奈去世，他是印象派的先驱，也是《睡莲》系列的创作者。",
+            "structureZh": "Il y a + 时间 表示“……以前”。mourait 是 mourir 的未完成过去时，这里是叙事文体中的“历史性未完成过去时”，让一次性的事件更有画面感；主语 Claude Monet 放在动词后面，是倒装，常见于时间状语开头的书面语。逗号后面是同位语，说明莫奈的身份，名词前不加冠词。",
+            "points": [
+              {
+                "fr": "le créateur de qch",
+                "zh": "……的创作者"
+              },
+              {
+                "fr": "mourir (imparfait : mourait)",
+                "zh": "死去；此处用未完成过去时叙述历史事件"
+              },
+              {
+                "fr": "un pionnier de qch",
+                "zh": "……的先驱"
+              },
+              {
+                "fr": "l’impressionnisme",
+                "zh": "印象派，印象主义"
+              }
+            ]
+          },
+          {
+            "fr": "Pour l’occasion, plusieurs expositions à découvrir à Paris, aux musées de l’Orangerie et d'Orsay et à Rouen, au musée des Beaux-Arts.",
+            "zh": "借此机会，可以在巴黎的橘园美术馆和奥赛博物馆，以及鲁昂美术馆参观多场展览。",
+            "structureZh": "这是省略了动词的名词句，完整说法是 il y a plusieurs expositions à découvrir。à + 不定式 修饰名词，表示“可以去、值得去做的”。à + les musées 缩合成 aux musées；地点用逗号补充具体位置。",
+            "points": [
+              {
+                "fr": "pour l’occasion",
+                "zh": "借此机会，为此"
+              },
+              {
+                "fr": "expositions à découvrir (nom + à + inf.)",
+                "zh": "名词 + à + 不定式：可供/值得去做的"
+              },
+              {
+                "fr": "une exposition",
+                "zh": "展览"
+              },
+              {
+                "fr": "le musée des Beaux-Arts",
+                "zh": "美术馆"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128936615976304868",
+      "url": "https://x.com/Sciences_Avenir/status/2128936615976304868",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-04T19:36:57Z",
+      "excerpt": "La probabilité de donner naissance à une fille ou un garçon n'est pas de 50/50 dans toutes les familles, d'après une étude de 2025 sur 58.000 femmes. Plusieurs critères maternels augmentent la probabilité d'avoir des enfants du même sexe.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "《科学与未来》：一项2025年对5.8万名女性的研究显示，生男生女的概率并非在每个家庭都是五五开，母亲方面的若干因素会提高生同性别孩子的概率。",
+      "summaryEn": "Sciences et Avenir: a 2025 study of 58,000 women finds the odds of a girl or a boy are not 50/50 in every family; several maternal factors raise the chance of same-sex children.",
+      "vocab": [
+        {
+          "fr": "la probabilité",
+          "zh": "概率",
+          "en": "probability"
+        },
+        {
+          "fr": "donner naissance à",
+          "zh": "生下",
+          "en": "to give birth to"
+        },
+        {
+          "fr": "une étude",
+          "zh": "研究",
+          "en": "a study"
+        },
+        {
+          "fr": "maternel",
+          "zh": "母亲的",
+          "en": "maternal"
+        },
+        {
+          "fr": "le sexe",
+          "zh": "性别",
+          "en": "sex"
+        }
+      ],
+      "question": {
+        "prompt": "Selon l’étude, qu’est-ce qui augmente la probabilité d’avoir des enfants du même sexe ?",
+        "choices": [
+          "L’alimentation du père",
+          "Plusieurs critères maternels",
+          "Le pays de naissance",
+          "La saison de naissance"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Plusieurs critères maternels augmentent la probabilité…，是母亲方面的因素。"
+      },
+      "explain": {
+        "styleZh": "科普杂志推文：第一句用否定推翻“生男生女各一半”的常识，并用 d'après 交代信息来源；第二句给出研究结论。",
+        "sentences": [
+          {
+            "fr": "La probabilité de donner naissance à une fille ou un garçon n'est pas de 50/50 dans toutes les familles, d'après une étude de 2025 sur 58.000 femmes.",
+            "zh": "根据一项2025年针对5.8万名女性的研究，并不是每个家庭生女孩或男孩的概率都是五五开。",
+            "structureZh": "主干 La probabilité… n'est pas de 50/50，être de + 数值 表示“为……”，用直陈式现在时陈述研究结论。d'après 引出消息来源。注意 58.000 是用点分隔千位，等于 58 000（五万八千）。",
+            "points": [
+              {
+                "fr": "donner naissance à qn",
+                "zh": "生下（孩子）"
+              },
+              {
+                "fr": "dans toutes les familles",
+                "zh": "在所有家庭中（toutes 与阴性复数 familles 配合）"
+              },
+              {
+                "fr": "d'après qch",
+                "zh": "根据，据……所说"
+              },
+              {
+                "fr": "la probabilité de + inf.",
+                "zh": "……的概率"
+              }
+            ]
+          },
+          {
+            "fr": "Plusieurs critères maternels augmentent la probabilité d'avoir des enfants du même sexe.",
+            "zh": "母亲方面的若干因素会提高生下同性别孩子的概率。",
+            "structureZh": "主谓宾结构简单：Plusieurs critères maternels（主语）+ augmentent（直陈式现在时）+ la probabilité（宾语）。maternel 是形容词“母亲的”，与 critères 配合用阳性复数。du même sexe 表示“同一性别的”。",
+            "points": [
+              {
+                "fr": "maternel, maternelle",
+                "zh": "母亲的，母系的"
+              },
+              {
+                "fr": "augmenter qch",
+                "zh": "增加，提高某事"
+              },
+              {
+                "fr": "du même sexe",
+                "zh": "同一性别的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128912424472326289",
+      "url": "https://x.com/Sciences_Avenir/status/2128912424472326289",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-04T18:00:49Z",
+      "excerpt": "Un rapport analyse comment la pression sociale, celle des réseaux, du travail affecte la santé des femmes. Les troubles psychiques liés au travail les touchent ainsi deux fois plus que les hommes.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "《科学与未来》：一份报告分析社会压力（来自社交网络和工作）如何影响女性健康，与工作有关的心理疾病对女性的影响是男性的两倍。",
+      "summaryEn": "Sciences et Avenir: a report looks at how social pressure, from social networks and work, affects women's health; work-related mental disorders hit women twice as often as men.",
+      "vocab": [
+        {
+          "fr": "un rapport",
+          "zh": "报告",
+          "en": "a report"
+        },
+        {
+          "fr": "la pression sociale",
+          "zh": "社会压力",
+          "en": "social pressure"
+        },
+        {
+          "fr": "affecter",
+          "zh": "影响",
+          "en": "to affect"
+        },
+        {
+          "fr": "les troubles psychiques",
+          "zh": "心理疾病",
+          "en": "mental disorders"
+        },
+        {
+          "fr": "deux fois plus",
+          "zh": "两倍",
+          "en": "twice as much"
+        }
+      ],
+      "question": {
+        "prompt": "Que dit le rapport sur les troubles psychiques liés au travail ?",
+        "choices": [
+          "Ils touchent autant les hommes que les femmes",
+          "Ils ont disparu depuis 2020",
+          "Ils touchent surtout les enfants",
+          "Ils touchent les femmes deux fois plus que les hommes"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：les touchent ainsi deux fois plus que les hommes，les 指女性。"
+      },
+      "explain": {
+        "styleZh": "科普推文介绍一份报告：第一句是含间接疑问的长句，第二句用数据说明后果，ainsi 表示“因此”。",
+        "sentences": [
+          {
+            "fr": "Un rapport analyse comment la pression sociale, celle des réseaux, du travail affecte la santé des femmes.",
+            "zh": "一份报告分析了社会压力，包括社交网络和工作带来的压力，如何影响女性健康。",
+            "structureZh": "主干 Un rapport analyse + comment 引导的间接疑问从句（宾语从句），从句保持陈述语序。celle 是指示代词，代替 la pression，celle des réseaux = la pression des réseaux；后面的 du travail 省略了 celle，意思是“以及工作的压力”。从句动词 affecte 用单数，因为核心主语是 la pression。",
+            "points": [
+              {
+                "fr": "analyser comment + proposition",
+                "zh": "分析……如何……（间接疑问）"
+              },
+              {
+                "fr": "celle de qch",
+                "zh": "指示代词，代替前面的阴性单数名词，此处 = la pression de"
+              },
+              {
+                "fr": "affecter qch",
+                "zh": "影响（某事，多指负面）"
+              },
+              {
+                "fr": "la pression sociale",
+                "zh": "社会压力"
+              }
+            ]
+          },
+          {
+            "fr": "Les troubles psychiques liés au travail les touchent ainsi deux fois plus que les hommes.",
+            "zh": "因此，与工作有关的心理疾病对女性的影响是男性的两倍。",
+            "structureZh": "主语 Les troubles psychiques liés au travail，liés 是过去分词作形容词，与 troubles 配合。les 是直接宾语代词，指上一句的 les femmes，放在动词 touchent 前。ainsi 表示“因此，这样一来”。deux fois plus que 是比较结构“是……的两倍”。",
+            "points": [
+              {
+                "fr": "les troubles psychiques",
+                "zh": "心理障碍，精神疾病"
+              },
+              {
+                "fr": "liés au travail (lié à qch)",
+                "zh": "与工作有关的；lié 与名词性数配合"
+              },
+              {
+                "fr": "toucher qn",
+                "zh": "影响，波及某人"
+              },
+              {
+                "fr": "deux fois plus que",
+                "zh": "比……多一倍，是……的两倍"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128955217672589621",
+      "url": "https://x.com/CNES/status/2128955217672589621",
+      "author": "CNES",
+      "postedAt": "2026-12-04T20:50:52Z",
+      "excerpt": "Dans la nuit du 17 au 18 décembre, Ariane 6 lancera le satellite météo européen Metop-SGB1 depuis le Centre spatial guyanais. Décollage prévu à 1h36, heure de Paris.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "法国国家空间研究中心：12月17日至18日夜，阿丽亚娜6号将从圭亚那航天中心发射欧洲气象卫星Metop-SGB1，预计巴黎时间1点36分起飞。",
+      "summaryEn": "CNES: on the night of 17 to 18 December, Ariane 6 will launch the European weather satellite Metop-SGB1 from the Guiana Space Centre; liftoff is planned for 1:36 Paris time.",
+      "vocab": [
+        {
+          "fr": "lancer",
+          "zh": "发射",
+          "en": "to launch"
+        },
+        {
+          "fr": "un satellite météo",
+          "zh": "气象卫星",
+          "en": "a weather satellite"
+        },
+        {
+          "fr": "le décollage",
+          "zh": "起飞",
+          "en": "liftoff"
+        },
+        {
+          "fr": "prévu",
+          "zh": "预定的",
+          "en": "planned"
+        }
+      ],
+      "question": {
+        "prompt": "Que va lancer Ariane 6 ?",
+        "choices": [
+          "Un satellite météo européen",
+          "Un télescope spatial américain",
+          "Une capsule avec des astronautes",
+          "Une sonde vers Mars"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：Ariane 6 lancera le satellite météo européen Metop-SGB1，是一颗欧洲气象卫星。"
+      },
+      "explain": {
+        "styleZh": "航天机构的发射预告：第一句用简单将来时预告发射，第二句是省略动词的名词句，给出时间。原文中的卫星表情符号在摘录里写成 satellite。",
+        "sentences": [
+          {
+            "fr": "Dans la nuit du 17 au 18 décembre, Ariane 6 lancera le satellite météo européen Metop-SGB1 depuis le Centre spatial guyanais.",
+            "zh": "12月17日至18日夜间，阿丽亚娜6号火箭将从圭亚那航天中心发射欧洲气象卫星 Metop-SGB1。",
+            "structureZh": "主干 Ariane 6 lancera le satellite…，lancera 是 lancer 的简单将来时，表示已经计划好的未来事件。dans la nuit du 17 au 18 表示“17日到18日的夜里”。depuis 在这里表示地点“从……出发”，不是时间。météo 作形容词修饰 satellite，不变化。",
+            "points": [
+              {
+                "fr": "dans la nuit du … au …",
+                "zh": "在……日到……日的夜里"
+              },
+              {
+                "fr": "lancer un satellite",
+                "zh": "发射卫星"
+              },
+              {
+                "fr": "lancera (futur simple)",
+                "zh": "简单将来时，表示计划中的未来事件"
+              },
+              {
+                "fr": "depuis + lieu",
+                "zh": "从某地（表示出发点）"
+              }
+            ]
+          },
+          {
+            "fr": "Décollage prévu à 1h36, heure de Paris.",
+            "zh": "预计起飞时间为巴黎时间1点36分。",
+            "structureZh": "名词句，省略了 Le décollage est。prévu 是 prévoir 的过去分词，作形容词，意为“预定的”，与 décollage（阳性）配合。heure de Paris 说明时区。",
+            "points": [
+              {
+                "fr": "le décollage",
+                "zh": "（火箭、飞机）起飞"
+              },
+              {
+                "fr": "prévu à + heure",
+                "zh": "预定在……时"
+              },
+              {
+                "fr": "heure de Paris",
+                "zh": "巴黎时间"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129123701316579555",
+      "url": "https://x.com/OIFrancophonie/status/2129123701316579555",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-05T08:00:22Z",
+      "excerpt": "L’OIF lance la 3e édition de son appel à projets « Soutien à la distribution et à la découvrabilité » destiné aux acteurs des industries culturelles et créatives francophones. L’objectif est de renforcer la visibilité des œuvres francophones.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法语国家国际组织启动第三届“发行与可发现性支持”项目征集，面向法语文化创意产业从业者，旨在提高法语作品的知名度。",
+      "summaryEn": "The OIF launches the 3rd call for projects 'Support for distribution and discoverability' for francophone cultural and creative industries, to boost the visibility of francophone works.",
+      "vocab": [
+        {
+          "fr": "un appel à projets",
+          "zh": "项目征集",
+          "en": "a call for projects"
+        },
+        {
+          "fr": "la découvrabilité",
+          "zh": "可发现性",
+          "en": "discoverability"
+        },
+        {
+          "fr": "renforcer",
+          "zh": "加强",
+          "en": "to strengthen"
+        },
+        {
+          "fr": "la visibilité",
+          "zh": "可见度，知名度",
+          "en": "visibility"
+        },
+        {
+          "fr": "une œuvre",
+          "zh": "作品",
+          "en": "a work"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est l’objectif de cet appel à projets ?",
+        "choices": [
+          "Former des journalistes",
+          "Renforcer la visibilité des œuvres francophones",
+          "Financer des écoles de langue",
+          "Organiser un festival de cinéma"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：L’objectif est de renforcer la visibilité des œuvres francophones。"
+      },
+      "explain": {
+        "styleZh": "国际组织发布项目征集：第一句介绍征集活动及对象，过去分词 destiné 修饰整个项目；第二句说明目的。",
+        "sentences": [
+          {
+            "fr": "L’OIF lance la 3e édition de son appel à projets « Soutien à la distribution et à la découvrabilité » destiné aux acteurs des industries culturelles et créatives francophones.",
+            "zh": "法语国家国际组织（OIF）启动第三届“发行与可发现性支持”项目征集，面向法语文化创意产业的从业者。",
+            "structureZh": "主干 L’OIF lance la 3e édition…，直陈式现在时表示正在发生的新闻事件。书名号内是项目名称。destiné aux acteurs… 是过去分词短语，修饰 appel à projets（阳性单数），意为“面向……的”。à + les 缩合成 aux。3e 读作 troisième。",
+            "points": [
+              {
+                "fr": "lancer un appel à projets",
+                "zh": "发起项目征集"
+              },
+              {
+                "fr": "la découvrabilité",
+                "zh": "可发现性（内容在网上被找到、被看到的能力）"
+              },
+              {
+                "fr": "destiné à qn",
+                "zh": "面向某人的，为某人准备的"
+              },
+              {
+                "fr": "les industries culturelles et créatives",
+                "zh": "文化创意产业"
+              }
+            ]
+          },
+          {
+            "fr": "L’objectif est de renforcer la visibilité des œuvres francophones.",
+            "zh": "目的是提高法语作品的知名度。",
+            "structureZh": "L’objectif est de + 不定式 是说明目的的常用句型。renforcer 意为“加强”。des œuvres = de + les œuvres。",
+            "points": [
+              {
+                "fr": "l’objectif est de + inf.",
+                "zh": "目的是……"
+              },
+              {
+                "fr": "renforcer qch",
+                "zh": "加强，增强"
+              },
+              {
+                "fr": "une œuvre",
+                "zh": "作品（阴性）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128957516264735161",
+      "url": "https://x.com/StatCan_fra/status/2128957516264735161",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-04T21:00:00Z",
+      "excerpt": "L’Enquête canadienne sur le logement permet de recueillir des renseignements précieux sur les enjeux d’abordabilité du logement. Si vous faites partie des personnes sélectionnées pour cette enquête importante, merci d’y participer.",
+      "level": "B1",
+      "topic": "logement",
+      "summaryZh": "加拿大统计局：加拿大住房调查可收集有关住房负担能力的宝贵信息，如被选中参加调查，请积极参与。",
+      "summaryEn": "Statistics Canada: the Canadian Housing Survey gathers valuable information on housing affordability; if you were selected, please take part.",
+      "vocab": [
+        {
+          "fr": "une enquête",
+          "zh": "调查",
+          "en": "a survey"
+        },
+        {
+          "fr": "recueillir",
+          "zh": "收集",
+          "en": "to collect"
+        },
+        {
+          "fr": "les renseignements",
+          "zh": "信息",
+          "en": "information"
+        },
+        {
+          "fr": "l’abordabilité",
+          "zh": "可负担性",
+          "en": "affordability"
+        },
+        {
+          "fr": "faire partie de",
+          "zh": "属于",
+          "en": "to be part of"
+        }
+      ],
+      "question": {
+        "prompt": "Que demande Statistique Canada aux personnes sélectionnées ?",
+        "choices": [
+          "De payer une taxe",
+          "De déménager",
+          "De participer à l’enquête",
+          "D’écrire au ministre"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：merci d’y participer，y 指这项调查，即请被选中者参与调查。"
+      },
+      "explain": {
+        "styleZh": "统计局呼吁参与调查：第一句介绍调查用途，第二句用 si 条件句礼貌地请求参与。",
+        "sentences": [
+          {
+            "fr": "L’Enquête canadienne sur le logement permet de recueillir des renseignements précieux sur les enjeux d’abordabilité du logement.",
+            "zh": "加拿大住房调查可以收集有关住房负担能力问题的宝贵信息。",
+            "structureZh": "主干 L’Enquête… permet de recueillir…，permettre de + 不定式 表示“使得能够”，直陈式现在时说明用途。renseignements 是复数“信息，资料”。l’abordabilité 是加拿大常用词，指“价格可负担的程度”。",
+            "points": [
+              {
+                "fr": "permettre de + inf.",
+                "zh": "使能够，可以用来做"
+              },
+              {
+                "fr": "recueillir des renseignements",
+                "zh": "收集信息"
+              },
+              {
+                "fr": "précieux, précieuse",
+                "zh": "宝贵的"
+              },
+              {
+                "fr": "l’abordabilité du logement",
+                "zh": "住房的可负担性"
+              }
+            ]
+          },
+          {
+            "fr": "Si vous faites partie des personnes sélectionnées pour cette enquête importante, merci d’y participer.",
+            "zh": "如果您是这项重要调查的被选中者，感谢您参与。",
+            "structureZh": "si + 直陈式现在时 表示现实条件。faire partie de 意为“属于，是……的一员”。merci de + 不定式 是礼貌请求的说法，相当于 veuillez。y 代替 à cette enquête，因为 participer à qch。",
+            "points": [
+              {
+                "fr": "faire partie de qch",
+                "zh": "是……的一部分，属于"
+              },
+              {
+                "fr": "merci de + inf.",
+                "zh": "请……（礼貌请求）"
+              },
+              {
+                "fr": "participer à qch → y participer",
+                "zh": "参加某事；y 代替 à + 事物"
+              },
+              {
+                "fr": "sélectionné, sélectionnée",
+                "zh": "被选中的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129078545108328849",
+      "url": "https://x.com/franceinfo/status/2129078545108328849",
+      "author": "franceinfo",
+      "postedAt": "2026-12-05T05:00:56Z",
+      "excerpt": "La France est-elle encore un pays de lecture ? C’est une des questions qui était posé aux Assises du livre à la BnF mardi 1er décembre. En 2025, 79% de Français ont lu au moins un livre, un chiffre en hausse mais derrière se cache la baisse, d’une manière générale, du temps consacré à la lecture, à cause, notamment, de notre temps d’écran.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法国电视台：2025年79%的法国人至少读过一本书，但“重度读者”减少，屏幕时间挤占阅读；也有博主用社交网络推广阅读。",
+      "summaryEn": "franceinfo: in 2025, 79% of French people read at least one book, but heavy readers are fewer and screen time eats into reading; some creators use social media to promote books.",
+      "vocab": [
+        {
+          "fr": "un lecteur, une lectrice",
+          "zh": "读者",
+          "en": "a reader"
+        },
+        {
+          "fr": "le temps d'écran",
+          "zh": "屏幕时间",
+          "en": "screen time"
+        },
+        {
+          "fr": "en hausse",
+          "zh": "上升",
+          "en": "on the rise"
+        },
+        {
+          "fr": "une astuce",
+          "zh": "窍门",
+          "en": "a trick"
+        },
+        {
+          "fr": "un tremplin",
+          "zh": "跳板",
+          "en": "a springboard"
+        },
+        {
+          "fr": "engendrer",
+          "zh": "引起，产生",
+          "en": "to generate"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, quelle proportion a baissé en France ?",
+        "choices": [
+          "Celle des non-lecteurs",
+          "Celle des petits lecteurs",
+          "Celle des lecteurs de journaux",
+          "Celle des grands lecteurs"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频说 c'est celle des grands lecteurs qui a baissé，下降的是重度读者的比例，不读书者比例几乎没变。"
+      },
+      "explain": {
+        "styleZh": "新闻短片推文：先用倒装疑问句提出问题，再交代问题出处，最后用一个长句给出数据和原因，mais 引出数字背后的真相。",
+        "sentences": [
+          {
+            "fr": "La France est-elle encore un pays de lecture ?",
+            "zh": "法国还是一个热爱阅读的国家吗？",
+            "structureZh": "这是复合倒装疑问句：名词主语 La France 放在前面，再用代词 elle 与动词倒装（est-elle），这是书面语中名词作主语时的标准疑问形式。encore 意为“仍然”。",
+            "points": [
+              {
+                "fr": "nom + verbe-pronom ? (est-elle)",
+                "zh": "复合倒装疑问：名词主语 + 动词-代词"
+              },
+              {
+                "fr": "encore",
+                "zh": "仍然，还"
+              },
+              {
+                "fr": "un pays de lecture",
+                "zh": "阅读之国，爱读书的国家"
+              }
+            ]
+          },
+          {
+            "fr": "C’est une des questions qui était posé aux Assises du livre à la BnF mardi 1er décembre.",
+            "zh": "这是12月1日周二在法国国家图书馆举行的图书大会上提出的问题之一。",
+            "structureZh": "c’est une des questions 是“这是问题之一”。qui 引导关系从句，未完成过去时 était posé 是被动语态，描述过去的背景。注意原文有语法小错：先行词 questions 是阴性复数，规范写法应为 qui étaient posées（或 posée，若 qui 指 une）。日期 mardi 1er décembre 前不加介词，1er 读作 premier。",
+            "points": [
+              {
+                "fr": "poser une question",
+                "zh": "提出问题"
+              },
+              {
+                "fr": "être posé (passif)",
+                "zh": "被提出（被动语态：être + 过去分词，需性数配合）"
+              },
+              {
+                "fr": "les Assises",
+                "zh": "（某领域的）大会，研讨会"
+              }
+            ]
+          },
+          {
+            "fr": "En 2025, 79% de Français ont lu au moins un livre, un chiffre en hausse mais derrière se cache la baisse, d’une manière générale, du temps consacré à la lecture, à cause, notamment, de notre temps d’écran.",
+            "zh": "2025年，79%的法国人至少读了一本书，这个数字在上升，但背后隐藏的是阅读时间的整体减少，原因之一是我们看屏幕的时间。",
+            "structureZh": "前半句 79% de Français ont lu… 用复合过去时陈述已完成的统计。un chiffre en hausse 是同位语，概括前面的数据。mais 后是倒装句 derrière se cache la baisse…：地点状语 derrière 放句首，主语 la baisse 放到动词后，突出“隐藏的东西”。两处插入语 d’une manière générale 和 notamment 用逗号隔开，所以 la baisse… du temps 被分开了。consacré à 是过去分词修饰 temps。",
+            "points": [
+              {
+                "fr": "au moins",
+                "zh": "至少"
+              },
+              {
+                "fr": "en hausse",
+                "zh": "在上升，增长中"
+              },
+              {
+                "fr": "se cacher derrière qch",
+                "zh": "隐藏在……后面"
+              },
+              {
+                "fr": "consacrer du temps à qch",
+                "zh": "把时间用于某事"
+              },
+              {
+                "fr": "à cause de qch",
+                "zh": "因为……（多指负面原因）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129190792161906867",
+      "url": "https://x.com/franceinfo/status/2129190792161906867",
+      "author": "franceinfo",
+      "postedAt": "2026-12-05T12:26:57Z",
+      "excerpt": "Les fêtes de fin d'année approchent et dans certaines communes, la magie est entachée par la multiplication des vols des décorations de Noël. Aussitôt accrochées, aussitôt subtilisées, ce qui provoque la colère des habitants, comme ici en Corrèze.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "法国电视台：年末临近，科雷兹省小村的圣诞彩灯和装饰刚装好就被偷，损失约2000欧元，居民愤怒，市镇开始安装监控。",
+      "summaryEn": "franceinfo: in villages of Corrèze, Christmas lights and decorations are stolen as soon as they go up, about 2,000 euros of damage; residents are angry and towns turn to cameras.",
+      "vocab": [
+        {
+          "fr": "une décoration de Noël",
+          "zh": "圣诞装饰",
+          "en": "a Christmas decoration"
+        },
+        {
+          "fr": "subtiliser",
+          "zh": "窃取",
+          "en": "to pinch"
+        },
+        {
+          "fr": "dérober",
+          "zh": "偷窃",
+          "en": "to steal"
+        },
+        {
+          "fr": "un préjudice",
+          "zh": "损失",
+          "en": "damage, loss"
+        },
+        {
+          "fr": "porter plainte",
+          "zh": "报案，起诉",
+          "en": "to file a complaint"
+        }
+      ],
+      "question": {
+        "prompt": "D'après la vidéo, à combien s'élève le préjudice dans le village ?",
+        "choices": [
+          "Environ 2 000 euros",
+          "Environ 200 euros",
+          "Environ 20 000 euros",
+          "Il n'y a aucun préjudice"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频说 Un préjudice autour de 2000 euros，损失约2000欧元。"
+      },
+      "explain": {
+        "styleZh": "电视新闻导语：第一句两个分句用 et 连接，后半句是被动语态；第二句是省略动词的对称结构，再用 ce qui 引出结果。",
+        "sentences": [
+          {
+            "fr": "Les fêtes de fin d'année approchent et dans certaines communes, la magie est entachée par la multiplication des vols des décorations de Noël.",
+            "zh": "年末节日临近，而在一些市镇，节日的美好气氛却因圣诞装饰品失窃案增多而蒙上阴影。",
+            "structureZh": "两个分句由 et 连接。第一句 Les fêtes de fin d'année approchent，直陈式现在时。第二句主干 la magie est entachée par…，是现在时被动语态（être + 过去分词），par 引出施动原因。entacher 原义“玷污”，这里指“破坏，蒙上阴影”。la multiplication des vols 意为“盗窃案越来越多”。",
+            "points": [
+              {
+                "fr": "les fêtes de fin d'année",
+                "zh": "年末节日（圣诞和新年）"
+              },
+              {
+                "fr": "approcher",
+                "zh": "临近，接近"
+              },
+              {
+                "fr": "entacher qch",
+                "zh": "玷污，使蒙上阴影"
+              },
+              {
+                "fr": "la multiplication de qch",
+                "zh": "……的增多"
+              },
+              {
+                "fr": "les vols (un vol)",
+                "zh": "盗窃案（vol 也指航班，注意一词多义）"
+              }
+            ]
+          },
+          {
+            "fr": "Aussitôt accrochées, aussitôt subtilisées, ce qui provoque la colère des habitants, comme ici en Corrèze.",
+            "zh": "刚挂上去就被偷走，这激起了居民的愤怒，比如科雷兹省这里。",
+            "structureZh": "aussitôt + 过去分词, aussitôt + 过去分词 是对称的省略结构，意为“刚……就……”，省略了主语 les décorations（阴性复数，所以分词加 -es）。ce qui 指代前面整件事，作 provoque 的主语。comme ici 引出例子。",
+            "points": [
+              {
+                "fr": "aussitôt + participe passé",
+                "zh": "刚一……（就）"
+              },
+              {
+                "fr": "accrocher qch",
+                "zh": "挂上"
+              },
+              {
+                "fr": "subtiliser qch",
+                "zh": "偷偷拿走，窃取"
+              },
+              {
+                "fr": "ce qui provoque (ce qui + verbe)",
+                "zh": "ce qui 指代前面整件事作主语"
+              },
+              {
+                "fr": "provoquer la colère de qn",
+                "zh": "引起某人的愤怒"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128566790930510040",
+      "url": "https://x.com/OIFrancophonie/status/2128566790930510040",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-03T19:07:24Z",
+      "excerpt": "Retour sur le discours de clôture de S.E.M. Hun Manet, Premier ministre du Cambodge, lors du 20e Sommet de la Francophonie à Phnom Penh.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法语国家组织：柬埔寨首相洪玛奈在金边第20届法语国家峰会闭幕致辞，强调和平靠人民共同建设、法语要存在于数据中、保护地球。",
+      "summaryEn": "OIF: closing speech by Cambodian PM Hun Manet at the 20th Francophonie Summit in Phnom Penh: peace is built with the people, French must live in data, and protecting the planet matters.",
+      "vocab": [
+        {
+          "fr": "le discours de clôture",
+          "zh": "闭幕致辞",
+          "en": "closing speech"
+        },
+        {
+          "fr": "la société civile",
+          "zh": "公民社会",
+          "en": "civil society"
+        },
+        {
+          "fr": "les données",
+          "zh": "数据",
+          "en": "data"
+        },
+        {
+          "fr": "bâtir",
+          "zh": "建设",
+          "en": "to build"
+        },
+        {
+          "fr": "un héritage",
+          "zh": "遗产",
+          "en": "a legacy"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le discours, pourquoi le français doit-il vivre dans les données ?",
+        "choices": [
+          "Parce que les données coûtent moins cher",
+          "Parce qu'une langue absente des données sera absente des décisions",
+          "Pour remplacer l'anglais sur Internet",
+          "Pour former des traducteurs"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "他说 une langue absente des données sera bientôt absente des décisions，数据中缺席的语言也会在决策中缺席。"
+      },
+      "explain": {
+        "styleZh": "国际组织回顾推文：省略动词的名词句，Retour sur 开头，后接同位语和时间地点状语。摘录只取原帖第一句（第二句被截断）。",
+        "sentences": [
+          {
+            "fr": "Retour sur le discours de clôture de S.E.M. Hun Manet, Premier ministre du Cambodge, lors du 20e Sommet de la Francophonie à Phnom Penh.",
+            "zh": "回顾柬埔寨首相洪玛奈阁下在金边第20届法语国家峰会上的闭幕致辞。",
+            "structureZh": "这是省略动词的名词句，Retour sur qch 是媒体常用标题式开头，意为“回顾……”。S.E.M. 是 Son Excellence Monsieur 的缩写，即“……阁下”。Premier ministre du Cambodge 是同位语。lors de 表示“在……期间”，de + le 缩合成 du。",
+            "points": [
+              {
+                "fr": "retour sur qch",
+                "zh": "回顾……（标题常用语）"
+              },
+              {
+                "fr": "le discours de clôture",
+                "zh": "闭幕致辞"
+              },
+              {
+                "fr": "le Premier ministre",
+                "zh": "首相，总理"
+              },
+              {
+                "fr": "lors de qch",
+                "zh": "在……期间，在……之际"
+              },
+              {
+                "fr": "un sommet",
+                "zh": "峰会"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2128546193365991814",
+      "url": "https://x.com/tv5mondeinfo/status/2128546193365991814",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-03T17:45:33Z",
+      "excerpt": "L'hypertrucage d'une célébrité au service d'une arnaque, une rumeur qui fait annuler un contrat... Quel est l'impact de la désinformation sur l'économie ? Une étude chiffre son coût à l'échelle mondiale à 688 milliards de dollars en 2025.",
+      "level": "C1",
+      "topic": "actualité",
+      "summaryZh": "TV5：一项研究估算2025年全球虚假信息造成6880亿美元损失；虚假评价、假货、谣言引发的股市波动和加密诈骗是主要经济成本。",
+      "summaryEn": "TV5: a study puts the global cost of disinformation at 688 billion dollars in 2025; fake reviews, counterfeits, rumour-driven market swings and crypto scams are the main financial costs.",
+      "vocab": [
+        {
+          "fr": "la désinformation",
+          "zh": "虚假信息",
+          "en": "disinformation"
+        },
+        {
+          "fr": "un faux avis",
+          "zh": "虚假评价",
+          "en": "a fake review"
+        },
+        {
+          "fr": "une contrefaçon",
+          "zh": "假冒商品",
+          "en": "a counterfeit"
+        },
+        {
+          "fr": "dégringoler",
+          "zh": "暴跌",
+          "en": "to tumble"
+        },
+        {
+          "fr": "un démenti",
+          "zh": "辟谣，否认",
+          "en": "a denial"
+        },
+        {
+          "fr": "les droits de douane",
+          "zh": "关税",
+          "en": "tariffs"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, quel est le premier coût financier de la désinformation ?",
+        "choices": [
+          "Les contrefaçons",
+          "Les faux avis en ligne",
+          "Les pertes boursières",
+          "Les fausses publicités"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频说 Sur la première marche du podium, les faux avis en ligne，排第一的是网上虚假评价。"
+      },
+      "explain": {
+        "styleZh": "电视台经济栏目推文：先列举两个省略句式的例子，再用疑问句点题，最后用一个数据句回答。",
+        "sentences": [
+          {
+            "fr": "L'hypertrucage d'une célébrité au service d'une arnaque, une rumeur qui fait annuler un contrat...",
+            "zh": "用名人深度伪造视频来行骗，一条谣言导致合同被取消……",
+            "structureZh": "这是没有谓语的列举句，两个名词短语用逗号并列，省略号表示还有更多例子，用来吸引读者。l'hypertrucage 是法语官方推荐的 deepfake 译法。au service de 意为“为……服务、被用于”。qui fait annuler un contrat 是关系从句，faire + 不定式 是使役结构“使……被取消”。",
+            "points": [
+              {
+                "fr": "l'hypertrucage",
+                "zh": "深度伪造（deepfake 的法语说法）"
+              },
+              {
+                "fr": "au service de qch",
+                "zh": "为……服务，被用于"
+              },
+              {
+                "fr": "une arnaque",
+                "zh": "诈骗，骗局"
+              },
+              {
+                "fr": "fait annuler (faire + inf.)",
+                "zh": "使役结构：使某事被取消"
+              }
+            ]
+          },
+          {
+            "fr": "Quel est l'impact de la désinformation sur l'économie ?",
+            "zh": "虚假信息对经济有什么影响？",
+            "structureZh": "Quel 是疑问形容词，与阳性名词 impact 配合。l'impact de A sur B 表示“A 对 B 的影响”。直陈式现在时。",
+            "points": [
+              {
+                "fr": "l'impact de qch sur qch",
+                "zh": "某事对某事的影响"
+              },
+              {
+                "fr": "la désinformation",
+                "zh": "虚假信息，假消息"
+              }
+            ]
+          },
+          {
+            "fr": "Une étude chiffre son coût à l'échelle mondiale à 688 milliards de dollars en 2025.",
+            "zh": "一项研究估算，2025年其在全球造成的损失达6880亿美元。",
+            "structureZh": "主干 Une étude chiffre son coût à…，chiffrer qch à + 数额 意为“把……估算为”。son 指 la désinformation。à l'échelle mondiale 表示“在全球范围内”。milliard 是“十亿”，688 milliards 即6880亿。",
+            "points": [
+              {
+                "fr": "chiffrer qch à + montant",
+                "zh": "将某事估算为（某数额）"
+              },
+              {
+                "fr": "à l'échelle mondiale",
+                "zh": "在全球范围内"
+              },
+              {
+                "fr": "un milliard",
+                "zh": "十亿"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129186621865988390",
+      "url": "https://x.com/tv5mondeinfo/status/2129186621865988390",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-05T12:10:23Z",
+      "excerpt": "Dans ce nouvel épisode de \"Nouvelles Pionnières\", partez à la rencontre de Sarah Marquis, exploratrice du National Geographic qui parcourt seule et à pied les régions les plus isolées de la planète depuis plus de vingt-cinq ans.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "TV5：《国家地理》探险家萨拉·马基讲述她在澳大利亚第一次徒步探险的极限经历，以及在大自然中“活在当下”的生存之道。",
+      "summaryEn": "TV5: National Geographic explorer Sarah Marquis recalls her first walking expedition in Australia, 14,000 km in 17 months, and explains how staying present helps her survive in hostile places.",
+      "vocab": [
+        {
+          "fr": "une exploratrice",
+          "zh": "女探险家",
+          "en": "an explorer"
+        },
+        {
+          "fr": "une expédition",
+          "zh": "探险",
+          "en": "an expedition"
+        },
+        {
+          "fr": "un point d'eau",
+          "zh": "水源地",
+          "en": "a water point"
+        },
+        {
+          "fr": "anticiper",
+          "zh": "预先准备，预料",
+          "en": "to anticipate"
+        },
+        {
+          "fr": "hostile",
+          "zh": "恶劣的，不友好的",
+          "en": "hostile"
+        }
+      ],
+      "question": {
+        "prompt": "Dans la vidéo, combien de kilomètres Sarah Marquis a-t-elle parcourus lors de sa première expédition en Australie ?",
+        "choices": [
+          "1 400 km en 7 mois",
+          "4 000 km en 1 an",
+          "14 000 km en 17 mois",
+          "25 000 km en 3 ans"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "她说 où j'ai fait 14 000 km en 17 mois，即17个月走了1.4万公里。"
+      },
+      "explain": {
+        "styleZh": "电视台节目推广推文：用命令式邀请观众观看，后接同位语和关系从句介绍人物。摘录只取原帖第一句。",
+        "sentences": [
+          {
+            "fr": "Dans ce nouvel épisode de \"Nouvelles Pionnières\", partez à la rencontre de Sarah Marquis, exploratrice du National Geographic qui parcourt seule et à pied les régions les plus isolées de la planète depuis plus de vingt-cinq ans.",
+            "zh": "在新一期《新先锋女性》节目中，来认识萨拉·马基：她是《国家地理》的探险家，二十五年多来独自徒步穿越地球上最偏远的地区。",
+            "structureZh": "主句 partez à la rencontre de Sarah Marquis 是命令式（对 vous），节目推广常用命令式直接邀请观众。exploratrice du National Geographic 是同位语，说明身份。qui 引导关系从句，parcourt 是 parcourir 的直陈式现在时，与 depuis + 时长 连用，表示从过去一直持续到现在的动作，中文要译成“……多年来一直”。seule 是阴性，与 Sarah 配合。",
+            "points": [
+              {
+                "fr": "partir à la rencontre de qn",
+                "zh": "去结识、去见某人"
+              },
+              {
+                "fr": "un épisode",
+                "zh": "（节目的）一集"
+              },
+              {
+                "fr": "parcourir qch",
+                "zh": "走遍，穿越"
+              },
+              {
+                "fr": "à pied",
+                "zh": "步行，徒步"
+              },
+              {
+                "fr": "depuis + durée + présent",
+                "zh": "现在时 + depuis：动作持续至今"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
