@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T12:41:44Z",
+  "items": [
+    {
+      "postId": "2129697448603926650",
+      "url": "https://x.com/CitImmCanFR/status/2129697448603926650",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-06T22:00:14Z",
+      "excerpt": "Nous cherchons à attirer des travailleurs qualifiés afin de stimuler la croissance économique du Canada et de renforcer nos services publics. Découvrez Entrée express, notre système de gestion des demandes pour les travailleurs qualifiés qui souhaitent immigrer de façon permanente au Canada.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部：政府希望吸引技术工人，以促进经济增长、加强公共服务，并介绍面向永久移民申请的“快速通道”管理系统。",
+      "summaryEn": "IRCC says Canada wants to attract skilled workers to boost economic growth and strengthen public services, and points to Express Entry, its system for permanent immigration applications.",
+      "vocab": [
+        {
+          "fr": "un travailleur qualifié",
+          "zh": "技术工人",
+          "en": "skilled worker"
+        },
+        {
+          "fr": "Entrée express",
+          "zh": "快速通道（加拿大移民申请系统）",
+          "en": "Express Entry"
+        },
+        {
+          "fr": "la croissance économique",
+          "zh": "经济增长",
+          "en": "economic growth"
+        },
+        {
+          "fr": "immigrer",
+          "zh": "移民",
+          "en": "to immigrate"
+        },
+        {
+          "fr": "de façon permanente",
+          "zh": "永久地",
+          "en": "permanently"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le message, pourquoi le Canada veut-il attirer des travailleurs qualifiés ?",
+        "choices": [
+          "Pour réduire le nombre d’étudiants étrangers",
+          "Pour stimuler la croissance économique et renforcer les services publics",
+          "Pour remplacer les agriculteurs retraités",
+          "Pour développer le tourisme"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：afin de stimuler la croissance économique du Canada et de renforcer nos services publics。"
+      },
+      "explain": {
+        "styleZh": "加拿大移民部官方推文：第一句说明政策目标（吸引技术工人的原因），第二句用命令式号召读者了解“快速通道”系统。",
+        "sentences": [
+          {
+            "fr": "Nous cherchons à attirer des travailleurs qualifiés afin de stimuler la croissance économique du Canada et de renforcer nos services publics.",
+            "zh": "我们希望吸引技术工人，以促进加拿大的经济增长并加强我们的公共服务。",
+            "structureZh": "主干 Nous cherchons à attirer des travailleurs qualifiés，直陈式现在时表示当前持续的政策目标。chercher à + 不定式表示“设法、力求做某事”。afin de 引出两个并列的目的不定式 stimuler… et de renforcer…，第二个 de 重复，使并列结构更清楚。",
+            "points": [
+              {
+                "fr": "chercher à + inf.",
+                "zh": "设法、力求做某事"
+              },
+              {
+                "fr": "attirer qn",
+                "zh": "吸引某人"
+              },
+              {
+                "fr": "afin de + inf.",
+                "zh": "为了……（表目的，比 pour 更正式）"
+              },
+              {
+                "fr": "stimuler la croissance",
+                "zh": "刺激、促进增长"
+              },
+              {
+                "fr": "les services publics",
+                "zh": "公共服务"
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez Entrée express, notre système de gestion des demandes pour les travailleurs qualifiés qui souhaitent immigrer de façon permanente au Canada.",
+            "zh": "了解“快速通道”（Entrée express）：这是我们为希望永久移民加拿大的技术工人设立的申请管理系统。",
+            "structureZh": "Découvrez 是命令式现在时（vous），官方账号用它号召读者行动。notre système de gestion des demandes 是 Entrée express 的同位语，解释它是什么。qui souhaitent… 是关系从句，修饰 travailleurs qualifiés。souhaiter 后直接接不定式，不加介词。de façon permanente 是方式状语，等于 de manière permanente。",
+            "points": [
+              {
+                "fr": "découvrir qch",
+                "zh": "了解、发现（宣传中常用命令式 Découvrez）"
+              },
+              {
+                "fr": "la gestion des demandes",
+                "zh": "申请管理"
+              },
+              {
+                "fr": "souhaiter + inf.",
+                "zh": "希望做某事（不加介词）"
+              },
+              {
+                "fr": "immigrer au Canada",
+                "zh": "移民到加拿大（阳性国名前用 au）"
+              },
+              {
+                "fr": "de façon permanente",
+                "zh": "永久地"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129804847683960882",
+      "url": "https://x.com/ONU_fr/status/2129804847683960882",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-07T05:07:00Z",
+      "excerpt": "Lundi, c’est la Journée internationale de l’aviation civile. Découvrez comment ICAO contribue à connecter le monde tout en faisant progresser une aviation plus sûre, plus sécurisée et plus durable.",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "联合国：周一是国际民用航空日，国际民航组织致力于连接世界，推动航空更安全、更有安保、更可持续。",
+      "summaryEn": "UN: Monday is International Civil Aviation Day; ICAO helps connect the world while making aviation safer, more secure and more sustainable.",
+      "vocab": [
+        {
+          "fr": "l’aviation civile",
+          "zh": "民用航空",
+          "en": "civil aviation"
+        },
+        {
+          "fr": "contribuer à",
+          "zh": "有助于",
+          "en": "to contribute to"
+        },
+        {
+          "fr": "connecter",
+          "zh": "连接",
+          "en": "to connect"
+        },
+        {
+          "fr": "sécurisé",
+          "zh": "有安保的",
+          "en": "secure"
+        },
+        {
+          "fr": "durable",
+          "zh": "可持续的",
+          "en": "sustainable"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle journée internationale est célébrée lundi ?",
+        "choices": [
+          "Celle de la marine marchande",
+          "Celle des chemins de fer",
+          "Celle du tourisme spatial",
+          "Celle de l’aviation civile"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：Lundi, c’est la Journée internationale de l’aviation civile。"
+      },
+      "explain": {
+        "styleZh": "联合国纪念日推文：第一句用 c’est 介绍纪念日，第二句用命令式加间接疑问句引导读者了解国际民航组织的作用。",
+        "sentences": [
+          {
+            "fr": "Lundi, c’est la Journée internationale de l’aviation civile.",
+            "zh": "周一是国际民用航空日。",
+            "structureZh": "主干 c’est la Journée…，c’est 常用来介绍日期或事件。Lundi 放在句首作时间状语，不加冠词，指“最近的这个周一”。l’aviation 中 la 省音为 l’。civile 是阴性形容词，与 aviation 配合。",
+            "points": [
+              {
+                "fr": "la Journée internationale de qch",
+                "zh": "……国际日"
+              },
+              {
+                "fr": "l’aviation civile",
+                "zh": "民用航空"
+              },
+              {
+                "fr": "lundi (sans article)",
+                "zh": "星期名称不加冠词，指最近的那一天"
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez comment ICAO contribue à connecter le monde tout en faisant progresser une aviation plus sûre, plus sécurisée et plus durable.",
+            "zh": "了解国际民航组织（ICAO）如何帮助连接世界，同时推动航空变得更安全、更有保障、更可持续。",
+            "structureZh": "Découvrez 是命令式现在时。comment 引导间接疑问句，从句用陈述语序 ICAO contribue…。contribuer à + 不定式表示“有助于”。tout en + 现在分词 faisant 是副动词，表示两个动作同时进行，tout 加强“同时”之意。faire progresser qch 是使役结构，“推动……进步”。三个 plus + 形容词并列，都是比较级。",
+            "points": [
+              {
+                "fr": "contribuer à + inf.",
+                "zh": "有助于、为……做出贡献"
+              },
+              {
+                "fr": "tout en + participe présent",
+                "zh": "在……的同时（副动词）"
+              },
+              {
+                "fr": "faire progresser qch",
+                "zh": "推动某事进步"
+              },
+              {
+                "fr": "sûr / sécurisé",
+                "zh": "安全（无事故，safety）/ 有安保（防范恶意，security）"
+              },
+              {
+                "fr": "durable",
+                "zh": "可持续的；持久的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129623150954438685",
+      "url": "https://x.com/ONU_fr/status/2129623150954438685",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-06T17:05:00Z",
+      "excerpt": "Un défenseur libyen des droits humains, une médecin & trois leaders communautaires sont les lauréats du Nansen Award 2026 du HCR. Ils sont tous mis à l’honneur pour leur engagement en faveur de la protection des personnes contraintes de fuir.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "联合国难民署公布2026年南森难民奖：一名利比亚人权捍卫者、一名女医生和三名社区领袖因保护被迫流离失所者而获表彰。",
+      "summaryEn": "UNHCR's 2026 Nansen Award goes to a Libyan human rights defender, a doctor and three community leaders, honoured for protecting people forced to flee.",
+      "vocab": [
+        {
+          "fr": "le lauréat",
+          "zh": "获奖者",
+          "en": "laureate, winner"
+        },
+        {
+          "fr": "les droits humains",
+          "zh": "人权",
+          "en": "human rights"
+        },
+        {
+          "fr": "mettre à l’honneur",
+          "zh": "表彰",
+          "en": "to honour"
+        },
+        {
+          "fr": "l’engagement",
+          "zh": "投入，承诺",
+          "en": "commitment"
+        },
+        {
+          "fr": "être contraint de",
+          "zh": "被迫",
+          "en": "to be forced to"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de leaders communautaires figurent parmi les lauréats ?",
+        "choices": [
+          "Un",
+          "Deux",
+          "Trois",
+          "Cinq"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：une médecin & trois leaders communautaires，共三名社区领袖。"
+      },
+      "explain": {
+        "styleZh": "联合国获奖公告：第一句列出获奖者身份，第二句用被动语态说明他们获奖的原因。",
+        "sentences": [
+          {
+            "fr": "Un défenseur libyen des droits humains, une médecin & trois leaders communautaires sont les lauréats du Nansen Award 2026 du HCR.",
+            "zh": "一名利比亚人权捍卫者、一名女医生和三名社区领袖获得了联合国难民署（HCR）2026年南森难民奖。",
+            "structureZh": "主语是三个并列的名词短语（Un défenseur…、une médecin、trois leaders communautaires），& 相当于 et。谓语 sont，表语 les lauréats du…，直陈式现在时宣布结果。une médecin：médecin 传统上只用阳性，这里用阴性冠词指女医生，是现代的阴性化用法。droits humains 是如今常用来替代 droits de l’homme 的说法。",
+            "points": [
+              {
+                "fr": "un défenseur des droits humains",
+                "zh": "人权捍卫者"
+              },
+              {
+                "fr": "une médecin",
+                "zh": "女医生（médecin 用阴性冠词）"
+              },
+              {
+                "fr": "un leader communautaire",
+                "zh": "社区领袖"
+              },
+              {
+                "fr": "le lauréat de qch",
+                "zh": "……的获奖者"
+              }
+            ]
+          },
+          {
+            "fr": "Ils sont tous mis à l’honneur pour leur engagement en faveur de la protection des personnes contraintes de fuir.",
+            "zh": "他们都因致力于保护被迫逃离家园的人而受到表彰。",
+            "structureZh": "主干 Ils sont mis à l’honneur，être + 过去分词构成被动语态，直陈式现在时。tous 在这里是代词，读作 [tus]，强调“他们全体”。pour + 名词 leur engagement 表示原因。en faveur de 意为“支持、有利于”。contraintes de fuir 是过去分词短语，修饰 personnes，阴性复数配合；être contraint de + 不定式表示“被迫做某事”。",
+            "points": [
+              {
+                "fr": "mettre qn à l’honneur",
+                "zh": "表彰某人"
+              },
+              {
+                "fr": "l’engagement en faveur de qch",
+                "zh": "为……所做的投入"
+              },
+              {
+                "fr": "être contraint de + inf.",
+                "zh": "被迫做某事"
+              },
+              {
+                "fr": "tous (pronom)",
+                "zh": "代词 tous 读 [tus]，指“全部”"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129893689082196437",
+      "url": "https://x.com/MinistereCC/status/2129893689082196437",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-07T11:00:01Z",
+      "excerpt": "Saviez-vous que les cabarets parisiens sont devenus des laboratoires de la marionnette moderne ? Au Mouffetard, remontez le temps avec l'exposition \"Le cabaret des marionnettes, une histoire parisienne de 1940 à 1970\" ! Gratuit.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国文化部推荐 Mouffetard 国家木偶中心的免费展览，讲述1940至1970年巴黎卡巴莱如何成为现代木偶戏的试验场。",
+      "summaryEn": "The French culture ministry promotes a free exhibition at Le Mouffetard on how Parisian cabarets became laboratories of modern puppetry from 1940 to 1970.",
+      "vocab": [
+        {
+          "fr": "la marionnette",
+          "zh": "木偶",
+          "en": "puppet"
+        },
+        {
+          "fr": "un cabaret",
+          "zh": "卡巴莱歌舞厅",
+          "en": "cabaret"
+        },
+        {
+          "fr": "remonter le temps",
+          "zh": "回到过去",
+          "en": "to go back in time"
+        },
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "exhibition"
+        },
+        {
+          "fr": "gratuit",
+          "zh": "免费的",
+          "en": "free"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle période l’exposition présente-t-elle ?",
+        "choices": [
+          "De 1940 à 1970",
+          "De 1900 à 1930",
+          "De 1970 à 2000",
+          "De 1820 à 1850"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：une histoire parisienne de 1940 à 1970。"
+      },
+      "explain": {
+        "styleZh": "文化部展览推广推文：先用“您知道吗”式问句引出趣闻，再用命令式邀请参观，最后用一个词的省略句强调免费。",
+        "sentences": [
+          {
+            "fr": "Saviez-vous que les cabarets parisiens sont devenus des laboratoires de la marionnette moderne ?",
+            "zh": "您知道吗？巴黎的卡巴莱歌舞厅曾成为现代木偶戏的实验室。",
+            "structureZh": "Saviez-vous 是主谓倒装的疑问句，savoir 用未完成过去时，是引出趣闻的礼貌开头（“您知道吗”）。que 引导宾语从句；sont devenus 是复合过去时，devenir 以 être 作助动词，过去分词与 cabarets 阳性复数配合。laboratoire 在这里是比喻，指“试验场”。",
+            "points": [
+              {
+                "fr": "Saviez-vous que… ?",
+                "zh": "您知道吗……？（引出趣闻）"
+              },
+              {
+                "fr": "devenir + nom (avec être)",
+                "zh": "变成……，复合过去时用 être"
+              },
+              {
+                "fr": "un cabaret",
+                "zh": "卡巴莱，有表演的歌舞小酒馆"
+              },
+              {
+                "fr": "la marionnette",
+                "zh": "木偶；木偶戏"
+              }
+            ]
+          },
+          {
+            "fr": "Au Mouffetard, remontez le temps avec l'exposition \"Le cabaret des marionnettes, une histoire parisienne de 1940 à 1970\" !",
+            "zh": "在 Mouffetard 国家木偶中心，随展览“木偶卡巴莱：1940至1970年的巴黎故事”一起回到过去吧！",
+            "structureZh": "remontez 是命令式现在时（vous），邀请读者参观。remonter le temps 是固定表达，意为“回到过去、追溯往昔”。Au 是 à + le 的缩合。avec l'exposition 表示借助的方式。de 1940 à 1970 表示时间范围。",
+            "points": [
+              {
+                "fr": "remonter le temps",
+                "zh": "回到过去，追溯往昔"
+              },
+              {
+                "fr": "Au Mouffetard (au = à + le)",
+                "zh": "介词 à 与冠词 le 缩合为 au"
+              },
+              {
+                "fr": "une histoire de… à…",
+                "zh": "一段从……到……的历史（时间范围）"
+              },
+              {
+                "fr": "une exposition",
+                "zh": "展览（不是“曝光”的意思）"
+              }
+            ]
+          },
+          {
+            "fr": "Gratuit.",
+            "zh": "免费。",
+            "structureZh": "单词构成的省略句，相当于 C’est gratuit 或 L’exposition est gratuite。宣传文案常省略主语和动词，突出关键信息。",
+            "points": [
+              {
+                "fr": "gratuit",
+                "zh": "免费的（阴性 gratuite）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129868514706272576",
+      "url": "https://x.com/laBnF/status/2129868514706272576",
+      "author": "laBnF",
+      "postedAt": "2026-12-07T09:19:59Z",
+      "excerpt": "Samedi 19 décembre à 11h, une visite de l’exposition \"Photographies japonaises de la Bibliothèque nationale de France\" destinée aux visiteurs malvoyants et non-voyants propose une traversée se focalisant sur les pièces majeures de l’exposition.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法国国家图书馆：12月19日上午11点，为视障和失明观众举办“日本摄影”展导览，重点介绍主要展品。",
+      "summaryEn": "BnF: on Saturday 19 December at 11 am, a tour of its Japanese photography exhibition for blind and visually impaired visitors will focus on the major works.",
+      "vocab": [
+        {
+          "fr": "malvoyant",
+          "zh": "视力障碍的",
+          "en": "visually impaired"
+        },
+        {
+          "fr": "non-voyant",
+          "zh": "失明的",
+          "en": "blind"
+        },
+        {
+          "fr": "une visite",
+          "zh": "参观，导览",
+          "en": "tour, visit"
+        },
+        {
+          "fr": "se focaliser sur",
+          "zh": "聚焦于",
+          "en": "to focus on"
+        },
+        {
+          "fr": "une pièce",
+          "zh": "展品",
+          "en": "piece, item"
+        }
+      ],
+      "question": {
+        "prompt": "À qui cette visite est-elle destinée ?",
+        "choices": [
+          "Aux enfants de moins de six ans",
+          "Aux étudiants en photographie",
+          "Aux visiteurs malvoyants et non-voyants",
+          "Aux photographes professionnels"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：destinée aux visiteurs malvoyants et non-voyants。"
+      },
+      "explain": {
+        "styleZh": "法国国家图书馆活动预告：一个长句，主语带过去分词修饰语，交代时间、对象和导览内容。",
+        "sentences": [
+          {
+            "fr": "Samedi 19 décembre à 11h, une visite de l’exposition \"Photographies japonaises de la Bibliothèque nationale de France\" destinée aux visiteurs malvoyants et non-voyants propose une traversée se focalisant sur les pièces majeures de l’exposition.",
+            "zh": "12月19日（周六）上午11点，“法国国家图书馆藏日本摄影”展览将为视障和失明观众举办一场导览，重点介绍展览中的主要展品。",
+            "structureZh": "主干 une visite… propose une traversée。主语很长：une visite de l’exposition 后接过去分词短语 destinée aux visiteurs…，修饰 visite，阴性单数配合。propose 是直陈式现在时，表示已安排好的未来活动。se focalisant sur 是代词式动词 se focaliser sur 的现在分词，修饰 traversée，相当于 qui se focalise sur。traversée 原意“穿越”，这里比喻一条参观路线。",
+            "points": [
+              {
+                "fr": "destiné à qn",
+                "zh": "专为某人而设"
+              },
+              {
+                "fr": "malvoyant / non-voyant",
+                "zh": "视力障碍者 / 失明者"
+              },
+              {
+                "fr": "se focaliser sur qch",
+                "zh": "聚焦于……"
+              },
+              {
+                "fr": "une pièce majeure",
+                "zh": "重要展品（pièce 此处指展品）"
+              },
+              {
+                "fr": "une traversée",
+                "zh": "穿越；此处比喻一次参观路线"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129591940043665528",
+      "url": "https://x.com/Sciences_Avenir/status/2129591940043665528",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-06T15:00:59Z",
+      "excerpt": "Plus de mystère concernant l’origine du bois des Stradivarius de l’âge d’or. On sait avec certitude où le luthier légendaire s’approvisionnait. Notre article de février dernier.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "《科学与未来》：研究确定了黄金时期斯特拉迪瓦里名琴木材的来源，这位传奇制琴师的木材采购地不再是谜。",
+      "summaryEn": "Sciences et Avenir: the mystery of where the wood for golden-age Stradivarius violins came from is solved; we now know where the legendary luthier got his supplies.",
+      "vocab": [
+        {
+          "fr": "un luthier",
+          "zh": "弦乐器制作师",
+          "en": "luthier, violin maker"
+        },
+        {
+          "fr": "le bois",
+          "zh": "木材",
+          "en": "wood"
+        },
+        {
+          "fr": "l’âge d’or",
+          "zh": "黄金时代",
+          "en": "golden age"
+        },
+        {
+          "fr": "s’approvisionner",
+          "zh": "采购，补给",
+          "en": "to get supplies"
+        },
+        {
+          "fr": "avec certitude",
+          "zh": "确切地",
+          "en": "with certainty"
+        }
+      ],
+      "question": {
+        "prompt": "De quel mystère parle le message ?",
+        "choices": [
+          "La couleur du vernis des Stradivarius",
+          "Le prix des cordes des Stradivarius",
+          "Le nombre de Stradivarius fabriqués",
+          "L’origine du bois des Stradivarius"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：Plus de mystère concernant l’origine du bois des Stradivarius。"
+      },
+      "explain": {
+        "styleZh": "科学杂志导读推文：标题式省略句宣布谜团解开，第二句给出结论，最后一句引出旧文链接。",
+        "sentences": [
+          {
+            "fr": "Plus de mystère concernant l’origine du bois des Stradivarius de l’âge d’or.",
+            "zh": "关于黄金时期斯特拉迪瓦里名琴木材来源的谜团已经不复存在。",
+            "structureZh": "标题式省略句：Plus de mystère 相当于 Il n’y a plus de mystère，标题和口语里常省略 il n’y a 和 ne。这里的 plus de 是否定“不再有”，不是“更多”。concernant 是现在分词作介词用，意为“关于”。l’origine、l’âge d’or 都有省音。",
+            "points": [
+              {
+                "fr": "plus de + nom",
+                "zh": "（省略句）不再有……，注意不是“更多”"
+              },
+              {
+                "fr": "concernant qch",
+                "zh": "关于……"
+              },
+              {
+                "fr": "l’âge d’or des Stradivarius",
+                "zh": "斯特拉迪瓦里琴的黄金时期"
+              },
+              {
+                "fr": "l’origine de qch",
+                "zh": "……的来源"
+              }
+            ]
+          },
+          {
+            "fr": "On sait avec certitude où le luthier légendaire s’approvisionnait.",
+            "zh": "人们现在确切地知道这位传奇制琴师当年在哪里采购木材。",
+            "structureZh": "主干 On sait…，on 泛指“人们、研究者”。où 引导间接疑问句，用陈述语序。s’approvisionnait 是代词式动词 s’approvisionner 的未完成过去时，描述过去反复、习惯性的动作（他一贯从哪里进货）。",
+            "points": [
+              {
+                "fr": "avec certitude",
+                "zh": "确定地，确切地"
+              },
+              {
+                "fr": "un luthier",
+                "zh": "弦乐器制作师"
+              },
+              {
+                "fr": "légendaire",
+                "zh": "传奇的"
+              },
+              {
+                "fr": "s’approvisionner (en qch)",
+                "zh": "采购、补给（此处为未完成过去时，表习惯）"
+              }
+            ]
+          },
+          {
+            "fr": "Notre article de février dernier.",
+            "zh": "这是我们今年二月发表的文章。",
+            "structureZh": "省略句，用来引出文章链接，相当于 Voici notre article de février dernier。dernier 放在月份、星期等时间名词后，表示“刚过去的那个”。",
+            "points": [
+              {
+                "fr": "février dernier",
+                "zh": "刚过去的二月（dernier 后置）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129877536523890807",
+      "url": "https://x.com/LeTemps/status/2129877536523890807",
+      "author": "LeTemps",
+      "postedAt": "2026-12-07T09:55:50Z",
+      "excerpt": "L’harmoniciste genevois donne un concert le 9 décembre à l’Alhambra. Prétexte pour revenir sur une carrière au souffle long, qui l’a vu côtoyer Marcus Miller ou Pat Metheny et ouvrir avec son petit instrument de nouveaux...",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "《时报》：一位日内瓦口琴演奏家将于12月9日在 Alhambra 开音乐会，文章借机回顾他曾与 Marcus Miller、Pat Metheny 合作的长久职业生涯。",
+      "summaryEn": "Le Temps: a Geneva harmonica player gives a concert on 9 December at the Alhambra, a chance to look back on a long career alongside Marcus Miller and Pat Metheny.",
+      "vocab": [
+        {
+          "fr": "un harmoniciste",
+          "zh": "口琴演奏家",
+          "en": "harmonica player"
+        },
+        {
+          "fr": "donner un concert",
+          "zh": "举办音乐会",
+          "en": "to give a concert"
+        },
+        {
+          "fr": "revenir sur",
+          "zh": "回顾",
+          "en": "to look back on"
+        },
+        {
+          "fr": "côtoyer",
+          "zh": "与……共事",
+          "en": "to rub shoulders with"
+        },
+        {
+          "fr": "le souffle",
+          "zh": "气息",
+          "en": "breath"
+        }
+      ],
+      "question": {
+        "prompt": "Quand a lieu le concert ?",
+        "choices": [
+          "Le 19 décembre",
+          "Le 9 novembre",
+          "Le 9 décembre",
+          "Le 29 décembre"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：donne un concert le 9 décembre à l’Alhambra。"
+      },
+      "explain": {
+        "styleZh": "报纸文章导语：第一句交代新闻由头（音乐会），第二句是无动词省略句，借机回顾其职业生涯，结尾截断留悬念。",
+        "sentences": [
+          {
+            "fr": "L’harmoniciste genevois donne un concert le 9 décembre à l’Alhambra.",
+            "zh": "这位日内瓦口琴演奏家将于12月9日在 Alhambra 剧场举办音乐会。",
+            "structureZh": "主干 L’harmoniciste donne un concert，直陈式现在时表示已确定的近期安排。harmoniciste 由 harmonica 派生，后缀 -iste 表示从事者。日期前用定冠词 le。genevois 是 Genève 的形容词。",
+            "points": [
+              {
+                "fr": "un harmoniciste",
+                "zh": "口琴演奏家"
+              },
+              {
+                "fr": "donner un concert",
+                "zh": "举办音乐会（不说 faire）"
+              },
+              {
+                "fr": "genevois",
+                "zh": "日内瓦的"
+              }
+            ]
+          },
+          {
+            "fr": "Prétexte pour revenir sur une carrière au souffle long, qui l’a vu côtoyer Marcus Miller ou Pat Metheny et ouvrir avec son petit instrument de nouveaux...",
+            "zh": "借此机会回顾他气息绵长的职业生涯：他曾与 Marcus Miller、Pat Metheny 等人同台，并用这件小乐器开辟了新的……",
+            "structureZh": "无动词省略句，相当于 C’est un prétexte pour…。revenir sur qch 表示“回顾”。au souffle long 是双关：souffle 既指吹口琴的“气息”，也指“持久力”。qui 指 carrière；l’a vu côtoyer 是 voir qn + 不定式，复合过去时，l’ 指这位演奏家，字面是“这段生涯见证他与……为伍”。句子以省略号截断，是报纸导语吸引点击的写法。",
+            "points": [
+              {
+                "fr": "un prétexte pour + inf.",
+                "zh": "做某事的借口、契机"
+              },
+              {
+                "fr": "revenir sur qch",
+                "zh": "回顾，重提"
+              },
+              {
+                "fr": "le souffle",
+                "zh": "气息；比喻持久力（此处双关）"
+              },
+              {
+                "fr": "côtoyer qn",
+                "zh": "与某人接触、共事"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129884444936814658",
+      "url": "https://x.com/franceinfo/status/2129884444936814658",
+      "author": "franceinfo",
+      "postedAt": "2026-12-07T10:23:17Z",
+      "excerpt": "La suspension de la vente d'huitres de l'étang de Thau \"pourrait sonner le glas de la filière dans l'Hérault\", alerte le représentant local du secteur",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法国电视台：埃罗省托湖牡蛎暂停销售，当地行业代表警告这可能给整个牡蛎产业敲响丧钟。",
+      "summaryEn": "franceinfo: the local industry representative warns that suspending sales of oysters from the Étang de Thau could spell the end of the sector in the Hérault.",
+      "vocab": [
+        {
+          "fr": "une huître",
+          "zh": "牡蛎",
+          "en": "oyster"
+        },
+        {
+          "fr": "la suspension",
+          "zh": "暂停",
+          "en": "suspension"
+        },
+        {
+          "fr": "sonner le glas",
+          "zh": "敲响丧钟",
+          "en": "to sound the death knell"
+        },
+        {
+          "fr": "la filière",
+          "zh": "产业链",
+          "en": "industry, sector"
+        },
+        {
+          "fr": "alerter",
+          "zh": "警告",
+          "en": "to warn"
+        }
+      ],
+      "question": {
+        "prompt": "Qui lance l’alerte sur l’avenir de la filière ?",
+        "choices": [
+          "Le ministre de l’Agriculture",
+          "Le représentant local du secteur",
+          "Un chef cuisinier",
+          "Le maire de Paris"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：alerte le représentant local du secteur。"
+      },
+      "explain": {
+        "styleZh": "新闻标题式推文：先放引语，再用倒装的引述动词交代说话人，条件式表达对后果的担忧。",
+        "sentences": [
+          {
+            "fr": "La suspension de la vente d'huitres de l'étang de Thau \"pourrait sonner le glas de la filière dans l'Hérault\", alerte le représentant local du secteur",
+            "zh": "当地行业代表警告称，暂停销售托湖（étang de Thau）的牡蛎“可能会给埃罗省的这一产业敲响丧钟”。",
+            "structureZh": "主语 La suspension de la vente…，谓语 pourrait sonner 是条件式现在时，表示推测、可能性，语气谨慎。引语后的 alerte le représentant… 是主谓倒装：引述动词放在引语之后时必须倒装。sonner le glas de qch 字面是“为……敲丧钟”，比喻宣告终结。原文 huitres 少了长音符，规范写法是 huîtres。",
+            "points": [
+              {
+                "fr": "sonner le glas de qch",
+                "zh": "敲响……的丧钟，宣告终结"
+              },
+              {
+                "fr": "la filière",
+                "zh": "（某产品的）产业链、行业"
+              },
+              {
+                "fr": "alerter",
+                "zh": "发出警告"
+              },
+              {
+                "fr": "pourrait (conditionnel)",
+                "zh": "条件式表示推测或可能"
+              },
+              {
+                "fr": "un étang",
+                "zh": "池塘；此处指沿海潟湖"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129856713004085349",
+      "url": "https://x.com/CEA_Officiel/status/2129856713004085349",
+      "author": "CEA_Officiel",
+      "postedAt": "2026-12-07T08:33:05Z",
+      "excerpt": "Des expériences scientifiques. Des rencontres avec nos chercheurs. Des idées reçues bousculées. 25 collégiens ont passé une semaine dans les coulisses du CEA pour découvrir les sciences autrement. Et si cette immersion faisait naître des vocations ?",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "法国原子能和替代能源委员会（CEA）：25名初三学生在CEA实习一周，了解多种科研职业；负责人称接待实习生已十余年，鼓励年轻人保持好奇。",
+      "summaryEn": "CEA: 25 middle-school students spent a week behind the scenes of the CEA, discovering many science jobs; staff say they have hosted such interns for over 10 years.",
+      "vocab": [
+        {
+          "fr": "un collégien",
+          "zh": "初中生",
+          "en": "middle-school student"
+        },
+        {
+          "fr": "les coulisses",
+          "zh": "幕后",
+          "en": "behind the scenes"
+        },
+        {
+          "fr": "une idée reçue",
+          "zh": "成见",
+          "en": "preconception"
+        },
+        {
+          "fr": "un stagiaire",
+          "zh": "实习生",
+          "en": "intern"
+        },
+        {
+          "fr": "toucher du doigt",
+          "zh": "亲身体会",
+          "en": "to get a real feel for"
+        },
+        {
+          "fr": "une vocation",
+          "zh": "志向",
+          "en": "calling, vocation"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de temps les collégiens ont-ils passé au CEA ?",
+        "choices": [
+          "Une semaine",
+          "Un mois",
+          "Une journée",
+          "Un an"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：25 collégiens ont passé une semaine dans les coulisses du CEA。"
+      },
+      "explain": {
+        "styleZh": "机构宣传推文：先用三个无动词的名词短语列出亮点，再用一句复合过去时交代事件，最后用 Et si + 未完成过去时的问句引发联想。",
+        "sentences": [
+          {
+            "fr": "Des expériences scientifiques. Des rencontres avec nos chercheurs. Des idées reçues bousculées.",
+            "zh": "科学实验，与我们研究人员的交流，被打破的刻板印象。",
+            "structureZh": "三个无动词的名词短语并列，是宣传文案常用的节奏感写法，省略了 il y a。bousculées 是过去分词作形容词，修饰 idées reçues，阴性复数配合，表示被动“被颠覆的”。idée reçue 是固定搭配，意为“成见、刻板印象”，不是“收到的想法”。",
+            "points": [
+              {
+                "fr": "une expérience scientifique",
+                "zh": "科学实验（expérience 也有“经验”之意）"
+              },
+              {
+                "fr": "une idée reçue",
+                "zh": "成见，刻板印象"
+              },
+              {
+                "fr": "bousculer qch",
+                "zh": "打乱、颠覆"
+              },
+              {
+                "fr": "une rencontre avec qn",
+                "zh": "与某人的见面交流"
+              }
+            ]
+          },
+          {
+            "fr": "25 collégiens ont passé une semaine dans les coulisses du CEA pour découvrir les sciences autrement.",
+            "zh": "25名初中生在CEA幕后度过了一周，以另一种方式认识科学。",
+            "structureZh": "主干 25 collégiens ont passé une semaine，复合过去时表示已经完成的经历。passer + 时间 意为“度过”。dans les coulisses 字面是“后台”，比喻不对外公开的内部场所。pour + 不定式 表示目的。autrement 是副词，意为“以不同的方式”。",
+            "points": [
+              {
+                "fr": "un collégien",
+                "zh": "初中生（collège 是法国初中）"
+              },
+              {
+                "fr": "passer une semaine",
+                "zh": "度过一周"
+              },
+              {
+                "fr": "les coulisses de qch",
+                "zh": "……的幕后"
+              },
+              {
+                "fr": "autrement",
+                "zh": "以另一种方式"
+              }
+            ]
+          },
+          {
+            "fr": "Et si cette immersion faisait naître des vocations ?",
+            "zh": "要是这次沉浸式体验能激发出一些人的职业志向呢？",
+            "structureZh": "Et si + 未完成过去时 引导的独立问句，表示设想或建议（“要是……会怎样呢？”），这里的 faisait 不表示过去，而是表示假设。faire naître qch 是使役结构，意为“使……产生”。vocation 指“志向、天职”，常用于职业选择。",
+            "points": [
+              {
+                "fr": "Et si + imparfait (faisait) ?",
+                "zh": "要是……呢？（表示设想）"
+              },
+              {
+                "fr": "faire naître qch",
+                "zh": "使……产生"
+              },
+              {
+                "fr": "une vocation",
+                "zh": "志向，天职"
+              },
+              {
+                "fr": "une immersion",
+                "zh": "沉浸式体验"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129667401289457821",
+      "url": "https://x.com/franceinfo/status/2129667401289457821",
+      "author": "franceinfo",
+      "postedAt": "2026-12-06T20:00:50Z",
+      "excerpt": "Lyon organise sa traditionnelle Fête des Lumières du 5 au 8 décembre, avec 27 œuvres proposées entre la Presqu'île et le parc de la Tête d'Or. Deux millions de personnes sont attendues durant quatre jours.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国电视台：里昂灯光节12月5日至8日举行，全城27件灯光作品点亮大教堂和广场，预计四天吸引两百万游客。",
+      "summaryEn": "franceinfo: Lyon's Festival of Lights runs 5-8 December with 27 works lighting up the cathedral and squares; two million visitors are expected over four days.",
+      "vocab": [
+        {
+          "fr": "la Fête des Lumières",
+          "zh": "里昂灯光节",
+          "en": "Festival of Lights"
+        },
+        {
+          "fr": "une œuvre",
+          "zh": "作品",
+          "en": "work of art"
+        },
+        {
+          "fr": "investir un lieu",
+          "zh": "占据某地",
+          "en": "to take over a place"
+        },
+        {
+          "fr": "épouser les formes",
+          "zh": "贴合轮廓",
+          "en": "to hug the shape"
+        },
+        {
+          "fr": "mythique",
+          "zh": "传奇的，标志性的",
+          "en": "iconic"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de visiteurs sont attendus à la Fête des Lumières ?",
+        "choices": [
+          "Deux cent mille",
+          "Deux millions",
+          "Vingt millions",
+          "Vingt-sept mille"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Deux millions de personnes sont attendues durant quatre jours。"
+      },
+      "explain": {
+        "styleZh": "新闻推文：第一句介绍活动时间和规模，第二句用被动语态给出预计人数。",
+        "sentences": [
+          {
+            "fr": "Lyon organise sa traditionnelle Fête des Lumières du 5 au 8 décembre, avec 27 œuvres proposées entre la Presqu'île et le parc de la Tête d'Or.",
+            "zh": "里昂于12月5日至8日举办传统的灯光节，在半岛区和金头公园之间展出27件作品。",
+            "structureZh": "主干 Lyon organise sa Fête des Lumières，直陈式现在时表示正在进行的活动。traditionnelle 放在名词前，强调“一贯的、传统的”。du 5 au 8 décembre 表示日期范围（du = de + le，au = à + le）。avec 27 œuvres proposées 中 proposées 是过去分词，修饰 œuvres，阴性复数配合。entre… et… 表示地点范围。",
+            "points": [
+              {
+                "fr": "organiser qch",
+                "zh": "举办，组织"
+              },
+              {
+                "fr": "du 5 au 8 décembre",
+                "zh": "从12月5日到8日"
+              },
+              {
+                "fr": "une œuvre",
+                "zh": "作品"
+              },
+              {
+                "fr": "proposer qch",
+                "zh": "提供、推出（展出）"
+              },
+              {
+                "fr": "entre… et…",
+                "zh": "在……和……之间"
+              }
+            ]
+          },
+          {
+            "fr": "Deux millions de personnes sont attendues durant quatre jours.",
+            "zh": "预计四天内将有两百万人前来。",
+            "structureZh": "être attendu 是被动语态，直陈式现在时，表示“预计会来”。attendues 与 personnes（阴性复数）配合，而不是与 millions 配合。durant 相当于 pendant，意为“在……期间”，更书面。",
+            "points": [
+              {
+                "fr": "être attendu",
+                "zh": "被期待；预计到场"
+              },
+              {
+                "fr": "durant",
+                "zh": "在……期间（= pendant）"
+              },
+              {
+                "fr": "deux millions de + nom",
+                "zh": "两百万（million 是名词，后接 de）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129871479902793973",
+      "url": "https://x.com/franceinfo/status/2129871479902793973",
+      "author": "franceinfo",
+      "postedAt": "2026-12-07T09:31:46Z",
+      "excerpt": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris, six ans après l'incendie qui a touché la cathédrale.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法国电视台：巴黎圣母院六扇当代新彩窗落成揭幕，讲话者称这是用当代创作丰富大教堂，为其增添意义、艺术与美。",
+      "summaryEn": "franceinfo: six new contemporary stained-glass windows are unveiled at Notre-Dame de Paris; the speaker says they enrich the cathedral with art of our time.",
+      "vocab": [
+        {
+          "fr": "un vitrail",
+          "zh": "彩绘玻璃窗",
+          "en": "stained-glass window"
+        },
+        {
+          "fr": "une verrière",
+          "zh": "大玻璃窗",
+          "en": "large window"
+        },
+        {
+          "fr": "relever un défi",
+          "zh": "迎接挑战",
+          "en": "to take up a challenge"
+        },
+        {
+          "fr": "la nef",
+          "zh": "教堂中殿",
+          "en": "nave"
+        },
+        {
+          "fr": "un aboutissement",
+          "zh": "成果",
+          "en": "outcome"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de grandes verrières sont désormais en place ?",
+        "choices": [
+          "Deux",
+          "Quatre",
+          "Six",
+          "Douze"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频中说：des six grandes verrières désormais en place。"
+      },
+      "explain": {
+        "styleZh": "新闻快讯推文：一句话交代人物、事件和背景，用 six ans après 点明时间。",
+        "sentences": [
+          {
+            "fr": "Emmanuel Macron inaugure les nouveaux vitraux de Notre-Dame de Paris, six ans après l'incendie qui a touché la cathédrale.",
+            "zh": "马克龙为巴黎圣母院的新彩绘玻璃窗揭幕，此时距大教堂遭遇火灾已过去六年。",
+            "structureZh": "主干 Emmanuel Macron inaugure les nouveaux vitraux，直陈式现在时用于新闻快讯，表示正在发生的事。vitraux 是 vitrail 的复数（-ail 变 -aux）。six ans après 作时间状语。qui a touché 是关系从句，复合过去时，toucher 在这里意为“波及、殃及”。",
+            "points": [
+              {
+                "fr": "inaugurer qch",
+                "zh": "为……揭幕，落成启用"
+              },
+              {
+                "fr": "un vitrail, des vitraux",
+                "zh": "彩绘玻璃窗（复数 -aux）"
+              },
+              {
+                "fr": "six ans après qch",
+                "zh": "……之后六年"
+              },
+              {
+                "fr": "toucher qch",
+                "zh": "波及，影响（此处不是“触摸”）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129576847079850397",
+      "url": "https://x.com/RFI/status/2129576847079850397",
+      "author": "RFI",
+      "postedAt": "2026-12-06T14:01:00Z",
+      "excerpt": "Il est parfois difficile de savoir si une image ou vidéo a été créée avec l'intelligence artificielle, mais des outils plutôt fiables permettent désormais de savoir si ces contenus ont été crées par les outils les plus courants comme ChatGPT ou Gemini. Explications.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法国国际广播电台：介绍谷歌的 SynthID 检测器如何识别AI生成的图片和视频，它对基本修改有效，但大幅裁剪后会失灵，也不适用于所有AI工具。",
+      "summaryEn": "RFI explains how Google's SynthID Detector spots AI-generated images and videos: it survives basic edits but fails after heavy cropping and only works for tools using SynthID.",
+      "vocab": [
+        {
+          "fr": "un détecteur",
+          "zh": "检测器",
+          "en": "detector"
+        },
+        {
+          "fr": "un filigrane",
+          "zh": "水印",
+          "en": "watermark"
+        },
+        {
+          "fr": "un recadrage",
+          "zh": "裁剪",
+          "en": "crop"
+        },
+        {
+          "fr": "fiable",
+          "zh": "可靠的",
+          "en": "reliable"
+        },
+        {
+          "fr": "infaillible",
+          "zh": "万无一失的",
+          "en": "infallible"
+        },
+        {
+          "fr": "faire l'unanimité",
+          "zh": "获得一致认可",
+          "en": "to be unanimously accepted"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, que se passe-t-il après un gros recadrage d'une photo générée par l'IA ?",
+        "choices": [
+          "Le détecteur ne la reconnaît plus",
+          "Le détecteur la reconnaît encore mieux",
+          "La photo devient floue",
+          "Le fichier est supprimé"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频中说：il suffit d'un gros recadrage et elle n'est plus reconnue par le détecteur。"
+      },
+      "explain": {
+        "styleZh": "科普推文：第一句用 mais 连接“难题”与“解决办法”两部分，第二句是一个词的省略句，引出视频讲解。",
+        "sentences": [
+          {
+            "fr": "Il est parfois difficile de savoir si une image ou vidéo a été créée avec l'intelligence artificielle, mais des outils plutôt fiables permettent désormais de savoir si ces contenus ont été crées par les outils les plus courants comme ChatGPT ou Gemini.",
+            "zh": "有时很难判断一张图片或一段视频是否由人工智能生成，但如今一些相当可靠的工具可以判断这些内容是否出自最常见的工具，比如 ChatGPT 或 Gemini。",
+            "structureZh": "前半句 Il est difficile de + 不定式 是无人称结构，il 是形式主语。si 引导间接疑问句（“是否”）。a été créée 是被动语态的复合过去时，créée 与 image 阴性配合。mais 引出转折。后半句主干 des outils permettent de savoir，permettre de + 不定式 意为“使能够”。ont été crées 原文拼写有误，应为 créés（与 contenus 阳性复数配合）。",
+            "points": [
+              {
+                "fr": "il est difficile de + inf.",
+                "zh": "做某事很难（无人称结构）"
+              },
+              {
+                "fr": "permettre de + inf.",
+                "zh": "使能够做某事"
+              },
+              {
+                "fr": "plutôt fiable",
+                "zh": "相当可靠"
+              },
+              {
+                "fr": "désormais",
+                "zh": "从此，如今"
+              },
+              {
+                "fr": "les plus courants",
+                "zh": "最常见的（最高级）"
+              }
+            ]
+          },
+          {
+            "fr": "Explications.",
+            "zh": "（请看）讲解。",
+            "structureZh": "单词省略句，相当于 Voici des explications，媒体用来引出下面的视频内容。名词用复数 explications 表示“一系列说明”。",
+            "points": [
+              {
+                "fr": "des explications",
+                "zh": "讲解，说明（媒体常用来引出视频）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2129273273812766810",
+      "url": "https://x.com/tv5mondeinfo/status/2129273273812766810",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-05T17:54:43Z",
+      "excerpt": "Le festival Zamane est dédié aux musiques traditionnelles du désert. Rencontre avec la chanteuse marocaine Oum, marraine de l'évènement.",
+      "level": "C1",
+      "topic": "culture",
+      "summaryZh": "TV5：摩洛哥歌手 Oum 担任沙漠传统音乐节 Zamane 的形象大使，讲述她在撒哈拉门户姆哈米德找到灵感、录制专辑的经历。",
+      "summaryEn": "TV5Monde: Moroccan singer Oum, patron of the Zamane desert music festival, explains why she backs it and how the Sahara inspired her music.",
+      "vocab": [
+        {
+          "fr": "la marraine",
+          "zh": "形象大使",
+          "en": "patron (female)"
+        },
+        {
+          "fr": "une ligne éditoriale",
+          "zh": "编辑方针，定位",
+          "en": "editorial line"
+        },
+        {
+          "fr": "puiser",
+          "zh": "汲取",
+          "en": "to draw from"
+        },
+        {
+          "fr": "intarissable",
+          "zh": "取之不尽的",
+          "en": "inexhaustible"
+        },
+        {
+          "fr": "être logés à la même enseigne",
+          "zh": "处境相同",
+          "en": "to be in the same boat"
+        }
+      ],
+      "question": {
+        "prompt": "Selon Oum, pourquoi le désert l'inspire-t-il ?",
+        "choices": [
+          "Parce qu'il y a beaucoup de monde",
+          "Parce qu'elle y est née",
+          "Parce qu'il y fait froid",
+          "Parce que dans le vide l'imagination peut courir"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "Oum 说：dans le vide et la grandeur du vide, l'imagination peut courir；她还说自己并不出生在那里。"
+      },
+      "explain": {
+        "styleZh": "电视台节目推文：第一句用被动结构介绍音乐节主题，第二句是无动词的标题式省略句，引出采访。",
+        "sentences": [
+          {
+            "fr": "Le festival Zamane est dédié aux musiques traditionnelles du désert.",
+            "zh": "Zamane 音乐节专门展示沙漠地区的传统音乐。",
+            "structureZh": "主干 Le festival est dédié à…，être dédié à qch 表示“专门献给、致力于”，直陈式现在时描述音乐节的定位。aux = à + les。musiques 用复数，表示多种音乐风格。",
+            "points": [
+              {
+                "fr": "être dédié à qch",
+                "zh": "专门用于、献给……"
+              },
+              {
+                "fr": "traditionnel",
+                "zh": "传统的"
+              },
+              {
+                "fr": "le désert",
+                "zh": "沙漠"
+              }
+            ]
+          },
+          {
+            "fr": "Rencontre avec la chanteuse marocaine Oum, marraine de l'évènement.",
+            "zh": "专访摩洛哥歌手 Oum，她是本届活动的形象大使。",
+            "structureZh": "无动词的标题式省略句，以名词 Rencontre 开头，相当于 Voici notre rencontre avec…，媒体常用来引出采访。marraine de l'évènement 是 Oum 的同位语。marraine 原意“教母”，在活动中指“荣誉赞助人、形象大使”。évènement 是新拼法，也写作 événement。",
+            "points": [
+              {
+                "fr": "une rencontre avec qn",
+                "zh": "与某人的会面；（媒体）专访"
+              },
+              {
+                "fr": "la marraine",
+                "zh": "教母；活动的形象大使（阳性 parrain）"
+              },
+              {
+                "fr": "un évènement",
+                "zh": "活动，事件（也拼作 événement）"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
