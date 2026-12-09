@@ -1,200 +1,120 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T12:46:03Z",
+  "generatedAt": "2026-12-09T12:45:13Z",
   "items": [
     {
-      "postId": "2130188758783864910",
-      "url": "https://x.com/CNES/status/2130188758783864910",
+      "postId": "2130386657342050398",
+      "url": "https://x.com/CNES/status/2130386657342050398",
       "author": "CNES",
-      "postedAt": "2026-12-08T06:32:31Z",
-      "excerpt": "La NASA dévoile les 7 premières images du télescope spatial Nancy Grace Roman : nébuleuses, cœur de la Voie lactée, galaxies lointaines… Un premier aperçu de sa capacité à observer de vastes régions du ciel avec une grande finesse.",
-      "level": "B1",
-      "topic": "culture",
-      "summaryZh": "法国国家空间研究中心转发：NASA公布南希·格雷斯·罗曼太空望远镜的前7张图像，包括星云、银河系核心和遥远星系，展示其大范围、高精度观测能力。",
-      "summaryEn": "CNES: NASA unveils the first 7 images from the Nancy Grace Roman space telescope, nebulae, the Milky Way's core and distant galaxies, showing it can survey wide areas of sky in fine detail.",
-      "vocab": [
-        {
-          "fr": "dévoiler",
-          "zh": "公布",
-          "en": "to unveil"
-        },
-        {
-          "fr": "un télescope spatial",
-          "zh": "太空望远镜",
-          "en": "space telescope"
-        },
-        {
-          "fr": "une nébuleuse",
-          "zh": "星云",
-          "en": "nebula"
-        },
-        {
-          "fr": "la Voie lactée",
-          "zh": "银河系",
-          "en": "the Milky Way"
-        },
-        {
-          "fr": "un aperçu",
-          "zh": "初步了解",
-          "en": "a glimpse"
-        }
-      ],
-      "question": {
-        "prompt": "Combien d'images la NASA a-t-elle dévoilées ?",
-        "choices": [
-          "Trois",
-          "Sept",
-          "Dix-sept",
-          "Soixante-dix"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "原文：La NASA dévoile les 7 premières images du télescope spatial。"
-      },
-      "explain": {
-        "styleZh": "航天机构推文：第一句用冒号引出列举，展示图像内容；第二句是无动词的名词句，总结望远镜的能力。",
-        "sentences": [
-          {
-            "fr": "La NASA dévoile les 7 premières images du télescope spatial Nancy Grace Roman : nébuleuses, cœur de la Voie lactée, galaxies lointaines…",
-            "zh": "NASA公布了南希·格雷斯·罗曼太空望远镜拍摄的前7张图像：星云、银河系核心、遥远的星系……",
-            "structureZh": "主干 La NASA dévoile les 7 premières images，直陈式现在时用于新闻，使事件显得即时。dévoiler 本义“揭开面纱”，引申为“公布”。冒号后是对 images 内容的列举，名词前省略冠词是列举时的常见写法，省略号表示没有列完。注意 premières 与 images 阴性复数配合，数词放在 premières 前。",
-            "points": [
-              {
-                "fr": "dévoiler qch",
-                "zh": "公布，揭晓（本义揭开面纱）"
-              },
-              {
-                "fr": "un télescope spatial",
-                "zh": "太空望远镜"
-              },
-              {
-                "fr": "une nébuleuse",
-                "zh": "星云"
-              },
-              {
-                "fr": "la Voie lactée",
-                "zh": "银河（系）"
-              },
-              {
-                "fr": "lointain",
-                "zh": "遥远的"
-              }
-            ]
-          },
-          {
-            "fr": "Un premier aperçu de sa capacité à observer de vastes régions du ciel avec une grande finesse.",
-            "zh": "这让人初步领略到它以极高精度观测大片天区的能力。",
-            "structureZh": "省略句，没有动词，相当于 C'est un premier aperçu de…。sa 指望远镜。capacité à + 不定式 表示“做某事的能力”。de vastes régions 中，复数形容词放在名词前时，des 变为 de。avec une grande finesse 是方式状语，finesse 在这里指“精细度、清晰度”。",
-            "points": [
-              {
-                "fr": "un aperçu de qch",
-                "zh": "对……的初步了解，概览"
-              },
-              {
-                "fr": "la capacité à + inf.",
-                "zh": "做某事的能力"
-              },
-              {
-                "fr": "de + adjectif pluriel + nom (de vastes régions)",
-                "zh": "复数形容词在名词前，des 变成 de"
-              },
-              {
-                "fr": "la finesse",
-                "zh": "精细，清晰度"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130015784927936997",
-      "url": "https://x.com/Sciences_Avenir/status/2130015784927936997",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-07T19:05:11Z",
-      "excerpt": "Le rythme cardiaque des femelles chauves-souris accélère quand elles entendent les cris de leurs petits, et uniquement les leurs. Cette réaction pourrait être liée à leur mode de vie ...",
+      "postedAt": "2026-12-08T19:38:54Z",
+      "excerpt": "Un ballon qui se laisse porter par les vents vers le cœur des cyclones ? Développé au CNES, Physalia a été testé lors de 8 lâchers au large des Canaries. En moyenne, les ballons ont volé 8 jours et atteint le milieu de l’Atlantique.",
       "level": "B1",
       "topic": "actualité",
-      "summaryZh": "《科学与未来》：研究发现，雌蝙蝠只有在听到自己幼崽的叫声时心率才会加快，这种反应可能与它们的生活方式有关。",
-      "summaryEn": "Sciences et Avenir: female bats' heart rate speeds up when they hear their own pups' calls, and only theirs; the reaction may be linked to their way of life.",
+      "summaryZh": "法国国家空间研究中心研制的Physalia气球可随风飞向气旋中心。在加那利群岛附近8次放飞测试中，气球平均飞行8天，抵达大西洋中部。",
+      "summaryEn": "CNES tested Physalia, a balloon that drifts with the winds toward the heart of cyclones: in 8 launches off the Canaries, the balloons flew 8 days on average and reached the mid-Atlantic.",
       "vocab": [
         {
-          "fr": "le rythme cardiaque",
-          "zh": "心率",
-          "en": "heart rate"
+          "fr": "un ballon",
+          "zh": "气球",
+          "en": "balloon"
         },
         {
-          "fr": "une chauve-souris",
-          "zh": "蝙蝠",
-          "en": "bat"
+          "fr": "un cyclone",
+          "zh": "气旋",
+          "en": "cyclone"
         },
         {
-          "fr": "un cri",
-          "zh": "叫声",
-          "en": "call, cry"
+          "fr": "un lâcher",
+          "zh": "放飞",
+          "en": "release, launch"
         },
         {
-          "fr": "le mode de vie",
-          "zh": "生活方式",
-          "en": "way of life"
+          "fr": "en moyenne",
+          "zh": "平均",
+          "en": "on average"
+        },
+        {
+          "fr": "au large de",
+          "zh": "在……近海",
+          "en": "off the coast of"
         }
       ],
       "question": {
-        "prompt": "Quand le cœur des femelles chauves-souris accélère-t-il ?",
+        "prompt": "Combien de jours les ballons ont-ils volé en moyenne ?",
         "choices": [
-          "Quand elles chassent la nuit",
-          "Quand elles entendent n'importe quel bruit",
-          "Quand elles dorment",
-          "Quand elles entendent les cris de leurs propres petits"
+          "Deux jours",
+          "Quatre jours",
+          "Huit jours",
+          "Trente jours"
         ],
-        "answerIndex": 3,
-        "explanationZh": "原文：quand elles entendent les cris de leurs petits, et uniquement les leurs。"
+        "answerIndex": 2,
+        "explanationZh": "原文：En moyenne, les ballons ont volé 8 jours。"
       },
       "explain": {
-        "styleZh": "科普推文：第一句陈述研究发现，并用补充成分强调“只对自己的孩子”；第二句用条件式提出可能的解释。",
+        "styleZh": "航天机构推文：先用一个问句引起好奇，再用被动语态介绍测试情况，最后给出平均数据作为结果。",
         "sentences": [
           {
-            "fr": "Le rythme cardiaque des femelles chauves-souris accélère quand elles entendent les cris de leurs petits, et uniquement les leurs.",
-            "zh": "雌蝙蝠听到自己幼崽的叫声时心率会加快，而且只对自己的幼崽如此。",
-            "structureZh": "主干 Le rythme cardiaque accélère，accélérer 在这里是不及物动词“加快”。quand 引导时间从句，elles 指 femelles。et uniquement les leurs 是补充说明，les leurs 是主有代词，代替 leurs petits，强调“仅仅是她们自己的”。chauves-souris 是复合名词，复数两部分都加 s。",
+            "fr": "Un ballon qui se laisse porter par les vents vers le cœur des cyclones ?",
+            "zh": "一个任由风把自己带向气旋中心的气球？",
+            "structureZh": "省略句式的问句，没有主句动词，只有名词 Un ballon 加关系从句 qui se laisse porter…，用来吸引读者好奇。se laisser + 不定式 表示“任由自己被……”，这里 se laisse porter par les vents 即“随风飘”。le cœur des cyclones 中 des = de + les 的缩合。",
             "points": [
               {
-                "fr": "le rythme cardiaque",
-                "zh": "心率"
+                "fr": "se laisser porter par qch",
+                "zh": "任由……带着走，随……飘"
               },
               {
-                "fr": "une chauve-souris",
-                "zh": "蝙蝠（复数 chauves-souris）"
+                "fr": "le cœur de qch",
+                "zh": "……的中心、核心"
               },
               {
-                "fr": "les leurs",
-                "zh": "她们自己的（主有代词，代替 leurs petits）"
-              },
-              {
-                "fr": "accélérer",
-                "zh": "加快，加速"
-              },
-              {
-                "fr": "les petits",
-                "zh": "幼崽"
+                "fr": "un cyclone",
+                "zh": "气旋，热带风暴"
               }
             ]
           },
           {
-            "fr": "Cette réaction pourrait être liée à leur mode de vie ...",
-            "zh": "这种反应可能与它们的生活方式有关……",
-            "structureZh": "pourrait 是 pouvoir 的条件式现在时，表示推测、不确定，科学报道用它来避免下定论。être lié à qch 表示“与……有关”，liée 与阴性主语 réaction 配合。句末省略号制造悬念，引导读者点开文章。",
+            "fr": "Développé au CNES, Physalia a été testé lors de 8 lâchers au large des Canaries.",
+            "zh": "由法国国家空间研究中心研制的 Physalia 在加那利群岛附近海域进行了8次放飞测试。",
+            "structureZh": "主干 Physalia a été testé，是被动语态的复合过去时（avoir été + 过去分词），强调测试已经完成。句首 Développé au CNES 是过去分词短语，作同位语修饰主语 Physalia，相当于 qui a été développé au CNES。au = à + le 的缩合。lors de 意为“在……期间”。",
             "points": [
               {
-                "fr": "pouvoir au conditionnel (pourrait)",
-                "zh": "条件式表示推测：可能……"
+                "fr": "développé (participe passé en tête de phrase)",
+                "zh": "句首过去分词短语，修饰主语，表示被动"
               },
               {
-                "fr": "être lié à qch",
-                "zh": "与……有关"
+                "fr": "être testé (voix passive)",
+                "zh": "被测试；被动语态"
               },
               {
-                "fr": "le mode de vie",
-                "zh": "生活方式"
+                "fr": "lors de qch",
+                "zh": "在……时候，在……期间"
+              },
+              {
+                "fr": "un lâcher",
+                "zh": "（气球等的）放飞"
+              },
+              {
+                "fr": "au large de",
+                "zh": "在……附近的海面上"
+              }
+            ]
+          },
+          {
+            "fr": "En moyenne, les ballons ont volé 8 jours et atteint le milieu de l’Atlantique.",
+            "zh": "这些气球平均飞行了8天，并到达了大西洋中部。",
+            "structureZh": "主干 les ballons ont volé … et atteint …，两个动词共用助动词 ont，都是复合过去时，表示已完成的结果。atteint 是 atteindre 的过去分词。8 jours 直接作时间状语，不加介词。en moyenne 意为“平均”。",
+            "points": [
+              {
+                "fr": "en moyenne",
+                "zh": "平均（来说）"
+              },
+              {
+                "fr": "atteindre qch",
+                "zh": "到达，达到"
+              },
+              {
+                "fr": "le milieu de qch",
+                "zh": "……的中间、中部"
               }
             ]
           }
@@ -202,1018 +122,1124 @@
       }
     },
     {
-      "postId": "2130217848547226035",
-      "url": "https://x.com/Sciences_Avenir/status/2130217848547226035",
+      "postId": "2130543146475868436",
+      "url": "https://x.com/Sciences_Avenir/status/2130543146475868436",
       "author": "Sciences_Avenir",
-      "postedAt": "2026-12-08T08:28:07Z",
-      "excerpt": "Les médicaments analogues du GLP-1 présentent, lorsqu’ils sont utilisés conformément aux recommandations, un rapport bénéfices-risques jugé favorable par l’ANSM. Mais elle alerte sur certains effets indésirables parfois graves.",
-      "level": "B2",
+      "postedAt": "2026-12-09T06:00:44Z",
+      "excerpt": "S'occuper de ses petits-enfants ne serait pas qu'un plaisir familial, mais également un atout pour mieux vieillir. Des études ont mis en évidence ses effets protecteurs sur la cognition, le corps et le lien social.",
+      "level": "B1",
       "topic": "santé",
-      "summaryZh": "《科学与未来》：法国药监机构ANSM认为，按建议使用时GLP-1类似物药物获益大于风险，但也提醒注意某些有时严重的不良反应。",
-      "summaryEn": "Sciences et Avenir: France's medicines agency ANSM judges GLP-1 analogue drugs to have a favourable benefit-risk balance when used as recommended, but warns of some sometimes serious side effects.",
+      "summaryZh": "《科学与未来》：照顾孙辈可能不只是家庭乐趣，也有助于更好地变老。研究显示，它对认知能力、身体健康和社会联系都有保护作用。",
+      "summaryEn": "Sciences et Avenir: looking after grandchildren may be more than a family pleasure; studies show protective effects on cognition, the body and social ties, helping people age better.",
       "vocab": [
         {
-          "fr": "un médicament",
-          "zh": "药物",
-          "en": "medicine"
+          "fr": "s'occuper de",
+          "zh": "照顾",
+          "en": "to take care of"
         },
         {
-          "fr": "le rapport bénéfices-risques",
-          "zh": "获益风险比",
-          "en": "benefit-risk balance"
+          "fr": "les petits-enfants",
+          "zh": "孙辈",
+          "en": "grandchildren"
         },
         {
-          "fr": "conformément à",
-          "zh": "按照",
-          "en": "in accordance with"
+          "fr": "un atout",
+          "zh": "优势",
+          "en": "an asset"
         },
         {
-          "fr": "un effet indésirable",
-          "zh": "不良反应",
-          "en": "side effect"
+          "fr": "vieillir",
+          "zh": "变老",
+          "en": "to age"
         },
+        {
+          "fr": "mettre en évidence",
+          "zh": "揭示",
+          "en": "to highlight, to show"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le post, s'occuper de ses petits-enfants serait aussi…",
+        "choices": [
+          "une source de stress",
+          "un atout pour mieux vieillir",
+          "une obligation légale",
+          "un risque pour la santé"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：mais également un atout pour mieux vieillir（也是更好地变老的优势）。"
+      },
+      "explain": {
+        "styleZh": "科普推文：第一句用条件式谨慎地提出观点，第二句用研究结果作为依据。",
+        "sentences": [
+          {
+            "fr": "S'occuper de ses petits-enfants ne serait pas qu'un plaisir familial, mais également un atout pour mieux vieillir.",
+            "zh": "照顾孙辈可能不仅是一种家庭乐趣，还是更健康地变老的一大优势。",
+            "structureZh": "主语是不定式短语 S'occuper de ses petits-enfants。ne serait pas que 是 ne … que（仅仅）的否定形式，意为“不只是”，与后面的 mais également 呼应。serait 是 être 的条件式现在时，新闻和科普中常用条件式表示“据说、可能”，表达未完全证实的信息。S' 是 se 的省音。",
+            "points": [
+              {
+                "fr": "s'occuper de qn",
+                "zh": "照顾某人"
+              },
+              {
+                "fr": "ne serait pas que + nom",
+                "zh": "不只是……（ne … que 的否定）"
+              },
+              {
+                "fr": "conditionnel (serait) pour une information non confirmée",
+                "zh": "条件式表示据说、尚待证实"
+              },
+              {
+                "fr": "un atout",
+                "zh": "优势，王牌"
+              },
+              {
+                "fr": "vieillir",
+                "zh": "变老"
+              }
+            ]
+          },
+          {
+            "fr": "Des études ont mis en évidence ses effets protecteurs sur la cognition, le corps et le lien social.",
+            "zh": "多项研究已经证明了它对认知、身体和社会联系的保护作用。",
+            "structureZh": "主干 Des études ont mis en évidence ses effets，复合过去时表示研究已经得出的结论。mettre en évidence 意为“揭示、证明”。ses 指前一句的 s'occuper de ses petits-enfants 这件事。sur 引出作用的对象，后面三个名词并列。",
+            "points": [
+              {
+                "fr": "mettre en évidence qch",
+                "zh": "揭示，证明某事"
+              },
+              {
+                "fr": "un effet protecteur sur qch",
+                "zh": "对……的保护作用"
+              },
+              {
+                "fr": "la cognition",
+                "zh": "认知（能力）"
+              },
+              {
+                "fr": "le lien social",
+                "zh": "社会联系，人际纽带"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130551086943510669",
+      "url": "https://x.com/Sciences_Avenir/status/2130551086943510669",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-09T06:32:17Z",
+      "excerpt": "Des vagues de froid intense sont à risque de s'abattre en Europe, en Amérique du Nord et en Asie. En cause une perturbation du vortex polaire, un système de vents puissants au dessus de l'Arctique",
+      "level": "B2",
+      "topic": "météo",
+      "summaryZh": "《科学与未来》：强烈寒潮可能袭击欧洲、北美和亚洲，原因是极地涡旋受到扰动。极地涡旋是北极上空的强风系统。",
+      "summaryEn": "Sciences et Avenir: intense cold waves could hit Europe, North America and Asia, caused by a disruption of the polar vortex, a system of strong winds above the Arctic.",
+      "vocab": [
+        {
+          "fr": "une vague de froid",
+          "zh": "寒潮",
+          "en": "cold wave"
+        },
+        {
+          "fr": "s'abattre",
+          "zh": "突然降临",
+          "en": "to strike, to hit"
+        },
+        {
+          "fr": "le vortex polaire",
+          "zh": "极地涡旋",
+          "en": "polar vortex"
+        },
+        {
+          "fr": "une perturbation",
+          "zh": "扰动",
+          "en": "disruption"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'est-ce que le vortex polaire, d'après le post ?",
+        "choices": [
+          "Un courant marin chaud",
+          "Un nuage de pollution",
+          "Un glacier de l'Arctique",
+          "Un système de vents puissants au-dessus de l'Arctique"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：le vortex polaire, un système de vents puissants au dessus de l'Arctique。"
+      },
+      "explain": {
+        "styleZh": "科普天气推文：第一句陈述风险，第二句是省略动词的名词句，用 En cause 引出原因。",
+        "sentences": [
+          {
+            "fr": "Des vagues de froid intense sont à risque de s'abattre en Europe, en Amérique du Nord et en Asie.",
+            "zh": "强烈的寒潮可能袭击欧洲、北美和亚洲。",
+            "structureZh": "主干 Des vagues de froid … sont à risque de s'abattre，être à risque de + 不定式 表示“有……的风险、可能……”。s'abattre 是代词式动词，指灾害、天气“突然降临、袭击”。en Europe / en Amérique du Nord / en Asie 用 en 加阴性国家或洲名表示地点。",
+            "points": [
+              {
+                "fr": "une vague de froid",
+                "zh": "寒潮"
+              },
+              {
+                "fr": "être à risque de + inf.",
+                "zh": "有……的风险，可能会……"
+              },
+              {
+                "fr": "s'abattre sur / en",
+                "zh": "（灾害、天气）突然降临，袭击"
+              },
+              {
+                "fr": "intense",
+                "zh": "强烈的"
+              }
+            ]
+          },
+          {
+            "fr": "En cause une perturbation du vortex polaire, un système de vents puissants au dessus de l'Arctique",
+            "zh": "原因是极地涡旋受到扰动，极地涡旋是北极上空的一个强风系统。",
+            "structureZh": "省略句：En cause 置于句首，相当于 La cause est … 或 Ce qui est en cause, c'est …，新闻中常这样简洁地交代原因。逗号后的 un système de vents puissants … 是同位语，解释 vortex polaire 是什么。au dessus de 意为“在……上方”（标准写法常为 au-dessus de）。",
+            "points": [
+              {
+                "fr": "en cause + nom",
+                "zh": "原因在于……（新闻省略句）"
+              },
+              {
+                "fr": "une perturbation",
+                "zh": "扰动，扰乱"
+              },
+              {
+                "fr": "le vortex polaire",
+                "zh": "极地涡旋"
+              },
+              {
+                "fr": "au-dessus de",
+                "zh": "在……上方"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130316706492932555",
+      "url": "https://x.com/StatCan_fra/status/2130316706492932555",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-08T15:00:56Z",
+      "excerpt": "En octobre 2026, les exportations de marchandises du Canada ont affiché une baisse de 1,6 % et les importations ont enregistré un léger recul de 0,2 %.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "加拿大统计局：2026年10月，加拿大商品出口下降1.6%，进口小幅下降0.2%。",
+      "summaryEn": "Statistics Canada: in October 2026, Canada's merchandise exports fell 1.6% and imports edged down 0.2%.",
+      "vocab": [
+        {
+          "fr": "les exportations",
+          "zh": "出口",
+          "en": "exports"
+        },
+        {
+          "fr": "les importations",
+          "zh": "进口",
+          "en": "imports"
+        },
+        {
+          "fr": "une baisse",
+          "zh": "下降",
+          "en": "a decrease"
+        },
+        {
+          "fr": "un recul",
+          "zh": "回落",
+          "en": "a decline"
+        },
+        {
+          "fr": "des marchandises",
+          "zh": "商品",
+          "en": "goods"
+        }
+      ],
+      "question": {
+        "prompt": "De combien les exportations de marchandises du Canada ont-elles baissé en octobre 2026 ?",
+        "choices": [
+          "0,2 %",
+          "1,6 %",
+          "2,6 %",
+          "16 %"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：les exportations … ont affiché une baisse de 1,6 %；0,2 % 是进口的降幅。"
+      },
+      "explain": {
+        "styleZh": "统计局数据公告：一句话用两个并列分句分别给出出口和进口的变化百分比。",
+        "sentences": [
+          {
+            "fr": "En octobre 2026, les exportations de marchandises du Canada ont affiché une baisse de 1,6 % et les importations ont enregistré un léger recul de 0,2 %.",
+            "zh": "2026年10月，加拿大商品出口下降了1.6%，进口小幅回落了0.2%。",
+            "structureZh": "句首 En octobre 2026 是时间状语。两个并列分句由 et 连接：les exportations … ont affiché une baisse 和 les importations ont enregistré un léger recul，都用复合过去时陈述已经发生的统计结果。afficher 和 enregistrer 在经济新闻中都表示“显示、录得”。注意法语用逗号作小数点（1,6 %），百分号前有空格。du Canada 中 du = de + le。",
+            "points": [
+              {
+                "fr": "afficher une baisse de",
+                "zh": "显示下降了……"
+              },
+              {
+                "fr": "enregistrer un recul de",
+                "zh": "录得回落……"
+              },
+              {
+                "fr": "les exportations / les importations",
+                "zh": "出口 / 进口"
+              },
+              {
+                "fr": "des marchandises",
+                "zh": "商品，货物"
+              },
+              {
+                "fr": "léger",
+                "zh": "轻微的，小幅的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130561579213000824",
+      "url": "https://x.com/LeTemps/status/2130561579213000824",
+      "author": "LeTemps",
+      "postedAt": "2026-12-09T07:13:59Z",
+      "excerpt": "CHRONIQUE. Découvrir un pays en dehors des circuits imposés, l’idée fait rêver. L’ennui, réalise notre chroniqueuse, c’est que le «backpacker» passe souvent plus de temps à régler des aspects pratiques qu’à s’évader",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "《时报》专栏：避开固定线路去探索一个国家令人向往，但专栏作者发现，背包客往往花更多时间处理实际琐事，而不是真正放松逃离。",
+      "summaryEn": "Le Temps column: discovering a country off the beaten track sounds like a dream, but backpackers often spend more time sorting out practical issues than actually escaping.",
+      "vocab": [
+        {
+          "fr": "une chronique",
+          "zh": "专栏",
+          "en": "column"
+        },
+        {
+          "fr": "un circuit",
+          "zh": "线路，行程",
+          "en": "a tour route"
+        },
+        {
+          "fr": "l'ennui",
+          "zh": "麻烦，问题",
+          "en": "the trouble"
+        },
+        {
+          "fr": "régler",
+          "zh": "处理",
+          "en": "to sort out"
+        },
+        {
+          "fr": "s'évader",
+          "zh": "逃离，放松",
+          "en": "to escape"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la chroniqueuse, à quoi le backpacker passe-t-il souvent beaucoup de temps ?",
+        "choices": [
+          "À régler des aspects pratiques",
+          "À visiter des musées",
+          "À dormir à l'hôtel",
+          "À travailler en ligne"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：passe souvent plus de temps à régler des aspects pratiques qu’à s’évader。"
+      },
+      "explain": {
+        "styleZh": "报纸专栏导语：先用 CHRONIQUE 标明栏目，再提出一个美好的想法，最后用 L'ennui, c'est que 点出反差。",
+        "sentences": [
+          {
+            "fr": "CHRONIQUE.",
+            "zh": "专栏。",
+            "structureZh": "栏目标签，单独一个名词加句号，告诉读者这是一篇专栏文章（chronique），带有作者个人观点。",
+            "points": [
+              {
+                "fr": "une chronique",
+                "zh": "专栏，专栏文章"
+              }
+            ]
+          },
+          {
+            "fr": "Découvrir un pays en dehors des circuits imposés, l’idée fait rêver.",
+            "zh": "在规定好的旅游线路之外去发现一个国家，这个想法令人向往。",
+            "structureZh": "句首不定式短语 Découvrir un pays en dehors des circuits imposés 是被提前强调的内容，后面用 l’idée 复指它，这是口语和新闻常见的“前置+复指”结构。主干 l’idée fait rêver，faire + 不定式 是使役结构，“让人做梦”即“令人向往”。des = de + les。",
+            "points": [
+              {
+                "fr": "en dehors de qch",
+                "zh": "在……之外"
+              },
+              {
+                "fr": "un circuit imposé",
+                "zh": "规定线路，固定行程"
+              },
+              {
+                "fr": "faire rêver (qn)",
+                "zh": "令人向往，让人憧憬"
+              }
+            ]
+          },
+          {
+            "fr": "L’ennui, réalise notre chroniqueuse, c’est que le «backpacker» passe souvent plus de temps à régler des aspects pratiques qu’à s’évader",
+            "zh": "我们的专栏作者意识到，麻烦在于“背包客”花在处理实际琐事上的时间，往往比用来放松逃离的时间还多。",
+            "structureZh": "主干 L’ennui, c’est que + 从句，意为“麻烦的是……”，c’est 复指 L’ennui。réalise notre chroniqueuse 是插入语，主谓倒装，类似引语中的 dit-il。从句中 passer du temps à + 不定式 表示“花时间做某事”，plus de temps à … qu’à … 构成比较。s’évader 是代词式动词，本义“逃走”，这里引申为“摆脱日常、放松心情”。",
+            "points": [
+              {
+                "fr": "L'ennui, c'est que…",
+                "zh": "麻烦的是……，问题在于……"
+              },
+              {
+                "fr": "passer du temps à + inf.",
+                "zh": "花时间做某事"
+              },
+              {
+                "fr": "plus de … à + inf. qu'à + inf.",
+                "zh": "花在……上比花在……上更多"
+              },
+              {
+                "fr": "régler qch",
+                "zh": "处理，解决某事"
+              },
+              {
+                "fr": "s'évader",
+                "zh": "逃离；（引申）放松，摆脱日常"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130477567031263603",
+      "url": "https://x.com/LeTemps/status/2130477567031263603",
+      "author": "LeTemps",
+      "postedAt": "2026-12-09T01:40:08Z",
+      "excerpt": "Privé de soutien fédéral, le rapport du NOAA a finalement été réalisé sous la supervision de l'Union américaine de géophysique. Il met en lumière «des changements profonds en Arctique», avec notamment un «verdissement» des terres",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "《时报》：失去联邦支持后，美国NOAA的北极报告最终在美国地球物理学会监督下完成，报告指出北极正经历深刻变化，包括陆地“变绿”。",
+      "summaryEn": "Le Temps: deprived of federal support, NOAA's report was finally produced under the American Geophysical Union; it highlights deep changes in the Arctic, including a greening of the land.",
+      "vocab": [
+        {
+          "fr": "privé de",
+          "zh": "缺少",
+          "en": "deprived of"
+        },
+        {
+          "fr": "la supervision",
+          "zh": "监督",
+          "en": "supervision"
+        },
+        {
+          "fr": "mettre en lumière",
+          "zh": "揭示",
+          "en": "to shed light on"
+        },
+        {
+          "fr": "le verdissement",
+          "zh": "变绿",
+          "en": "greening"
+        },
+        {
+          "fr": "profond",
+          "zh": "深刻的",
+          "en": "profound"
+        }
+      ],
+      "question": {
+        "prompt": "Sous la supervision de qui le rapport a-t-il été réalisé ?",
+        "choices": [
+          "La Maison-Blanche",
+          "Le Congrès américain",
+          "L'Union américaine de géophysique",
+          "L'ONU"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：sous la supervision de l'Union américaine de géophysique。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：第一句交代报告的完成背景，第二句用引号引出报告的核心发现。",
+        "sentences": [
+          {
+            "fr": "Privé de soutien fédéral, le rapport du NOAA a finalement été réalisé sous la supervision de l'Union américaine de géophysique.",
+            "zh": "由于失去了联邦政府的支持，美国国家海洋和大气管理局（NOAA）的报告最终在美国地球物理学会的监督下完成。",
+            "structureZh": "句首 Privé de soutien fédéral 是过去分词短语，修饰主语 le rapport，表示原因（“因为被剥夺了……”）。主干 le rapport … a été réalisé，是被动语态的复合过去时。finalement 表示“最终，结果还是”。sous la supervision de 意为“在……的监督下”。",
+            "points": [
+              {
+                "fr": "privé de qch",
+                "zh": "被剥夺……的，缺少……的"
+              },
+              {
+                "fr": "être réalisé (voix passive)",
+                "zh": "被完成；被动语态"
+              },
+              {
+                "fr": "sous la supervision de",
+                "zh": "在……的监督下"
+              },
+              {
+                "fr": "finalement",
+                "zh": "最终，结果"
+              }
+            ]
+          },
+          {
+            "fr": "Il met en lumière «des changements profonds en Arctique», avec notamment un «verdissement» des terres",
+            "zh": "报告揭示了“北极的深刻变化”，其中特别包括陆地的“变绿”。",
+            "structureZh": "Il 指上一句的 le rapport。mettre en lumière 意为“揭示、凸显”，直陈式现在时。引号内是报告原话。avec notamment … 补充具体例子，notamment 意为“尤其是、特别是”。verdissement 来自动词 verdir（变绿），指冻土融化后植被增多。",
+            "points": [
+              {
+                "fr": "mettre en lumière qch",
+                "zh": "揭示，突出某事"
+              },
+              {
+                "fr": "notamment",
+                "zh": "尤其，特别是"
+              },
+              {
+                "fr": "le verdissement",
+                "zh": "变绿，绿化"
+              },
+              {
+                "fr": "profond",
+                "zh": "深刻的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130543849907114202",
+      "url": "https://x.com/LeTemps/status/2130543849907114202",
+      "author": "LeTemps",
+      "postedAt": "2026-12-09T06:03:32Z",
+      "excerpt": "Le brouillard hivernal qui enveloppe le Plateau depuis plusieurs jours illustre les limites des algorithmes, qui peinent à anticiper l’ouverture du couvert nuageux. Une perturbation atlantique devrait toutefois le chasser...",
+      "level": "B2",
+      "topic": "météo",
+      "summaryZh": "《时报》：连日笼罩瑞士高原的冬雾显示出算法的局限，它们难以预测云层何时散开。不过，一股大西洋扰动预计会把雾驱散。",
+      "summaryEn": "Le Temps: the winter fog covering the Swiss Plateau for days shows the limits of algorithms, which struggle to predict when the clouds will open; an Atlantic disturbance should clear it.",
+      "vocab": [
+        {
+          "fr": "le brouillard",
+          "zh": "雾",
+          "en": "fog"
+        },
+        {
+          "fr": "envelopper",
+          "zh": "笼罩",
+          "en": "to envelop"
+        },
+        {
+          "fr": "peiner à",
+          "zh": "难以",
+          "en": "to struggle to"
+        },
+        {
+          "fr": "le couvert nuageux",
+          "zh": "云层",
+          "en": "cloud cover"
+        },
+        {
+          "fr": "chasser",
+          "zh": "驱散",
+          "en": "to drive away"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'est-ce qui devrait chasser le brouillard ?",
+        "choices": [
+          "Un vent du nord",
+          "Une perturbation atlantique",
+          "Une vague de chaleur",
+          "Les algorithmes"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Une perturbation atlantique devrait toutefois le chasser，le 指 brouillard。"
+      },
+      "explain": {
+        "styleZh": "天气新闻导语：第一句用关系从句描述浓雾并点出天气预报算法的局限，第二句用条件式预告天气变化，省略号表示正文未完。",
+        "sentences": [
+          {
+            "fr": "Le brouillard hivernal qui enveloppe le Plateau depuis plusieurs jours illustre les limites des algorithmes, qui peinent à anticiper l’ouverture du couvert nuageux.",
+            "zh": "几天来笼罩瑞士高原地区的冬季浓雾，显示出算法的局限：它们很难预测云层何时散开。",
+            "structureZh": "主干 Le brouillard hivernal … illustre les limites des algorithmes。第一个 qui 从句修饰 brouillard，depuis plusieurs jours 配直陈式现在时 enveloppe，表示持续到现在的状态。逗号后的第二个 qui 从句修饰 algorithmes，补充说明。peiner à + 不定式 表示“难以做某事”。le Plateau 指瑞士中部高原。",
+            "points": [
+              {
+                "fr": "le brouillard",
+                "zh": "雾"
+              },
+              {
+                "fr": "envelopper qch",
+                "zh": "笼罩，包围"
+              },
+              {
+                "fr": "depuis + durée + présent",
+                "zh": "从……以来一直（现在时表持续）"
+              },
+              {
+                "fr": "peiner à + inf.",
+                "zh": "难以做某事，费力做某事"
+              },
+              {
+                "fr": "le couvert nuageux",
+                "zh": "云层，云量"
+              }
+            ]
+          },
+          {
+            "fr": "Une perturbation atlantique devrait toutefois le chasser...",
+            "zh": "不过，一股来自大西洋的扰动天气系统应该会把它驱散……",
+            "structureZh": "devrait 是 devoir 的条件式现在时，表示“预计、应该会”，是天气预报常用的推测语气。toutefois 意为“然而、不过”，表示转折。le 是直接宾语代词，指前一句的 le brouillard，放在不定式 chasser 前。省略号说明原文在这里被截断。",
+            "points": [
+              {
+                "fr": "devoir au conditionnel (devrait)",
+                "zh": "条件式表示预计、应该会"
+              },
+              {
+                "fr": "toutefois",
+                "zh": "然而，不过"
+              },
+              {
+                "fr": "chasser qch",
+                "zh": "驱散，赶走"
+              },
+              {
+                "fr": "une perturbation atlantique",
+                "zh": "来自大西洋的低压扰动"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130529120413265953",
+      "url": "https://x.com/ONU_fr/status/2130529120413265953",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-09T05:05:00Z",
+      "excerpt": "Mercredi, c'est la Journée internationale de lutte contre la corruption. Cette dernière prive les communautés de leurs ressources, alimente l'injustice et l'instabilité, et affaiblit les institutions.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "联合国：12月9日（星期三）是国际反腐败日。腐败剥夺社区资源，助长不公和动荡，并削弱各类机构。",
+      "summaryEn": "UN: Wednesday is International Anti-Corruption Day. Corruption deprives communities of their resources, fuels injustice and instability, and weakens institutions.",
+      "vocab": [
+        {
+          "fr": "la corruption",
+          "zh": "腐败",
+          "en": "corruption"
+        },
+        {
+          "fr": "la lutte",
+          "zh": "斗争",
+          "en": "the fight"
+        },
+        {
+          "fr": "priver de",
+          "zh": "剥夺",
+          "en": "to deprive of"
+        },
+        {
+          "fr": "alimenter",
+          "zh": "助长",
+          "en": "to fuel"
+        },
+        {
+          "fr": "affaiblir",
+          "zh": "削弱",
+          "en": "to weaken"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le post, que fait la corruption aux institutions ?",
+        "choices": [
+          "Elle les renforce",
+          "Elle les modernise",
+          "Elle les affaiblit",
+          "Elle les finance"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：et affaiblit les institutions（削弱机构）。"
+      },
+      "explain": {
+        "styleZh": "国际日宣传推文：第一句点明纪念日，第二句用三个并列动词列举腐败的危害。",
+        "sentences": [
+          {
+            "fr": "Mercredi, c'est la Journée internationale de lutte contre la corruption.",
+            "zh": "星期三是国际反腐败日。",
+            "structureZh": "c'est 引出名词，介绍当天是什么日子。Mercredi 前不加冠词，表示“这个星期三”。lutte contre 意为“与……作斗争”，la Journée internationale de … 是国际日的固定命名方式。c' 是 ce 的省音。",
+            "points": [
+              {
+                "fr": "la lutte contre qch",
+                "zh": "与……的斗争"
+              },
+              {
+                "fr": "la Journée internationale de…",
+                "zh": "国际……日"
+              },
+              {
+                "fr": "la corruption",
+                "zh": "腐败，贿赂"
+              }
+            ]
+          },
+          {
+            "fr": "Cette dernière prive les communautés de leurs ressources, alimente l'injustice et l'instabilité, et affaiblit les institutions.",
+            "zh": "腐败剥夺社区的资源，助长不公和动荡，并削弱各类机构。",
+            "structureZh": "Cette dernière 意为“后者”，指上一句最后提到的阴性名词 la corruption。三个动词 prive / alimente / affaiblit 并列，都是直陈式现在时，表示普遍事实。priver qn de qch 意为“剥夺某人的某物”，de 后接被剥夺的东西。affaiblir 来自 faible（弱的）。",
+            "points": [
+              {
+                "fr": "cette dernière",
+                "zh": "后者（指前文最后提到的阴性名词）"
+              },
+              {
+                "fr": "priver qn de qch",
+                "zh": "剥夺某人的某物"
+              },
+              {
+                "fr": "alimenter qch",
+                "zh": "助长，加剧；（本义）供给"
+              },
+              {
+                "fr": "affaiblir qch",
+                "zh": "削弱"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130422165879046563",
+      "url": "https://x.com/ONUinfo/status/2130422165879046563",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-08T22:00:00Z",
+      "excerpt": "« L'enfant est guéri, il est joyeux. C'est ça, ma satisfaction. » À Cange, en Haïti, l'infirmière Fonkoze Marie-Nicole voit des enfants qui ne pouvaient pas s'asseoir se remettre à marcher après quelques semaines de soins.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "联合国新闻：在海地康热，护士玛丽-妮科尔看到原本无法坐起的孩子经过几周治疗后重新学会走路。她说，孩子痊愈并快乐就是她的满足。",
+      "summaryEn": "UN News: in Cange, Haiti, nurse Marie-Nicole sees children who could not sit up start walking again after a few weeks of care. A healed, happy child is her satisfaction, she says.",
+      "vocab": [
+        {
+          "fr": "guéri",
+          "zh": "痊愈的",
+          "en": "cured, healed"
+        },
+        {
+          "fr": "une infirmière",
+          "zh": "女护士",
+          "en": "a nurse"
+        },
+        {
+          "fr": "s'asseoir",
+          "zh": "坐下",
+          "en": "to sit"
+        },
+        {
+          "fr": "se remettre à",
+          "zh": "重新开始",
+          "en": "to start again"
+        },
+        {
+          "fr": "des soins",
+          "zh": "治疗",
+          "en": "care, treatment"
+        }
+      ],
+      "question": {
+        "prompt": "Après quelques semaines de soins, que font les enfants ?",
+        "choices": [
+          "Ils rentrent à l'école",
+          "Ils se remettent à marcher",
+          "Ils quittent Haïti",
+          "Ils deviennent infirmiers"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：voit des enfants … se remettre à marcher après quelques semaines de soins。"
+      },
+      "explain": {
+        "styleZh": "人物故事推文：先引用护士的话作为开头，再用一句话交代人物、地点和她看到的变化。",
+        "sentences": [
+          {
+            "fr": "« L'enfant est guéri, il est joyeux. C'est ça, ma satisfaction. »",
+            "zh": "“孩子痊愈了，他很快乐。这就是我的满足。”",
+            "structureZh": "直接引语，法语引号 « » 内外要留空格。est guéri 是 être + 过去分词，表示状态“已痊愈”。C'est ça, ma satisfaction 是口语中的强调结构：先用 ça 说出，再在逗号后补出所指的名词 ma satisfaction。",
+            "points": [
+              {
+                "fr": "être guéri",
+                "zh": "痊愈了（表示状态）"
+              },
+              {
+                "fr": "joyeux",
+                "zh": "快乐的，高兴的"
+              },
+              {
+                "fr": "c'est ça, ma satisfaction (mise en relief)",
+                "zh": "口语强调：这就是我的满足；satisfaction 意为满足、欣慰"
+              }
+            ]
+          },
+          {
+            "fr": "À Cange, en Haïti, l'infirmière Fonkoze Marie-Nicole voit des enfants qui ne pouvaient pas s'asseoir se remettre à marcher après quelques semaines de soins.",
+            "zh": "在海地的康热，Fonkoze 组织的护士玛丽-妮科尔看到，一些原本连坐都坐不起来的孩子，在接受几周治疗后重新开始走路。",
+            "structureZh": "主干 l'infirmière … voit des enfants … se remettre à marcher，voir qn + 不定式 表示“看到某人做某事”。qui ne pouvaient pas s'asseoir 是修饰 enfants 的关系从句，用未完成过去时描述过去的持续状态。Fonkoze 是海地的一个机构名，说明护士所属单位。en Haïti 中 Haïti 的 h 不送气但不省音，前面用 en。",
+            "points": [
+              {
+                "fr": "voit des enfants + inf. (voir qn faire qch)",
+                "zh": "看到某人做某事"
+              },
+              {
+                "fr": "se remettre à + inf.",
+                "zh": "重新开始做某事"
+              },
+              {
+                "fr": "s'asseoir",
+                "zh": "坐下"
+              },
+              {
+                "fr": "des soins",
+                "zh": "治疗，护理（常用复数）"
+              },
+              {
+                "fr": "imparfait (pouvaient) pour un état passé",
+                "zh": "未完成过去时表示过去的状态"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130610045859561886",
+      "url": "https://x.com/franceinfo/status/2130610045859561886",
+      "author": "franceinfo",
+      "postedAt": "2026-12-09T10:26:34Z",
+      "excerpt": "Les affiches publicitaires générées par l’intelligence artificielle se multiplient sur les marchés de Noël. Rapidité et moindre coût d’un côté, impact environnemental et humain de l’autre.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国新闻台：圣诞市集上AI生成的广告海报越来越多。商家看重快捷省钱，设计师却因此失去收入，有些游客觉得难看；蒙彼利埃和斯特拉斯堡已禁止或限制这类海报。",
+      "summaryEn": "franceinfo: AI-generated posters are spreading at Christmas markets. Stallholders like the speed and low cost, designers lose income, some visitors find them ugly, and some cities ban or limit them.",
+      "vocab": [
+        {
+          "fr": "une affiche",
+          "zh": "海报",
+          "en": "a poster"
+        },
+        {
+          "fr": "un graphiste",
+          "zh": "平面设计师",
+          "en": "graphic designer"
+        },
+        {
+          "fr": "un manque à gagner",
+          "zh": "收入损失",
+          "en": "a loss of earnings"
+        },
+        {
+          "fr": "moche",
+          "zh": "难看的（口语）",
+          "en": "ugly"
+        },
+        {
+          "fr": "bannir",
+          "zh": "禁止",
+          "en": "to ban"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le post, quel est l'avantage des affiches générées par l'IA ?",
+        "choices": [
+          "Leur impact environnemental",
+          "Leur qualité artistique",
+          "Leur rapidité et leur moindre coût",
+          "Leur origine locale"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：Rapidité et moindre coût d’un côté（一方面快捷且成本更低）。"
+      },
+      "explain": {
+        "styleZh": "新闻视频导语：第一句陈述现象，第二句是没有动词的对称名词句，用 d’un côté … de l’autre 对比利弊。",
+        "sentences": [
+          {
+            "fr": "Les affiches publicitaires générées par l’intelligence artificielle se multiplient sur les marchés de Noël.",
+            "zh": "由人工智能生成的广告海报在圣诞市集上越来越多。",
+            "structureZh": "主干 Les affiches publicitaires … se multiplient。générées par l’intelligence artificielle 是过去分词短语，作定语修饰 affiches，含被动意义，générées 与 affiches 阴性复数配合。se multiplier 是代词式动词，意为“增多”，直陈式现在时表示正在发展的趋势。",
+            "points": [
+              {
+                "fr": "générer qch",
+                "zh": "生成，产生"
+              },
+              {
+                "fr": "se multiplier",
+                "zh": "增多，倍增"
+              },
+              {
+                "fr": "une affiche publicitaire",
+                "zh": "广告海报"
+              },
+              {
+                "fr": "un marché de Noël",
+                "zh": "圣诞市集"
+              }
+            ]
+          },
+          {
+            "fr": "Rapidité et moindre coût d’un côté, impact environnemental et humain de l’autre.",
+            "zh": "一方面是快捷和成本更低，另一方面是对环境和人的影响。",
+            "structureZh": "省略句，没有动词，用 d’un côté … de l’autre（côté）构成对比：前半句列出优点，后半句列出代价。de l’autre 后省略了 côté。moindre 是 petit 的比较级形式之一，意为“较少的、较低的”，常用于抽象名词，如 moindre coût。",
+            "points": [
+              {
+                "fr": "d'un côté … de l'autre",
+                "zh": "一方面……另一方面"
+              },
+              {
+                "fr": "moindre",
+                "zh": "较小的，较少的（petit 的比较级）"
+              },
+              {
+                "fr": "la rapidité",
+                "zh": "快速，迅速"
+              },
+              {
+                "fr": "l'impact environnemental",
+                "zh": "环境影响"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130590890930418120",
+      "url": "https://x.com/franceinfo/status/2130590890930418120",
+      "author": "franceinfo",
+      "postedAt": "2026-12-09T09:10:27Z",
+      "excerpt": "Salut c’est Sarah, ça dit quoi ? Brad Smith, président de Microsoft, alerte sur les dangers liés à l’IA. Les agents discutent entre eux, dans un langage, le “neuralese”, que personne ne comprend véritablement. C’est le signe, selon lui, que l'intelligence artificielle est en train d'échapper au contrôle humain.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法国新闻台短视频：微软总裁布拉德·史密斯警告，AI智能体之间用人类看不懂的“Neuralese”交流，这说明AI正在脱离人类控制，他呼吁美国国会尽快监管AI发展。",
+      "summaryEn": "franceinfo: Microsoft president Brad Smith warns that AI agents talk to each other in Neuralese, which nobody understands, a sign AI is escaping human control; he urges Congress to regulate AI.",
+      "vocab": [
         {
           "fr": "alerter sur",
           "zh": "就……发出警告",
           "en": "to warn about"
+        },
+        {
+          "fr": "échapper à",
+          "zh": "摆脱",
+          "en": "to escape"
+        },
+        {
+          "fr": "encadrer",
+          "zh": "规范，监管",
+          "en": "to regulate"
+        },
+        {
+          "fr": "désobéir",
+          "zh": "不服从",
+          "en": "to disobey"
+        },
+        {
+          "fr": "être en retard sur",
+          "zh": "落后于",
+          "en": "to lag behind"
         }
       ],
       "question": {
-        "prompt": "Que dit l'ANSM des médicaments analogues du GLP-1 ?",
+        "prompt": "Comment s'appelle le langage utilisé par les agents IA ?",
         "choices": [
-          "Leur rapport bénéfices-risques est favorable s'ils sont bien utilisés",
-          "Ils doivent être interdits immédiatement",
-          "Ils n'ont aucun effet indésirable",
-          "Ils sont réservés aux sportifs"
+          "Le neuralese",
+          "Le copilote",
+          "Le numérique",
+          "Le binaire"
         ],
         "answerIndex": 0,
-        "explanationZh": "原文：rapport bénéfices-risques jugé favorable，但前提是 utilisés conformément aux recommandations。"
+        "explanationZh": "原文：dans un langage, le “neuralese”, que personne ne comprend véritablement。"
       },
       "explain": {
-        "styleZh": "健康科普推文：第一句用插入的被动从句交代前提，给出药监机构的总体评价；第二句用 Mais 转折提出警示。",
+        "styleZh": "短视频栏目推文：先用口语化的问候开场，再陈述人物的警告，接着解释现象，最后用 selon lui 转述他的判断。",
         "sentences": [
           {
-            "fr": "Les médicaments analogues du GLP-1 présentent, lorsqu’ils sont utilisés conformément aux recommandations, un rapport bénéfices-risques jugé favorable par l’ANSM.",
-            "zh": "法国国家药品与健康产品安全局（ANSM）认为，在按建议使用的情况下，GLP-1类似物药物的获益风险比是有利的。",
-            "structureZh": "主干 Les médicaments présentent un rapport bénéfices-risques。lorsqu'ils sont utilisés… 是插在动词和宾语之间的时间/条件从句，用逗号隔开，sont utilisés 是被动语态。conformément à 表示“按照”。jugé favorable par l'ANSM 是过去分词短语，修饰 rapport，par 引出施动者。lorsqu' 是 lorsque 在元音前的省音。",
+            "fr": "Salut c’est Sarah, ça dit quoi ?",
+            "zh": "大家好，我是萨拉，最近怎么样？",
+            "structureZh": "口语问候，是 franceinfo 短视频栏目的开场白。c’est = ce + est 的省音，用来自我介绍。ça dit quoi ? 是年轻人常用的俚语，相当于 quoi de neuf ?（有什么新鲜事、最近怎么样）。问号前有空格，这是法语标点规则。",
             "points": [
               {
-                "fr": "présenter qch",
-                "zh": "呈现出，具有（不只是“介绍”）"
+                "fr": "ça dit quoi ?",
+                "zh": "（俚语）最近怎么样？相当于 quoi de neuf ?"
               },
               {
-                "fr": "lorsque + indicatif",
-                "zh": "当……时（比 quand 正式）"
-              },
-              {
-                "fr": "conformément à qch",
-                "zh": "按照，依照"
-              },
-              {
-                "fr": "le rapport bénéfices-risques",
-                "zh": "获益风险比"
-              },
-              {
-                "fr": "juger qch favorable",
-                "zh": "认为……是有利的"
+                "fr": "salut",
+                "zh": "你好（非正式）"
               }
             ]
           },
           {
-            "fr": "Mais elle alerte sur certains effets indésirables parfois graves.",
-            "zh": "但它也提醒注意某些有时很严重的不良反应。",
-            "structureZh": "elle 指上一句的 l'ANSM（阴性）。alerter sur qch 表示“就……发出警示”。Mais 与上一句形成转折：总体有利，但有风险。parfois graves 修饰 effets indésirables，parfois 弱化程度。",
+            "fr": "Brad Smith, président de Microsoft, alerte sur les dangers liés à l’IA.",
+            "zh": "微软总裁布拉德·史密斯就人工智能的危险发出警告。",
+            "structureZh": "主干 Brad Smith alerte sur les dangers。逗号之间的 président de Microsoft 是同位语，职务名称前不加冠词。alerter sur qch 表示“就……发出警告”。liés à l’IA 是过去分词短语，修饰 dangers，liés 与 dangers 阳性复数配合。",
             "points": [
               {
                 "fr": "alerter sur qch",
                 "zh": "就……发出警告"
               },
               {
-                "fr": "un effet indésirable",
-                "zh": "不良反应，副作用"
+                "fr": "liés à qch (être lié à)",
+                "zh": "与……有关的"
               },
               {
-                "fr": "parfois",
-                "zh": "有时"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130208146899734605",
-      "url": "https://x.com/Sciences_Avenir/status/2130208146899734605",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-08T07:49:34Z",
-      "excerpt": "Quarante-deux pages perdues de l'un des plus anciens manuscrits des lettres de Paul, le Codex H, ont été reconstituées par des scientifiques.",
-      "level": "B1",
-      "topic": "culture",
-      "summaryZh": "《科学与未来》：保罗书信最古老的手抄本之一《H抄本》中遗失的42页，已被科学家复原。",
-      "summaryEn": "Sciences et Avenir: scientists have reconstructed 42 lost pages of the Codex H, one of the oldest manuscripts of Paul's letters.",
-      "vocab": [
-        {
-          "fr": "un manuscrit",
-          "zh": "手抄本",
-          "en": "manuscript"
-        },
-        {
-          "fr": "reconstituer",
-          "zh": "复原",
-          "en": "to reconstruct"
-        },
-        {
-          "fr": "perdu",
-          "zh": "遗失的",
-          "en": "lost"
-        },
-        {
-          "fr": "ancien",
-          "zh": "古老的",
-          "en": "old, ancient"
-        }
-      ],
-      "question": {
-        "prompt": "Combien de pages du Codex H ont été reconstituées ?",
-        "choices": [
-          "Douze",
-          "Vingt-quatre",
-          "Quarante-deux",
-          "Cent"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "原文：Quarante-deux pages perdues… ont été reconstituées，即42页。"
-      },
-      "explain": {
-        "styleZh": "科普推文，只有一句：用复合过去时的被动语态报道一项研究成果，主语较长。",
-        "sentences": [
-          {
-            "fr": "Quarante-deux pages perdues de l'un des plus anciens manuscrits des lettres de Paul, le Codex H, ont été reconstituées par des scientifiques.",
-            "zh": "保罗书信最古老的手抄本之一《H抄本》中遗失的42页，已被科学家们复原。",
-            "structureZh": "主干 Quarante-deux pages ont été reconstituées，这是复合过去时的被动语态（avoir 的现在时 ont + été + 过去分词），reconstituées 与阴性复数主语 pages 配合。par des scientifiques 引出施动者。perdues 是过去分词作形容词。l'un des plus anciens manuscrits 是最高级结构“最古老的……之一”。le Codex H 是 manuscrits 的同位语，用逗号隔开。",
-            "points": [
-              {
-                "fr": "avoir été + participe passé (ont été reconstituées)",
-                "zh": "复合过去时的被动语态"
-              },
-              {
-                "fr": "l'un des plus + adj. + nom (l'un des plus anciens)",
-                "zh": "最……的……之一"
-              },
-              {
-                "fr": "un manuscrit",
-                "zh": "手稿，手抄本"
-              },
-              {
-                "fr": "reconstituer qch",
-                "zh": "复原，重建"
-              },
-              {
-                "fr": "perdu",
-                "zh": "遗失的"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2129999613499207871",
-      "url": "https://x.com/OIFrancophonie/status/2129999613499207871",
-      "author": "OIFrancophonie",
-      "postedAt": "2026-12-07T18:00:55Z",
-      "excerpt": "Dans l’espace francophone, des femmes racontent le monde et inventent de nouveaux imaginaires par leur plume ou leur art, faisant voyager les savoirs et les cultures au-delà des frontières. L’OIF a choisi de rendre hommage à quelques-unes d’entre elles dans l’ouvrage « Destins francophones : 30 femmes au cœur de l’action », qui célèbre des parcours féminins singuliers et inspirants. Découvrez leurs portraits dans ce beau livre illustré, disponible en librairie.",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "法语国家国际组织（OIF）出版《法语世界的命运：行动中心的30位女性》，向用写作和艺术传播知识与文化的法语世界女性致敬，该书已在书店发售。",
-      "summaryEn": "The OIF honours French-speaking women who spread knowledge and culture through writing and art in an illustrated book, Destins francophones: 30 femmes au coeur de l'action, now in bookshops.",
-      "vocab": [
-        {
-          "fr": "rendre hommage à",
-          "zh": "向……致敬",
-          "en": "to pay tribute to"
-        },
-        {
-          "fr": "un ouvrage",
-          "zh": "著作，书",
-          "en": "work, book"
-        },
-        {
-          "fr": "un parcours",
-          "zh": "人生历程",
-          "en": "path, career"
-        },
-        {
-          "fr": "inspirant",
-          "zh": "鼓舞人心的",
-          "en": "inspiring"
-        },
-        {
-          "fr": "une librairie",
-          "zh": "书店",
-          "en": "bookshop"
-        }
-      ],
-      "question": {
-        "prompt": "Combien de femmes sont présentées dans l'ouvrage ?",
-        "choices": [
-          "Dix",
-          "Trente",
-          "Cinquante",
-          "Cent"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "书名是 Destins francophones : 30 femmes au cœur de l’action。"
-      },
-      "explain": {
-        "styleZh": "机构推广推文：第一句描绘女性在法语世界中的作用，第二句介绍致敬她们的书，第三句用命令式号召读者去书店购买。",
-        "sentences": [
-          {
-            "fr": "Dans l’espace francophone, des femmes racontent le monde et inventent de nouveaux imaginaires par leur plume ou leur art, faisant voyager les savoirs et les cultures au-delà des frontières.",
-            "zh": "在法语世界里，女性们用她们的笔或艺术讲述世界、创造新的想象，让知识和文化跨越国界传播。",
-            "structureZh": "主干 des femmes racontent le monde et inventent de nouveaux imaginaires，两个并列动词，直陈式现在时表示普遍情况。par leur plume ou leur art 表示手段，plume 本义“羽毛笔”，借指写作。faisant 是现在分词，表示前面行为带来的结果。faire voyager qch 是使役结构“使……传播”。de nouveaux imaginaires 中形容词在复数名词前，des 变 de。",
-            "points": [
-              {
-                "fr": "l’espace francophone",
-                "zh": "法语世界，法语国家和地区"
-              },
-              {
-                "fr": "un imaginaire",
-                "zh": "想象世界，想象力（名词）"
-              },
-              {
-                "fr": "la plume",
-                "zh": "笔（借指写作）"
-              },
-              {
-                "fr": "faire voyager qch",
-                "zh": "使……传播，让……流动"
-              },
-              {
-                "fr": "au-delà de qch",
-                "zh": "超越……，在……之外"
+                "fr": "un danger",
+                "zh": "危险"
               }
             ]
           },
           {
-            "fr": "L’OIF a choisi de rendre hommage à quelques-unes d’entre elles dans l’ouvrage « Destins francophones : 30 femmes au cœur de l’action », qui célèbre des parcours féminins singuliers et inspirants.",
-            "zh": "法语国家国际组织选择在《法语世界的命运：行动中心的30位女性》一书中向其中一些女性致敬，这本书颂扬了独特而鼓舞人心的女性人生历程。",
-            "structureZh": "主干 L'OIF a choisi de rendre hommage，复合过去时表示已完成的决定。choisir de + 不定式。rendre hommage à qn 是固定搭配“向某人致敬”。quelques-unes d'entre elles 指“她们中的一些人”，阴性复数，elles 指上一句的 femmes。qui célèbre… 是关系从句，先行词是 l'ouvrage。singulier 在这里是“独特的”，不是语法上的“单数”。",
+            "fr": "Les agents discutent entre eux, dans un langage, le “neuralese”, que personne ne comprend véritablement.",
+            "zh": "这些AI智能体用一种叫“neuralese”的语言相互交流，而没有人真正懂得这种语言。",
+            "structureZh": "主干 Les agents discutent entre eux。entre eux 表示“彼此之间”。le “neuralese” 是同位语，给 un langage 命名。que personne ne comprend 是关系从句，que 是直接宾语关系代词，指 un langage；personne ne … 是否定结构，“没有人……”，注意不再加 pas。",
             "points": [
               {
-                "fr": "choisir de + inf.",
-                "zh": "选择做某事"
+                "fr": "discuter entre eux",
+                "zh": "彼此交流"
               },
               {
-                "fr": "rendre hommage à qn",
-                "zh": "向某人致敬"
+                "fr": "personne ne + verbe",
+                "zh": "没有人……（不能再加 pas）"
               },
               {
-                "fr": "quelques-unes d’entre elles",
-                "zh": "她们中的一些人"
+                "fr": "un langage que … (relatif COD)",
+                "zh": "关系代词 que 指 un langage，作从句的直接宾语"
               },
               {
-                "fr": "un parcours",
-                "zh": "人生历程，经历"
-              },
-              {
-                "fr": "singulier",
-                "zh": "独特的，非凡的（易误解为单数）"
+                "fr": "véritablement",
+                "zh": "真正地"
               }
             ]
           },
           {
-            "fr": "Découvrez leurs portraits dans ce beau livre illustré, disponible en librairie.",
-            "zh": "在这本精美的插图书中了解她们的故事吧，书店有售。",
-            "structureZh": "Découvrez 是命令式（vous），推广文案常用。un beau livre 在出版业指“精装画册”。disponible en librairie 是形容词短语，补充说明 livre，en librairie 意为“在书店”。注意 librairie 是书店，bibliothèque 才是图书馆，这是常见易混词。",
+            "fr": "C’est le signe, selon lui, que l'intelligence artificielle est en train d'échapper au contrôle humain.",
+            "zh": "在他看来，这表明人工智能正在脱离人类的控制。",
+            "structureZh": "主干 C’est le signe que + 从句，“这是……的迹象”。selon lui 是插入语，表示观点出自他本人，记者借此保持中立。être en train de + 不定式 表示“正在做某事”。échapper à qch 意为“逃脱、摆脱”，au = à + le 的缩合。",
             "points": [
               {
-                "fr": "découvrir qch (Découvrez)",
-                "zh": "了解，发现（命令式号召）"
+                "fr": "le signe que + indicatif",
+                "zh": "……的迹象，表明……"
               },
               {
-                "fr": "un portrait",
-                "zh": "人物介绍，肖像"
-              },
-              {
-                "fr": "disponible en librairie",
-                "zh": "书店有售（librairie 是书店，不是图书馆）"
-              },
-              {
-                "fr": "illustré",
-                "zh": "配插图的"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2129984502751445221",
-      "url": "https://x.com/UNESCO_fr/status/2129984502751445221",
-      "author": "UNESCO_fr",
-      "postedAt": "2026-12-07T17:00:53Z",
-      "excerpt": "Une langue, des voix multiples, une richesse culturelle infinie. Cette année, la JournéeDeLaLangueArabe mettra en lumière le pouvoir de la langue arabe de rapprocher les peuples par-delà les régions et les cultures, tout en célébrant la richesse de ses expressions, de son histoire et de ses influences.",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "联合国教科文组织：今年的阿拉伯语日将突出阿拉伯语跨越地区与文化、拉近各民族的力量，并颂扬其丰富的表达、历史与影响。",
-      "summaryEn": "UNESCO: this year's Arabic Language Day will highlight the power of Arabic to bring peoples together across regions and cultures, while celebrating its expressions, history and influence.",
-      "vocab": [
-        {
-          "fr": "mettre en lumière",
-          "zh": "突出",
-          "en": "to highlight"
-        },
-        {
-          "fr": "rapprocher",
-          "zh": "拉近",
-          "en": "to bring together"
-        },
-        {
-          "fr": "par-delà",
-          "zh": "跨越",
-          "en": "beyond, across"
-        },
-        {
-          "fr": "la richesse",
-          "zh": "丰富，财富",
-          "en": "richness"
-        },
-        {
-          "fr": "célébrer",
-          "zh": "颂扬，庆祝",
-          "en": "to celebrate"
-        }
-      ],
-      "question": {
-        "prompt": "Que mettra en lumière la Journée de la langue arabe cette année ?",
-        "choices": [
-          "Les difficultés de la grammaire arabe",
-          "Le pouvoir de la langue arabe de rapprocher les peuples",
-          "La fin de l'enseignement de l'arabe",
-          "Un concours de poésie en français"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "原文：mettra en lumière le pouvoir de la langue arabe de rapprocher les peuples。"
-      },
-      "explain": {
-        "styleZh": "国际组织节日推文：第一句是无动词的口号式名词句，第二句用简单将来时预告今年节日的主题。",
-        "sentences": [
-          {
-            "fr": "Une langue, des voix multiples, une richesse culturelle infinie.",
-            "zh": "一种语言，多样的声音，无尽的文化财富。",
-            "structureZh": "无动词的名词句，三个名词短语并列，是口号式写法，营造节奏感。冠词从 une 到 des 再到 une，对比“一种语言”和“多种声音”。multiple 放在名词后，意为“多种多样的”。",
-            "points": [
-              {
-                "fr": "multiple",
-                "zh": "多种多样的"
-              },
-              {
-                "fr": "une richesse culturelle",
-                "zh": "文化财富"
-              },
-              {
-                "fr": "infini",
-                "zh": "无限的，无穷的"
-              }
-            ]
-          },
-          {
-            "fr": "Cette année, la JournéeDeLaLangueArabe mettra en lumière le pouvoir de la langue arabe de rapprocher les peuples par-delà les régions et les cultures, tout en célébrant la richesse de ses expressions, de son histoire et de ses influences.",
-            "zh": "今年的阿拉伯语日将突出阿拉伯语跨越地区和文化、拉近各民族距离的力量，同时颂扬其丰富的表达、历史和影响。",
-            "structureZh": "主干 la Journée mettra en lumière le pouvoir，mettra 是 mettre 的简单将来时，预告即将举行的活动。JournéeDeLaLangueArabe 来自话题标签，即“阿拉伯语日”。le pouvoir de + 不定式 表示“做……的力量”。par-delà 意为“跨越”。tout en + 现在分词（副动词）表示同时进行的另一动作。ses 指 la langue arabe。",
-            "points": [
-              {
-                "fr": "mettre qch en lumière",
-                "zh": "突出，使……受到关注"
-              },
-              {
-                "fr": "rapprocher les peuples",
-                "zh": "拉近各民族的距离"
-              },
-              {
-                "fr": "par-delà qch",
-                "zh": "跨越，超越"
-              },
-              {
-                "fr": "tout en + participe présent (célébrant)",
-                "zh": "在……的同时"
-              },
-              {
-                "fr": "une influence",
-                "zh": "影响"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130256082526150766",
-      "url": "https://x.com/MinistereCC/status/2130256082526150766",
-      "author": "MinistereCC",
-      "postedAt": "2026-12-08T11:00:02Z",
-      "excerpt": "Au château ducal de Cadillac , les fêtes de fin d’année se célèbrent en famille ! Ces animations se dérouleront dans un palais d'apparat aux mille histoires.",
-      "level": "B1",
-      "topic": "culture",
-      "summaryZh": "法国文化部出游建议：卡迪拉克公爵城堡推出适合全家参加的年末节庆活动，地点是一座有着许多故事的礼仪宫殿。",
-      "summaryEn": "French Culture Ministry outing idea: the ducal castle of Cadillac hosts family activities for the end-of-year holidays in a ceremonial palace full of stories.",
-      "vocab": [
-        {
-          "fr": "un château",
-          "zh": "城堡",
-          "en": "castle"
-        },
-        {
-          "fr": "les fêtes de fin d'année",
-          "zh": "年末节日",
-          "en": "holiday season"
-        },
-        {
-          "fr": "une animation",
-          "zh": "活动",
-          "en": "event, activity"
-        },
-        {
-          "fr": "se dérouler",
-          "zh": "举行",
-          "en": "to take place"
-        }
-      ],
-      "question": {
-        "prompt": "Pour qui sont surtout prévues ces animations au château de Cadillac ?",
-        "choices": [
-          "Pour les chercheurs",
-          "Pour les touristes étrangers seulement",
-          "Pour les familles",
-          "Pour les élèves en examen"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "原文：les fêtes de fin d’année se célèbrent en famille。"
-      },
-      "explain": {
-        "styleZh": "文化部“出游建议”推文：第一句用代词式被动介绍活动，第二句用简单将来时说明活动地点。",
-        "sentences": [
-          {
-            "fr": "Au château ducal de Cadillac , les fêtes de fin d’année se célèbrent en famille !",
-            "zh": "在卡迪拉克公爵城堡，年末节庆要和家人一起过！",
-            "structureZh": "主干 les fêtes se célèbrent en famille。se célébrer 是代词式动词表被动义（= sont célébrées），法语常用这种结构代替被动语态。Au château 中 au = à + le。ducal 是 duc（公爵）的形容词。原文逗号前多了一个空格，照原样保留。",
-            "points": [
-              {
-                "fr": "se célèbrent (sens passif)",
-                "zh": "代词式动词表被动：被庆祝"
-              },
-              {
-                "fr": "les fêtes de fin d’année",
-                "zh": "年末节日（圣诞和新年）"
-              },
-              {
-                "fr": "en famille",
-                "zh": "和家人一起"
-              },
-              {
-                "fr": "ducal",
-                "zh": "公爵的"
-              }
-            ]
-          },
-          {
-            "fr": "Ces animations se dérouleront dans un palais d'apparat aux mille histoires.",
-            "zh": "这些活动将在一座承载着无数故事的礼仪宫殿中举行。",
-            "structureZh": "主干 Ces animations se dérouleront，se dérouler 意为“举行、进行”，简单将来时表示即将开展的活动。animation 在这里指“活动、文娱项目”，不是“动画”。un palais d'apparat 指用于礼仪接待的宫殿。aux mille histoires 中 à 表示特征，mille 是夸张，意为“无数”。",
-            "points": [
-              {
-                "fr": "se dérouler",
-                "zh": "举行，进行"
-              },
-              {
-                "fr": "une animation",
-                "zh": "（文娱）活动，不是“动画”"
-              },
-              {
-                "fr": "un palais d'apparat",
-                "zh": "礼仪性宫殿，接待用的豪华宫殿"
-              },
-              {
-                "fr": "à + nom (aux mille histoires)",
-                "zh": "表示特征：有……的"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130120238763028702",
-      "url": "https://x.com/CitImmCanFR/status/2130120238763028702",
-      "author": "CitImmCanFR",
-      "postedAt": "2026-12-08T02:00:15Z",
-      "excerpt": "AIDE DE SERVICE EN LIGNE: Les services en ligne liés au Portail d’IRCC seront inaccessibles entre 09h00 et 13h00 HNE le 8 décembre. Assurez-vous de supprimer le contenu de la mémoire cache de votre navigateur Internet lorsque le service sera de retour.",
-      "level": "A2",
-      "topic": "immigration",
-      "summaryZh": "加拿大移民部通知：12月8日东部时间9点至13点，IRCC门户相关在线服务暂停，服务恢复后请清除浏览器缓存。",
-      "summaryEn": "IRCC notice: online services linked to the IRCC Portal will be unavailable on December 8 from 9:00 to 13:00 EST; clear your browser cache when service returns.",
-      "vocab": [
-        {
-          "fr": "inaccessible",
-          "zh": "无法访问的",
-          "en": "unavailable"
-        },
-        {
-          "fr": "le portail",
-          "zh": "门户网站",
-          "en": "portal"
-        },
-        {
-          "fr": "la mémoire cache",
-          "zh": "缓存",
-          "en": "cache"
-        },
-        {
-          "fr": "un navigateur",
-          "zh": "浏览器",
-          "en": "browser"
-        },
-        {
-          "fr": "être de retour",
-          "zh": "恢复，回来",
-          "en": "to be back"
-        }
-      ],
-      "question": {
-        "prompt": "Que faut-il faire quand le service sera de retour ?",
-        "choices": [
-          "Supprimer le contenu de la mémoire cache du navigateur",
-          "Créer un nouveau compte",
-          "Téléphoner à IRCC",
-          "Envoyer une nouvelle demande"
-        ],
-        "answerIndex": 0,
-        "explanationZh": "原文：Assurez-vous de supprimer le contenu de la mémoire cache de votre navigateur。"
-      },
-      "explain": {
-        "styleZh": "加拿大移民部服务通知：大写标签开头，先用简单将来时说明停机时间，再用命令式给出操作提醒。",
-        "sentences": [
-          {
-            "fr": "AIDE DE SERVICE EN LIGNE: Les services en ligne liés au Portail d’IRCC seront inaccessibles entre 09h00 et 13h00 HNE le 8 décembre.",
-            "zh": "在线服务帮助：与IRCC门户相关的在线服务将于12月8日东部标准时间9:00至13:00无法使用。",
-            "structureZh": "开头大写部分是通知标签。主干 Les services seront inaccessibles，seront 是 être 的简单将来时，预告未来的停机。liés au Portail 是过去分词短语修饰 services（“与……相关的”），au = à + le。entre… et… 表示时间段。HNE 是 heure normale de l'Est（东部标准时间）。",
-            "points": [
-              {
-                "fr": "en ligne",
-                "zh": "在线的"
-              },
-              {
-                "fr": "liés à qch",
-                "zh": "与……相关的"
-              },
-              {
-                "fr": "inaccessible",
-                "zh": "无法访问的"
-              },
-              {
-                "fr": "entre … et … (entre 09h00 et 13h00)",
-                "zh": "在……和……之间"
-              },
-              {
-                "fr": "le Portail d’IRCC",
-                "zh": "加拿大移民部的在线账户门户；HNE 指东部标准时间"
-              }
-            ]
-          },
-          {
-            "fr": "Assurez-vous de supprimer le contenu de la mémoire cache de votre navigateur Internet lorsque le service sera de retour.",
-            "zh": "服务恢复后，请务必清除浏览器的缓存。",
-            "structureZh": "Assurez-vous 是代词式动词 s'assurer 的命令式（vous），代词放在动词后并用连字符连接。s'assurer de + 不定式 意为“务必做到”。lorsque 引导的时间从句指将来，所以用简单将来时 sera，这与英语用现在时不同，是常见错误。être de retour 意为“回来、恢复”。",
-            "points": [
-              {
-                "fr": "s’assurer de + inf.",
-                "zh": "确保，务必做某事"
-              },
-              {
-                "fr": "supprimer qch",
-                "zh": "删除，清除"
-              },
-              {
-                "fr": "la mémoire cache",
-                "zh": "缓存"
-              },
-              {
-                "fr": "un navigateur",
-                "zh": "浏览器"
-              },
-              {
-                "fr": "lorsque + futur simple (sera)",
-                "zh": "指将来时，从句也用将来时"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130225882728173968",
-      "url": "https://x.com/CEA_Officiel/status/2130225882728173968",
-      "author": "CEA_Officiel",
-      "postedAt": "2026-12-08T09:00:02Z",
-      "excerpt": "Il fait froid dehors et pourtant, notre planète se réchauffe. Rien de contradictoire ! Météo et climat : deux notions souvent confondues, mais essentielles pour comprendre le réchauffement climatique. On vous explique la différence en vidéo",
-      "level": "B1",
-      "topic": "météo",
-      "summaryZh": "CEA气候学博士生解释气象和气候的区别：气象预报小范围、短时间（几小时到几天）的天气；气候是大范围的平均状态，参考时段一般为30年。",
-      "summaryEn": "A CEA climate PhD student explains weather vs climate: weather forecasts cover small areas and hours to days; climate is an average state over large areas, usually over 30 years.",
-      "vocab": [
-        {
-          "fr": "la prévision du temps",
-          "zh": "天气预报",
-          "en": "weather forecasting"
-        },
-        {
-          "fr": "une échelle de temps",
-          "zh": "时间尺度",
-          "en": "time scale"
-        },
-        {
-          "fr": "un état moyen",
-          "zh": "平均状态",
-          "en": "average state"
-        },
-        {
-          "fr": "le bassin amazonien",
-          "zh": "亚马孙流域",
-          "en": "the Amazon basin"
-        },
-        {
-          "fr": "la période de référence",
-          "zh": "参考时段",
-          "en": "reference period"
-        }
-      ],
-      "question": {
-        "prompt": "Selon la vidéo, quelle est la période de référence habituelle pour parler de climat ?",
-        "choices": [
-          "Quelques jours",
-          "Un an",
-          "30 ans",
-          "Un siècle"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "视频中说：la période de référence qu'on considère pour parler de climat, elle est de 30 ans。"
-      },
-      "explain": {
-        "styleZh": "科普机构推文：先用一个看似矛盾的现象吸引注意，再用无动词的名词句点出两个概念，最后用一句口语化的句子引出视频。",
-        "sentences": [
-          {
-            "fr": "Il fait froid dehors et pourtant, notre planète se réchauffe.",
-            "zh": "外面很冷，可是我们的星球却在变暖。",
-            "structureZh": "Il fait froid 是无人称结构，il 不指代任何东西，用来表达天气。et pourtant 引出与前文相反的事实（“然而”）。se réchauffer 是代词式动词，表示“变暖”，直陈式现在时表示正在发生的长期趋势。",
-            "points": [
-              {
-                "fr": "il fait froid",
-                "zh": "天冷（无人称天气表达）"
-              },
-              {
-                "fr": "pourtant",
-                "zh": "然而，可是（表示转折）"
-              },
-              {
-                "fr": "se réchauffer",
-                "zh": "变暖，升温"
-              },
-              {
-                "fr": "dehors",
-                "zh": "在外面"
-              }
-            ]
-          },
-          {
-            "fr": "Rien de contradictoire !",
-            "zh": "这一点也不矛盾！",
-            "structureZh": "省略句，完整形式是 Il n'y a rien de contradictoire。rien de + 形容词（阳性单数）是固定结构，表示“没有什么……的”，形容词前必须加 de。",
-            "points": [
-              {
-                "fr": "rien de + adjectif (contradictoire)",
-                "zh": "没有什么……的；形容词前要加 de"
-              },
-              {
-                "fr": "contradictoire",
-                "zh": "矛盾的"
-              }
-            ]
-          },
-          {
-            "fr": "Météo et climat : deux notions souvent confondues, mais essentielles pour comprendre le réchauffement climatique.",
-            "zh": "气象和气候：这两个概念常被混淆，但对理解气候变暖至关重要。",
-            "structureZh": "无动词的名词句：冒号前是话题，冒号后用同位语解释。confondues 是 confondre 的过去分词，作形容词修饰 notions，阴性复数配合，含被动义“被混淆的”。mais 连接两个形容词，形成对比。essentiel pour + 不定式 表示“对……必不可少”。",
-            "points": [
-              {
-                "fr": "une notion",
-                "zh": "概念"
-              },
-              {
-                "fr": "confondre A et B",
-                "zh": "把A和B混淆"
-              },
-              {
-                "fr": "essentiel pour + inf.",
-                "zh": "对做某事至关重要"
-              },
-              {
-                "fr": "le réchauffement climatique",
-                "zh": "气候变暖"
-              }
-            ]
-          },
-          {
-            "fr": "On vous explique la différence en vidéo",
-            "zh": "我们用视频给你解释两者的区别。",
-            "structureZh": "on 在这里指“我们”（CEA），口语里常用 on 代替 nous。vous 是间接宾语代词，放在动词前（expliquer qch à qn → on vous explique）。en vidéo 表示方式“通过视频”。社交媒体推文常省略句末标点。",
-            "points": [
-              {
-                "fr": "expliquer qch à qn",
-                "zh": "向某人解释某事"
-              },
-              {
-                "fr": "vous (pronom COI avant le verbe)",
-                "zh": "间接宾语代词 vous 放在动词前；on 在口语中常表示“我们”"
-              },
-              {
-                "fr": "en vidéo",
-                "zh": "通过视频"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130165631169204724",
-      "url": "https://x.com/franceinfo/status/2130165631169204724",
-      "author": "franceinfo",
-      "postedAt": "2026-12-08T05:00:37Z",
-      "excerpt": "Vous êtes joyeux, empathique et curieux ? Ou anxieux, solitaire et sombre ? C’est peut-être en partie à cause de votre ADN, selon une étude menée par une équipe de chercheurs de l’université de Tartu, en Estonie, et publiée dans la prestigieuse revue scientifique « Nature ».",
-      "level": "B2",
-      "topic": "santé",
-      "summaryZh": "法国新闻台短视频：爱沙尼亚塔尔图大学研究了一百多万人的基因数据，发现1200多个基因变异与性格有关，但基因只解释5%到9%的性格差异，教育、经历和环境更重要。",
-      "summaryEn": "Franceinfo: a University of Tartu study of over a million people found 1,200+ genetic variants linked to personality, but genes explain only 5-9% of differences; upbringing and experience matter more.",
-      "vocab": [
-        {
-          "fr": "un trait de caractère",
-          "zh": "性格特质",
-          "en": "personality trait"
-        },
-        {
-          "fr": "un variant génétique",
-          "zh": "基因变异",
-          "en": "genetic variant"
-        },
-        {
-          "fr": "l'ouverture à l'expérience",
-          "zh": "开放性（对经验的开放）",
-          "en": "openness to experience"
-        },
-        {
-          "fr": "le névrosisme",
-          "zh": "神经质",
-          "en": "neuroticism"
-        },
-        {
-          "fr": "façonner qch",
-          "zh": "塑造",
-          "en": "to shape"
-        },
-        {
-          "fr": "radin",
-          "zh": "小气的",
-          "en": "stingy"
-        }
-      ],
-      "question": {
-        "prompt": "Selon la vidéo, quelle part des différences de personnalité les variations génétiques expliquent-elles ?",
-        "choices": [
-          "Entre 5 et 9 %",
-          "Environ 50 %",
-          "Plus de 90 %",
-          "Exactement 1200 %"
-        ],
-        "answerIndex": 0,
-        "explanationZh": "视频中说：les variations génétiques, ça n'explique que 5 à 9 % des différences de personnalité。"
-      },
-      "explain": {
-        "styleZh": "科普短视频推文：先用两个问句直接与读者对话，再用一个长句给出结论和信息来源（研究团队、大学、期刊）。",
-        "sentences": [
-          {
-            "fr": "Vous êtes joyeux, empathique et curieux ?",
-            "zh": "你开朗、有同理心又好奇吗？",
-            "structureZh": "陈述语序 + 问号的口语问句，靠语调表示疑问，不倒装。三个形容词并列作表语，最后两个用 et 连接。empathique 意为“有同理心的”。",
-            "points": [
-              {
-                "fr": "empathique",
-                "zh": "有同理心的，能体会他人感受的"
-              },
-              {
-                "fr": "curieux",
-                "zh": "好奇的（阴性 curieuse）"
-              },
-              {
-                "fr": "joyeux",
-                "zh": "快乐的，开朗的"
-              }
-            ]
-          },
-          {
-            "fr": "Ou anxieux, solitaire et sombre ?",
-            "zh": "还是焦虑、孤僻又阴郁？",
-            "structureZh": "省略句，承接上一句，省去了 Vous êtes。Ou 开头表示与前一问句并列的另一种选择。sombre 本义“昏暗的”，形容人时指“阴郁的”。",
-            "points": [
-              {
-                "fr": "anxieux",
-                "zh": "焦虑的"
-              },
-              {
-                "fr": "solitaire",
-                "zh": "孤僻的，喜欢独处的"
-              },
-              {
-                "fr": "sombre",
-                "zh": "阴郁的（本义昏暗）"
-              }
-            ]
-          },
-          {
-            "fr": "C’est peut-être en partie à cause de votre ADN, selon une étude menée par une équipe de chercheurs de l’université de Tartu, en Estonie, et publiée dans la prestigieuse revue scientifique « Nature ».",
-            "zh": "根据爱沙尼亚塔尔图大学一支研究团队完成、并发表在权威科学期刊《自然》上的一项研究，这可能部分是由于你的DNA。",
-            "structureZh": "主干 C'est à cause de votre ADN，c'est 指前面描述的性格。peut-être 和 en partie 弱化结论（“可能”“部分地”），体现科学表述的谨慎。selon 引出信息来源。menée 和 publiée 是两个并列的过去分词，用 et 连接，都修饰 une étude，阴性单数配合。prestigieuse 放在名词前，强调期刊的声望。",
-            "points": [
-              {
-                "fr": "à cause de qch",
-                "zh": "由于……（多指原因，常含消极义）"
-              },
-              {
-                "fr": "en partie",
-                "zh": "部分地"
-              },
-              {
-                "fr": "selon qn / qch",
-                "zh": "根据……"
-              },
-              {
-                "fr": "mener une étude",
-                "zh": "进行一项研究"
-              },
-              {
-                "fr": "une revue scientifique",
-                "zh": "科学期刊（revue 不是“复习”）"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2130244828541645000",
-      "url": "https://x.com/franceinfo/status/2130244828541645000",
-      "author": "franceinfo",
-      "postedAt": "2026-12-08T10:15:19Z",
-      "excerpt": "Bureaux de tabac, boulangeries, épiceries… Un vent de révolte souffle chez les commerçants du Var. Ils protestent contre les clients qui restent pendus à leur téléphone alors qu’ils sont en train d’être servis. Certains vont même jusqu’à interdire l’usage du portable lors du passage en caisse.",
-      "level": "B1",
-      "topic": "travail",
-      "summaryZh": "法国瓦尔省烟草店、面包店等商家抗议顾客在被接待时还打电话，有的店拒绝接待打电话的顾客；这种“低头族冷落他人”现象老少皆有，措施获顾客普遍认可。",
-      "summaryEn": "Shopkeepers in France's Var protest customers who stay on the phone while being served; some refuse to serve them. The 'phubbing' habit spans all ages, and customers largely approve.",
-      "vocab": [
-        {
-          "fr": "un bureau de tabac",
-          "zh": "烟草店",
-          "en": "tobacconist's"
-        },
-        {
-          "fr": "le savoir-vivre",
-          "zh": "礼仪，教养",
-          "en": "good manners"
-        },
-        {
-          "fr": "faire l'unanimité",
-          "zh": "获得一致认同",
-          "en": "to win unanimous approval"
-        },
-        {
-          "fr": "l'impolitesse",
-          "zh": "不礼貌",
-          "en": "rudeness"
-        },
-        {
-          "fr": "quitte à + inf.",
-          "zh": "哪怕会……",
-          "en": "even if it means"
-        },
-        {
-          "fr": "passer au client suivant",
-          "zh": "接待下一位顾客",
-          "en": "to move on to the next customer"
-        }
-      ],
-      "question": {
-        "prompt": "Selon la vidéo, combien de temps les Français passent-ils en moyenne sur leur téléphone ?",
-        "choices": [
-          "Moins d'une heure par jour",
-          "Environ une heure par semaine",
-          "Exactement deux heures par jour",
-          "Plus de trois heures par jour"
-        ],
-        "answerIndex": 3,
-        "explanationZh": "视频结尾：les Français passent plus de 3h par jour sur leur téléphone。"
-      },
-      "explain": {
-        "styleZh": "社会新闻推文：先列举店铺类型制造画面感，再用比喻句点题，接着说明原因，最后用 aller jusqu'à 引出最极端的做法。",
-        "sentences": [
-          {
-            "fr": "Bureaux de tabac, boulangeries, épiceries…",
-            "zh": "烟草店、面包店、杂货店……",
-            "structureZh": "无动词的列举句，用省略号表示“还有更多”，是新闻导语常用的写法，先给读者一个具体场景。bureau de tabac 在法国指兼卖彩票、邮票等的烟草店。",
-            "points": [
-              {
-                "fr": "un bureau de tabac",
-                "zh": "烟草店（法国街头常见的小店）"
-              },
-              {
-                "fr": "une épicerie",
-                "zh": "杂货店，食品店"
-              },
-              {
-                "fr": "une boulangerie",
-                "zh": "面包店"
-              }
-            ]
-          },
-          {
-            "fr": "Un vent de révolte souffle chez les commerçants du Var.",
-            "zh": "瓦尔省的商家中掀起了一股反抗之风。",
-            "structureZh": "主干 Un vent souffle，直陈式现在时。un vent de révolte souffle 是比喻，字面“反抗之风在吹”，表示不满情绪正在蔓延。chez + 人 表示“在……群体中”。le Var 是法国东南部的省份，省名前带冠词。",
-            "points": [
-              {
-                "fr": "un vent de révolte souffle",
-                "zh": "掀起一股反抗之风（比喻不满情绪蔓延）"
-              },
-              {
-                "fr": "un commerçant",
-                "zh": "商家，店主"
-              },
-              {
-                "fr": "chez + personnes",
-                "zh": "在……之中，在……那里"
-              }
-            ]
-          },
-          {
-            "fr": "Ils protestent contre les clients qui restent pendus à leur téléphone alors qu’ils sont en train d’être servis.",
-            "zh": "他们抗议那些在被接待时还一直抱着电话不放的顾客。",
-            "structureZh": "主干 Ils protestent contre les clients，ils 指上一句的 commerçants。qui restent pendus… 是关系从句，修饰 clients。être pendu à son téléphone 是口语，字面“挂在电话上”，意为“打电话打个没完”。alors que 引出同时发生、形成对比的情况。être en train de + 不定式表示“正在……”，这里接被动不定式 être servis（正在被接待）。注意第二个 ils 指 clients。",
-            "points": [
-              {
-                "fr": "protester contre qch / qn",
-                "zh": "抗议，反对"
-              },
-              {
-                "fr": "être pendu à son téléphone",
-                "zh": "抱着电话不放，煲电话粥"
-              },
-              {
-                "fr": "alors que + indicatif",
-                "zh": "而……，正当……时（表对比或同时）"
+                "fr": "selon lui",
+                "zh": "据他说，在他看来"
               },
               {
                 "fr": "être en train de + inf.",
                 "zh": "正在做某事"
               },
               {
-                "fr": "servir un client",
-                "zh": "接待顾客"
+                "fr": "échapper à qch",
+                "zh": "摆脱，逃脱"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130343606527397908",
+      "url": "https://x.com/Sciences_Avenir/status/2130343606527397908",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-08T16:47:50Z",
+      "excerpt": "Chez les bonobos, les femelles chassent plus souvent que les mâles ! Et si cette observation nous amenait à revoir notre image de la préhistoire et du mythe de l’homme chasseur ?",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "《科学与未来》：一项十年研究发现，倭黑猩猩中60%的狩猎由雌性完成。考古学家指出，“男人是猎手”的观念并无扎实证据，源自19世纪男性史前学家的偏见。",
+      "summaryEn": "Sciences et Avenir: a 10-year study finds 60% of bonobo hunts are by females. An archaeologist says the man-the-hunter idea lacks solid evidence and reflects 19th-century male prehistorians' bias.",
+      "vocab": [
+        {
+          "fr": "une chasseuse",
+          "zh": "女猎手，雌性猎手",
+          "en": "female hunter"
+        },
+        {
+          "fr": "une proie",
+          "zh": "猎物",
+          "en": "prey"
+        },
+        {
+          "fr": "matriarcal",
+          "zh": "母系的",
+          "en": "matriarchal"
+        },
+        {
+          "fr": "une idée préconçue",
+          "zh": "成见",
+          "en": "preconceived idea"
+        },
+        {
+          "fr": "un vestige",
+          "zh": "遗迹",
+          "en": "a remain, trace"
+        }
+      ],
+      "question": {
+        "prompt": "Chez les bonobos, qui chasse le plus souvent ?",
+        "choices": [
+          "Les mâles",
+          "Les femelles",
+          "Les jeunes mâles",
+          "Personne"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Chez les bonobos, les femelles chassent plus souvent que les mâles !"
+      },
+      "explain": {
+        "styleZh": "科普推文：先用感叹句抛出一个出人意料的发现，再用 Et si + 未完成过去时 提出一个引人思考的问题。",
+        "sentences": [
+          {
+            "fr": "Chez les bonobos, les femelles chassent plus souvent que les mâles !",
+            "zh": "在倭黑猩猩中，雌性比雄性更常打猎！",
+            "structureZh": "主干 les femelles chassent plus souvent que les mâles，plus … que 是比较级结构。chez 在这里不是“在某人家”，而是“在……群体中”。直陈式现在时表示普遍事实，感叹号突出发现令人意外。",
+            "points": [
+              {
+                "fr": "chez + groupe (chez les bonobos)",
+                "zh": "在……群体中"
+              },
+              {
+                "fr": "plus souvent que",
+                "zh": "比……更经常"
+              },
+              {
+                "fr": "chasser",
+                "zh": "打猎，捕猎"
+              },
+              {
+                "fr": "une femelle / un mâle",
+                "zh": "雌性 / 雄性"
               }
             ]
           },
           {
-            "fr": "Certains vont même jusqu’à interdire l’usage du portable lors du passage en caisse.",
-            "zh": "有些人甚至禁止顾客在结账时使用手机。",
-            "structureZh": "主干 Certains vont jusqu'à interdire，certains 是不定代词，指部分商家。aller jusqu'à + 不定式 表示“甚至到了……的地步”，même 加强语气。lors de 意为“在……时候”，比 pendant 更书面。le portable 是 le téléphone portable 的简称。",
+            "fr": "Et si cette observation nous amenait à revoir notre image de la préhistoire et du mythe de l’homme chasseur ?",
+            "zh": "如果这一观察让我们重新审视对史前时代和“男人是猎手”这一神话的看法呢？",
+            "structureZh": "Et si + 未完成过去时 是一个独立的问句结构，用来提出假设或建议，意为“要是……会怎样呢？”，这里 amenait 是 amener 的未完成过去时，不需要主句。amener qn à + 不定式 表示“促使某人做某事”。nous 是 amenait 的直接宾语。du mythe 中 du = de + le。",
             "points": [
               {
-                "fr": "aller jusqu’à + inf.",
-                "zh": "甚至到……的地步"
+                "fr": "et si + imparfait (si … amenait)",
+                "zh": "要是……呢？（提出假设）"
               },
               {
-                "fr": "interdire qch",
-                "zh": "禁止某事"
+                "fr": "amener qn à + inf.",
+                "zh": "促使某人做某事"
               },
               {
-                "fr": "lors de qch",
-                "zh": "在……时候（书面）"
+                "fr": "revoir qch",
+                "zh": "重新审视，修正"
               },
               {
-                "fr": "le passage en caisse",
-                "zh": "结账（在收银台付款）"
-              },
-              {
-                "fr": "un portable",
-                "zh": "手机"
+                "fr": "le mythe de l'homme chasseur",
+                "zh": "“男人是猎手”的神话"
               }
             ]
           }
