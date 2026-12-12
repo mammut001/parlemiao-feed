@@ -1,0 +1,1375 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-12T12:44:13Z",
+  "items": [
+    {
+      "postId": "2131706881546780712",
+      "url": "https://x.com/ONU_fr/status/2131706881546780712",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-12T11:05:00Z",
+      "excerpt": "La santé est un droit humain. Pourtant, les inégalités d’accès aux soins persistent. Personne ne devrait basculer dans la pauvreté pour se soigner. Apprenez-en plus avec WHO, en cette Journée de la couverture sanitaire universelle.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "联合国在全民健康覆盖日强调：健康是一项人权，但获得医疗服务的不平等依然存在，没有人应该因为看病而陷入贫困。",
+      "summaryEn": "On Universal Health Coverage Day, the UN stresses that health is a human right, yet inequalities in access to care persist, and no one should fall into poverty to get treatment.",
+      "vocab": [
+        {
+          "fr": "l’accès aux soins",
+          "zh": "获得医疗服务",
+          "en": "access to health care"
+        },
+        {
+          "fr": "persister",
+          "zh": "持续存在",
+          "en": "to persist"
+        },
+        {
+          "fr": "basculer dans la pauvreté",
+          "zh": "陷入贫困",
+          "en": "to fall into poverty"
+        },
+        {
+          "fr": "la couverture sanitaire universelle",
+          "zh": "全民健康覆盖",
+          "en": "universal health coverage"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le post, que ne devrait-il jamais arriver ?",
+        "choices": [
+          "Que les hôpitaux ferment le week-end",
+          "Que quelqu’un devienne pauvre pour se soigner",
+          "Que les médecins quittent le pays",
+          "Que les soins deviennent gratuits"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Personne ne devrait basculer dans la pauvreté pour se soigner，即不应因看病而变穷。"
+      },
+      "explain": {
+        "styleZh": "国际组织纪念日推文：先提出原则（健康是人权），再用 Pourtant 转折指出现实问题，接着用条件式表达理想，最后用命令式号召读者了解更多。",
+        "sentences": [
+          {
+            "fr": "La santé est un droit humain.",
+            "zh": "健康是一项人权。",
+            "structureZh": "主干 La santé est un droit humain，直陈式现在时，陈述普遍原则。注意 humain 作形容词放在名词 droit 后面，un droit humain 即“人权”（更常见的说法是 un droit de l’homme 或 les droits humains）。",
+            "points": [
+              {
+                "fr": "un droit humain",
+                "zh": "一项人权"
+              },
+              {
+                "fr": "la santé",
+                "zh": "健康；卫生"
+              }
+            ]
+          },
+          {
+            "fr": "Pourtant, les inégalités d’accès aux soins persistent.",
+            "zh": "然而，获得医疗服务方面的不平等依然存在。",
+            "structureZh": "Pourtant 是转折副词，“然而”，与上一句的原则形成对比。主干 les inégalités persistent，直陈式现在时。d’accès aux soins 修饰 inégalités：d’ 是 de 的省音，aux 是 à + les 的缩合。",
+            "points": [
+              {
+                "fr": "pourtant",
+                "zh": "然而，可是（表示转折）"
+              },
+              {
+                "fr": "l’accès à qch",
+                "zh": "获得、使用某物的机会"
+              },
+              {
+                "fr": "les soins",
+                "zh": "医疗护理（常用复数）"
+              },
+              {
+                "fr": "persister",
+                "zh": "持续存在，依然存在"
+              }
+            ]
+          },
+          {
+            "fr": "Personne ne devrait basculer dans la pauvreté pour se soigner.",
+            "zh": "没有人应该因为看病而陷入贫困。",
+            "structureZh": "主干 Personne ne devrait basculer…：Personne 作主语时与 ne 搭配表示“没有人”，句中不再用 pas。devrait 是 devoir 的条件式现在时，表示“理应、本该”，语气比直陈式 doit 更委婉，表达一种理想或建议。pour se soigner 是 pour + 不定式，表示目的，这里可理解为“为了治病”。",
+            "points": [
+              {
+                "fr": "personne ne + verbe",
+                "zh": "没有人……（不再加 pas）"
+              },
+              {
+                "fr": "devoir au conditionnel : devrait",
+                "zh": "理应、本该（条件式表示建议或理想）"
+              },
+              {
+                "fr": "basculer dans qch",
+                "zh": "跌入、陷入某种状态"
+              },
+              {
+                "fr": "se soigner",
+                "zh": "看病，治疗自己"
+              }
+            ]
+          },
+          {
+            "fr": "Apprenez-en plus avec WHO, en cette Journée de la couverture sanitaire universelle.",
+            "zh": "在全民健康覆盖日这一天，和世界卫生组织（WHO）一起了解更多吧。",
+            "structureZh": "Apprenez-en plus 是 apprendre 的命令式第二人称复数，en 是代词，指“关于这个话题”，在肯定命令式中放在动词后并用连字符连接。WHO 是世界卫生组织的英文缩写（法语为 OMS），这里来自推文中的账号名。en cette Journée… 表示“在这个……日子”。",
+            "points": [
+              {
+                "fr": "en apprendre plus",
+                "zh": "了解更多（en 指相关话题）"
+              },
+              {
+                "fr": "Apprenez-en（impératif + en）",
+                "zh": "肯定命令式中代词 en 放在动词后，用连字符"
+              },
+              {
+                "fr": "la couverture sanitaire universelle",
+                "zh": "全民健康覆盖"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131662091815903268",
+      "url": "https://x.com/Sciences_Avenir/status/2131662091815903268",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-12T08:07:01Z",
+      "excerpt": "Des balayages laser ont révélé 400 structures aménagées par la civilisation Aquiry dans le sud-ouest du bassin amazonien. Elle aurait compté au moins un million de personnes à son apogée, il y a 2000 ans.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "激光扫描在亚马孙盆地西南部发现了阿基里文明修建的400处结构，据估计该文明在2000年前的鼎盛时期至少有一百万人。",
+      "summaryEn": "Laser scans revealed 400 structures built by the Aquiry civilization in the southwestern Amazon basin; it may have had at least a million people at its peak 2,000 years ago.",
+      "vocab": [
+        {
+          "fr": "un balayage laser",
+          "zh": "激光扫描",
+          "en": "laser scan"
+        },
+        {
+          "fr": "révéler",
+          "zh": "揭示",
+          "en": "to reveal"
+        },
+        {
+          "fr": "aménager",
+          "zh": "修建，整治",
+          "en": "to lay out, develop"
+        },
+        {
+          "fr": "l’apogée",
+          "zh": "鼎盛时期",
+          "en": "peak, height"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes la civilisation Aquiry aurait-elle comptées à son apogée ?",
+        "choices": [
+          "Environ 400",
+          "Environ 2000",
+          "Moins de cent mille",
+          "Au moins un million"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：Elle aurait compté au moins un million de personnes à son apogée。"
+      },
+      "explain": {
+        "styleZh": "科普新闻推文：第一句用复合过去时报道考古发现，第二句用条件式过去时给出未经完全证实的估计。",
+        "sentences": [
+          {
+            "fr": "Des balayages laser ont révélé 400 structures aménagées par la civilisation Aquiry dans le sud-ouest du bassin amazonien.",
+            "zh": "激光扫描揭示了阿基里文明在亚马孙盆地西南部修建的400处建筑结构。",
+            "structureZh": "主干 Des balayages laser ont révélé 400 structures，复合过去时，表示已经完成的发现。aménagées par… 是过去分词作定语，修饰 structures，带被动意义：“由……修建的”。dans le sud-ouest du bassin amazonien 是地点状语，du = de + le。",
+            "points": [
+              {
+                "fr": "un balayage laser",
+                "zh": "激光扫描（考古中常用的 LiDAR 技术）"
+              },
+              {
+                "fr": "révéler qch",
+                "zh": "揭示，使显露"
+              },
+              {
+                "fr": "aménager qch",
+                "zh": "修建、整治（土地、场所）"
+              },
+              {
+                "fr": "le bassin amazonien",
+                "zh": "亚马孙盆地"
+              }
+            ]
+          },
+          {
+            "fr": "Elle aurait compté au moins un million de personnes à son apogée, il y a 2000 ans.",
+            "zh": "据估计，这一文明在2000年前的鼎盛时期至少有一百万人口。",
+            "structureZh": "Elle 指上一句的 la civilisation Aquiry。aurait compté 是 compter 的条件式过去时，这里不表示假设，而是新闻中常用的“据说、据估计”，表示信息尚未完全证实。à son apogée 意为“在其鼎盛时期”。il y a 2000 ans 表示“2000年前”。",
+            "points": [
+              {
+                "fr": "aurait compté（conditionnel passé）",
+                "zh": "条件式过去时：据说、据估计，表示信息未证实"
+              },
+              {
+                "fr": "compter + nombre",
+                "zh": "拥有、计有（多少人）"
+              },
+              {
+                "fr": "à son apogée",
+                "zh": "在其鼎盛时期"
+              },
+              {
+                "fr": "au moins + nombre",
+                "zh": "至少……"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131644954468364296",
+      "url": "https://x.com/Sciences_Avenir/status/2131644954468364296",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-12T06:58:55Z",
+      "excerpt": "Après les textes et les images, l’intelligence artificielle s’attaque au code du vivant avec Evo2. Ce « ChatGPT de la génétique » devient capable d’inventer des séquences d’ADN.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "继文字和图像之后，人工智能开始处理生命密码：被称为“遗传学界 ChatGPT”的 Evo2 已能创造出新的DNA序列。",
+      "summaryEn": "After text and images, AI is tackling the code of life with Evo2, a 'ChatGPT of genetics' that can now invent DNA sequences.",
+      "vocab": [
+        {
+          "fr": "s’attaquer à",
+          "zh": "着手解决，挑战",
+          "en": "to tackle"
+        },
+        {
+          "fr": "le vivant",
+          "zh": "生物，生命体",
+          "en": "living things"
+        },
+        {
+          "fr": "une séquence",
+          "zh": "序列",
+          "en": "sequence"
+        },
+        {
+          "fr": "l’ADN",
+          "zh": "DNA，脱氧核糖核酸",
+          "en": "DNA"
+        }
+      ],
+      "question": {
+        "prompt": "Que peut faire Evo2 selon le post ?",
+        "choices": [
+          "Inventer des séquences d’ADN",
+          "Écrire des articles de presse",
+          "Créer des images de synthèse",
+          "Traduire des textes scientifiques"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：devient capable d’inventer des séquences d’ADN。"
+      },
+      "explain": {
+        "styleZh": "科技新闻推文：第一句用“在……之后”引出人工智能进入新领域，第二句用引号里的比喻说明这个模型的能力。",
+        "sentences": [
+          {
+            "fr": "Après les textes et les images, l’intelligence artificielle s’attaque au code du vivant avec Evo2.",
+            "zh": "继文字和图像之后，人工智能借助 Evo2 开始挑战生命密码。",
+            "structureZh": "Après les textes et les images 是时间/顺序状语，表示人工智能先前已经处理过文字和图像。主干 l’intelligence artificielle s’attaque au code du vivant，直陈式现在时。s’attaquer à qch 意为“着手解决、向……发起挑战”，au = à + le。le vivant 是形容词名词化，指“生物、生命体”。",
+            "points": [
+              {
+                "fr": "s’attaquer à qch",
+                "zh": "着手处理、挑战某个难题"
+              },
+              {
+                "fr": "le code du vivant",
+                "zh": "生命密码（指基因、DNA）"
+              },
+              {
+                "fr": "le vivant",
+                "zh": "生物，生命体（形容词名词化）"
+              }
+            ]
+          },
+          {
+            "fr": "Ce « ChatGPT de la génétique » devient capable d’inventer des séquences d’ADN.",
+            "zh": "这个“遗传学界的 ChatGPT”已经能够创造出DNA序列。",
+            "structureZh": "主干 Ce « ChatGPT de la génétique » devient capable…，引号中的比喻指 Evo2，说明它像 ChatGPT 生成文字一样生成基因序列。devenir + 形容词 表示“变得……”。être/devenir capable de + inf. 表示“能够做某事”。d’ADN 中 d’ 是 de 的省音。",
+            "points": [
+              {
+                "fr": "devenir capable de + inf.",
+                "zh": "变得能够做某事"
+              },
+              {
+                "fr": "inventer qch",
+                "zh": "发明，创造"
+              },
+              {
+                "fr": "une séquence d’ADN",
+                "zh": "DNA 序列"
+              },
+              {
+                "fr": "la génétique",
+                "zh": "遗传学"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131461539538338199",
+      "url": "https://x.com/Sciences_Avenir/status/2131461539538338199",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-11T18:50:06Z",
+      "excerpt": "Les Hospices civils de Lyon ont transformé des phages prélevés dans les eaux usées en médicaments, pour prévenir ou éliminer les infections bactériennes résistantes aux antibiotiques.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "里昂公立医院集团把从污水中采集的噬菌体制成药物，用于预防或消除对抗生素耐药的细菌感染。",
+      "summaryEn": "Lyon's public hospitals have turned phages collected from wastewater into medicines to prevent or eliminate antibiotic-resistant bacterial infections.",
+      "vocab": [
+        {
+          "fr": "un phage",
+          "zh": "噬菌体",
+          "en": "phage"
+        },
+        {
+          "fr": "prélever",
+          "zh": "采集，提取",
+          "en": "to collect, take a sample"
+        },
+        {
+          "fr": "les eaux usées",
+          "zh": "污水",
+          "en": "wastewater"
+        },
+        {
+          "fr": "prévenir",
+          "zh": "预防",
+          "en": "to prevent"
+        }
+      ],
+      "question": {
+        "prompt": "D’où viennent les phages utilisés par les Hospices civils de Lyon ?",
+        "choices": [
+          "Des montagnes des Alpes",
+          "Des forêts tropicales",
+          "Des eaux usées",
+          "Des laboratoires étrangers"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：des phages prélevés dans les eaux usées，即从污水中采集。"
+      },
+      "explain": {
+        "styleZh": "科普新闻推文：只有一句话，主句报道医院的成果，后面用 pour + 不定式说明目的。",
+        "sentences": [
+          {
+            "fr": "Les Hospices civils de Lyon ont transformé des phages prélevés dans les eaux usées en médicaments, pour prévenir ou éliminer les infections bactériennes résistantes aux antibiotiques.",
+            "zh": "里昂公立医院集团把从污水中采集的噬菌体变成了药物，用来预防或消除对抗生素具有耐药性的细菌感染。",
+            "structureZh": "主干 Les Hospices civils de Lyon ont transformé des phages … en médicaments，复合过去时。transformer A en B 意为“把A变成B”，A 和 B 之间插入了 prélevés dans les eaux usées（过去分词作定语，“从污水中采集的”）。逗号后 pour + 两个不定式 prévenir ou éliminer 表示目的。résistantes aux antibiotiques 是形容词短语，修饰 infections，与阴性复数配合。",
+            "points": [
+              {
+                "fr": "transformer A en B",
+                "zh": "把A变成B"
+              },
+              {
+                "fr": "un phage",
+                "zh": "噬菌体（能杀死细菌的病毒）"
+              },
+              {
+                "fr": "prélever qch",
+                "zh": "采集，提取（样本）"
+              },
+              {
+                "fr": "les eaux usées",
+                "zh": "污水，废水"
+              },
+              {
+                "fr": "résistant à qch",
+                "zh": "对……有抗性的、耐……的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131690527363838393",
+      "url": "https://x.com/MinistereCC/status/2131690527363838393",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-12T10:00:01Z",
+      "excerpt": "La Cinémathèque française consacre une exposition à \"Belmondo le magnifique\" ! Une sélection d’archives personnelles, de costumes et de documents racontent la carrière et la vie de cette icône du cinéma français.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国电影资料馆举办“了不起的贝尔蒙多”展览，通过私人档案、戏服和文件讲述这位法国电影偶像的事业与人生。",
+      "summaryEn": "The Cinémathèque française is holding an exhibition, 'Belmondo le magnifique', with personal archives, costumes and documents telling the career and life of the French film icon.",
+      "vocab": [
+        {
+          "fr": "consacrer qch à",
+          "zh": "专门用于，献给",
+          "en": "to devote to"
+        },
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "exhibition"
+        },
+        {
+          "fr": "des archives",
+          "zh": "档案",
+          "en": "archives"
+        },
+        {
+          "fr": "une icône",
+          "zh": "偶像",
+          "en": "icon"
+        }
+      ],
+      "question": {
+        "prompt": "Qu’est-ce qu’on peut voir dans l’exposition ?",
+        "choices": [
+          "Des films inédits en avant-première",
+          "Des archives, des costumes et des documents",
+          "Des voitures de cinéma",
+          "Des tableaux de peintres célèbres"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：Une sélection d’archives personnelles, de costumes et de documents。"
+      },
+      "explain": {
+        "styleZh": "文化部“出行建议”推文：第一句宣布展览，感叹号增加推荐语气；第二句介绍展品内容。",
+        "sentences": [
+          {
+            "fr": "La Cinémathèque française consacre une exposition à \"Belmondo le magnifique\" !",
+            "zh": "法国电影资料馆推出了一场名为“了不起的贝尔蒙多”的展览！",
+            "structureZh": "主干 La Cinémathèque française consacre une exposition à…，直陈式现在时。consacrer qch à qn/qch 意为“把……献给、专门用于……”，这里指专门为贝尔蒙多（法国著名演员 Jean-Paul Belmondo）办展。引号内是展览名称。法语中感叹号前通常留一个空格。",
+            "points": [
+              {
+                "fr": "consacrer qch à qn",
+                "zh": "把某物专门献给某人、为某人专门举办"
+              },
+              {
+                "fr": "une exposition",
+                "zh": "展览"
+              },
+              {
+                "fr": "la Cinémathèque française",
+                "zh": "法国电影资料馆"
+              }
+            ]
+          },
+          {
+            "fr": "Une sélection d’archives personnelles, de costumes et de documents racontent la carrière et la vie de cette icône du cinéma français.",
+            "zh": "精选的私人档案、戏服和文件讲述了这位法国电影偶像的事业与人生。",
+            "structureZh": "主语 Une sélection d’archives personnelles, de costumes et de documents，de 后面并列三个名词。动词 racontent 用复数，是按意义与后面的复数名词配合（按语法也可以用单数 raconte）。cette icône du cinéma français 指 Belmondo，du = de + le。",
+            "points": [
+              {
+                "fr": "une sélection de qch",
+                "zh": "精选的一批……"
+              },
+              {
+                "fr": "des archives",
+                "zh": "档案，资料（常用复数）"
+              },
+              {
+                "fr": "raconter qch",
+                "zh": "讲述"
+              },
+              {
+                "fr": "une icône",
+                "zh": "偶像，标志性人物"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131615084807934042",
+      "url": "https://x.com/UNESCO_fr/status/2131615084807934042",
+      "author": "UNESCO_fr",
+      "postedAt": "2026-12-12T05:00:14Z",
+      "excerpt": "L’avenir de notre patrimoine commun est entre les mains de celles et ceux qui agissent aujourd’hui. Partout dans le monde, de jeunes volontaires consacrent leur temps, leur énergie et leurs compétences à la sauvegarde du patrimoine culturel et naturel dans le cadre de l’Initiative des volontaires du patrimoine mondial de l’UNESCO.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "联合国教科文组织表示，共同遗产的未来掌握在行动者手中：世界各地的年轻志愿者正通过世界遗产志愿者倡议，投入时间和才能保护文化与自然遗产。",
+      "summaryEn": "UNESCO says the future of our shared heritage is in the hands of those who act today: young volunteers worldwide give their time and skills to safeguard cultural and natural heritage.",
+      "vocab": [
+        {
+          "fr": "le patrimoine",
+          "zh": "遗产",
+          "en": "heritage"
+        },
+        {
+          "fr": "la sauvegarde",
+          "zh": "保护",
+          "en": "safeguarding"
+        },
+        {
+          "fr": "un volontaire",
+          "zh": "志愿者",
+          "en": "volunteer"
+        },
+        {
+          "fr": "dans le cadre de",
+          "zh": "在……框架内",
+          "en": "as part of"
+        }
+      ],
+      "question": {
+        "prompt": "Que font les jeunes volontaires selon le post ?",
+        "choices": [
+          "Ils construisent de nouveaux musées",
+          "Ils vendent des billets pour les sites",
+          "Ils écrivent des guides touristiques",
+          "Ils aident à sauvegarder le patrimoine"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：consacrent leur temps… à la sauvegarde du patrimoine culturel et naturel。"
+      },
+      "explain": {
+        "styleZh": "国际组织宣传推文：第一句是格言式的总述，第二句具体介绍世界遗产志愿者在做什么。",
+        "sentences": [
+          {
+            "fr": "L’avenir de notre patrimoine commun est entre les mains de celles et ceux qui agissent aujourd’hui.",
+            "zh": "我们共同遗产的未来，掌握在今天采取行动的人手中。",
+            "structureZh": "主干 L’avenir … est entre les mains de…，直陈式现在时。être entre les mains de qn 意为“掌握在某人手中”。celles et ceux qui agissent 是指示代词 + 关系从句，“采取行动的女士们和先生们”，用 celles et ceux 是包容性写法，同时指女性和男性。",
+            "points": [
+              {
+                "fr": "être entre les mains de qn",
+                "zh": "掌握在某人手中"
+              },
+              {
+                "fr": "celles et ceux qui…",
+                "zh": "那些……的人（包容性写法）"
+              },
+              {
+                "fr": "le patrimoine commun",
+                "zh": "共同遗产"
+              }
+            ]
+          },
+          {
+            "fr": "Partout dans le monde, de jeunes volontaires consacrent leur temps, leur énergie et leurs compétences à la sauvegarde du patrimoine culturel et naturel dans le cadre de l’Initiative des volontaires du patrimoine mondial de l’UNESCO.",
+            "zh": "在世界各地，年轻的志愿者们在联合国教科文组织“世界遗产志愿者倡议”的框架下，把时间、精力和才能投入到文化和自然遗产的保护中。",
+            "structureZh": "主干 de jeunes volontaires consacrent leur temps… à la sauvegarde…，consacrer A à B 表示“把A投入到B”。注意 de jeunes volontaires：复数形容词放在名词前时，不定冠词 des 变为 de。dans le cadre de… 意为“在……的框架内”。",
+            "points": [
+              {
+                "fr": "de jeunes volontaires（de + adj. + nom pluriel）",
+                "zh": "形容词在复数名词前时 des 变为 de"
+              },
+              {
+                "fr": "consacrer son temps à qch",
+                "zh": "把时间投入到某事"
+              },
+              {
+                "fr": "la sauvegarde",
+                "zh": "保护，保存"
+              },
+              {
+                "fr": "dans le cadre de qch",
+                "zh": "在……的框架内"
+              },
+              {
+                "fr": "un volontaire",
+                "zh": "志愿者"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131626696734335312",
+      "url": "https://x.com/LeTemps/status/2131626696734335312",
+      "author": "LeTemps",
+      "postedAt": "2026-12-12T05:46:22Z",
+      "excerpt": "Les pirates déploient désormais des centaines d’agents d’IA simultanément pour pénétrer les systèmes. Face à cette menace inédite, entreprises et administrations suisses coupent préventivement leurs services numériques",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "《时报》报道：黑客如今同时部署数百个AI代理入侵系统，面对这一新威胁，瑞士企业和行政机构开始预防性地关闭数字服务。",
+      "summaryEn": "Hackers now deploy hundreds of AI agents at once to break into systems; facing this new threat, Swiss companies and administrations are preemptively shutting down digital services.",
+      "vocab": [
+        {
+          "fr": "un pirate informatique",
+          "zh": "黑客",
+          "en": "hacker"
+        },
+        {
+          "fr": "désormais",
+          "zh": "如今，从此",
+          "en": "from now on"
+        },
+        {
+          "fr": "inédit",
+          "zh": "前所未有的",
+          "en": "unprecedented"
+        },
+        {
+          "fr": "préventivement",
+          "zh": "预防性地",
+          "en": "preemptively"
+        }
+      ],
+      "question": {
+        "prompt": "Comment réagissent les entreprises et administrations suisses ?",
+        "choices": [
+          "Elles recrutent des pirates",
+          "Elles achètent plus d’ordinateurs",
+          "Elles coupent leurs services numériques",
+          "Elles ferment leurs bureaux"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：coupent préventivement leurs services numériques。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：第一句描述新的网络威胁，第二句（无句号的标题式结尾）说明瑞士企业和机构的应对。",
+        "sentences": [
+          {
+            "fr": "Les pirates déploient désormais des centaines d’agents d’IA simultanément pour pénétrer les systèmes.",
+            "zh": "黑客如今同时部署数百个人工智能代理来侵入系统。",
+            "structureZh": "主干 Les pirates déploient des centaines d’agents d’IA，直陈式现在时。désormais 表示“从今以后、如今”，强调新变化。pirates 在这里是“黑客”（un pirate informatique），不是海盗。pour + 不定式 pénétrer 表示目的。des centaines de 表示“数百个”。",
+            "points": [
+              {
+                "fr": "un pirate (informatique)",
+                "zh": "黑客"
+              },
+              {
+                "fr": "désormais",
+                "zh": "从此，如今"
+              },
+              {
+                "fr": "des centaines de + nom",
+                "zh": "数百个……"
+              },
+              {
+                "fr": "déployer qch",
+                "zh": "部署"
+              },
+              {
+                "fr": "pénétrer qch",
+                "zh": "侵入，进入"
+              }
+            ]
+          },
+          {
+            "fr": "Face à cette menace inédite, entreprises et administrations suisses coupent préventivement leurs services numériques",
+            "zh": "面对这种前所未有的威胁，瑞士企业和行政机构纷纷预防性地关闭其数字服务",
+            "structureZh": "Face à cette menace inédite 是状语，“面对这一前所未有的威胁”。主干 entreprises et administrations suisses coupent leurs services numériques：新闻语体中并列主语常省略冠词（entreprises et administrations）。préventivement 是副词，“预防性地”。句末没有句号，是推文标题式写法。",
+            "points": [
+              {
+                "fr": "face à qch",
+                "zh": "面对……"
+              },
+              {
+                "fr": "inédit",
+                "zh": "前所未有的（不是“未编辑的”）"
+              },
+              {
+                "fr": "préventivement",
+                "zh": "预防性地"
+              },
+              {
+                "fr": "couper un service",
+                "zh": "关闭、中断某项服务"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131721627784052781",
+      "url": "https://x.com/LeTemps/status/2131721627784052781",
+      "author": "LeTemps",
+      "postedAt": "2026-12-12T12:03:36Z",
+      "excerpt": "A Lens, la Fondation Opale vernit ce week-end une exposition au peuple spinifex. A travers des œuvres d'une soixantaine d'artistes aborigènes, elle montre un art profondément ancré dans un territoire",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "瑞士朗斯的奥帕勒基金会本周末开幕一场关于斯皮尼费克斯族的展览，通过约六十位澳大利亚原住民艺术家的作品，展示深深扎根于土地的艺术。",
+      "summaryEn": "In Lens, the Fondation Opale opens an exhibition on the Spinifex people this weekend, showing works by some sixty Aboriginal artists rooted deeply in their land.",
+      "vocab": [
+        {
+          "fr": "un vernissage / vernir",
+          "zh": "展览开幕式／为展览开幕",
+          "en": "opening / to open an exhibition"
+        },
+        {
+          "fr": "une soixantaine",
+          "zh": "大约六十",
+          "en": "about sixty"
+        },
+        {
+          "fr": "aborigène",
+          "zh": "原住民的",
+          "en": "Aboriginal"
+        },
+        {
+          "fr": "ancré",
+          "zh": "扎根的",
+          "en": "rooted"
+        }
+      ],
+      "question": {
+        "prompt": "Combien d’artistes sont présentés dans l’exposition ?",
+        "choices": [
+          "Environ soixante",
+          "Environ six",
+          "Environ six cents",
+          "Environ seize"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：une soixantaine d'artistes aborigènes，soixantaine 表示大约六十。"
+      },
+      "explain": {
+        "styleZh": "文化新闻导语：第一句交代地点、机构和展览，第二句说明作品来源和艺术特点（推文截断，句末无句号）。",
+        "sentences": [
+          {
+            "fr": "A Lens, la Fondation Opale vernit ce week-end une exposition au peuple spinifex.",
+            "zh": "在朗斯，奥帕勒基金会本周末为一场关于斯皮尼费克斯族的展览举行开幕式。",
+            "structureZh": "A Lens 是地点状语，这里的 Lens 是瑞士瓦莱州的小镇（不是法国北部的朗斯）；大写 A 省去了重音（规范写法为 À）。主干 la Fondation Opale vernit une exposition，vernir 原义“上清漆”，此处是 vernissage 的动词用法，意为“为展览举行开幕式”。consacrée 被省略：une exposition au peuple spinifex 意为“献给斯皮尼费克斯族人的展览”。",
+            "points": [
+              {
+                "fr": "vernir une exposition",
+                "zh": "为展览举行开幕式（vernissage）"
+              },
+              {
+                "fr": "ce week-end",
+                "zh": "这个周末"
+              },
+              {
+                "fr": "le peuple spinifex",
+                "zh": "斯皮尼费克斯族（澳大利亚原住民群体）"
+              }
+            ]
+          },
+          {
+            "fr": "A travers des œuvres d'une soixantaine d'artistes aborigènes, elle montre un art profondément ancré dans un territoire",
+            "zh": "通过约六十位原住民艺术家的作品，展览展示了一种深深扎根于土地的艺术",
+            "structureZh": "A travers… 意为“通过……”，引出方式。une soixantaine de 表示“大约六十个”，-aine 后缀表示约数。主干 elle montre un art，elle 指 la Fondation Opale。ancré 是过去分词作定语，修饰 art，“扎根于……的”。句子在推文中被截断，所以没有句号。",
+            "points": [
+              {
+                "fr": "à travers qch",
+                "zh": "通过……"
+              },
+              {
+                "fr": "une soixantaine de + nom",
+                "zh": "大约六十个……（-aine 表示约数）"
+              },
+              {
+                "fr": "aborigène",
+                "zh": "（澳大利亚）原住民的"
+              },
+              {
+                "fr": "ancré dans qch",
+                "zh": "扎根于……"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131526945435447326",
+      "url": "https://x.com/ONUinfo/status/2131526945435447326",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-11T23:10:00Z",
+      "excerpt": "Patrimoine immatériel : « ça met en valeur notre humanité commune » Transhumance, tapis de fleurs, parenté à plaisanterie au Sahel… L'UNESCO a inscrit une soixantaine de nouvelles traditions. Anna Gonzalez Medina, spécialiste du patrimoine vivant",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "联合国新闻介绍：教科文组织新列入约六十项非物质文化遗产，如季节性迁徙放牧、花毯和萨赫勒的“玩笑亲缘”，专家认为它们彰显共同的人性。",
+      "summaryEn": "UN News: UNESCO has inscribed some sixty new traditions as intangible heritage, such as transhumance, flower carpets and joking kinship in the Sahel; an expert says they highlight our shared humanity.",
+      "vocab": [
+        {
+          "fr": "le patrimoine immatériel",
+          "zh": "非物质文化遗产",
+          "en": "intangible heritage"
+        },
+        {
+          "fr": "mettre en valeur",
+          "zh": "彰显",
+          "en": "to highlight"
+        },
+        {
+          "fr": "la transhumance",
+          "zh": "迁徙放牧",
+          "en": "transhumance"
+        },
+        {
+          "fr": "inscrire",
+          "zh": "列入",
+          "en": "to inscribe, list"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de nouvelles traditions l’UNESCO a-t-elle inscrites ?",
+        "choices": [
+          "Une dizaine",
+          "Une soixantaine",
+          "Une centaine",
+          "Un millier"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：L'UNESCO a inscrit une soixantaine de nouvelles traditions。"
+      },
+      "explain": {
+        "styleZh": "联合国新闻播客预告：先给主题和引语作标题，再列举例子，然后交代新闻事实，最后注明受访者身份（省略句）。",
+        "sentences": [
+          {
+            "fr": "Patrimoine immatériel : « ça met en valeur notre humanité commune »",
+            "zh": "非物质文化遗产：“它彰显了我们共同的人性”",
+            "structureZh": "这是标题式结构：冒号前是主题 Patrimoine immatériel（省略冠词），冒号后是引语。引语主干 ça met en valeur notre humanité commune，ça 是口语中的指示代词，指非物质文化遗产。mettre en valeur qch 意为“突出、彰显”。",
+            "points": [
+              {
+                "fr": "le patrimoine immatériel",
+                "zh": "非物质文化遗产"
+              },
+              {
+                "fr": "mettre en valeur qch",
+                "zh": "突出，彰显某物"
+              },
+              {
+                "fr": "l’humanité commune",
+                "zh": "共同的人性"
+              }
+            ]
+          },
+          {
+            "fr": "Transhumance, tapis de fleurs, parenté à plaisanterie au Sahel…",
+            "zh": "季节性迁徙放牧、花毯、萨赫勒地区的“玩笑亲缘”……",
+            "structureZh": "这是一个没有动词的列举句（省略句），列出新列入名录的传统例子，省略号表示还有更多。parenté à plaisanterie 是西非的一种社会习俗，不同家族或民族之间可以互相开玩笑以化解矛盾。au Sahel 中 au = à + le。",
+            "points": [
+              {
+                "fr": "la transhumance",
+                "zh": "季节性迁徙放牧"
+              },
+              {
+                "fr": "un tapis de fleurs",
+                "zh": "花毯（用花瓣铺成的图案）"
+              },
+              {
+                "fr": "la parenté à plaisanterie",
+                "zh": "玩笑亲缘（西非互相调侃以维系和睦的习俗）"
+              }
+            ]
+          },
+          {
+            "fr": "L'UNESCO a inscrit une soixantaine de nouvelles traditions.",
+            "zh": "联合国教科文组织新列入了约六十项传统。",
+            "structureZh": "主干 L'UNESCO a inscrit une soixantaine de nouvelles traditions，复合过去时，表示已完成的列入名录。inscrire qch 在这里指“把……列入名录”。une soixantaine de 表示“大约六十”。nouvelles 是形容词放在名词前，阴性复数。",
+            "points": [
+              {
+                "fr": "inscrire qch (sur une liste)",
+                "zh": "把……列入（名录）"
+              },
+              {
+                "fr": "une soixantaine de",
+                "zh": "大约六十个"
+              },
+              {
+                "fr": "une tradition",
+                "zh": "传统"
+              }
+            ]
+          },
+          {
+            "fr": "Anna Gonzalez Medina, spécialiste du patrimoine vivant",
+            "zh": "受访者：活态遗产专家安娜·冈萨雷斯·梅迪纳",
+            "structureZh": "这是一个注明受访者身份的省略句：人名后面接同位语 spécialiste du patrimoine vivant，说明她的职业，没有动词也没有冠词。du = de + le。",
+            "points": [
+              {
+                "fr": "un/une spécialiste de qch",
+                "zh": "某领域的专家"
+              },
+              {
+                "fr": "le patrimoine vivant",
+                "zh": "活态遗产（即非物质文化遗产）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131418776365150318",
+      "url": "https://x.com/CitImmCanFR/status/2131418776365150318",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-11T16:00:10Z",
+      "excerpt": "Devrais-je embaucher quelqu’un pour m’aider avec ma demande? Notre toute dernière vidéo d’IRCC Explique : Représentation et conseils en immigration vous aide à répondre à cette question. Elle explique aussi ce que vous devez savoir si vous choisissez d’embaucher un représentant",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部视频解释：申请移民或入籍不必聘请代理人；如果聘请，要确认其持有执照，并警惕保证获批、高额收费或只收现金等危险信号。",
+      "summaryEn": "IRCC explains you need no representative for an immigration or citizenship application; if you hire one, check they are licensed and watch for red flags like guaranteed approval or cash-only fees",
+      "vocab": [
+        {
+          "fr": "embaucher / engager qn",
+          "zh": "雇用，聘请",
+          "en": "to hire"
+        },
+        {
+          "fr": "un représentant autorisé",
+          "zh": "授权代理人",
+          "en": "authorized representative"
+        },
+        {
+          "fr": "un signal d'alerte",
+          "zh": "危险信号",
+          "en": "red flag"
+        },
+        {
+          "fr": "en argent comptant",
+          "zh": "用现金",
+          "en": "in cash"
+        },
+        {
+          "fr": "une interdiction de territoire",
+          "zh": "禁止入境",
+          "en": "inadmissibility"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, que faut-il vérifier avant d’engager un représentant ?",
+        "choices": [
+          "Qu’il parle plusieurs langues",
+          "Qu’il est autorisé et a un permis",
+          "Qu’il habite près de chez vous",
+          "Qu’il accepte l’argent comptant"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频中说 assurez-vous qu'elle est autorisée，此人必须持有执照（un permis）。"
+      },
+      "explain": {
+        "styleZh": "政府机构视频推文：先用问句引起读者关注，再介绍视频能回答这个问题，最后补充视频的其他内容（句末被截断，无句号）。",
+        "sentences": [
+          {
+            "fr": "Devrais-je embaucher quelqu’un pour m’aider avec ma demande?",
+            "zh": "我应该请人帮我办理申请吗？",
+            "structureZh": "这是主谓倒装的疑问句：Devrais-je = Je devrais，倒装时用连字符连接。devrais 是 devoir 的条件式现在时，用于征求建议，语气比 Dois-je 更委婉。embaucher qn pour + inf. 表示“雇人做某事”。m’ 是 me 的省音。",
+            "points": [
+              {
+                "fr": "Devrais-je（devoir 的条件式）",
+                "zh": "我应该……吗？条件式用于征求建议，更委婉"
+              },
+              {
+                "fr": "embaucher qn",
+                "zh": "雇用某人"
+              },
+              {
+                "fr": "aider qn avec qch",
+                "zh": "在某事上帮助某人"
+              },
+              {
+                "fr": "une demande",
+                "zh": "申请"
+              }
+            ]
+          },
+          {
+            "fr": "Notre toute dernière vidéo d’IRCC Explique : Représentation et conseils en immigration vous aide à répondre à cette question.",
+            "zh": "我们最新一期的“IRCC 解读：移民代理与咨询”视频可以帮助您回答这个问题。",
+            "structureZh": "主干 Notre toute dernière vidéo … vous aide à répondre à cette question，直陈式现在时。toute 在这里是副词，强调 dernière，“最新的”。IRCC Explique : Représentation et conseils en immigration 是视频系列和本期的标题。aider qn à + inf. 表示“帮助某人做某事”。",
+            "points": [
+              {
+                "fr": "tout dernier / toute dernière",
+                "zh": "最新的（tout 加强语气）"
+              },
+              {
+                "fr": "aider qn à + inf.",
+                "zh": "帮助某人做某事"
+              },
+              {
+                "fr": "répondre à une question",
+                "zh": "回答问题"
+              },
+              {
+                "fr": "la représentation",
+                "zh": "代理"
+              }
+            ]
+          },
+          {
+            "fr": "Elle explique aussi ce que vous devez savoir si vous choisissez d’embaucher un représentant",
+            "zh": "视频还说明了如果您选择聘请代理人，需要了解哪些事项",
+            "structureZh": "Elle 指上一句的 vidéo（阴性名词）。主干 Elle explique ce que vous devez savoir：ce que 引导宾语从句，“……的东西”。si vous choisissez … 是条件从句，用直陈式现在时，表示真实可能的情况。choisir de + inf. 表示“选择做某事”。推文在此处截断，所以句末没有句号。",
+            "points": [
+              {
+                "fr": "ce que vous devez savoir",
+                "zh": "您需要知道的事情（ce que 引导从句）"
+              },
+              {
+                "fr": "si vous choisissez（si + présent）",
+                "zh": "如果您选择……（真实条件，用直陈式现在时）"
+              },
+              {
+                "fr": "choisir de + inf.",
+                "zh": "选择做某事"
+              },
+              {
+                "fr": "un représentant",
+                "zh": "代理人"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131403831548195115",
+      "url": "https://x.com/franceinfo/status/2131403831548195115",
+      "author": "franceinfo",
+      "postedAt": "2026-12-11T15:00:47Z",
+      "excerpt": "\"Ça va changer complètement la donne\" : un concurrent du Botox permet de diminuer les migraines, qu'elles soient chroniques ou épisodiques. Une avancée majeure pour la neurologue Anne Ducros, grande spécialiste de la migraine, au micro d'Anne-Laure Dagnet.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "法国电台报道：一种与 Botox 竞争的肉毒杆菌毒素注射疗法（Dysport）今后也可用于发作性偏头痛，专家称这是重大进展，药企希望2027年上市。",
+      "summaryEn": "franceinfo reports that Dysport, a Botox competitor, can now treat episodic as well as chronic migraines; a neurologist calls it a major advance, with approval hoped for in 2027.",
+      "vocab": [
+        {
+          "fr": "la migraine",
+          "zh": "偏头痛",
+          "en": "migraine"
+        },
+        {
+          "fr": "changer la donne",
+          "zh": "改变局面",
+          "en": "to change the game"
+        },
+        {
+          "fr": "une injection",
+          "zh": "注射",
+          "en": "injection"
+        },
+        {
+          "fr": "une crise",
+          "zh": "（病的）发作",
+          "en": "attack"
+        },
+        {
+          "fr": "la prise en charge",
+          "zh": "（医保）报销，承担费用",
+          "en": "coverage"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, à quelle fréquence faut-il faire les injections du nouveau traitement ?",
+        "choices": [
+          "Tous les jours",
+          "Tous les trois mois",
+          "Une fois par semaine",
+          "Une seule fois dans la vie"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频中说 Il suffit de faire des injections sur le visage ou le cou tous les trois mois。"
+      },
+      "explain": {
+        "styleZh": "电台视频推文：开头用专家引语作标题，冒号后交代新闻事实，第二句是省略句，交代评价者和采访者。",
+        "sentences": [
+          {
+            "fr": "\"Ça va changer complètement la donne\" : un concurrent du Botox permet de diminuer les migraines, qu'elles soient chroniques ou épisodiques.",
+            "zh": "“这将彻底改变局面”：一种肉毒素（Botox）的竞争产品可以减轻偏头痛，无论是慢性的还是发作性的。",
+            "structureZh": "引号里是专家原话，用简单将来时的近将来 va changer。changer la donne 原指“重新发牌”，引申为“改变局面”。冒号后主干 un concurrent du Botox permet de diminuer les migraines：permettre de + inf. 表示“使得能够”。qu'elles soient … ou … 是让步结构“无论是……还是……”，soient 是 être 的虚拟式，elles 指 les migraines。",
+            "points": [
+              {
+                "fr": "changer la donne",
+                "zh": "改变局面，改变游戏规则"
+              },
+              {
+                "fr": "permettre de + inf.",
+                "zh": "使能够做某事"
+              },
+              {
+                "fr": "qu'elles soient … ou …",
+                "zh": "无论是……还是……（que + 虚拟式表示让步）"
+              },
+              {
+                "fr": "un concurrent",
+                "zh": "竞争者，竞争产品"
+              }
+            ]
+          },
+          {
+            "fr": "Une avancée majeure pour la neurologue Anne Ducros, grande spécialiste de la migraine, au micro d'Anne-Laure Dagnet.",
+            "zh": "神经科医生、偏头痛权威专家 Anne Ducros 在接受 Anne-Laure Dagnet 采访时认为，这是一项重大进展。",
+            "structureZh": "这是没有动词的省略句，完整意思是 C'est une avancée majeure pour…。pour 在这里表示“在……看来”。grande spécialiste de la migraine 是同位语，说明 Anne Ducros 的身份。au micro de qn 是广播用语，“接受某人采访”。",
+            "points": [
+              {
+                "fr": "une avancée majeure",
+                "zh": "重大进展"
+              },
+              {
+                "fr": "pour qn（= selon qn）",
+                "zh": "在某人看来"
+              },
+              {
+                "fr": "au micro de qn",
+                "zh": "接受某人（广播）采访"
+              },
+              {
+                "fr": "un/une neurologue",
+                "zh": "神经科医生"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131645411169275931",
+      "url": "https://x.com/franceinfo/status/2131645411169275931",
+      "author": "franceinfo",
+      "postedAt": "2026-12-12T07:00:44Z",
+      "excerpt": "La quantité d’emballages plastiques commercialisés en France a augmenté de 4% en tonnage entre 2018 et 2025, et de 12% en volume, selon une étude publiée mercredi 9 décembre par trois associations de défense de l’environnement.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "法国电视台报道：尽管法国曾承诺逐步淘汰，果蔬货架上的一次性塑料包装却越来越多；法国塑料包装回收率不到30%，在欧盟属最低之列。",
+      "summaryEn": "Despite France's pledge to phase them out, single-use plastics are increasingly common on fruit and vegetable shelves; under 30% of French plastic packaging is recycled, among the EU's lowest.",
+      "vocab": [
+        {
+          "fr": "un emballage",
+          "zh": "包装",
+          "en": "packaging"
+        },
+        {
+          "fr": "à usage unique",
+          "zh": "一次性的",
+          "en": "single-use"
+        },
+        {
+          "fr": "une interdiction",
+          "zh": "禁令",
+          "en": "ban"
+        },
+        {
+          "fr": "recycler",
+          "zh": "回收利用",
+          "en": "to recycle"
+        },
+        {
+          "fr": "une denrée",
+          "zh": "食品，商品",
+          "en": "foodstuff"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, quelle part des emballages plastiques est recyclée en France ?",
+        "choices": [
+          "Plus de 80%",
+          "Environ la moitié",
+          "Exactement 20%",
+          "Moins de 30%"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频中说 moins de 30% des emballages plastiques sont aujourd'hui recyclés。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：一句长句，主句给出数据，selon 引出信息来源和发布时间。",
+        "sentences": [
+          {
+            "fr": "La quantité d’emballages plastiques commercialisés en France a augmenté de 4% en tonnage entre 2018 et 2025, et de 12% en volume, selon une étude publiée mercredi 9 décembre par trois associations de défense de l’environnement.",
+            "zh": "根据三个环保协会于12月9日星期三发布的一项研究，2018年至2025年间，法国销售的塑料包装按吨位计算增加了4%，按体积计算增加了12%。",
+            "structureZh": "主干 La quantité … a augmenté de 4%…，复合过去时，表示一段时间内已发生的变化。augmenter de + 百分比 表示“增加了多少”（de 引出幅度）。commercialisés en France 是过去分词作定语，修饰 emballages。selon une étude publiée… 引出信息来源，publiée 也是过去分词作定语，par 引出发布者。",
+            "points": [
+              {
+                "fr": "augmenter de + pourcentage",
+                "zh": "增加了……（de 引出幅度）"
+              },
+              {
+                "fr": "commercialiser qch",
+                "zh": "销售，投放市场"
+              },
+              {
+                "fr": "en tonnage / en volume",
+                "zh": "按吨位／按体积计算"
+              },
+              {
+                "fr": "selon qch",
+                "zh": "根据……"
+              },
+              {
+                "fr": "une association de défense de qch",
+                "zh": "维护……的协会"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2130724448961462636",
+      "url": "https://x.com/RFI/status/2130724448961462636",
+      "author": "RFI",
+      "postedAt": "2026-12-09T18:01:10Z",
+      "excerpt": "Ancien militaire devenu « l’Homme plastique », Modou Fall se bat depuis plus de 20 ans contre la pollution plastique qui envahit les rues, les plages et les océans sénégalais.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法国国际广播电台报道塞内加尔“塑料人” Modou Fall：这位前军人二十多年来清理街道海滩、分发可重复使用的袋子，呼吁政府严格执行一次性塑料禁令。",
+      "summaryEn": "RFI profiles Senegal's 'Plastic Man' Modou Fall, a former soldier who for over 20 years has cleaned streets and beaches, handed out reusable bags and urged strict enforcement of the plastics ban.",
+      "vocab": [
+        {
+          "fr": "se battre contre",
+          "zh": "与……作斗争",
+          "en": "to fight against"
+        },
+        {
+          "fr": "se reconvertir",
+          "zh": "转行",
+          "en": "to retrain, change career"
+        },
+        {
+          "fr": "à usage unique",
+          "zh": "一次性的",
+          "en": "single-use"
+        },
+        {
+          "fr": "réutilisable",
+          "zh": "可重复使用的",
+          "en": "reusable"
+        },
+        {
+          "fr": "un héritage",
+          "zh": "遗产",
+          "en": "legacy"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, combien de sacs plastiques sont jetés chaque jour à Dakar ?",
+        "choices": [
+          "5 millions",
+          "500 000",
+          "50 millions",
+          "5 000"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频开头说 les 5 millions de sacs plastiques jetés à Dakar par jour。"
+      },
+      "explain": {
+        "styleZh": "人物报道推文：用同位语介绍人物身份和外号，主句说明他多年来的行动，关系从句描述污染的范围。",
+        "sentences": [
+          {
+            "fr": "Ancien militaire devenu « l’Homme plastique », Modou Fall se bat depuis plus de 20 ans contre la pollution plastique qui envahit les rues, les plages et les océans sénégalais.",
+            "zh": "曾经是军人、如今被称为“塑料人”的 Modou Fall，二十多年来一直在与侵占塞内加尔街道、海滩和海洋的塑料污染作斗争。",
+            "structureZh": "句首 Ancien militaire devenu « l’Homme plastique » 是同位语，放在主语前说明 Modou Fall 的身份，devenu 是 devenir 的过去分词，“已成为”。主干 Modou Fall se bat contre la pollution plastique。se battre 用直陈式现在时 + depuis + 时长，表示从过去一直持续到现在的动作（中文用“一直在”）。qui envahit … 是关系从句，修饰 la pollution plastique。",
+            "points": [
+              {
+                "fr": "ancien + nom（放在名词前）",
+                "zh": "前任的，曾经的（ancien militaire 前军人）"
+              },
+              {
+                "fr": "se battre contre qch",
+                "zh": "与……作斗争"
+              },
+              {
+                "fr": "présent + depuis + durée",
+                "zh": "现在时 + depuis：表示持续至今的动作"
+              },
+              {
+                "fr": "envahir qch",
+                "zh": "侵占，充斥"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2131709166351773777",
+      "url": "https://x.com/tv5mondeinfo/status/2131709166351773777",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-12T11:14:05Z",
+      "excerpt": "Au Cameroun, chaque année pour le festival Ngondo est organisée la course de pirogues sur le fleuve Wouri. Notre correspondant Richard Tessoh vous plonge au cœur de cet événement pour vous expliquer les liens spirituels et culturels de la course Ngondo.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "TV5MONDE 记者在喀麦隆武里河上跟拍恩冈多节独木舟比赛，介绍萨瓦族与水的精神联系；蒙戈村社第四次连续夺冠。",
+      "summaryEn": "TV5MONDE follows the Ngondo festival pirogue race on Cameroon's Wouri river, explaining the Sawa people's spiritual bond with water; the Mongo canton wins a fourth straight title.",
+      "vocab": [
+        {
+          "fr": "une pirogue",
+          "zh": "独木舟",
+          "en": "dugout canoe"
+        },
+        {
+          "fr": "un canton",
+          "zh": "村社，区（这里指传统社区）",
+          "en": "canton, community"
+        },
+        {
+          "fr": "une divinité",
+          "zh": "神灵",
+          "en": "deity"
+        },
+        {
+          "fr": "le tenant du titre",
+          "zh": "卫冕冠军",
+          "en": "title holder"
+        },
+        {
+          "fr": "décrocher un titre",
+          "zh": "夺得冠军",
+          "en": "to win a title"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, que représente l’eau pour un Sawa ?",
+        "choices": [
+          "Seulement un moyen de transport",
+          "Un danger à éviter",
+          "Une ressource, une mère et une divinité",
+          "Un simple lieu de sport"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频中说 L'eau pour un Sawa est en même temps une ressource, une mère et une divinité。"
+      },
+      "explain": {
+        "styleZh": "电视台视频推文：第一句用倒装的被动结构介绍节日和比赛，第二句介绍记者报道的内容。",
+        "sentences": [
+          {
+            "fr": "Au Cameroun, chaque année pour le festival Ngondo est organisée la course de pirogues sur le fleuve Wouri.",
+            "zh": "在喀麦隆，每年恩冈多节期间，都会在武里河上举行独木舟比赛。",
+            "structureZh": "这是主谓倒装句：正常语序是 la course de pirogues est organisée…，这里把较长的主语 la course de pirogues 放到动词 est organisée 之后，前面是地点和时间状语。est organisée 是被动语态的现在时（être + 过去分词，与阴性主语 course 配合），表示每年都会举行。",
+            "points": [
+              {
+                "fr": "être organisé（被动语态）",
+                "zh": "被举办，被组织"
+              },
+              {
+                "fr": "une pirogue",
+                "zh": "独木舟"
+              },
+              {
+                "fr": "le fleuve",
+                "zh": "（流入大海的）大河"
+              },
+              {
+                "fr": "chaque année",
+                "zh": "每年"
+              }
+            ]
+          },
+          {
+            "fr": "Notre correspondant Richard Tessoh vous plonge au cœur de cet événement pour vous expliquer les liens spirituels et culturels de la course Ngondo.",
+            "zh": "我们的驻地记者 Richard Tessoh 带您深入这一盛事，为您讲解恩冈多独木舟比赛的精神和文化联系。",
+            "structureZh": "主干 Notre correspondant … vous plonge au cœur de cet événement，直陈式现在时。plonger qn dans/au cœur de qch 意为“让某人沉浸到……之中”，vous 是直接宾语。pour + 不定式 expliquer 表示目的，vous 是间接宾语（向您解释）。",
+            "points": [
+              {
+                "fr": "un correspondant",
+                "zh": "驻地记者，特派记者"
+              },
+              {
+                "fr": "plonger qn au cœur de qch",
+                "zh": "带某人深入……的核心"
+              },
+              {
+                "fr": "expliquer qch à qn",
+                "zh": "向某人解释某事"
+              },
+              {
+                "fr": "spirituel",
+                "zh": "精神的，宗教灵性的"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
