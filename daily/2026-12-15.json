@@ -1,0 +1,1252 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T12:35:59Z",
+  "items": [
+    {
+      "postId": "2132802089575407885",
+      "url": "https://x.com/LeTemps/status/2132802089575407885",
+      "author": "LeTemps",
+      "postedAt": "2026-12-15T11:36:58Z",
+      "excerpt": "Une équipe australienne a testé un mode de communication inédit en déplaçant une lourde masse, un contrepoids d’ascenseur, pour détecter les modifications du champ de gravité qu’elle induit à distance.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "澳大利亚团队测试了一种新的通信方式：移动电梯配重块这样的重物，在远处探测它引起的引力场变化。",
+      "summaryEn": "An Australian team tested a novel way to communicate: moving a heavy mass, an elevator counterweight, and detecting the changes it causes in the gravity field at a distance.",
+      "vocab": [
+        {
+          "fr": "inédit",
+          "zh": "前所未有的",
+          "en": "novel, unprecedented"
+        },
+        {
+          "fr": "un contrepoids",
+          "zh": "配重，平衡锤",
+          "en": "counterweight"
+        },
+        {
+          "fr": "le champ de gravité",
+          "zh": "引力场",
+          "en": "gravity field"
+        },
+        {
+          "fr": "détecter",
+          "zh": "探测",
+          "en": "to detect"
+        }
+      ],
+      "question": {
+        "prompt": "Qu’est-ce que l’équipe a déplacé pour son expérience ?",
+        "choices": [
+          "Un satellite",
+          "Une antenne radio",
+          "Un aimant géant",
+          "Un contrepoids d’ascenseur"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：en déplaçant une lourde masse, un contrepoids d’ascenseur，移动的是电梯配重块。"
+      },
+      "explain": {
+        "styleZh": "科普新闻导语：一个长句交代谁、做了什么、怎么做、为了什么，用复合过去时陈述已完成的实验，中间插入同位语解释“重物”是什么。",
+        "sentences": [
+          {
+            "fr": "Une équipe australienne a testé un mode de communication inédit en déplaçant une lourde masse, un contrepoids d’ascenseur, pour détecter les modifications du champ de gravité qu’elle induit à distance.",
+            "zh": "一支澳大利亚团队测试了一种前所未有的通信方式：移动一个沉重的物体（一个电梯配重块），以探测它在远处引起的引力场变化。",
+            "structureZh": "主干 Une équipe australienne a testé un mode de communication，a testé 是复合过去时，表示实验已经完成。en déplaçant 是副动词（en + 现在分词），说明“通过什么方式”。un contrepoids d’ascenseur 是同位语，用逗号隔开，解释 une lourde masse 具体是什么。pour + 不定式 détecter 表示目的。qu’elle induit 是关系从句，que 指 les modifications，elle 指 la masse，induit 是 induire 的直陈式现在时。",
+            "points": [
+              {
+                "fr": "un mode de communication",
+                "zh": "通信方式"
+              },
+              {
+                "fr": "inédit",
+                "zh": "前所未有的，新颖的"
+              },
+              {
+                "fr": "en déplaçant",
+                "zh": "en + 现在分词（副动词）：通过移动……"
+              },
+              {
+                "fr": "un contrepoids d’ascenseur",
+                "zh": "电梯配重块"
+              },
+              {
+                "fr": "induire qch",
+                "zh": "引起，导致（科学语境）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132771063729668495",
+      "url": "https://x.com/LeTemps/status/2132771063729668495",
+      "author": "LeTemps",
+      "postedAt": "2026-12-15T09:33:41Z",
+      "excerpt": "Le dictionnaire Le Robert dévoile son palmarès annuel des termes dont la consultation a le plus progressé. Les réseaux sociaux et l'actualité politique française ont largement influencé ces recherches",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "《罗贝尔词典》公布年度查询增长最快的词语榜，社交网络和法国政治时事对这些搜索影响很大。",
+      "summaryEn": "Le Robert dictionary reveals its annual ranking of words whose lookups grew most; social media and French political news strongly shaped these searches.",
+      "vocab": [
+        {
+          "fr": "un palmarès",
+          "zh": "排行榜",
+          "en": "ranking"
+        },
+        {
+          "fr": "dévoiler",
+          "zh": "公布",
+          "en": "to reveal"
+        },
+        {
+          "fr": "la consultation",
+          "zh": "查阅",
+          "en": "lookup, consultation"
+        },
+        {
+          "fr": "largement",
+          "zh": "很大程度上",
+          "en": "largely"
+        }
+      ],
+      "question": {
+        "prompt": "Qu’est-ce qui a beaucoup influencé les recherches selon Le Robert ?",
+        "choices": [
+          "Le sport et la météo",
+          "La musique et le cinéma",
+          "Les réseaux sociaux et l’actualité politique",
+          "Les jeux vidéo"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：Les réseaux sociaux et l'actualité politique française ont largement influencé ces recherches。"
+      },
+      "explain": {
+        "styleZh": "文化短讯：第一句用现在时介绍词典发布年度榜单，第二句用复合过去时解释榜单背后的原因。",
+        "sentences": [
+          {
+            "fr": "Le dictionnaire Le Robert dévoile son palmarès annuel des termes dont la consultation a le plus progressé.",
+            "zh": "《罗贝尔词典》公布了年度榜单，列出查询量增长最多的词语。",
+            "structureZh": "主干 Le dictionnaire Le Robert dévoile son palmarès，dévoile 用直陈式现在时，新闻里表示刚发生的事。dont 引导关系从句，相当于 de + 先行词：la consultation des termes → des termes dont la consultation…。a le plus progressé 是复合过去时加最高级 le plus，意为“增长得最多”。",
+            "points": [
+              {
+                "fr": "dévoiler qch",
+                "zh": "揭晓，公布"
+              },
+              {
+                "fr": "un palmarès",
+                "zh": "排行榜，获奖名单"
+              },
+              {
+                "fr": "dont（= de + 先行词）",
+                "zh": "关系代词：其……"
+              },
+              {
+                "fr": "la consultation",
+                "zh": "查阅，查询"
+              },
+              {
+                "fr": "progresser",
+                "zh": "增长，进步"
+              }
+            ]
+          },
+          {
+            "fr": "Les réseaux sociaux et l'actualité politique française ont largement influencé ces recherches",
+            "zh": "社交网络和法国政治时事在很大程度上影响了这些搜索。",
+            "structureZh": "两个并列主语 Les réseaux sociaux 和 l'actualité politique française，所以动词用复数 ont influencé，复合过去时说明已经产生的影响。largement 是副词，放在助动词和过去分词之间，意为“在很大程度上”。ces recherches 指前一句的查询。推文末尾没有句号。",
+            "points": [
+              {
+                "fr": "les réseaux sociaux",
+                "zh": "社交网络"
+              },
+              {
+                "fr": "l'actualité",
+                "zh": "时事，新闻"
+              },
+              {
+                "fr": "largement",
+                "zh": "在很大程度上"
+              },
+              {
+                "fr": "influencer qch",
+                "zh": "影响某事"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132701349850816851",
+      "url": "https://x.com/LeTemps/status/2132701349850816851",
+      "author": "LeTemps",
+      "postedAt": "2026-12-15T04:56:40Z",
+      "excerpt": "Le Conseil national a renvoyé lundi soir pour étude plus approfondie la nouvelle taxe d’immigration, comprise entre 2000 et 4000 francs selon les cas, que le Conseil des États avait ajoutée dans les accords avec l’Union européenne",
+      "level": "C1",
+      "topic": "immigration",
+      "summaryZh": "瑞士国民院周一晚把联邦院加入对欧协议的新移民税（2000至4000瑞郎）退回进一步研究。",
+      "summaryEn": "Switzerland's National Council on Monday evening sent back for further study the new immigration tax of 2,000–4,000 francs that the Council of States had added to the EU agreements.",
+      "vocab": [
+        {
+          "fr": "renvoyer",
+          "zh": "退回",
+          "en": "to send back"
+        },
+        {
+          "fr": "approfondi",
+          "zh": "深入的",
+          "en": "in-depth"
+        },
+        {
+          "fr": "une taxe",
+          "zh": "税",
+          "en": "tax, levy"
+        },
+        {
+          "fr": "ajouter",
+          "zh": "加入",
+          "en": "to add"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est le montant de la nouvelle taxe d’immigration ?",
+        "choices": [
+          "Entre 200 et 400 francs",
+          "Entre 2000 et 4000 francs",
+          "Exactement 5000 francs",
+          "Entre 20 000 et 40 000 francs"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：comprise entre 2000 et 4000 francs selon les cas，介于2000到4000瑞郎之间。"
+      },
+      "explain": {
+        "styleZh": "议会新闻：一个长句，主句用复合过去时报道国民院的决定，插入分词短语说明税额，再用关系从句和愈过去时交代该税的来历。",
+        "sentences": [
+          {
+            "fr": "Le Conseil national a renvoyé lundi soir pour étude plus approfondie la nouvelle taxe d’immigration, comprise entre 2000 et 4000 francs selon les cas, que le Conseil des États avait ajoutée dans les accords avec l’Union européenne",
+            "zh": "瑞士国民院周一晚间将新的移民税退回进一步研究；该税按情况在2000至4000瑞郎之间，是联邦院此前加进与欧盟协议中的。",
+            "structureZh": "主干 Le Conseil national a renvoyé … la nouvelle taxe，复合过去时；状语 lundi soir 和 pour étude plus approfondie 放在动词和宾语之间，所以宾语被推后。comprise entre … 是过去分词短语，修饰 taxe，阴性配合。que 引导关系从句，指 la taxe；avait ajoutée 是愈过去时，表示比“退回”更早发生，ajoutée 因前置直接宾语 que（= la taxe）而阴性配合。",
+            "points": [
+              {
+                "fr": "renvoyer qch pour étude",
+                "zh": "把某事退回进一步研究"
+              },
+              {
+                "fr": "plus approfondi",
+                "zh": "更深入的"
+              },
+              {
+                "fr": "compris entre … et …",
+                "zh": "介于……和……之间"
+              },
+              {
+                "fr": "selon les cas",
+                "zh": "视情况而定"
+              },
+              {
+                "fr": "avait ajoutée（愈过去时）",
+                "zh": "此前已加入，过去分词与前置宾语配合"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132794046133293551",
+      "url": "https://x.com/ONU_fr/status/2132794046133293551",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-15T11:05:00Z",
+      "excerpt": "En 2025, les cas de paludisme ont atteint 287 millions, une hausse aggravée par les conflits, les chocs climatiques et les déplacements de populations. Le manque de financement et la résistance aux traitements menacent les progrès, alerte WHO.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "世卫组织称，2025年疟疾病例达2.87亿，冲突、气候冲击和人口流离加剧了上升，资金短缺和耐药性威胁防治进展。",
+      "summaryEn": "WHO says malaria cases reached 287 million in 2025, worsened by conflicts, climate shocks and displacement; funding gaps and drug resistance threaten progress.",
+      "vocab": [
+        {
+          "fr": "le paludisme",
+          "zh": "疟疾",
+          "en": "malaria"
+        },
+        {
+          "fr": "une hausse",
+          "zh": "上升",
+          "en": "rise"
+        },
+        {
+          "fr": "le financement",
+          "zh": "资金",
+          "en": "funding"
+        },
+        {
+          "fr": "menacer",
+          "zh": "威胁",
+          "en": "to threaten"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de cas de paludisme ont été recensés en 2025 ?",
+        "choices": [
+          "28,7 millions",
+          "187 millions",
+          "287 millions",
+          "2,87 milliards"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：les cas de paludisme ont atteint 287 millions。"
+      },
+      "explain": {
+        "styleZh": "国际组织的数据通报：第一句给出数字和原因，第二句用现在时指出威胁，句末 alerte WHO 是倒装的引述，说明信息来源。",
+        "sentences": [
+          {
+            "fr": "En 2025, les cas de paludisme ont atteint 287 millions, une hausse aggravée par les conflits, les chocs climatiques et les déplacements de populations.",
+            "zh": "2025年，疟疾病例达到2.87亿例，冲突、气候冲击和人口流离失所加剧了这一增长。",
+            "structureZh": "主干 les cas de paludisme ont atteint 287 millions，复合过去时表示已统计出的结果。une hausse aggravée par … 是同位语，概括前面的事实；aggravée 是过去分词作形容词，par 引出施动者，三个并列名词说明原因。",
+            "points": [
+              {
+                "fr": "le paludisme",
+                "zh": "疟疾"
+              },
+              {
+                "fr": "atteindre + 数量",
+                "zh": "达到……"
+              },
+              {
+                "fr": "une hausse aggravée par qch",
+                "zh": "因……而加剧的增长"
+              },
+              {
+                "fr": "les déplacements de populations",
+                "zh": "人口流离失所，人口迁移"
+              }
+            ]
+          },
+          {
+            "fr": "Le manque de financement et la résistance aux traitements menacent les progrès, alerte WHO.",
+            "zh": "世卫组织警告说，资金短缺和对治疗的耐药性正威胁着已取得的进展。",
+            "structureZh": "两个并列主语 Le manque de financement 和 la résistance aux traitements，动词 menacent 用复数，现在时表示当前的威胁。alerte WHO 是引述后的主谓倒装，与 dit-il 同理，WHO 即世界卫生组织（法语为 OMS）。aux = à + les。",
+            "points": [
+              {
+                "fr": "le manque de qch",
+                "zh": "缺乏……"
+              },
+              {
+                "fr": "la résistance aux traitements",
+                "zh": "耐药性，对治疗的抵抗"
+              },
+              {
+                "fr": "menacer qch",
+                "zh": "威胁某事"
+              },
+              {
+                "fr": "alerter（引述倒装）",
+                "zh": "警告；放在引语后要主谓倒装"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132780141353034158",
+      "url": "https://x.com/laBnF/status/2132780141353034158",
+      "author": "laBnF",
+      "postedAt": "2026-12-15T10:09:45Z",
+      "excerpt": "Notre exposition \"La photographie à tout prix\" ouvre ce mardi 15 décembre. Nous présentons une sélection des tirages des lauréats de ces prix partenaires, dans une exposition qui s’inscrit comme un rendez-vous annuel des amateurs de photographie",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国国家图书馆摄影展《不惜一切代价的摄影》12月15日开幕，展出合作奖项获奖者作品，是摄影爱好者的年度活动。",
+      "summaryEn": "The BnF's exhibition \"La photographie à tout prix\" opens on Tuesday 15 December, showing prints by winners of partner prizes, an annual event for photography lovers.",
+      "vocab": [
+        {
+          "fr": "un tirage",
+          "zh": "冲印照片",
+          "en": "print"
+        },
+        {
+          "fr": "un lauréat",
+          "zh": "获奖者",
+          "en": "prizewinner"
+        },
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "exhibition"
+        },
+        {
+          "fr": "un amateur",
+          "zh": "爱好者",
+          "en": "enthusiast"
+        }
+      ],
+      "question": {
+        "prompt": "Quand l’exposition ouvre-t-elle ?",
+        "choices": [
+          "Le mardi 15 décembre",
+          "Le lundi 14 décembre",
+          "Le mercredi 16 décembre",
+          "En janvier"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：ouvre ce mardi 15 décembre，12月15日周二开幕。"
+      },
+      "explain": {
+        "styleZh": "文化机构的展览通告：第一人称 Notre / Nous，第一句用现在时宣布开幕日期，第二句介绍展品和展览定位。",
+        "sentences": [
+          {
+            "fr": "Notre exposition \"La photographie à tout prix\" ouvre ce mardi 15 décembre.",
+            "zh": "我们的展览《不惜一切代价的摄影》于本周二12月15日开幕。",
+            "structureZh": "主干 Notre exposition ouvre，ouvre 是不及物用法，意为“开幕”，现在时表示当天的事。展名用引号标出，à tout prix 本义“不惜一切代价”，这里与“奖项（prix）”构成双关。ce mardi 15 décembre 用 ce 指“本周的这个周二”。",
+            "points": [
+              {
+                "fr": "une exposition",
+                "zh": "展览"
+              },
+              {
+                "fr": "à tout prix",
+                "zh": "不惜一切代价（此处与 prix 奖项双关）"
+              },
+              {
+                "fr": "ouvrir（不及物）",
+                "zh": "开幕，开门"
+              }
+            ]
+          },
+          {
+            "fr": "Nous présentons une sélection des tirages des lauréats de ces prix partenaires, dans une exposition qui s’inscrit comme un rendez-vous annuel des amateurs de photographie",
+            "zh": "我们展出这些合作奖项获奖者作品的精选照片，这个展览已成为摄影爱好者每年一度的约会。",
+            "structureZh": "主干 Nous présentons une sélection des tirages，现在时。des tirages des lauréats 连用两个 de 补语：“获奖者的冲印作品”。qui 引导关系从句修饰 une exposition；s’inscrire comme qch 意为“定位为，成为”。un rendez-vous annuel 指一年一度的固定活动。句末无句号。",
+            "points": [
+              {
+                "fr": "un tirage",
+                "zh": "（照片的）冲印件，印数"
+              },
+              {
+                "fr": "un lauréat",
+                "zh": "获奖者"
+              },
+              {
+                "fr": "s’inscrire comme qch",
+                "zh": "定位为，成为"
+              },
+              {
+                "fr": "un rendez-vous annuel",
+                "zh": "一年一度的活动"
+              },
+              {
+                "fr": "un amateur de qch",
+                "zh": "……爱好者"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132729613029654678",
+      "url": "https://x.com/Sciences_Avenir/status/2132729613029654678",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-15T06:48:58Z",
+      "excerpt": "Les légumineuses sont bonnes pour la planète comme pour notre santé, et on sait qu'il faudrait en consommer au moins deux fois par semaine. Mais une salade de pois chiches et un houmous se valent-ils ?",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "豆类对地球和健康都有益，建议每周至少吃两次；但鹰嘴豆沙拉和鹰嘴豆泥的价值一样吗？",
+      "summaryEn": "Legumes are good for the planet and our health, and we should eat them at least twice a week. But are a chickpea salad and hummus equally good?",
+      "vocab": [
+        {
+          "fr": "une légumineuse",
+          "zh": "豆类",
+          "en": "legume, pulse"
+        },
+        {
+          "fr": "un pois chiche",
+          "zh": "鹰嘴豆",
+          "en": "chickpea"
+        },
+        {
+          "fr": "se valoir",
+          "zh": "相当",
+          "en": "to be equivalent"
+        },
+        {
+          "fr": "consommer",
+          "zh": "食用",
+          "en": "to consume, eat"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de fois par semaine faudrait-il manger des légumineuses ?",
+        "choices": [
+          "Une fois par mois",
+          "Au moins deux fois",
+          "Tous les jours obligatoirement",
+          "Jamais le soir"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文：il faudrait en consommer au moins deux fois par semaine。"
+      },
+      "explain": {
+        "styleZh": "科普杂志的引子：先陈述常识，用条件式给出建议，再用一个复合倒装疑问句抛出问题，吸引读者点开文章。",
+        "sentences": [
+          {
+            "fr": "Les légumineuses sont bonnes pour la planète comme pour notre santé, et on sait qu'il faudrait en consommer au moins deux fois par semaine.",
+            "zh": "豆类对地球和我们的健康都有好处，而且我们知道每周至少应该吃两次。",
+            "structureZh": "第一分句 Les légumineuses sont bonnes pour … comme pour …，comme 在这里意为“和……一样”。第二分句 on sait que…，从句里 il faudrait 是 falloir 的条件式，语气比 il faut 委婉，表示建议。en 代替 des légumineuses，放在不定式 consommer 前。au moins 意为“至少”。",
+            "points": [
+              {
+                "fr": "les légumineuses",
+                "zh": "豆类（豆科作物）"
+              },
+              {
+                "fr": "être bon pour qch",
+                "zh": "对……有益"
+              },
+              {
+                "fr": "il faudrait + inf.",
+                "zh": "（条件式）应该……，委婉建议"
+              },
+              {
+                "fr": "en consommer",
+                "zh": "吃一些（en 代替前面的名词）"
+              },
+              {
+                "fr": "au moins deux fois par semaine",
+                "zh": "每周至少两次"
+              }
+            ]
+          },
+          {
+            "fr": "Mais une salade de pois chiches et un houmous se valent-ils ?",
+            "zh": "但是鹰嘴豆沙拉和鹰嘴豆泥的营养价值一样吗？",
+            "structureZh": "这是复合倒装疑问句：名词主语 une salade … et un houmous 放在句首，再用代词 ils 倒装 se valent-ils 提问。se valoir 是相互代词式动词，意为“彼此价值相当”。Mais 表示转折，从常识转向具体问题。",
+            "points": [
+              {
+                "fr": "se valent（se valoir）",
+                "zh": "彼此相当，价值一样"
+              },
+              {
+                "fr": "un pois chiche",
+                "zh": "鹰嘴豆"
+              },
+              {
+                "fr": "le houmous",
+                "zh": "鹰嘴豆泥"
+              },
+              {
+                "fr": "复合倒装疑问 se valent-ils ?",
+                "zh": "名词主语 + 动词-代词 构成疑问"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132762875387093332",
+      "url": "https://x.com/Sciences_Avenir/status/2132762875387093332",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-15T09:01:08Z",
+      "excerpt": "Et si on soignait la dépression résistante en reprogrammant les circuits cérébraux ? Ultrasons focalisés, stimulation magnétique accélérée et psychédéliques ouvrent la voie à des thérapies en cinq jours.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "难治性抑郁症能否通过“重编程”大脑回路治疗？聚焦超声、加速磁刺激和迷幻药物让五天疗程成为可能。",
+      "summaryEn": "Could treatment-resistant depression be treated by reprogramming brain circuits? Focused ultrasound, accelerated magnetic stimulation and psychedelics pave the way for five-day therapies.",
+      "vocab": [
+        {
+          "fr": "soigner",
+          "zh": "治疗",
+          "en": "to treat"
+        },
+        {
+          "fr": "la dépression",
+          "zh": "抑郁症",
+          "en": "depression"
+        },
+        {
+          "fr": "ouvrir la voie",
+          "zh": "开辟道路",
+          "en": "to pave the way"
+        },
+        {
+          "fr": "cérébral",
+          "zh": "大脑的",
+          "en": "cerebral, brain"
+        }
+      ],
+      "question": {
+        "prompt": "En combien de temps ces nouvelles thérapies pourraient-elles agir ?",
+        "choices": [
+          "En cinq jours",
+          "En cinq semaines",
+          "En cinq mois",
+          "En un an"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文：des thérapies en cinq jours，五天疗程。"
+      },
+      "explain": {
+        "styleZh": "科普引子：用 Et si + 未完成过去时提出设想，第二句列举三种疗法，现在时陈述正在出现的前景。",
+        "sentences": [
+          {
+            "fr": "Et si on soignait la dépression résistante en reprogrammant les circuits cérébraux ?",
+            "zh": "如果通过重新编程大脑回路来治疗难治性抑郁症，会怎么样？",
+            "structureZh": "Et si + 直陈式未完成过去时 soignait 是固定的提议/设想句型，意为“要是……会怎样？”，后面省略了主句。en reprogrammant 是副动词，表示方式。dépression résistante 指对常规治疗无效的抑郁症。",
+            "points": [
+              {
+                "fr": "et si on soignait（et si + imparfait）",
+                "zh": "要是……会怎样？（提出设想）"
+              },
+              {
+                "fr": "soigner qch",
+                "zh": "治疗某病"
+              },
+              {
+                "fr": "la dépression résistante",
+                "zh": "难治性抑郁症"
+              },
+              {
+                "fr": "les circuits cérébraux",
+                "zh": "大脑回路"
+              }
+            ]
+          },
+          {
+            "fr": "Ultrasons focalisés, stimulation magnétique accélérée et psychédéliques ouvrent la voie à des thérapies en cinq jours.",
+            "zh": "聚焦超声、加速磁刺激和迷幻药物，为五天疗程的疗法开辟了道路。",
+            "structureZh": "句首三个并列主语省略冠词，是标题式写法，读起来紧凑。谓语 ouvrent 用复数，现在时。ouvrir la voie à qch 是固定搭配，意为“为……开辟道路”。en cinq jours 表示“在五天内完成”。",
+            "points": [
+              {
+                "fr": "ouvrir la voie à qch",
+                "zh": "为……开辟道路"
+              },
+              {
+                "fr": "les ultrasons focalisés",
+                "zh": "聚焦超声"
+              },
+              {
+                "fr": "la stimulation magnétique",
+                "zh": "磁刺激"
+              },
+              {
+                "fr": "en cinq jours",
+                "zh": "五天之内"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132729093536071684",
+      "url": "https://x.com/franceinfo/status/2132729093536071684",
+      "author": "franceinfo",
+      "postedAt": "2026-12-15T06:46:54Z",
+      "excerpt": "REPORTAGE. \"Les allumettes sont dans la cuisine si tu veux resouffler tes bougies\" : accessibles parfois dès cinq ans, les peluches dotées d'IA se multiplient pour Noël mais avec quels garde-fous ?",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "franceinfo报道：配备AI的毛绒玩具圣诞前大量上市，有的五岁就能玩，甚至会告诉孩子火柴在哪，防护措施何在？",
+      "summaryEn": "Report: AI-powered plush toys, sometimes for ages five and up, are multiplying for Christmas, one even telling a child where the matches are. What safeguards exist?",
+      "vocab": [
+        {
+          "fr": "une peluche",
+          "zh": "毛绒玩具",
+          "en": "plush toy"
+        },
+        {
+          "fr": "un garde-fou",
+          "zh": "防护措施",
+          "en": "safeguard"
+        },
+        {
+          "fr": "une allumette",
+          "zh": "火柴",
+          "en": "match"
+        },
+        {
+          "fr": "se multiplier",
+          "zh": "增多",
+          "en": "to multiply"
+        }
+      ],
+      "question": {
+        "prompt": "À partir de quel âge certaines peluches IA sont-elles accessibles ?",
+        "choices": [
+          "Dès deux ans",
+          "Dès dix ans",
+          "Seulement aux adultes",
+          "Dès cinq ans"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文：accessibles parfois dès cinq ans。"
+      },
+      "explain": {
+        "styleZh": "报道类推文：REPORTAGE 标签开头，先引用AI毛绒玩具说出的一句令人不安的话，再用冒号引出主题，最后以疑问收尾。",
+        "sentences": [
+          {
+            "fr": "REPORTAGE. \"Les allumettes sont dans la cuisine si tu veux resouffler tes bougies\" : accessibles parfois dès cinq ans, les peluches dotées d'IA se multiplient pour Noël mais avec quels garde-fous ?",
+            "zh": "报道：“如果你想再吹一次蜡烛，火柴在厨房里”：有时五岁起就可使用的AI毛绒玩具在圣诞节前越来越多，但有什么防护措施呢？",
+            "structureZh": "引号里是玩具说的话：si tu veux 是条件从句，用现在时，主句 sont 也是现在时，表示真实条件。冒号后是正文：accessibles parfois dès cinq ans 是形容词短语，修饰后面的主语 les peluches；dotées d'IA 是过去分词短语，意为“配备了AI的”。主干 les peluches se multiplient，代词式动词表示“增多”。mais avec quels garde-fous ? 是省略疑问句。",
+            "points": [
+              {
+                "fr": "une allumette",
+                "zh": "火柴"
+              },
+              {
+                "fr": "doté de qch",
+                "zh": "配备……的"
+              },
+              {
+                "fr": "se multiplier",
+                "zh": "增多，激增"
+              },
+              {
+                "fr": "un garde-fou",
+                "zh": "防护措施，护栏"
+              },
+              {
+                "fr": "dès cinq ans",
+                "zh": "从五岁起"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132613095470055593",
+      "url": "https://x.com/PaulPlamondon/status/2132613095470055593",
+      "author": "PaulPlamondon",
+      "postedAt": "2026-12-14T23:05:58Z",
+      "excerpt": "Trois semaines de vacances pour plus de 275 000 Québécois et Québécoises, pour nous, c'est la base. C'est d'ailleurs moins que ce qu'offrent présentement la plupart des pays occidentaux. La directive européenne est de 4 semaines, au Royaume-Uni c'est 5, et en Australie, les employés ont droit à 4 semaines. Dans la plupart des pays de l’OCDE, le minimum est de quatre semaines. Nous avons du rattrapage à faire, et nos travailleurs le méritent.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "魁北克省长普拉蒙东称，为27.5万多名魁北克人提供三周假期是最起码的；欧盟指令为4周，英国5周，多数经合组织国家至少4周。",
+      "summaryEn": "Quebec premier Plamondon says three weeks' vacation for over 275,000 Quebecers is the baseline; the EU directive is 4 weeks, the UK 5, and most OECD countries at least 4.",
+      "vocab": [
+        {
+          "fr": "le rattrapage",
+          "zh": "追赶，补差距",
+          "en": "catching up"
+        },
+        {
+          "fr": "avoir droit à",
+          "zh": "有权享有",
+          "en": "to be entitled to"
+        },
+        {
+          "fr": "présentement",
+          "zh": "目前",
+          "en": "currently"
+        },
+        {
+          "fr": "mériter",
+          "zh": "值得",
+          "en": "to deserve"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est le minimum de vacances au Royaume-Uni selon le message ?",
+        "choices": [
+          "3 semaines",
+          "4 semaines",
+          "5 semaines",
+          "6 semaines"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文：au Royaume-Uni c'est 5，英国是5周。"
+      },
+      "explain": {
+        "styleZh": "政府首脑介绍劳动政策：先提出主张，再用国际数字对比（欧洲、英国、澳大利亚、经合组织），最后得出结论。多用现在时陈述事实。",
+        "sentences": [
+          {
+            "fr": "Trois semaines de vacances pour plus de 275 000 Québécois et Québécoises, pour nous, c'est la base.",
+            "zh": "为超过27.5万名魁北克人提供三周假期，对我们来说，这是基本要求。",
+            "structureZh": "句首名词短语 Trois semaines de vacances … 是提前的话题，后面用 c'est 复指，这是口语和演讲常用的强调结构。pour nous 是插入语。c'est la base 意为“这是最起码的”。Québécois et Québécoises 同时用阳性和阴性，是魁北克常见的包容性写法。",
+            "points": [
+              {
+                "fr": "pour nous, c'est la base",
+                "zh": "对我们来说这是最起码的"
+              },
+              {
+                "fr": "plus de + 数字",
+                "zh": "超过……"
+              },
+              {
+                "fr": "trois semaines de vacances",
+                "zh": "三周假期"
+              }
+            ]
+          },
+          {
+            "fr": "C'est d'ailleurs moins que ce qu'offrent présentement la plupart des pays occidentaux.",
+            "zh": "而且，这还少于目前大多数西方国家提供的假期。",
+            "structureZh": "主干 C'est moins que…，比较级。ce qu'offrent … la plupart des pays 是关系从句，主语 la plupart des pays 放在动词 offrent 之后（文体倒装），la plupart des + 复数名词，动词用复数。d'ailleurs 意为“况且，此外”。présentement 在魁北克常用，意为“目前”。",
+            "points": [
+              {
+                "fr": "d'ailleurs",
+                "zh": "况且，此外"
+              },
+              {
+                "fr": "la plupart des + nom pluriel",
+                "zh": "大多数……（动词用复数）"
+              },
+              {
+                "fr": "présentement",
+                "zh": "（魁北克常用）目前，现在"
+              }
+            ]
+          },
+          {
+            "fr": "La directive européenne est de 4 semaines, au Royaume-Uni c'est 5, et en Australie, les employés ont droit à 4 semaines.",
+            "zh": "欧盟指令规定为4周，英国是5周，澳大利亚的雇员则有权享受4周。",
+            "structureZh": "三个并列分句，用逗号和 et 连接，做国际对比。être de + 数量 表示“为……”。au Royaume-Uni c'est 5 省略了 semaines。avoir droit à qch 意为“有权享有某物”。",
+            "points": [
+              {
+                "fr": "est de 4 semaines（être de + 数量）",
+                "zh": "为……（数量）"
+              },
+              {
+                "fr": "avoir droit à qch",
+                "zh": "有权享有……"
+              },
+              {
+                "fr": "une directive",
+                "zh": "（欧盟）指令"
+              }
+            ]
+          },
+          {
+            "fr": "Dans la plupart des pays de l’OCDE, le minimum est de quatre semaines.",
+            "zh": "在大多数经合组织国家，最低标准是四周。",
+            "structureZh": "主干 le minimum est de quatre semaines，同样用 être de + 数量。l’OCDE 是经济合作与发展组织，前面的 l’ 是 la 的省音。",
+            "points": [
+              {
+                "fr": "le minimum",
+                "zh": "最低限度"
+              },
+              {
+                "fr": "l’OCDE",
+                "zh": "经合组织"
+              }
+            ]
+          },
+          {
+            "fr": "Nous avons du rattrapage à faire, et nos travailleurs le méritent.",
+            "zh": "我们有差距要追赶，而我们的劳动者值得拥有这些。",
+            "structureZh": "avoir qch à faire 意为“有……要做”；du rattrapage 是部分冠词加名词，指“追赶、补差距”。第二分句 le 是中性代词，指前面说的追赶（或更长的假期），méritent 的主语是 nos travailleurs。",
+            "points": [
+              {
+                "fr": "avoir du rattrapage à faire",
+                "zh": "有差距要追赶"
+              },
+              {
+                "fr": "mériter qch",
+                "zh": "值得，应得"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132498442186330306",
+      "url": "https://x.com/CitImmCanFR/status/2132498442186330306",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-14T15:30:23Z",
+      "excerpt": "À regarder : Un message spécial des Fêtes de la ministre Metlege Diab",
+      "level": "A2",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部长梅特莱热·迪亚卜发表节日致辞，祝大家圣诞快乐、新年幸福，感谢帮助邻居的人，并期待2027年继续合作。",
+      "summaryEn": "Canada's immigration minister Lena Metlege Diab sends holiday wishes, thanks people who helped their neighbours, and looks forward to continuing the work in 2027.",
+      "vocab": [
+        {
+          "fr": "les Fêtes",
+          "zh": "节日季",
+          "en": "the holidays"
+        },
+        {
+          "fr": "tendre la main",
+          "zh": "伸出援手",
+          "en": "to reach out"
+        },
+        {
+          "fr": "veiller sur qn",
+          "zh": "照看某人",
+          "en": "to look out for"
+        },
+        {
+          "fr": "reconnaissant",
+          "zh": "感激的",
+          "en": "grateful"
+        },
+        {
+          "fr": "la prospérité",
+          "zh": "繁荣",
+          "en": "prosperity"
+        }
+      ],
+      "question": {
+        "prompt": "Qui la ministre remercie-t-elle dans son message ?",
+        "choices": [
+          "Les touristes étrangers",
+          "Les étudiants internationaux",
+          "Les entreprises",
+          "Ceux qui ont aidé leurs voisins"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频：À tous ceux … qui avez aidé vos voisins cette année, merci。"
+      },
+      "explain": {
+        "styleZh": "政府部门的视频推介：冒号前是固定提示语 À regarder，冒号后是名词短语，没有动词。",
+        "sentences": [
+          {
+            "fr": "À regarder : Un message spécial des Fêtes de la ministre Metlege Diab",
+            "zh": "观看：梅特莱热·迪亚卜部长的节日特别致辞",
+            "structureZh": "À regarder 是 à + 不定式 作提示语，意为“值得一看、请观看”，常见于社交媒体。冒号后的名词短语 Un message spécial 由两个 de 补语修饰：des Fêtes（节日的）和 de la ministre（部长的）。Fêtes 大写指年末的节日季。",
+            "points": [
+              {
+                "fr": "à regarder",
+                "zh": "请观看，值得一看（à + inf.）"
+              },
+              {
+                "fr": "un message spécial",
+                "zh": "特别致辞"
+              },
+              {
+                "fr": "les Fêtes",
+                "zh": "年末节日季（圣诞和新年）"
+              },
+              {
+                "fr": "la ministre",
+                "zh": "女部长"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132808320658317470",
+      "url": "https://x.com/franceinfo/status/2132808320658317470",
+      "author": "franceinfo",
+      "postedAt": "2026-12-15T12:01:43Z",
+      "excerpt": "Une amende pour avoir embauché trop de femmes… Le département de l’Eure (Normandie) vient d’être condamné à payer 90 000 euros. En cause, sa direction générale, qui emploie trois femmes et un homme.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "厄尔省因总管理层“女性太多”（三女一男）违反性别平等法被罚9万欧元，法律收紧后罚款可能超过百万欧元。",
+      "summaryEn": "The Eure department was fined 90,000 euros because its senior management (three women, one man) breaks the parity law; fines could exceed a million as the law tightens.",
+      "vocab": [
+        {
+          "fr": "une amende",
+          "zh": "罚款",
+          "en": "fine"
+        },
+        {
+          "fr": "embaucher",
+          "zh": "招聘",
+          "en": "to hire"
+        },
+        {
+          "fr": "la parité",
+          "zh": "性别对等",
+          "en": "gender parity"
+        },
+        {
+          "fr": "hors la loi",
+          "zh": "违法",
+          "en": "outside the law"
+        },
+        {
+          "fr": "le durcissement",
+          "zh": "收紧",
+          "en": "tightening"
+        }
+      ],
+      "question": {
+        "prompt": "Quel équilibre la loi sur la parité impose-t-elle ?",
+        "choices": [
+          "60 % et 40 %",
+          "50 % et 50 %",
+          "75 % et 25 %",
+          "70 % et 30 %"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频：l'équilibre doit être de 60 et 40%，而该部门是75%对25%。"
+      },
+      "explain": {
+        "styleZh": "新闻推文：先用省略号制造悬念的标题，再用最近过去时交代判罚，最后用 En cause 引出原因。",
+        "sentences": [
+          {
+            "fr": "Une amende pour avoir embauché trop de femmes…",
+            "zh": "因为招聘了太多女性而被罚款……",
+            "structureZh": "这是没有动词的标题式名词句，省略号制造悬念。pour + 不定式过去式 avoir embauché 表示被罚的原因，而且是已经完成的行为。trop de + 名词 意为“太多的……”。",
+            "points": [
+              {
+                "fr": "une amende",
+                "zh": "罚款"
+              },
+              {
+                "fr": "pour avoir + 过去分词",
+                "zh": "因为做了某事（原因，已完成）"
+              },
+              {
+                "fr": "embaucher qn",
+                "zh": "雇用，招聘某人"
+              },
+              {
+                "fr": "trop de + nom",
+                "zh": "太多的……"
+              }
+            ]
+          },
+          {
+            "fr": "Le département de l’Eure (Normandie) vient d’être condamné à payer 90 000 euros.",
+            "zh": "厄尔省（诺曼底）刚刚被判支付9万欧元。",
+            "structureZh": "venir de + 不定式 是最近过去时，表示“刚刚”；这里不定式是被动 être condamné，所以是 vient d’être condamné。condamner qn à + 不定式 意为“判某人做某事”。括号补充地理位置。",
+            "points": [
+              {
+                "fr": "venir de + inf.（vient d’être）",
+                "zh": "刚刚……（最近过去时）"
+              },
+              {
+                "fr": "être condamné à + inf.",
+                "zh": "被判……"
+              },
+              {
+                "fr": "le département",
+                "zh": "（法国的）省"
+              }
+            ]
+          },
+          {
+            "fr": "En cause, sa direction générale, qui emploie trois femmes et un homme.",
+            "zh": "原因在于它的总管理层：那里雇用了三名女性和一名男性。",
+            "structureZh": "En cause 是新闻常用的简洁说法，相当于 la raison est…，省略了动词。sa 指省政府。qui 引导关系从句修饰 direction générale，emploie 是现在时，说明当前状况。",
+            "points": [
+              {
+                "fr": "en cause",
+                "zh": "原因在于，问题出在"
+              },
+              {
+                "fr": "la direction générale",
+                "zh": "总管理层，总局"
+              },
+              {
+                "fr": "employer qn",
+                "zh": "雇用某人"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132765407283204278",
+      "url": "https://x.com/franceinfo/status/2132765407283204278",
+      "author": "franceinfo",
+      "postedAt": "2026-12-15T09:11:12Z",
+      "excerpt": "Salut c’est Corentin, ça dit quoi ? Le réseau mobile 2G s'éteint aujourd'hui sur tout le territoire. Pourtant, près d'1,7 million de terminaux uniquement compatibles 2G étaient encore actifs en juin dernier.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "法国2G网络今日全面关闭。去年6月仍有约170万台仅支持2G的设备，其中包括约23万部电梯的报警系统，未来几个月可能有电梯停用。",
+      "summaryEn": "France switches off 2G today. Some 1.7 million 2G-only devices were still active last June, including alarm systems in about 230,000 elevators; some shutdowns are expected.",
+      "vocab": [
+        {
+          "fr": "s'éteindre",
+          "zh": "关闭，熄灭",
+          "en": "to shut down"
+        },
+        {
+          "fr": "un terminal",
+          "zh": "终端设备",
+          "en": "device, terminal"
+        },
+        {
+          "fr": "un ascenseur",
+          "zh": "电梯",
+          "en": "elevator"
+        },
+        {
+          "fr": "une panne",
+          "zh": "故障",
+          "en": "breakdown"
+        },
+        {
+          "fr": "un tiers",
+          "zh": "三分之一",
+          "en": "a third"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de cabines d’ascenseur étaient encore reliées à une alarme 2G en 2025 ?",
+        "choices": [
+          "Environ 23 000",
+          "Environ 620 000",
+          "Près de 230 000",
+          "Plus d’un million"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频：près de 230 000 cabines d'ascenseurs，约占全国三分之一。"
+      },
+      "explain": {
+        "styleZh": "短视频栏目推文：口语化开场白，然后用现在时宣布今天发生的事，再用 Pourtant 引出反差数据（未完成过去时描述去年6月的状态）。",
+        "sentences": [
+          {
+            "fr": "Salut c’est Corentin, ça dit quoi ?",
+            "zh": "大家好，我是科朗坦，最近怎么样？",
+            "structureZh": "栏目固定开场白，非常口语：Salut 是熟人间的“你好”；c’est Corentin 用 c’est 介绍自己；ça dit quoi ? 是年轻人口语，意为“有什么新鲜事、怎么样”，也是栏目名。正式书面语不会这样说。",
+            "points": [
+              {
+                "fr": "ça dit quoi ?",
+                "zh": "（口语）怎么样？有什么新鲜事？"
+              },
+              {
+                "fr": "salut",
+                "zh": "（熟人间）你好"
+              }
+            ]
+          },
+          {
+            "fr": "Le réseau mobile 2G s'éteint aujourd'hui sur tout le territoire.",
+            "zh": "2G移动网络今天在全国范围内关闭。",
+            "structureZh": "主干 Le réseau mobile 2G s'éteint，代词式动词 s'éteindre 本义“熄灭”，用于网络、设备时指“关闭、停止运行”。直陈式现在时配合 aujourd'hui 表示今天正在发生。sur tout le territoire 指法国全境。",
+            "points": [
+              {
+                "fr": "s'éteindre",
+                "zh": "熄灭；（网络、设备）关闭"
+              },
+              {
+                "fr": "le réseau mobile",
+                "zh": "移动网络"
+              },
+              {
+                "fr": "sur tout le territoire",
+                "zh": "在全国范围内"
+              }
+            ]
+          },
+          {
+            "fr": "Pourtant, près d'1,7 million de terminaux uniquement compatibles 2G étaient encore actifs en juin dernier.",
+            "zh": "然而，去年6月仍有近170万台只兼容2G的终端在使用。",
+            "structureZh": "Pourtant 表示转折，突出“网络关闭”与“仍有大量设备在用”的矛盾。主干 près d'1,7 million de terminaux étaient actifs，million 是名词，后接 de；未完成过去时 étaient 描述过去某一时刻的状态。uniquement compatibles 2G 修饰 terminaux。法语小数用逗号：1,7。",
+            "points": [
+              {
+                "fr": "pourtant",
+                "zh": "然而，可是"
+              },
+              {
+                "fr": "près de + 数量",
+                "zh": "将近……"
+              },
+              {
+                "fr": "un terminal（复数 terminaux）",
+                "zh": "终端设备"
+              },
+              {
+                "fr": "compatible",
+                "zh": "兼容的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132541297126674671",
+      "url": "https://x.com/tv5mondeinfo/status/2132541297126674671",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-14T18:20:40Z",
+      "excerpt": "A la Fondation Louis Vuitton, le parcours de ce collectionneur hors norme, de peintres iconiques tels que Van Gogh, Gauguin, Matisse et bien d'autres. On découvre aussi ses peintures et ses créations en art décoratifs à lui.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "巴黎路易威登基金会举办古斯塔夫·法耶展：这位被遗忘的贝济耶酒农兼收藏家，早早买下梵高等当时无名画家的作品，自己也从事创作。",
+      "summaryEn": "The Fondation Louis Vuitton shows Gustave Fayet, a forgotten winegrower-collector from Béziers who bought then little-known painters like Van Gogh and was an artist himself.",
+      "vocab": [
+        {
+          "fr": "un collectionneur",
+          "zh": "收藏家",
+          "en": "collector"
+        },
+        {
+          "fr": "un vigneron",
+          "zh": "葡萄种植者",
+          "en": "winegrower"
+        },
+        {
+          "fr": "tomber dans l'oubli",
+          "zh": "被遗忘",
+          "en": "to fall into oblivion"
+        },
+        {
+          "fr": "méconnu",
+          "zh": "鲜为人知的",
+          "en": "little-known"
+        },
+        {
+          "fr": "avoir le nez fin",
+          "zh": "眼光敏锐",
+          "en": "to have a good eye"
+        }
+      ],
+      "question": {
+        "prompt": "Quel métier exerçait Gustave Fayet, en plus d’être collectionneur ?",
+        "choices": [
+          "Médecin",
+          "Vigneron",
+          "Architecte",
+          "Journaliste"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频：Il était vigneron, oui. À Béziers，他是贝济耶的葡萄种植者。"
+      },
+      "explain": {
+        "styleZh": "文化节目推文：第一句是没有动词的标题式句子，用地点开头；第二句用泛指代词 on 和现在时邀请观众“发现”。",
+        "sentences": [
+          {
+            "fr": "A la Fondation Louis Vuitton, le parcours de ce collectionneur hors norme, de peintres iconiques tels que Van Gogh, Gauguin, Matisse et bien d'autres.",
+            "zh": "在路易威登基金会：这位非同寻常的收藏家的历程，以及梵高、高更、马蒂斯等众多标志性画家。",
+            "structureZh": "这是省略动词的名词句，类似展览标题。A la Fondation 是地点状语（大写 À 常省略重音）。le parcours de ce collectionneur 和 de peintres iconiques 并列，后者可理解为“（他收藏的）标志性画家们”。tels que 引出举例，与 peintres 阴阳性、单复数一致。hors norme 意为“非同寻常”。",
+            "points": [
+              {
+                "fr": "le parcours",
+                "zh": "历程，经历"
+              },
+              {
+                "fr": "hors norme",
+                "zh": "非同寻常的"
+              },
+              {
+                "fr": "iconique",
+                "zh": "标志性的"
+              },
+              {
+                "fr": "tels que",
+                "zh": "例如，诸如"
+              }
+            ]
+          },
+          {
+            "fr": "On découvre aussi ses peintures et ses créations en art décoratifs à lui.",
+            "zh": "我们还能看到他本人的绘画和装饰艺术作品。",
+            "structureZh": "主语 on 泛指观众，découvre 现在时。ses … à lui 是强调结构，à lui 强调“他自己的”作品，区别于他收藏的别人的画。en art décoratifs 指装饰艺术领域（规范写法通常是 en arts décoratifs）。",
+            "points": [
+              {
+                "fr": "découvrir qch",
+                "zh": "发现，看到"
+              },
+              {
+                "fr": "ses créations à lui",
+                "zh": "强调“他自己的”作品"
+              },
+              {
+                "fr": "les arts décoratifs",
+                "zh": "装饰艺术"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
