@@ -1,0 +1,1512 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-17T12:49:12Z",
+  "items": [
+    {
+      "postId": "2133487452371177506",
+      "url": "https://x.com/CitImmCanFR/status/2133487452371177506",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-17T09:00:21Z",
+      "excerpt": "Nous cherchons à attirer les chercheurs et les étudiants aux cycles supérieurs les plus talentueux au monde! Le Canada compte des établissements de renommée mondiale et offre des voies claires aux étudiants étrangers qui souhaitent poursuivre des études de maîtrise ou de doctorat. Nous mettons l’accent sur l’attraction d’étudiants des cycles supérieurs au Canada et sur l’augmentation de la proportion d’étudiants à la maîtrise et au doctorat.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部表示希望吸引全球顶尖的研究人员和研究生，强调加拿大有世界知名院校，并将提高硕博学生比例作为重点。",
+      "summaryEn": "IRCC says Canada wants to attract the world's most talented researchers and graduate students, highlighting world-class institutions and a focus on more master's and PhD students.",
+      "vocab": [
+        {
+          "fr": "attirer",
+          "zh": "吸引",
+          "en": "to attract"
+        },
+        {
+          "fr": "les cycles supérieurs",
+          "zh": "研究生阶段",
+          "en": "graduate studies"
+        },
+        {
+          "fr": "un établissement",
+          "zh": "院校，机构",
+          "en": "institution"
+        },
+        {
+          "fr": "la maîtrise",
+          "zh": "硕士学位",
+          "en": "master's degree"
+        },
+        {
+          "fr": "le doctorat",
+          "zh": "博士学位",
+          "en": "doctorate"
+        }
+      ],
+      "question": {
+        "prompt": "Sur quoi le ministère met-il l’accent ?",
+        "choices": [
+          "Sur les visas de touristes",
+          "Sur les étudiants du secondaire",
+          "Sur les étudiants à la maîtrise et au doctorat",
+          "Sur les travailleurs agricoles"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "帖子说 mettre l’accent sur l’attraction d’étudiants des cycles supérieurs，即硕士和博士生。"
+      },
+      "explain": {
+        "styleZh": "政府宣传帖：先用感叹句表明目标（吸引人才），再用事实句介绍加拿大的优势，最后说明政策重点。主语 Nous 指加拿大移民部。",
+        "sentences": [
+          {
+            "fr": "Nous cherchons à attirer les chercheurs et les étudiants aux cycles supérieurs les plus talentueux au monde!",
+            "zh": "我们正在努力吸引世界上最有才华的研究人员和研究生！",
+            "structureZh": "主干 Nous cherchons à attirer…。chercher à + 不定式 意为“努力、设法做某事”，不是“寻找”。les plus talentueux au monde 是最高级，注意“世界上最……”用 au monde，不用 dans le monde 也可以但 au monde 更常见。aux cycles supérieurs 中 aux = à + les 的缩合。",
+            "points": [
+              {
+                "fr": "chercher à + inf.",
+                "zh": "设法、力求做某事（区别于 chercher qch 寻找某物）"
+              },
+              {
+                "fr": "attirer qn",
+                "zh": "吸引某人"
+              },
+              {
+                "fr": "les études aux cycles supérieurs",
+                "zh": "研究生阶段学习（加拿大说法，含硕士和博士）"
+              },
+              {
+                "fr": "les plus talentueux au monde",
+                "zh": "世界上最有才华的（最高级 + au monde）"
+              }
+            ]
+          },
+          {
+            "fr": "Le Canada compte des établissements de renommée mondiale et offre des voies claires aux étudiants étrangers qui souhaitent poursuivre des études de maîtrise ou de doctorat.",
+            "zh": "加拿大拥有世界知名的院校，并为希望攻读硕士或博士学位的外国学生提供清晰的途径。",
+            "structureZh": "两个并列谓语：compte 和 offre，主语都是 Le Canada。compter 在这里是“拥有、包括”，不是“数数”。qui souhaitent… 是关系从句，qui 指 étudiants étrangers，所以动词用复数。souhaiter 后直接接不定式 poursuivre。de maîtrise ou de doctorat 用 de 加无冠词名词，表示学位类别。",
+            "points": [
+              {
+                "fr": "compter qch",
+                "zh": "拥有、包括某物（Le Canada compte… = 加拿大有……）"
+              },
+              {
+                "fr": "de renommée mondiale",
+                "zh": "世界知名的"
+              },
+              {
+                "fr": "une voie",
+                "zh": "途径、渠道"
+              },
+              {
+                "fr": "poursuivre des études",
+                "zh": "继续深造，攻读学业"
+              },
+              {
+                "fr": "la maîtrise / le doctorat",
+                "zh": "硕士学位 / 博士学位"
+              }
+            ]
+          },
+          {
+            "fr": "Nous mettons l’accent sur l’attraction d’étudiants des cycles supérieurs au Canada et sur l’augmentation de la proportion d’étudiants à la maîtrise et au doctorat.",
+            "zh": "我们的重点是吸引研究生来加拿大，并提高硕士和博士生所占的比例。",
+            "structureZh": "主干 Nous mettons l’accent sur A et sur B。mettre l’accent sur 后接名词，两个名词 l’attraction 和 l’augmentation 由 et 并列，介词 sur 重复出现。这里用名词化结构代替动词（attirer → l’attraction，augmenter → l’augmentation），是公文常见写法。l’ 和 d’ 都是省音。",
+            "points": [
+              {
+                "fr": "mettre l’accent sur qch",
+                "zh": "强调、把重点放在某事上"
+              },
+              {
+                "fr": "l’attraction de qn",
+                "zh": "吸引某人（attirer 的名词形式）"
+              },
+              {
+                "fr": "l’augmentation de qch",
+                "zh": "某物的增加"
+              },
+              {
+                "fr": "la proportion de qn",
+                "zh": "某类人所占的比例"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133518569228964275",
+      "url": "https://x.com/ONU_fr/status/2133518569228964275",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-17T11:04:00Z",
+      "excerpt": "Nous parlons des milliers de langues différentes, mais nous n’avons qu’une seule planète. La protéger est une responsabilité partagée. Il est temps d'agir pour une action climatique plus ambitieuse, pour les générations présentes et futures.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "联合国法语账号呼吁：人类语言众多，但只有一个地球，保护地球是共同责任，应为当代和后代采取更有力的气候行动。",
+      "summaryEn": "UN French account: we speak thousands of languages but share one planet; protecting it is a shared duty, and more ambitious climate action is needed for present and future generations.",
+      "vocab": [
+        {
+          "fr": "une responsabilité",
+          "zh": "责任",
+          "en": "responsibility"
+        },
+        {
+          "fr": "partagé",
+          "zh": "共同的，共享的",
+          "en": "shared"
+        },
+        {
+          "fr": "ambitieux",
+          "zh": "有雄心的",
+          "en": "ambitious"
+        },
+        {
+          "fr": "agir",
+          "zh": "行动",
+          "en": "to act"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le message, que faut-il faire maintenant ?",
+        "choices": [
+          "Agir pour le climat de façon plus ambitieuse",
+          "Apprendre une seule langue",
+          "Réduire le nombre de langues",
+          "Attendre les générations futures"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "Il est temps d'agir pour une action climatique plus ambitieuse，意思是现在就要更有力地采取气候行动。"
+      },
+      "explain": {
+        "styleZh": "倡议型短文：先用对比句（语言多，星球只有一个）制造反差，再用短句点明责任，最后以 Il est temps de 发出行动号召。",
+        "sentences": [
+          {
+            "fr": "Nous parlons des milliers de langues différentes, mais nous n’avons qu’une seule planète.",
+            "zh": "我们说着数千种不同的语言，但我们只有一个星球。",
+            "structureZh": "两个分句由 mais 连接，构成对比。ne… que 是限定式“只有”，不是否定：nous n’avons qu’une seule planète = 我们只有一个星球，seule 进一步强调。des milliers de 表示“数以千计的”。注意原文用 parlons des milliers，规范语法中 des milliers 前一般直接用 des。",
+            "points": [
+              {
+                "fr": "n’avons qu’une seule（ne… que）",
+                "zh": "只有；ne… que 表示限定，不是否定"
+              },
+              {
+                "fr": "des milliers de + nom",
+                "zh": "数以千计的……"
+              },
+              {
+                "fr": "une seule planète",
+                "zh": "唯一的星球"
+              }
+            ]
+          },
+          {
+            "fr": "La protéger est une responsabilité partagée.",
+            "zh": "保护它是一项共同的责任。",
+            "structureZh": "不定式短语 La protéger 作主语，相当于“保护它（这件事）”。la 是宾语代词，指上一句的 la planète，放在不定式 protéger 前面。partagée 是过去分词作形容词，阴性与 responsabilité 配合。",
+            "points": [
+              {
+                "fr": "la protéger（宾语代词在不定式前）",
+                "zh": "保护它；la 指 la planète"
+              },
+              {
+                "fr": "une responsabilité partagée",
+                "zh": "共同承担的责任"
+              }
+            ]
+          },
+          {
+            "fr": "Il est temps d'agir pour une action climatique plus ambitieuse, pour les générations présentes et futures.",
+            "zh": "现在是时候为更有雄心的气候行动采取行动了，为了当代和后代。",
+            "structureZh": "Il est temps de + 不定式 是无人称句型，“是时候做某事了”，il 是形式主语。d'agir 中 de 省音。两个 pour 短语：第一个表示目标（为了更有力的气候行动），第二个表示受益对象（为了现在和未来的世代）。plus ambitieuse 是比较级。",
+            "points": [
+              {
+                "fr": "il est temps de + inf.",
+                "zh": "是时候做某事了"
+              },
+              {
+                "fr": "une action climatique",
+                "zh": "气候行动"
+              },
+              {
+                "fr": "ambitieux, ambitieuse",
+                "zh": "有雄心的，力度大的"
+              },
+              {
+                "fr": "les générations futures",
+                "zh": "子孙后代"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133535211212452294",
+      "url": "https://x.com/LeTemps/status/2133535211212452294",
+      "author": "LeTemps",
+      "postedAt": "2026-12-17T12:10:08Z",
+      "excerpt": "Les mères travaillent davantage qu’avant, mais assument toujours l’essentiel des tâches domestiques, selon un rapport de l’Office fédéral de la statistique",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "瑞士联邦统计局报告显示：母亲们比以前工作得更多，但家务的大部分仍由她们承担。",
+      "summaryEn": "A Swiss Federal Statistical Office report finds mothers work more than before but still do most of the household chores.",
+      "vocab": [
+        {
+          "fr": "davantage",
+          "zh": "更多",
+          "en": "more"
+        },
+        {
+          "fr": "assumer",
+          "zh": "承担",
+          "en": "to take on"
+        },
+        {
+          "fr": "les tâches domestiques",
+          "zh": "家务",
+          "en": "household chores"
+        },
+        {
+          "fr": "un rapport",
+          "zh": "报告",
+          "en": "report"
+        }
+      ],
+      "question": {
+        "prompt": "Que montre le rapport ?",
+        "choices": [
+          "Les pères font la plupart des tâches domestiques",
+          "Les mères travaillent moins qu’avant",
+          "Les tâches domestiques ont disparu",
+          "Les mères travaillent plus mais font encore l’essentiel des tâches"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "travaillent davantage = 工作更多；assument toujours l’essentiel des tâches domestiques = 仍承担大部分家务。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：一句话交代统计结论，用 mais 形成转折，句末用 selon 说明信息来源（瑞士联邦统计局）。",
+        "sentences": [
+          {
+            "fr": "Les mères travaillent davantage qu’avant, mais assument toujours l’essentiel des tâches domestiques, selon un rapport de l’Office fédéral de la statistique",
+            "zh": "根据瑞士联邦统计局的一份报告，母亲们比以前工作得更多，但仍然承担着大部分家务。",
+            "structureZh": "主语 Les mères 有两个谓语：travaillent 和 assument，用 mais 连接，表示转折“虽然更多工作，却仍然……”。davantage 相当于 plus，放在动词后表示“更多”；qu’avant 是比较对象，que 省音。toujours 在这里是“仍然”。selon… 说明来源，新闻常放在句末。",
+            "points": [
+              {
+                "fr": "davantage",
+                "zh": "更多（= plus，常放在动词后）"
+              },
+              {
+                "fr": "assumer qch",
+                "zh": "承担某事（责任、任务）"
+              },
+              {
+                "fr": "l’essentiel de qch",
+                "zh": "……的大部分，主要部分"
+              },
+              {
+                "fr": "les tâches domestiques",
+                "zh": "家务活"
+              },
+              {
+                "fr": "selon qn / qch",
+                "zh": "根据……（说明信息来源）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133458772869710164",
+      "url": "https://x.com/LeTemps/status/2133458772869710164",
+      "author": "LeTemps",
+      "postedAt": "2026-12-17T07:06:23Z",
+      "excerpt": "À Genève, la Centrale Santé constate une hausse des appels non vitaux provenant de patients ayant d’abord consulté une intelligence artificielle, certains laissant même un assistant vocal composer le 144 à leur place...",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "日内瓦急救调度中心发现，先咨询人工智能再打电话的病人增多，其中多为非紧急情况，有人甚至让语音助手代拨急救电话144。",
+      "summaryEn": "Geneva's health dispatch centre reports more non-urgent calls from patients who first asked an AI, some even letting a voice assistant dial 144 for them.",
+      "vocab": [
+        {
+          "fr": "constater",
+          "zh": "发现，注意到",
+          "en": "to note"
+        },
+        {
+          "fr": "une hausse",
+          "zh": "上升，增加",
+          "en": "rise"
+        },
+        {
+          "fr": "non vital",
+          "zh": "不危及生命的",
+          "en": "non-life-threatening"
+        },
+        {
+          "fr": "un assistant vocal",
+          "zh": "语音助手",
+          "en": "voice assistant"
+        },
+        {
+          "fr": "à leur place",
+          "zh": "代替他们",
+          "en": "in their place"
+        }
+      ],
+      "question": {
+        "prompt": "Quel phénomène la Centrale Santé observe-t-elle ?",
+        "choices": [
+          "Moins d’appels pendant l’hiver",
+          "Plus d’appels non urgents après une consultation d’IA",
+          "La fermeture du numéro 144",
+          "Plus de médecins disponibles la nuit"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "une hausse des appels non vitaux provenant de patients ayant d’abord consulté une intelligence artificielle。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：一个长句交代地点、主体和现象，再用现在分词短语补充一个令人意外的细节，句末省略号表示正文还有后续。",
+        "sentences": [
+          {
+            "fr": "À Genève, la Centrale Santé constate une hausse des appels non vitaux provenant de patients ayant d’abord consulté une intelligence artificielle, certains laissant même un assistant vocal composer le 144 à leur place...",
+            "zh": "在日内瓦，医疗急救调度中心发现，非危及生命的来电有所增加，这些电话来自先咨询过人工智能的病人，有些人甚至让语音助手替他们拨打144急救电话……",
+            "structureZh": "主干 la Centrale Santé constate une hausse des appels。provenant de 是现在分词，相当于 qui proviennent de，修饰 appels。ayant consulté 是复合现在分词（avoir 的现在分词 + 过去分词），表示先于主动作完成，相当于 qui ont d’abord consulté。certains laissant… 是独立分词结构，certains 指部分病人。laisser + 人 + 不定式 表示“让某人做某事”。144 是瑞士的急救电话。",
+            "points": [
+              {
+                "fr": "constater qch",
+                "zh": "发现、注意到某事（客观观察）"
+              },
+              {
+                "fr": "non vital",
+                "zh": "不危及生命的"
+              },
+              {
+                "fr": "provenir de qch",
+                "zh": "来自……（provenant 为现在分词）"
+              },
+              {
+                "fr": "ayant + participe passé",
+                "zh": "复合现在分词，表示先完成的动作"
+              },
+              {
+                "fr": "laisser qn + inf.",
+                "zh": "让某人做某事"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133293719449194835",
+      "url": "https://x.com/LeTemps/status/2133293719449194835",
+      "author": "LeTemps",
+      "postedAt": "2026-12-16T20:10:32Z",
+      "excerpt": "Zurich, comme beaucoup d’autres cantons, propose des plaques minéralogiques aux enchères. Les petits numéros s’envolent parfois pour des sommes astronomiques. La ZH 7 devient la plus chère de Suisse, dépassant le record établi...",
+      "level": "B2",
+      "topic": "transport",
+      "summaryZh": "苏黎世和瑞士许多州一样拍卖车牌，小号码常拍出天价，ZH 7 刚刚成为全瑞士最贵的车牌，打破了此前纪录。",
+      "summaryEn": "Like many Swiss cantons, Zurich auctions licence plates; low numbers fetch huge sums, and ZH 7 just became the most expensive in Switzerland, beating the previous record.",
+      "vocab": [
+        {
+          "fr": "une plaque minéralogique",
+          "zh": "车牌",
+          "en": "licence plate"
+        },
+        {
+          "fr": "aux enchères",
+          "zh": "拍卖",
+          "en": "at auction"
+        },
+        {
+          "fr": "s’envoler",
+          "zh": "飙升",
+          "en": "to soar"
+        },
+        {
+          "fr": "dépasser",
+          "zh": "超过",
+          "en": "to exceed"
+        },
+        {
+          "fr": "un record",
+          "zh": "纪录",
+          "en": "record"
+        }
+      ],
+      "question": {
+        "prompt": "Qu’est-ce que la ZH 7 ?",
+        "choices": [
+          "La plaque la plus chère de Suisse",
+          "Une nouvelle ligne de train",
+          "Un canton suisse",
+          "Un modèle de voiture"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "La ZH 7 devient la plus chère de Suisse，这里指车牌（plaque）。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：先交代背景（车牌拍卖），再说明现象（小号码价格惊人），最后给出新闻点（ZH 7 创纪录），句末省略号表示原文被截断。",
+        "sentences": [
+          {
+            "fr": "Zurich, comme beaucoup d’autres cantons, propose des plaques minéralogiques aux enchères.",
+            "zh": "和许多其他州一样，苏黎世也拍卖汽车牌照。",
+            "structureZh": "主干 Zurich propose des plaques minéralogiques aux enchères。comme beaucoup d’autres cantons 是插入语，用逗号隔开，表示“和许多其他州一样”。canton 是瑞士的“州”。aux enchères = à + les enchères，“以拍卖方式”。",
+            "points": [
+              {
+                "fr": "comme + nom（插入语）",
+                "zh": "和……一样"
+              },
+              {
+                "fr": "un canton",
+                "zh": "（瑞士的）州"
+              },
+              {
+                "fr": "une plaque minéralogique",
+                "zh": "汽车牌照（瑞士/法国正式说法）"
+              },
+              {
+                "fr": "mettre / proposer qch aux enchères",
+                "zh": "拍卖某物"
+              }
+            ]
+          },
+          {
+            "fr": "Les petits numéros s’envolent parfois pour des sommes astronomiques.",
+            "zh": "小号码有时能拍出天价。",
+            "structureZh": "主干 Les petits numéros s’envolent。s’envoler 本义是“飞走”，这里是比喻用法，表示价格“飙升”。pour des sommes astronomiques 表示以多少价格成交。astronomique 原指“天文的”，引申为“天文数字般的”。",
+            "points": [
+              {
+                "fr": "s’envoler",
+                "zh": "（价格）飙升；本义飞走"
+              },
+              {
+                "fr": "une somme astronomique",
+                "zh": "天文数字般的金额"
+              },
+              {
+                "fr": "parfois",
+                "zh": "有时"
+              }
+            ]
+          },
+          {
+            "fr": "La ZH 7 devient la plus chère de Suisse, dépassant le record établi...",
+            "zh": "ZH 7 成为瑞士最贵的车牌，超过了此前创下的纪录……",
+            "structureZh": "主干 La ZH 7 devient la plus chère de Suisse，最高级 la plus chère 后用 de Suisse 表示范围。dépassant 是现在分词，补充说明结果，相当于 et elle dépasse。établi 是过去分词作形容词，修饰 le record：“已创下的纪录”。句末省略号表示原帖截断。",
+            "points": [
+              {
+                "fr": "la plus chère de + lieu",
+                "zh": "某地最贵的（最高级用 de 表示范围）"
+              },
+              {
+                "fr": "dépasser qch",
+                "zh": "超过某物"
+              },
+              {
+                "fr": "établir un record",
+                "zh": "创下纪录"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133494964411576340",
+      "url": "https://x.com/OIFrancophonie/status/2133494964411576340",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-17T09:30:12Z",
+      "excerpt": "En 2026, le programme DCLIC de l’OIF a permis à de nombreux jeunes francophones de se former aux métiers du numérique et de renforcer leur employabilité. De nouvelles compétences qui leur ont ouvert des perspectives professionnelles.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "法语国家组织回顾2026年：DCLIC项目帮助许多法语青年接受数字行业培训，提升就业能力，打开了职业前景。",
+      "summaryEn": "OIF looks back on 2026: its D-CLIC programme trained many young francophones for digital jobs, boosting their employability and opening career prospects.",
+      "vocab": [
+        {
+          "fr": "se former",
+          "zh": "接受培训",
+          "en": "to train"
+        },
+        {
+          "fr": "le numérique",
+          "zh": "数字领域",
+          "en": "digital sector"
+        },
+        {
+          "fr": "l’employabilité",
+          "zh": "就业能力",
+          "en": "employability"
+        },
+        {
+          "fr": "une compétence",
+          "zh": "技能",
+          "en": "skill"
+        },
+        {
+          "fr": "une perspective",
+          "zh": "前景",
+          "en": "prospect"
+        }
+      ],
+      "question": {
+        "prompt": "Dans quel domaine les jeunes ont-ils été formés ?",
+        "choices": [
+          "L’agriculture",
+          "La médecine",
+          "Le numérique",
+          "Le tourisme"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 se former aux métiers du numérique，即数字行业。"
+      },
+      "explain": {
+        "styleZh": "年度回顾帖：第一句用复合过去时总结成果，第二句是无动词的名词短语（省略句），补充成果带来的影响。",
+        "sentences": [
+          {
+            "fr": "En 2026, le programme DCLIC de l’OIF a permis à de nombreux jeunes francophones de se former aux métiers du numérique et de renforcer leur employabilité.",
+            "zh": "2026年，法语国家组织的 DCLIC 项目让许多法语青年接受了数字行业的培训，并提高了他们的就业能力。",
+            "structureZh": "主干 le programme a permis à… de…。permettre à qn de + 不定式：“让某人能够做某事”，人前用 à，动作前用 de。a permis 是复合过去时，表示在2026年已完成的成果。se former 是代词式动词“接受培训”。de nombreux 中 de 代替 des，因为形容词在名词前。",
+            "points": [
+              {
+                "fr": "permettre à qn de + inf.",
+                "zh": "使某人能够做某事"
+              },
+              {
+                "fr": "de nombreux + nom pluriel",
+                "zh": "许多……（形容词前 des 变 de）"
+              },
+              {
+                "fr": "se former à qch",
+                "zh": "接受某方面的培训"
+              },
+              {
+                "fr": "les métiers du numérique",
+                "zh": "数字行业的职业"
+              },
+              {
+                "fr": "l’employabilité",
+                "zh": "就业能力"
+              }
+            ]
+          },
+          {
+            "fr": "De nouvelles compétences qui leur ont ouvert des perspectives professionnelles.",
+            "zh": "这些新技能为他们打开了职业前景。",
+            "structureZh": "这是没有主句谓语的省略句，相当于 Ce sont de nouvelles compétences qui…。qui 引导关系从句，指 compétences。leur 是间接宾语代词，指前句的 jeunes，放在助动词 ont 前。ont ouvert 是复合过去时。De nouvelles 同样是形容词前 des 变 de。",
+            "points": [
+              {
+                "fr": "une compétence",
+                "zh": "技能，能力"
+              },
+              {
+                "fr": "leur（间接宾语代词）",
+                "zh": "给他们；指前句的 jeunes"
+              },
+              {
+                "fr": "ouvrir des perspectives",
+                "zh": "打开前景，带来机会"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133241330021077234",
+      "url": "https://x.com/ONU_fr/status/2133241330021077234",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-16T16:42:21Z",
+      "excerpt": "« Mon mandat prend fin le 31 décembre. La Charte, elle, n'a pas de date d'expiration. Et c'est à nous d'en tenir la promesse. » António Guterres dit quitter ses fonctions préoccupé par la situation mondiale, mais animé d'une foi inébranlable dans la force du multilatéralisme.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "古特雷斯说他的任期于12月31日结束，但《联合国宪章》没有期限，兑现其承诺是大家的责任；他带着对世界的担忧但对多边主义坚定的信念离任。",
+      "summaryEn": "Guterres says his term ends on 31 December but the UN Charter has no expiry date and it is up to us to keep its promise; he leaves worried yet confident in multilateralism.",
+      "vocab": [
+        {
+          "fr": "un mandat",
+          "zh": "任期",
+          "en": "term of office"
+        },
+        {
+          "fr": "une date d'expiration",
+          "zh": "到期日",
+          "en": "expiry date"
+        },
+        {
+          "fr": "tenir une promesse",
+          "zh": "信守承诺",
+          "en": "to keep a promise"
+        },
+        {
+          "fr": "inébranlable",
+          "zh": "坚定不移的",
+          "en": "unshakeable"
+        },
+        {
+          "fr": "le multilatéralisme",
+          "zh": "多边主义",
+          "en": "multilateralism"
+        }
+      ],
+      "question": {
+        "prompt": "Que dit António Guterres à propos de la Charte ?",
+        "choices": [
+          "Elle expire le 31 décembre",
+          "Elle n’a pas de date d’expiration",
+          "Elle doit être réécrite",
+          "Elle ne concerne que l’Europe"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "La Charte, elle, n'a pas de date d'expiration：宪章没有到期日，与他的任期形成对比。"
+      },
+      "explain": {
+        "styleZh": "引语加转述：前三句是古特雷斯的原话（用书名号式引号 « » 标出），最后一句用 dit + 不定式 转述他的态度。",
+        "sentences": [
+          {
+            "fr": "« Mon mandat prend fin le 31 décembre.",
+            "zh": "“我的任期将于12月31日结束。",
+            "structureZh": "主干 Mon mandat prend fin。prendre fin 是固定表达“结束”，用直陈式现在时表示已确定的将来安排。日期前用 le：le 31 décembre。« 是法语引号的开头。",
+            "points": [
+              {
+                "fr": "prendre fin",
+                "zh": "结束，终止"
+              },
+              {
+                "fr": "un mandat",
+                "zh": "任期"
+              }
+            ]
+          },
+          {
+            "fr": "La Charte, elle, n'a pas de date d'expiration.",
+            "zh": "而《宪章》没有到期日。",
+            "structureZh": "La Charte, elle, … 是强调结构：先提出主语，再用重读人称代词 elle 加以强调，表示对比（我的任期会结束，而宪章不会）。la Charte 指《联合国宪章》。否定句中 une 变 de：pas de date。",
+            "points": [
+              {
+                "fr": "La Charte, elle, …（主语强调）",
+                "zh": "用重读代词突出对比"
+              },
+              {
+                "fr": "une date d'expiration",
+                "zh": "到期日，有效期截止日"
+              },
+              {
+                "fr": "pas de date（ne… pas de + nom）",
+                "zh": "否定句中不定冠词 une 变 de"
+              }
+            ]
+          },
+          {
+            "fr": "Et c'est à nous d'en tenir la promesse. »",
+            "zh": "而兑现它的承诺，取决于我们。”",
+            "structureZh": "c'est à qn de + 不定式：“轮到某人/应由某人做某事”。en 是代词，代替 de la Charte，en tenir la promesse = tenir la promesse de la Charte。tenir une promesse 是“信守承诺”。» 是引号结束。",
+            "points": [
+              {
+                "fr": "c'est à nous de + inf.",
+                "zh": "应该由我们来做某事（c'est à qn de + inf.）"
+              },
+              {
+                "fr": "tenir une promesse",
+                "zh": "信守承诺"
+              },
+              {
+                "fr": "en tenir la promesse（代词 en）",
+                "zh": "en = de la Charte，代替 de + 名词"
+              }
+            ]
+          },
+          {
+            "fr": "António Guterres dit quitter ses fonctions préoccupé par la situation mondiale, mais animé d'une foi inébranlable dans la force du multilatéralisme.",
+            "zh": "安东尼奥·古特雷斯表示，他在卸任时对世界局势感到担忧，但对多边主义的力量怀有坚定不移的信念。",
+            "structureZh": "主干 António Guterres dit quitter ses fonctions。dire + 不定式（主语相同时）表示“说自己……”。préoccupé 和 animé 是过去分词作主语的同位语，描述他离任时的状态，用 mais 形成对比。animé de 表示“充满……”。inébranlable 由 in- + ébranler + -able 构成，“不可动摇的”。",
+            "points": [
+              {
+                "fr": "dit quitter（dire + inf.）",
+                "zh": "说自己要做某事；主语相同时 dire 直接接不定式"
+              },
+              {
+                "fr": "quitter ses fonctions",
+                "zh": "卸任，离职"
+              },
+              {
+                "fr": "préoccupé par qch",
+                "zh": "为某事担忧"
+              },
+              {
+                "fr": "animé de qch",
+                "zh": "充满（某种情感）"
+              },
+              {
+                "fr": "inébranlable",
+                "zh": "坚定不移的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133517580178481447",
+      "url": "https://x.com/MinistereCC/status/2133517580178481447",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-17T11:00:04Z",
+      "excerpt": "Aux Archives nationales, explorez un chef d’œuvre cartographique du 18e siècle ! La carte de France de Cassini est la 1ère carte de France levée géométriquement à l’échelle du pays entier, une aventure scientifique hors du commun !",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国文化部推荐到国家档案馆参观18世纪的卡西尼地图，这是第一张用几何方法测绘全国的法国地图。",
+      "summaryEn": "The French culture ministry suggests visiting the National Archives to see the 18th-century Cassini map, the first map of France surveyed geometrically across the whole country.",
+      "vocab": [
+        {
+          "fr": "un chef-d’œuvre",
+          "zh": "杰作",
+          "en": "masterpiece"
+        },
+        {
+          "fr": "cartographique",
+          "zh": "制图的",
+          "en": "cartographic"
+        },
+        {
+          "fr": "lever une carte",
+          "zh": "测绘地图",
+          "en": "to survey a map"
+        },
+        {
+          "fr": "à l’échelle de",
+          "zh": "在……范围",
+          "en": "on the scale of"
+        },
+        {
+          "fr": "hors du commun",
+          "zh": "非凡的",
+          "en": "extraordinary"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi la carte de Cassini est-elle remarquable ?",
+        "choices": [
+          "C’est une carte du monde entier",
+          "Elle date du 21e siècle",
+          "Elle montre seulement Paris",
+          "C’est la première carte de France levée géométriquement pour tout le pays"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文 la 1ère carte de France levée géométriquement à l’échelle du pays entier。"
+      },
+      "explain": {
+        "styleZh": "文化出行推荐帖：先用命令式 explorez 邀请读者，再用介绍句说明卡西尼地图的历史意义，两句都以感叹号结尾，语气热情。",
+        "sentences": [
+          {
+            "fr": "Aux Archives nationales, explorez un chef d’œuvre cartographique du 18e siècle !",
+            "zh": "到法国国家档案馆，来探索一件18世纪的地图杰作吧！",
+            "structureZh": "explorez 是命令式（第二人称复数），直接邀请读者。Aux = à + les，表示地点“在国家档案馆”。un chef d’œuvre 意为“杰作”（复数 des chefs-d’œuvre）。du 18e siècle = de + le，表示年代。法语感叹号前要空格。",
+            "points": [
+              {
+                "fr": "explorer qch（命令式 explorez）",
+                "zh": "探索、参观某物"
+              },
+              {
+                "fr": "un chef-d’œuvre",
+                "zh": "杰作，代表作"
+              },
+              {
+                "fr": "cartographique",
+                "zh": "地图的，制图的"
+              },
+              {
+                "fr": "les Archives nationales",
+                "zh": "（法国）国家档案馆"
+              }
+            ]
+          },
+          {
+            "fr": "La carte de France de Cassini est la 1ère carte de France levée géométriquement à l’échelle du pays entier, une aventure scientifique hors du commun !",
+            "zh": "卡西尼法国地图是第一张以几何方法测绘、覆盖全国范围的法国地图，是一次非凡的科学冒险！",
+            "structureZh": "主干 La carte de Cassini est la 1ère carte de France。levée 是过去分词，修饰 carte，lever une carte 是“测绘地图”，阴性配合加 e。à l’échelle du pays entier 表示“在全国范围内”。逗号后的 une aventure… 是同位语，对整件事作评价。1ère = première。",
+            "points": [
+              {
+                "fr": "lever une carte",
+                "zh": "测绘地图（lever 的专业用法）"
+              },
+              {
+                "fr": "géométriquement",
+                "zh": "以几何方法"
+              },
+              {
+                "fr": "à l’échelle de qch",
+                "zh": "在……范围/规模上"
+              },
+              {
+                "fr": "hors du commun",
+                "zh": "非同寻常的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133250274366239151",
+      "url": "https://x.com/Sciences_Avenir/status/2133250274366239151",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-16T17:17:53Z",
+      "excerpt": "Dans les pays qui sont voisins de l'Equateur terrestre, cette ligne imaginaire qui sépare les deux hémisphères, la neige est un phénomène assez exceptionnel. Mais pourquoi ?",
+      "level": "B1",
+      "topic": "météo",
+      "summaryZh": "《科学与未来》提问：在靠近赤道的国家，下雪非常罕见，这是为什么？",
+      "summaryEn": "Sciences et Avenir asks why snow is so rare in countries near the Equator, the imaginary line dividing the two hemispheres.",
+      "vocab": [
+        {
+          "fr": "l'Équateur",
+          "zh": "赤道",
+          "en": "the Equator"
+        },
+        {
+          "fr": "un hémisphère",
+          "zh": "半球",
+          "en": "hemisphere"
+        },
+        {
+          "fr": "imaginaire",
+          "zh": "假想的",
+          "en": "imaginary"
+        },
+        {
+          "fr": "exceptionnel",
+          "zh": "罕见的",
+          "en": "exceptional"
+        }
+      ],
+      "question": {
+        "prompt": "Qu’est-ce qui est exceptionnel près de l’Équateur ?",
+        "choices": [
+          "La neige",
+          "La pluie",
+          "Le soleil",
+          "La chaleur"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文 la neige est un phénomène assez exceptionnel，赤道附近下雪罕见。"
+      },
+      "explain": {
+        "styleZh": "科普引子：先用陈述句给出一个现象（赤道附近很少下雪），再用简短问句 Mais pourquoi ? 引起好奇，引导读者点开文章。",
+        "sentences": [
+          {
+            "fr": "Dans les pays qui sont voisins de l'Equateur terrestre, cette ligne imaginaire qui sépare les deux hémisphères, la neige est un phénomène assez exceptionnel.",
+            "zh": "在靠近地球赤道——这条划分南北半球的假想线——的国家，下雪是相当罕见的现象。",
+            "structureZh": "主干 la neige est un phénomène assez exceptionnel，地点状语 Dans les pays… 放在句首。qui sont voisins de… 是关系从句修饰 pays。cette ligne imaginaire… 是 l'Equateur 的同位语，解释什么是赤道；里面又有一个关系从句 qui sépare…。assez 在这里是“相当”。",
+            "points": [
+              {
+                "fr": "être voisin de qch",
+                "zh": "与……相邻，靠近"
+              },
+              {
+                "fr": "l'Equateur（规范写法 l'Équateur）",
+                "zh": "赤道；大写指地理上的赤道"
+              },
+              {
+                "fr": "séparer A et B / séparer qch",
+                "zh": "分隔"
+              },
+              {
+                "fr": "un hémisphère",
+                "zh": "半球（阳性名词）"
+              },
+              {
+                "fr": "exceptionnel",
+                "zh": "罕见的，例外的"
+              }
+            ]
+          },
+          {
+            "fr": "Mais pourquoi ?",
+            "zh": "但这是为什么呢？",
+            "structureZh": "省略句，完整为 Mais pourquoi la neige est-elle si rare près de l'Équateur ?。科普帖常用这种短问句制造悬念。",
+            "points": [
+              {
+                "fr": "Mais pourquoi ?（省略句）",
+                "zh": "但为什么呢？用于引起好奇"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133465878486216827",
+      "url": "https://x.com/EmmanuelMacron/status/2133465878486216827",
+      "author": "EmmanuelMacron",
+      "postedAt": "2026-12-17T07:34:37Z",
+      "excerpt": "L’Europe a réaffirmé son soutien, le Conseil d’État a donné son aval. Aujourd’hui, quelques mois après la décision du Conseil constitutionnel, le Gouvernement dépose un projet de loi remanié pour interdire les réseaux sociaux aux moins de 15 ans. Comme tout changement de société, ce combat n’est pas dénué d’obstacles, mais je sais compter sur la détermination collective du Gouvernement, du Parlement et des nombreux experts pour répondre aux attentes des parents et des adolescents eux-mêmes.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "马克龙表示，在欧洲和最高行政法院支持下，政府提交修改后的法案，禁止15岁以下青少年使用社交网络，并称将依靠各方共同决心。",
+      "summaryEn": "Macron says that, with EU support and the Council of State's approval, the government is filing a revised bill to ban social media for under-15s, counting on collective determination.",
+      "vocab": [
+        {
+          "fr": "donner son aval",
+          "zh": "批准",
+          "en": "to give approval"
+        },
+        {
+          "fr": "un projet de loi",
+          "zh": "法案",
+          "en": "bill"
+        },
+        {
+          "fr": "remanié",
+          "zh": "修改过的",
+          "en": "revised"
+        },
+        {
+          "fr": "dénué de",
+          "zh": "缺乏",
+          "en": "devoid of"
+        },
+        {
+          "fr": "les attentes",
+          "zh": "期望",
+          "en": "expectations"
+        }
+      ],
+      "question": {
+        "prompt": "Que prévoit le projet de loi ?",
+        "choices": [
+          "Interdire les téléphones à l’école",
+          "Rendre les réseaux sociaux payants",
+          "Interdire les réseaux sociaux aux moins de 15 ans",
+          "Créer un réseau social européen"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文 un projet de loi remanié pour interdire les réseaux sociaux aux moins de 15 ans。"
+      },
+      "explain": {
+        "styleZh": "政策公告：第一句用两个复合过去时并列交代已获得的支持，第二句宣布今天提交法案，第三句用让步结构表达决心。",
+        "sentences": [
+          {
+            "fr": "L’Europe a réaffirmé son soutien, le Conseil d’État a donné son aval.",
+            "zh": "欧洲重申了支持，最高行政法院也已批准。",
+            "structureZh": "两个分句用逗号并列（省略了 et），都用复合过去时，表示已经完成、为今天的法案铺路的事情。le Conseil d’État 是法国最高行政法院，也为政府法案提供法律意见。donner son aval 是“表示同意、批准”。",
+            "points": [
+              {
+                "fr": "réaffirmer qch",
+                "zh": "重申某事"
+              },
+              {
+                "fr": "donner son aval",
+                "zh": "批准，同意"
+              },
+              {
+                "fr": "le Conseil d’État",
+                "zh": "（法国）最高行政法院"
+              }
+            ]
+          },
+          {
+            "fr": "Aujourd’hui, quelques mois après la décision du Conseil constitutionnel, le Gouvernement dépose un projet de loi remanié pour interdire les réseaux sociaux aux moins de 15 ans.",
+            "zh": "今天，在宪法委员会作出裁决几个月后，政府提交了一份修改后的法案，禁止15岁以下的人使用社交网络。",
+            "structureZh": "主干 le Gouvernement dépose un projet de loi。dépose 用直陈式现在时，表示今天正在发生的事。remanié 是过去分词作形容词，“经过修改的”，暗示之前的版本被宪法委员会否决过。pour + 不定式 表示目的。interdire qch à qn：禁止某人某事；aux moins de 15 ans = à + les moins de 15 ans。",
+            "points": [
+              {
+                "fr": "déposer un projet de loi",
+                "zh": "提交法案"
+              },
+              {
+                "fr": "remanié",
+                "zh": "经过修改的，重新调整的"
+              },
+              {
+                "fr": "interdire qch à qn",
+                "zh": "禁止某人做/使用某物"
+              },
+              {
+                "fr": "les moins de 15 ans",
+                "zh": "15岁以下的人"
+              }
+            ]
+          },
+          {
+            "fr": "Comme tout changement de société, ce combat n’est pas dénué d’obstacles, mais je sais compter sur la détermination collective du Gouvernement, du Parlement et des nombreux experts pour répondre aux attentes des parents et des adolescents eux-mêmes.",
+            "zh": "就像所有社会变革一样，这场斗争并非没有阻碍，但我相信可以依靠政府、议会和众多专家的共同决心，来回应家长和青少年自己的期待。",
+            "structureZh": "Comme tout changement de société 是比较状语。n’est pas dénué de 是双重否定（并非没有），等于“确实有”。mais 后的主干 je sais compter sur…，savoir + 不定式 在这里表示“知道可以、有把握”。pour répondre… 表示目的。eux-mêmes 强调“青少年本身”。du, des 是缩合冠词。",
+            "points": [
+              {
+                "fr": "être dénué de qch",
+                "zh": "缺乏某物；ne pas être dénué de = 不乏"
+              },
+              {
+                "fr": "compter sur qn / qch",
+                "zh": "依靠，指望"
+              },
+              {
+                "fr": "répondre aux attentes de qn",
+                "zh": "满足某人的期望"
+              },
+              {
+                "fr": "eux-mêmes",
+                "zh": "他们自己（强调）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133291328196821162",
+      "url": "https://x.com/franceinfo/status/2133291328196821162",
+      "author": "franceinfo",
+      "postedAt": "2026-12-16T20:01:01Z",
+      "excerpt": "En France, les papillomavirus sont à l’origine de plus de 7 000 nouveaux cas de cancer chaque année. Pour mieux les prévenir, l’Académie nationale de médecine veut rendre le vaccin obligatoire pour les filles et les garçons de 11 à 14 ans, alors qu'aujourd'hui, il est simplement recommandé et proposé gratuitement au collège, avec l’accord des parents.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "法国国家医学科学院建议对11至14岁男女生强制接种HPV疫苗：法国每年约7000例HPV相关癌症，目前接种率仅约一半，还提议26岁前免费补种。",
+      "summaryEn": "France's Academy of Medicine wants HPV vaccination made compulsory for 11-14-year-olds: about 7,000 HPV-linked cancers a year, only half of teens vaccinated, free catch-up up to 26.",
+      "vocab": [
+        {
+          "fr": "le papillomavirus",
+          "zh": "人乳头瘤病毒（HPV）",
+          "en": "papillomavirus"
+        },
+        {
+          "fr": "obligatoire",
+          "zh": "强制的",
+          "en": "compulsory"
+        },
+        {
+          "fr": "une souche",
+          "zh": "（病毒）毒株",
+          "en": "strain"
+        },
+        {
+          "fr": "le rattrapage",
+          "zh": "补种，补救",
+          "en": "catch-up"
+        },
+        {
+          "fr": "rembourser",
+          "zh": "报销",
+          "en": "to reimburse"
+        },
+        {
+          "fr": "évitable",
+          "zh": "可避免的",
+          "en": "preventable"
+        }
+      ],
+      "question": {
+        "prompt": "Que propose l’Académie de médecine pour les plus de 14 ans ?",
+        "choices": [
+          "Interdire le vaccin",
+          "Un rattrapage gratuit jusqu’à 26 ans",
+          "Trois doses payantes",
+          "Une vaccination seulement pour les filles"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频说对超龄者 permettre le rattrapage gratuit jusqu'à 26 ans，即26岁前免费补种。"
+      },
+      "explain": {
+        "styleZh": "健康新闻导语：第一句用数据说明问题严重，第二句先说目的（Pour mieux les prévenir），再说提议，最后用 alors que 对比现状。",
+        "sentences": [
+          {
+            "fr": "En France, les papillomavirus sont à l’origine de plus de 7 000 nouveaux cas de cancer chaque année.",
+            "zh": "在法国，人乳头瘤病毒每年导致7000多例新发癌症。",
+            "structureZh": "主干 les papillomavirus sont à l’origine de…。être à l’origine de qch 意为“是……的根源，导致……”。plus de + 数字 表示“超过”。chaque année 表示每年，直陈式现在时说明普遍事实。法语数字千位用空格：7 000。",
+            "points": [
+              {
+                "fr": "être à l’origine de qch",
+                "zh": "是……的起因，导致……"
+              },
+              {
+                "fr": "plus de + nombre",
+                "zh": "超过（某数量）"
+              },
+              {
+                "fr": "un nouveau cas",
+                "zh": "新病例"
+              }
+            ]
+          },
+          {
+            "fr": "Pour mieux les prévenir, l’Académie nationale de médecine veut rendre le vaccin obligatoire pour les filles et les garçons de 11 à 14 ans, alors qu'aujourd'hui, il est simplement recommandé et proposé gratuitement au collège, avec l’accord des parents.",
+            "zh": "为了更好地预防这些癌症，法国国家医学科学院希望让11至14岁的女孩和男孩强制接种疫苗，而目前该疫苗只是被建议接种，并在初中经家长同意后免费提供。",
+            "structureZh": "句首 Pour mieux les prévenir 表示目的，les 指前句的 cas de cancer，宾语代词放在不定式前。主干 l’Académie veut rendre le vaccin obligatoire。rendre + 名词 + 形容词 表示“使……变得……”。alors que 引出对比（而目前……）。il est recommandé et proposé 是被动语态，il 指 le vaccin。au collège = à + le collège，法国的初中。",
+            "points": [
+              {
+                "fr": "prévenir qch",
+                "zh": "预防某事（≠ 通知 prévenir qn）"
+              },
+              {
+                "fr": "rendre qch + adj.",
+                "zh": "使某物变得……"
+              },
+              {
+                "fr": "alors que + indicatif",
+                "zh": "而，然而（表示对比）"
+              },
+              {
+                "fr": "être recommandé",
+                "zh": "被建议（被动语态）"
+              },
+              {
+                "fr": "avec l’accord de qn",
+                "zh": "经某人同意"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133499194010714161",
+      "url": "https://x.com/franceinfo/status/2133499194010714161",
+      "author": "franceinfo",
+      "postedAt": "2026-12-17T09:47:01Z",
+      "excerpt": "Salut c’est Corentin, ça dit quoi ? Ce mercredi 16 décembre est sorti au cinéma Avengers Doomsday, le dernier blockbuster du Marvel Cinematic Universe. Depuis sa sortie, les avis sont particulièrement négatifs, critiquant à la fois le scénario, les personnages ou encore les décors.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "franceinfo点评《复仇者联盟：毁灭日》：上映后口碑很差，媒体称其为漫威最差电影，烂番茄好评率46%；批评集中在角色过多、人物塑造不足，但仍算大场面娱乐。",
+      "summaryEn": "franceinfo reviews Avengers: Doomsday: poor reception, called Marvel's worst film, 46% on Rotten Tomatoes; critics cite too many heroes and weak characters, though it remains a big spectacle.",
+      "vocab": [
+        {
+          "fr": "dithyrambique",
+          "zh": "极尽赞美的",
+          "en": "glowing, rave"
+        },
+        {
+          "fr": "une intrigue",
+          "zh": "剧情",
+          "en": "plot"
+        },
+        {
+          "fr": "un super-vilain",
+          "zh": "超级反派",
+          "en": "supervillain"
+        },
+        {
+          "fr": "entendable",
+          "zh": "可以理解的，说得通的",
+          "en": "understandable"
+        },
+        {
+          "fr": "le tournage",
+          "zh": "拍摄",
+          "en": "filming"
+        }
+      ],
+      "question": {
+        "prompt": "Quel score Rotten Tomatoes la vidéo mentionne-t-elle ?",
+        "choices": [
+          "46 % d’opinions favorables",
+          "64 % d’opinions favorables",
+          "36 % d’opinions favorables",
+          "76 % d’opinions favorables"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频说 Rotten Tomatoes 46% d'opinions favorables，是漫威电影宇宙最低分。"
+      },
+      "explain": {
+        "styleZh": "口语化短视频开场：先用非常随意的打招呼（Salut, ça dit quoi ?），再用倒装句介绍电影上映，最后用现在分词 critiquant 列举差评的原因。",
+        "sentences": [
+          {
+            "fr": "Salut c’est Corentin, ça dit quoi ?",
+            "zh": "嗨，我是科朗坦，最近怎么样？",
+            "structureZh": "非常口语化的打招呼。c’est + 名字 用来自我介绍（电话、视频常用）。ça dit quoi ? 是年轻人的俚语，相当于 quoi de neuf ? / ça va ?，不能按字面理解成“它说什么”。",
+            "points": [
+              {
+                "fr": "c’est Corentin（c’est + prénom）",
+                "zh": "我是某某（口语自我介绍）"
+              },
+              {
+                "fr": "ça dit quoi ?",
+                "zh": "最近怎么样？（年轻人口语）"
+              }
+            ]
+          },
+          {
+            "fr": "Ce mercredi 16 décembre est sorti au cinéma Avengers Doomsday, le dernier blockbuster du Marvel Cinematic Universe.",
+            "zh": "12月16日星期三，漫威电影宇宙的最新大片《复仇者联盟：毁灭日》在影院上映。",
+            "structureZh": "这是主谓倒装句：主语 Avengers Doomsday 放在动词 est sorti 后面，因为主语很长，又以时间状语开头，倒装更自然。est sorti 是 sortir 的复合过去时，用助动词 être。sortir au cinéma 指电影上映。逗号后 le dernier blockbuster… 是同位语。",
+            "points": [
+              {
+                "fr": "sortir au cinéma",
+                "zh": "（电影）上映"
+              },
+              {
+                "fr": "être sorti（复合过去时，助动词 être）",
+                "zh": "已经上映"
+              },
+              {
+                "fr": "le dernier + nom",
+                "zh": "最新的……（不是“最后的”）"
+              },
+              {
+                "fr": "un blockbuster",
+                "zh": "商业大片"
+              }
+            ]
+          },
+          {
+            "fr": "Depuis sa sortie, les avis sont particulièrement négatifs, critiquant à la fois le scénario, les personnages ou encore les décors.",
+            "zh": "自上映以来，评价特别负面，批评同时指向剧情、人物以及布景。",
+            "structureZh": "主干 les avis sont particulièrement négatifs。Depuis sa sortie 表示“自上映以来”，sa 指电影。critiquant 是现在分词，补充说明这些评价的内容，相当于 qui critiquent。à la fois 表示“同时”，ou encore 用于列举最后一项，“以及，还有”。",
+            "points": [
+              {
+                "fr": "depuis sa sortie",
+                "zh": "自上映/发布以来"
+              },
+              {
+                "fr": "un avis",
+                "zh": "评价，意见"
+              },
+              {
+                "fr": "à la fois A et B",
+                "zh": "同时……"
+              },
+              {
+                "fr": "ou encore",
+                "zh": "以及，还有（列举末项）"
+              },
+              {
+                "fr": "les décors",
+                "zh": "布景，场景"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133255462061515038",
+      "url": "https://x.com/tv5mondeinfo/status/2133255462061515038",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-16T17:38:30Z",
+      "excerpt": "A l'approche des fêtes, les jouets dotés d'IA sont légions dans les rayons des magasins. Ils peuvent raconter des histoires à la place de parents, devenir un confident privilégié. Les experts alertent de leurs conséquences potentielles sur la santé mentale des enfants.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "TV5MONDE报道：节日临近，AI玩具大量上市，能讲故事、陪聊、帮做作业，但总是顺着孩子说话，还带摄像头和联网功能，专家担心影响儿童心理健康和隐私安全。",
+      "summaryEn": "TV5MONDE: AI toys flood shops before the holidays; they tell stories and chat, but always flatter children and have cameras and wifi, so experts warn about mental health and hacking.",
+      "vocab": [
+        {
+          "fr": "être légion",
+          "zh": "多得很",
+          "en": "to be legion"
+        },
+        {
+          "fr": "un confident",
+          "zh": "知己",
+          "en": "confidant"
+        },
+        {
+          "fr": "une dérive",
+          "zh": "偏差，失控",
+          "en": "drift, abuse"
+        },
+        {
+          "fr": "le piratage",
+          "zh": "黑客入侵",
+          "en": "hacking"
+        },
+        {
+          "fr": "apaisant",
+          "zh": "令人安心的",
+          "en": "soothing"
+        },
+        {
+          "fr": "le hic",
+          "zh": "症结，问题所在",
+          "en": "the catch"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, quel est le principal problème de ces jouets ?",
+        "choices": [
+          "Ils sont trop chers",
+          "Ils ne parlent qu’anglais",
+          "Ils tombent souvent en panne",
+          "Ils vont toujours dans le sens de l’enfant et sont connectés"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频说它们 cajolent toujours dans le sens du poil（总顺着孩子），还装有摄像头、麦克风和Wi-Fi，有被入侵风险。"
+      },
+      "explain": {
+        "styleZh": "新闻导语：三句话层层推进——先说现象（AI玩具很多），再说功能（讲故事、当知己），最后说专家警告。",
+        "sentences": [
+          {
+            "fr": "A l'approche des fêtes, les jouets dotés d'IA sont légions dans les rayons des magasins.",
+            "zh": "节日临近，配备人工智能的玩具在商店货架上随处可见。",
+            "structureZh": "主干 les jouets sont légions。A l'approche de 表示“在……临近时”（规范写法 À 带重音）。dotés de 是过去分词短语，修饰 jouets，“配备有……的”。être légion 意为“多得很”，规范用法中 légion 不变（不加 s），原文写作 légions。des = de + les。",
+            "points": [
+              {
+                "fr": "à l'approche de qch",
+                "zh": "在……临近之际"
+              },
+              {
+                "fr": "doté de qch",
+                "zh": "配备有……的"
+              },
+              {
+                "fr": "être légion",
+                "zh": "多得数不清（固定表达）"
+              },
+              {
+                "fr": "le rayon d'un magasin",
+                "zh": "商店的货架区"
+              }
+            ]
+          },
+          {
+            "fr": "Ils peuvent raconter des histoires à la place de parents, devenir un confident privilégié.",
+            "zh": "它们可以代替父母讲故事，成为（孩子的）知心朋友。",
+            "structureZh": "主干 Ils peuvent raconter… , devenir…，两个不定式都依附于 peuvent，用逗号并列（省略了 et/voire）。Ils 指上一句的 jouets。à la place de 表示“代替”。un confident 是“可以倾诉心事的人”，注意不要和 confiant（有信心的）混淆。",
+            "points": [
+              {
+                "fr": "à la place de qn",
+                "zh": "代替某人"
+              },
+              {
+                "fr": "raconter une histoire",
+                "zh": "讲故事"
+              },
+              {
+                "fr": "un confident",
+                "zh": "知己，可倾诉的人（≠ confiant）"
+              },
+              {
+                "fr": "privilégié",
+                "zh": "特别亲近的，享有特殊地位的"
+              }
+            ]
+          },
+          {
+            "fr": "Les experts alertent de leurs conséquences potentielles sur la santé mentale des enfants.",
+            "zh": "专家们就其对儿童心理健康的潜在影响发出警告。",
+            "structureZh": "主干 Les experts alertent。alerter de qch / sur qch 表示“就某事发出警告”。leurs 指这些玩具的。conséquences sur 表示“对……的影响”。potentiel 是形容词“潜在的”，阴性复数加 les。",
+            "points": [
+              {
+                "fr": "alerter sur / de qch",
+                "zh": "就某事发出警告"
+              },
+              {
+                "fr": "une conséquence sur qch",
+                "zh": "对……的后果"
+              },
+              {
+                "fr": "potentiel, potentielle",
+                "zh": "潜在的"
+              },
+              {
+                "fr": "la santé mentale",
+                "zh": "心理健康"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133487153632182734",
+      "url": "https://x.com/tv5mondeinfo/status/2133487153632182734",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-17T08:59:10Z",
+      "excerpt": "Les militaires nord-américains suivent la tournée du Père Noël à travers le monde, depuis plus de 70 ans. Une tradition insolite, née bien avant l’arrivée d’Internet et de l’intelligence artificielle, qui permet chaque année aux petits et aux grands de suivre son voyage.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "TV5MONDE讲述NORAD追踪圣诞老人的传统：1955年一个孩子打错电话到防空中心，从此军方开设热线，后来又建网站实时“追踪”圣诞老人，每年吸引两千多万网民。",
+      "summaryEn": "TV5MONDE on NORAD's Santa tracking: in 1955 a child misdialled the air-defence centre; soldiers then set up a hotline and later a website that 'tracks' Santa for 20+ million users a year.",
+      "vocab": [
+        {
+          "fr": "névralgique",
+          "zh": "中枢的，关键的",
+          "en": "nerve (centre)"
+        },
+        {
+          "fr": "un standard",
+          "zh": "电话总机，热线",
+          "en": "switchboard"
+        },
+        {
+          "fr": "un traîneau",
+          "zh": "雪橇",
+          "en": "sleigh"
+        },
+        {
+          "fr": "un renne",
+          "zh": "驯鹿",
+          "en": "reindeer"
+        },
+        {
+          "fr": "insolite",
+          "zh": "奇特的",
+          "en": "unusual"
+        },
+        {
+          "fr": "un hublot",
+          "zh": "舷窗",
+          "en": "porthole"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, comment cette tradition a-t-elle commencé ?",
+        "choices": [
+          "Un satellite a photographié le Père Noël",
+          "Un enfant a appelé un faux numéro et a joint le centre de défense",
+          "Un président a demandé de suivre le Père Noël",
+          "Des astronautes ont lancé un site internet"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频说1955年一个孩子拨错号码（compose un faux numéro），直接打到了防空中心负责人那里。"
+      },
+      "explain": {
+        "styleZh": "短视频导语：第一句交代事实（军方追踪圣诞老人70多年），第二句是无主句谓语的名词短语（省略句），用过去分词 née 和关系从句 qui 补充说明这一传统。",
+        "sentences": [
+          {
+            "fr": "Les militaires nord-américains suivent la tournée du Père Noël à travers le monde, depuis plus de 70 ans.",
+            "zh": "北美的军人追踪圣诞老人的环球之旅，已经有70多年了。",
+            "structureZh": "主干 Les militaires suivent la tournée du Père Noël。suivent 是 suivre 的直陈式现在时，配合 depuis plus de 70 ans 表示从过去一直持续到现在的动作，中文要译成“已经……了”，不能用复合过去时。du = de + le。nord-américains 是复合形容词，两部分之间加连字符。",
+            "points": [
+              {
+                "fr": "suivre qch",
+                "zh": "追踪、关注某事"
+              },
+              {
+                "fr": "la tournée",
+                "zh": "巡回，一圈行程"
+              },
+              {
+                "fr": "à travers le monde",
+                "zh": "在全世界各地"
+              },
+              {
+                "fr": "depuis + durée + présent",
+                "zh": "现在时 + depuis 表示持续至今的动作"
+              }
+            ]
+          },
+          {
+            "fr": "Une tradition insolite, née bien avant l’arrivée d’Internet et de l’intelligence artificielle, qui permet chaque année aux petits et aux grands de suivre son voyage.",
+            "zh": "这是一个奇特的传统，早在互联网和人工智能出现之前就诞生了，每年都让大人和孩子们能够追踪他的旅程。",
+            "structureZh": "省略句，相当于 C’est une tradition insolite…。née 是 naître 的过去分词，阴性配合 tradition，意为“诞生于”。bien avant 中 bien 加强 avant，“早在……之前”。qui permet… 是关系从句，qui 指 tradition。permettre à qn de + 不定式；aux petits et aux grands 意为“老老少少”。son voyage 中 son 指圣诞老人。",
+            "points": [
+              {
+                "fr": "insolite",
+                "zh": "奇特的，不寻常的"
+              },
+              {
+                "fr": "tradition née（naître 的过去分词）",
+                "zh": "诞生的传统；née 是阴性，配合 tradition"
+              },
+              {
+                "fr": "bien avant qch",
+                "zh": "早在……之前"
+              },
+              {
+                "fr": "permettre à qn de + inf.",
+                "zh": "使某人能够做某事"
+              },
+              {
+                "fr": "les petits et les grands",
+                "zh": "大人小孩，老老少少"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
