@@ -1,0 +1,1196 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-18T12:50:36Z",
+  "items": [
+    {
+      "postId": "2133636363945693281",
+      "url": "https://x.com/CitImmCanFR/status/2133636363945693281",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-17T18:52:04Z",
+      "excerpt": "Nous avons effectué une ronde d’invitations dans le cadre d’Entrée express : Type de ronde : Chercheurs/chercheuses ayant de l’expérience de travail au Canada. Nombre d’invitations émises : 500. Score du SCG du candidat invité le moins bien classé : 518. Découvrez le fonctionnement d’Entrée express et calculez votre score au SCG.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部针对有加拿大工作经验的研究人员举行快速通道抽签，共发出500份邀请，最低综合排名分数为518分。",
+      "summaryEn": "IRCC held an Express Entry draw for researchers with Canadian work experience, issuing 500 invitations with a minimum CRS score of 518.",
+      "vocab": [
+        {
+          "fr": "une ronde d'invitations",
+          "zh": "一轮邀请（抽签）",
+          "en": "an invitation round"
+        },
+        {
+          "fr": "dans le cadre de",
+          "zh": "在……框架内",
+          "en": "as part of / within the framework of"
+        },
+        {
+          "fr": "émettre une invitation",
+          "zh": "发出邀请",
+          "en": "to issue an invitation"
+        },
+        {
+          "fr": "le moins bien classé",
+          "zh": "排名最低的",
+          "en": "lowest-ranked"
+        }
+      ],
+      "question": {
+        "prompt": "Quel était le score minimal du SCG lors de cette ronde d'invitations ?",
+        "choices": [
+          "500",
+          "518",
+          "580",
+          "418"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原帖明确写明：Score du SCG du candidat invité le moins bien classé : 518。"
+      },
+      "explain": {
+        "styleZh": "政府机构官方公告：先交代已完成的行动，再用条目列出关键数据，最后用祈使句引导读者行动。",
+        "sentences": [
+          {
+            "fr": "Nous avons effectué une ronde d’invitations dans le cadre d’Entrée express : Type de ronde : Chercheurs/chercheuses ayant de l’expérience de travail au Canada.",
+            "zh": "我们在“快速通道”框架下完成了一轮邀请：邀请类别：具有加拿大工作经验的研究人员。",
+            "structureZh": "主干是 Nous avons effectué une ronde d’invitations（复合过去时，表示已完成的官方操作）；dans le cadre de 引出项目背景；冒号后为名词短语说明类别，ayant 是 avoir 的现在分词，修饰 Chercheurs/chercheuses。",
+            "points": [
+              {
+                "fr": "effectuer qch",
+                "zh": "进行、完成某项操作（比 faire 更正式）"
+              },
+              {
+                "fr": "dans le cadre de + nom",
+                "zh": "在……的框架下、作为……的一部分"
+              },
+              {
+                "fr": "ayant（avoir 的现在分词）",
+                "zh": "相当于 qui ont，用于简洁定语"
+              }
+            ]
+          },
+          {
+            "fr": "Nombre d’invitations émises : 500.",
+            "zh": "发出邀请数量：500份。",
+            "structureZh": "公告常见的无动词名词短语结构。émises 是动词 émettre 的阴性复数过去分词，作形容词修饰阴性复数名词 invitations。",
+            "points": [
+              {
+                "fr": "émises（émettre 的过去分词）",
+                "zh": "发出的、颁发的；与阴性复数 invitations 性数配合"
+              }
+            ]
+          },
+          {
+            "fr": "Score du SCG du candidat invité le moins bien classé : 518.",
+            "zh": "受邀候选人中排名最低者的综合排名系统（SCG）分数：518分。",
+            "structureZh": "名词短语结构。du 是 de + le 的缩合冠词；le moins bien classé 是最高级结构，修饰 le candidat invité（受邀候选人）。",
+            "points": [
+              {
+                "fr": "le moins bien classé",
+                "zh": "排名最低的（最高级：le moins + 副词 + 过去分词）"
+              },
+              {
+                "fr": "candidat invité",
+                "zh": "受邀候选人（invité 作后置形容词）"
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez le fonctionnement d’Entrée express et calculez votre score au SCG.",
+            "zh": "了解“快速通道”的运作方式并计算您的 SCG 分数。",
+            "structureZh": "两个由 et 连接的并列祈使句（第二人称复数 vous 形式：Découvrez、calculez），用于官方指引；d’ 是 de 在元音前的省音，au 是 à + le 的缩合。",
+            "points": [
+              {
+                "fr": "le fonctionnement",
+                "zh": "运作方式、运行机制"
+              },
+              {
+                "fr": "calculer son score",
+                "zh": "计算自己的分数"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133608272716312697",
+      "url": "https://x.com/CitImmCanFR/status/2133608272716312697",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-17T17:00:27Z",
+      "excerpt": "Si vous souhaitez continuer à étudier au Canada, demandez une prolongation de votre permis d’études avant son expiration. Vous pourrez peut-être continuer à étudier pendant le traitement de votre demande.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部提醒留学生：若想继续在加拿大就读，须在学签到期前申请延期，审批期间或许仍可继续学习。",
+      "summaryEn": "IRCC reminds students to apply for a study permit extension before it expires; you may be able to keep studying while your application is processed.",
+      "vocab": [
+        {
+          "fr": "une prolongation",
+          "zh": "延期",
+          "en": "an extension"
+        },
+        {
+          "fr": "un permis d'études",
+          "zh": "学习许可（学签）",
+          "en": "a study permit"
+        },
+        {
+          "fr": "l'expiration",
+          "zh": "到期、失效",
+          "en": "expiration"
+        },
+        {
+          "fr": "le traitement d'une demande",
+          "zh": "申请的审理/处理",
+          "en": "processing of an application"
+        }
+      ],
+      "question": {
+        "prompt": "Quand faut-il demander la prolongation de son permis d'études ?",
+        "choices": [
+          "Après la fin des cours d'été",
+          "Uniquement après son expiration",
+          "Avant son expiration",
+          "Pendant le traitement d'un autre visa"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原帖强调：demandez une prolongation de votre permis d’études avant son expiration（在到期前申请延期）。"
+      },
+      "explain": {
+        "styleZh": "实用政务提醒：第一句用条件从句加祈使句给出操作要求，第二句用简单将来时说明后续可能性。",
+        "sentences": [
+          {
+            "fr": "Si vous souhaitez continuer à étudier au Canada, demandez une prolongation de votre permis d’études avant son expiration.",
+            "zh": "如果您希望继续在加拿大就读，请在学习许可到期前申请延期。",
+            "structureZh": "Si 引导条件从句（直陈式现在时 souhaitez），主句用祈使式 demandez 给出建议；continuer à + 不定式表示“继续做某事”；son 指代 votre permis d’études。",
+            "points": [
+              {
+                "fr": "souhaiter + inf.",
+                "zh": "希望做某事（比 vouloir 更礼貌正式）"
+              },
+              {
+                "fr": "continuer à + inf.",
+                "zh": "继续做某事（注意介词 à）"
+              },
+              {
+                "fr": "avant son expiration",
+                "zh": "在它到期之前"
+              }
+            ]
+          },
+          {
+            "fr": "Vous pourrez peut-être continuer à étudier pendant le traitement de votre demande.",
+            "zh": "在您的申请审理期间，您或许可以继续学习。",
+            "structureZh": "主干是 Vous pourrez continuer à étudier，pourrez 是 pouvoir 的简单将来时（表示未来可能发生的情况）；peut-être 表示不确定性；pendant 引出时间段。",
+            "points": [
+              {
+                "fr": "pourrez（pouvoir 的简单将来时）",
+                "zh": "将能够、或许可以"
+              },
+              {
+                "fr": "pendant le traitement de",
+                "zh": "在……的审理/处理期间"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133638365861790194",
+      "url": "https://x.com/StatCan_fra/status/2133638365861790194",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-17T19:00:02Z",
+      "excerpt": "Les prix des produits fabriqués au Canada, tels que mesurés au moyen de l'Indice des prix des produits industriels (IPPI), ont reculé de 2,9 % d'un mois à l'autre en novembre 2026 et ont augmenté de 8,6 % d'une année à l'autre.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "加拿大统计局数据显示，2026年11月工业产品价格指数（IPPI）环比下降2.9%，但同比上涨8.6%。",
+      "summaryEn": "Statistics Canada reports that the Industrial Product Price Index (IPPI) fell 2.9% month over month in November 2026, while rising 8.6% year over year.",
+      "vocab": [
+        {
+          "fr": "au moyen de",
+          "zh": "通过、借助",
+          "en": "by means of"
+        },
+        {
+          "fr": "reculer de + %",
+          "zh": "下降（百分之……）",
+          "en": "to decline by %"
+        },
+        {
+          "fr": "d'un mois à l'autre",
+          "zh": "环比（逐月）",
+          "en": "month over month"
+        },
+        {
+          "fr": "d'une année à l'autre",
+          "zh": "同比（逐年）",
+          "en": "year over year"
+        }
+      ],
+      "question": {
+        "prompt": "Comment les prix des produits industriels ont-ils évolué d'une année à l'autre en novembre 2026 ?",
+        "choices": [
+          "Ils ont augmenté de 8,6 %.",
+          "Ils ont reculé de 2,9 %.",
+          "Ils sont restés stables.",
+          "Ils ont augmenté de 2,9 %."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原帖说 ont augmenté de 8,6 % d'une année à l'autre，同比上涨8.6%（2.9%是环比下降）。"
+      },
+      "explain": {
+        "styleZh": "典型经济统计快讯：单句长主语带插入语，用两个并列复合过去时动词呈现环比与同比数据。",
+        "sentences": [
+          {
+            "fr": "Les prix des produits fabriqués au Canada, tels que mesurés au moyen de l'Indice des prix des produits industriels (IPPI), ont reculé de 2,9 % d'un mois à l'autre en novembre 2026 et ont augmenté de 8,6 % d'une année à l'autre.",
+            "zh": "以工业产品价格指数（IPPI）衡量的加拿大制造产品价格，在2026年11月环比下降了2.9%，同比上涨了8.6%。",
+            "structureZh": "主干是 Les prix ... ont reculé de 2,9 % et ont augmenté de 8,6 %（复合过去时，报告已出炉的统计结果）；两逗号之间的 tels que mesurés ... 是插入定语，说明衡量指标；de 引出涨跌幅度。",
+            "points": [
+              {
+                "fr": "tels que + participe passé",
+                "zh": "如……所衡量的（tels 与阳性复数 prix 性数配合）"
+              },
+              {
+                "fr": "au moyen de + nom",
+                "zh": "通过、借助……（书面语）"
+              },
+              {
+                "fr": "reculer de + pourcentage",
+                "zh": "下降了百分之……（经济报道高频词）"
+              },
+              {
+                "fr": "d'un mois à l'autre / d'une année à l'autre",
+                "zh": "环比 / 同比（统计局固定表达）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133866163343904898",
+      "url": "https://x.com/UNESCO_fr/status/2133866163343904898",
+      "author": "UNESCO_fr",
+      "postedAt": "2026-12-18T10:05:13Z",
+      "excerpt": "En cette Journée de la langue arabe, l'UNESCO rend hommage à une langue qui est utilisée quotidiennement par plus de 500 millions de personnes à travers le monde et qui est l’une des six langues officielles de l’ONU. Tout au long de son histoire, l’arabe a été une langue académique, une langue scientifique et une langue poétique.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "值此世界阿拉伯语日，联合国教科文组织向这一全球逾5亿人日常使用、兼具学术科学与诗意传统的联合国官方语言致敬。",
+      "summaryEn": "On World Arabic Language Day, UNESCO pays tribute to Arabic, used daily by over 500 million people and historically a language of science and poetry.",
+      "vocab": [
+        {
+          "fr": "rendre hommage à",
+          "zh": "向……致敬",
+          "en": "to pay tribute to"
+        },
+        {
+          "fr": "quotidiennement",
+          "zh": "每天、日常地",
+          "en": "daily"
+        },
+        {
+          "fr": "à travers le monde",
+          "zh": "遍布全世界",
+          "en": "across the world"
+        },
+        {
+          "fr": "tout au long de",
+          "zh": "贯穿……整个过程",
+          "en": "throughout"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes utilisent quotidiennement la langue arabe selon l'UNESCO ?",
+        "choices": [
+          "Plus de 50 millions",
+          "Environ 6 millions",
+          "Plus de 500 millions",
+          "Près de 150 millions"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原帖写明：utilisée quotidiennement par plus de 500 millions de personnes à travers le monde。"
+      },
+      "explain": {
+        "styleZh": "国际组织纪念日贺词：庄重书面语，运用并列关系从句和排比表语来突出文化价值。",
+        "sentences": [
+          {
+            "fr": "En cette Journée de la langue arabe, l'UNESCO rend hommage à une langue qui est utilisée quotidiennement par plus de 500 millions de personnes à travers le monde et qui est l’une des six langues officielles de l’ONU.",
+            "zh": "值此阿拉伯语日，联合国教科文组织向这样一种语言致敬：全世界每天有超过5亿人使用它，它也是联合国六种官方语言之一。",
+            "structureZh": "主干是 l'UNESCO rend hommage à une langue（直陈式现在时）；后接两个由 et 连接的 qui 关系从句修饰 une langue，第一个用被动语态 est utilisée par ...，第二个用 l’une des（加 l’ 为正式书面语）。",
+            "points": [
+              {
+                "fr": "rendre hommage à qn/qch",
+                "zh": "向某人/某事致敬（固定动词短语）"
+              },
+              {
+                "fr": "est utilisée par（被动语态）",
+                "zh": "被……使用；utilisée 与阴性名词 langue 配合"
+              },
+              {
+                "fr": "l'une des six langues officielles",
+                "zh": "……之一（书面语常在 une 前加 l'）"
+              }
+            ]
+          },
+          {
+            "fr": "Tout au long de son histoire, l’arabe a été une langue académique, une langue scientifique et une langue poétique.",
+            "zh": "纵观其历史，阿拉伯语一直是一种学术语言、科学语言和诗意语言。",
+            "structureZh": "时间状语 Tout au long de son histoire 提前；主干是 l’arabe a été ...（复合过去时概括历史地位），后面用三个重复 une langue 的名词短语构成排比表语。",
+            "points": [
+              {
+                "fr": "tout au long de + nom",
+                "zh": "贯穿……始终、在整个……期间"
+              },
+              {
+                "fr": "académique / scientifique / poétique",
+                "zh": "学术的 / 科学的 / 诗意的（三连排比强调多重维度）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133864947754963122",
+      "url": "https://x.com/OIFrancophonie/status/2133864947754963122",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-18T10:00:23Z",
+      "excerpt": "Le Fonds La Francophonie avec Elles a renforcé son action en faveur de l’autonomisation économique et sociale des femmes en 2026. De nouveaux projets ont été retenus et plusieurs bénéficiaires ont été accompagnées dans l’accès à de nouveaux marchés.",
+      "level": "B2",
+      "topic": "travail",
+      "summaryZh": "法语国家国际组织回顾2026年“法语国家与女性同行”基金成果：遴选了新项目，并扶持多名女性受益者开拓新市场。",
+      "summaryEn": "The OIF reports that its 'La Francophonie avec Elles' fund strengthened women's economic empowerment in 2026, selecting new projects and supporting market access.",
+      "vocab": [
+        {
+          "fr": "en faveur de",
+          "zh": "有利于、支持",
+          "en": "in favour of"
+        },
+        {
+          "fr": "l'autonomisation",
+          "zh": "赋权、自主化",
+          "en": "empowerment"
+        },
+        {
+          "fr": "retenir un projet",
+          "zh": "选中、采纳一个项目",
+          "en": "to select a project"
+        },
+        {
+          "fr": "une bénéficiaire",
+          "zh": "（女性）受益者",
+          "en": "a beneficiary"
+        }
+      ],
+      "question": {
+        "prompt": "Dans quel domaine plusieurs bénéficiaires ont-elles été accompagnées en 2026 ?",
+        "choices": [
+          "Dans l'accès à de nouveaux marchés",
+          "Dans la création d'écoles primaires",
+          "Dans la construction de logements",
+          "Dans l'organisation d'événements sportifs"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原帖写明：plusieurs bénéficiaires ont été accompagnées dans l’accès à de nouveaux marchés。"
+      },
+      "explain": {
+        "styleZh": "国际组织年度回顾简报：两句话均用复合过去时总结2026年成果，第二句连续使用被动语态。",
+        "sentences": [
+          {
+            "fr": "Le Fonds La Francophonie avec Elles a renforcé son action en faveur de l’autonomisation économique et sociale des femmes en 2026.",
+            "zh": "2026年，“法语国家与女性同行”基金加强了促进女性经济和社会赋权的行动。",
+            "structureZh": "主干是 Le Fonds ... a renforcé son action（复合过去时，总结2026年的成效）；en faveur de 引出行动方向；des 是 de + les 的缩合冠词。",
+            "points": [
+              {
+                "fr": "renforcer son action",
+                "zh": "加强其行动力度"
+              },
+              {
+                "fr": "en faveur de + nom",
+                "zh": "有利于、旨在促进……"
+              },
+              {
+                "fr": "l'autonomisation",
+                "zh": "赋权、自主能力提升（社会发展高频词）"
+              }
+            ]
+          },
+          {
+            "fr": "De nouveaux projets ont été retenus et plusieurs bénéficiaires ont été accompagnées dans l’accès à de nouveaux marchés.",
+            "zh": "一批新项目入选，多名女性受益者在开拓新市场方面获得了陪伴式扶持。",
+            "structureZh": "两个由 et 连接的被动语态复合过去时分句（ont été retenus / ont été accompagnées）。注意复数形容词 nouveaux 前不定冠词 des 变为 de；accompagnées 阴性复数配合，表明受益者为女性。",
+            "points": [
+              {
+                "fr": "de nouveaux + nom pluriel",
+                "zh": "复数形容词放在名词前时，des 通常变为 de"
+              },
+              {
+                "fr": "ont été retenus（被动语态）",
+                "zh": "被选中、被采纳（retenir 的过去分词）"
+              },
+              {
+                "fr": "accompagner qn dans qch",
+                "zh": "在某方面陪伴、辅导、扶持某人"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133790611241320774",
+      "url": "https://x.com/ONU_fr/status/2133790611241320774",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-18T05:05:00Z",
+      "excerpt": "Les personnes migrantes participent pleinement au développement de leurs pays d’origine et d’accueil. En cette Journée des migrants, saluons la contribution de plus de 300 millions de personnes migrantes à travers le monde et réaffirmons leurs droits.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "国际移民日之际，联合国呼吁肯定全球超过3亿移民对原籍国和接收国发展所作出的贡献，并重申其权利。",
+      "summaryEn": "On International Migrants Day, the UN calls to recognize the contributions of over 300 million migrants worldwide to origin and host countries and reaffirm their rights.",
+      "vocab": [
+        {
+          "fr": "participer pleinement à",
+          "zh": "充分参与",
+          "en": "to participate fully in"
+        },
+        {
+          "fr": "un pays d'origine",
+          "zh": "原籍国",
+          "en": "country of origin"
+        },
+        {
+          "fr": "un pays d'accueil",
+          "zh": "接收国、东道国",
+          "en": "host country"
+        },
+        {
+          "fr": "saluer la contribution de",
+          "zh": "赞扬/肯定……的贡献",
+          "en": "to salute the contribution of"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes migrantes dans le monde l'ONU mentionne-t-elle ?",
+        "choices": [
+          "Plus de 30 millions",
+          "Environ 100 millions",
+          "Moins de 300 millions",
+          "Plus de 300 millions"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原帖说：saluons la contribution de plus de 300 millions de personnes migrantes à travers le monde。"
+      },
+      "explain": {
+        "styleZh": "联合国国际日倡议：第一句陈述客观事实，第二句用第一人称复数祈使句号召共同行动。",
+        "sentences": [
+          {
+            "fr": "Les personnes migrantes participent pleinement au développement de leurs pays d’origine et d’accueil.",
+            "zh": "移民充分参与其原籍国和接收国的发展。",
+            "structureZh": "主干是 Les personnes migrantes participent au développement（直陈式现在时表达普遍事实）；副词 pleinement 修饰动词；au 是 à + le 的缩合；d’origine et d’accueil 并列修饰 leurs pays。",
+            "points": [
+              {
+                "fr": "participer pleinement à qch",
+                "zh": "充分参与某事"
+              },
+              {
+                "fr": "pays d'origine / pays d'accueil",
+                "zh": "原籍国 / 接收国（移民话题核心搭配）"
+              }
+            ]
+          },
+          {
+            "fr": "En cette Journée des migrants, saluons la contribution de plus de 300 millions de personnes migrantes à travers le monde et réaffirmons leurs droits.",
+            "zh": "值此国际移民日，让我们向全球超过3亿移民的贡献致敬，并重申他们的权利。",
+            "structureZh": "时间状语 En cette Journée des migrants 置首；主句用第一人称复数祈使式 saluons ... et réaffirmons ...（相当于“让我们……”）；plus de + 数字表示“超过”。",
+            "points": [
+              {
+                "fr": "saluons / réaffirmons（nous 祈使式）",
+                "zh": "让我们肯定/致敬……让我们重申……（倡议句型）"
+              },
+              {
+                "fr": "plus de + nombre + de + nom",
+                "zh": "超过……（million 后接名词须加 de）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133879965091279194",
+      "url": "https://x.com/MinistereCC/status/2133879965091279194",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-18T11:00:03Z",
+      "excerpt": "Venez (re)découvrir le célèbre conte, écrit par Voltaire en 1759 à Genève, au château de Voltaire ! Son succès prodigieux s'est également traduit par de nombreuses adaptations et même à l'opéra ou au cinéma.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "法国文化部在“周五阅读”栏目推荐伏尔泰1759年在日内瓦创作的著名哲理小说，它在歌剧和电影领域也衍生出众多改编作品。",
+      "summaryEn": "France's Ministry of Culture invites readers to rediscover Voltaire's famous 1759 tale written in Geneva, whose huge success inspired many opera and film adaptations.",
+      "vocab": [
+        {
+          "fr": "un conte",
+          "zh": "故事、哲理小说",
+          "en": "a tale"
+        },
+        {
+          "fr": "prodigieux",
+          "zh": "惊人的、巨大的",
+          "en": "prodigious, tremendous"
+        },
+        {
+          "fr": "se traduire par",
+          "zh": "表现为、转化为",
+          "en": "to translate into / result in"
+        },
+        {
+          "fr": "une adaptation",
+          "zh": "改编作品",
+          "en": "an adaptation"
+        }
+      ],
+      "question": {
+        "prompt": "En quelle année et où Voltaire a-t-il écrit ce célèbre conte ?",
+        "choices": [
+          "En 1759 à Paris",
+          "En 1759 à Genève",
+          "En 1789 à Genève",
+          "En 1759 à Lyon"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原帖说：écrit par Voltaire en 1759 à Genève。"
+      },
+      "explain": {
+        "styleZh": "文化机构阅读推介：先用热情的祈使句邀请参观与重读，再补充作品的艺术影响力。",
+        "sentences": [
+          {
+            "fr": "Venez (re)découvrir le célèbre conte, écrit par Voltaire en 1759 à Genève, au château de Voltaire !",
+            "zh": "欢迎来到伏尔泰城堡，（重新）发掘伏尔泰1759年在日内瓦创作的这部著名哲理小说！",
+            "structureZh": "主干是 Venez (re)découvrir le célèbre conte（祈使式 Venez + 不定式，表示“欢迎来……”）；écrit par Voltaire en 1759 à Genève 是过去分词短语作后置定语；au château de Voltaire 表示地点。",
+            "points": [
+              {
+                "fr": "Venez (re)découvrir",
+                "zh": "欢迎来……（旅游文化推广高频句式）"
+              },
+              {
+                "fr": "écrit par + nom",
+                "zh": "由……所写（écrire 的过去分词作定语）"
+              }
+            ]
+          },
+          {
+            "fr": "Son succès prodigieux s'est également traduit par de nombreuses adaptations et même à l'opéra ou au cinéma.",
+            "zh": "它取得的巨大成功也催生了众多改编作品，甚至登上了歌剧舞台和大银幕。",
+            "structureZh": "主干是 Son succès prodigieux s'est traduit par de nombreuses adaptations（代动词 se traduire 的复合过去时，助动词用 être）；复数形容词 nombreuses 在名词前，故用 de 而非 des。",
+            "points": [
+              {
+                "fr": "se traduire par + nom",
+                "zh": "表现为、体现为、转化为……"
+              },
+              {
+                "fr": "de nombreuses + nom pluriel",
+                "zh": "许多……（形容词前置时 des 变 de）"
+              },
+              {
+                "fr": "prodigieux",
+                "zh": "惊人的、非凡的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133579009753854189",
+      "url": "https://x.com/Sciences_Avenir/status/2133579009753854189",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-17T15:04:10Z",
+      "excerpt": "Une équipe internationale affirme avoir identifié, pour la première fois de manière formelle, des traces de globules rouges minéralisés dans un fossile de dinosaure vieux de 115 millions d’années. La découverte reste débattue.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "一个国际科研团队宣称首次在距今1.15亿年的恐龙化石中正式识别出矿化红细胞痕迹，但该发现目前仍存争议。",
+      "summaryEn": "An international team claims to have formally identified traces of mineralized red blood cells in a 115-million-year-old dinosaur fossil, though the finding remains debated.",
+      "vocab": [
+        {
+          "fr": "affirmer + inf. passé",
+          "zh": "宣称已经……",
+          "en": "to claim to have..."
+        },
+        {
+          "fr": "de manière formelle",
+          "zh": "正式地、确凿地",
+          "en": "formally, conclusively"
+        },
+        {
+          "fr": "des globules rouges",
+          "zh": "红细胞",
+          "en": "red blood cells"
+        },
+        {
+          "fr": "rester débattu",
+          "zh": "仍存争议",
+          "en": "to remain debated"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est l'âge du fossile de dinosaure mentionné dans cette étude ?",
+        "choices": [
+          "15 millions d'années",
+          "115 mille ans",
+          "115 millions d'années",
+          "515 millions d'années"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原帖说：dans un fossile de dinosaure vieux de 115 millions d’années。"
+      },
+      "explain": {
+        "styleZh": "科普新闻导语：第一句用“宣称+过去不定式”保持科学报道的审慎语气，第二句短句点明学界争议。",
+        "sentences": [
+          {
+            "fr": "Une équipe internationale affirme avoir identifié, pour la première fois de manière formelle, des traces de globules rouges minéralisés dans un fossile de dinosaure vieux de 115 millions d’années.",
+            "zh": "一个国际团队宣称，首次以确凿方式在一块距今1.15亿年的恐龙化石中识别出了矿化红细胞的痕迹。",
+            "structureZh": "主干是 Une équipe internationale affirme avoir identifié des traces ...；avoir identifié 是过去不定式（infinitif passé），表示动作先于主句动词 affirme；vieux de + 时间表示“距今……年之久”。",
+            "points": [
+              {
+                "fr": "affirmer + infinitif passé",
+                "zh": "宣称已经……（主从句同主语时用不定式，避免用 que 从句）"
+              },
+              {
+                "fr": "de manière formelle",
+                "zh": "确凿地、正式地"
+              },
+              {
+                "fr": "vieux de + durée",
+                "zh": "有……年历史的（形容词 vieux 后接 de + 时长）"
+              }
+            ]
+          },
+          {
+            "fr": "La découverte reste débattue.",
+            "zh": "这项发现目前仍存在争议。",
+            "structureZh": "系表结构：主语 La découverte + 系动词 reste（表示状态持续）+ 过去分词表语 débattue（与阴性单数主语配合）。",
+            "points": [
+              {
+                "fr": "rester + participe passé",
+                "zh": "仍然处于……状态（reste débattue = 仍有争议）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133849022075130075",
+      "url": "https://x.com/LeTemps/status/2133849022075130075",
+      "author": "LeTemps",
+      "postedAt": "2026-12-18T08:57:06Z",
+      "excerpt": "Le Conseil fédéral a déclaré de force obligatoire générale la Convention collective de travail du secteur de la distribution dès janvier. Une extension que saluent les représentants des employés comme ceux des employeurs.",
+      "level": "C1",
+      "topic": "travail",
+      "summaryZh": "瑞士联邦委员会宣布零售分销行业集体劳动协议自一月起全面强制生效，此举获劳资双方代表一致欢迎。",
+      "summaryEn": "Switzerland's Federal Council has declared the retail sector's collective labor agreement generally binding from January, a move welcomed by both employee and employer representatives.",
+      "vocab": [
+        {
+          "fr": "de force obligatoire générale",
+          "zh": "具有普遍法律约束力的",
+          "en": "generally binding"
+        },
+        {
+          "fr": "une convention collective de travail",
+          "zh": "集体劳动协议",
+          "en": "a collective labor agreement"
+        },
+        {
+          "fr": "le secteur de la distribution",
+          "zh": "零售/分销行业",
+          "en": "the retail/distribution sector"
+        },
+        {
+          "fr": "saluer une mesure",
+          "zh": "对某项措施表示欢迎",
+          "en": "to welcome a measure"
+        }
+      ],
+      "question": {
+        "prompt": "Comment les représentants des employés et des employeurs réagissent-ils à cette extension ?",
+        "choices": [
+          "Seuls les employés la soutiennent.",
+          "Seuls les employeurs la soutiennent.",
+          "Les deux camps la critiquent vivement.",
+          "Les deux camps la saluent."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原帖说：Une extension que saluent les représentants des employés comme ceux des employeurs，劳资双方代表均表示欢迎。"
+      },
+      "explain": {
+        "styleZh": "瑞士财经与劳动法新闻导语：第一句交代政府决定，第二句用名词短语加倒装关系从句补充各方反应。",
+        "sentences": [
+          {
+            "fr": "Le Conseil fédéral a déclaré de force obligatoire générale la Convention collective de travail du secteur de la distribution dès janvier.",
+            "zh": "瑞士联邦委员会宣布，零售分销行业的集体劳动协议自一月起具有普遍强制约束力。",
+            "structureZh": "主干是 Le Conseil fédéral a déclaré [宾补 de force obligatoire générale] [直接宾语 la Convention ...]（因直接宾语很长，宾补提前至动词后）；dès janvier 表示生效起点。",
+            "points": [
+              {
+                "fr": "déclarer de force obligatoire",
+                "zh": "宣布具有强制法律效力（瑞士劳动法术语）"
+              },
+              {
+                "fr": "Convention collective de travail",
+                "zh": "集体劳动协议（简称 CCT，规定行业最低工资与工时）"
+              },
+              {
+                "fr": "dès janvier",
+                "zh": "自……月起（强调起点之早或立即生效）"
+              }
+            ]
+          },
+          {
+            "fr": "Une extension que saluent les représentants des employés comme ceux des employeurs.",
+            "zh": "这一扩面决定受到了雇员代表以及雇主代表的一致欢迎。",
+            "structureZh": "无主句的名词短语起句，后接 que 引导的关系从句；从句采用主谓倒装（动词 saluent 在主语 les représentants 之前）；ceux 是指示代词，指代前文的 les représentants。",
+            "points": [
+              {
+                "fr": "que saluent les représentants（关系从句倒装）",
+                "zh": "法语新闻高频结构，当主语较长时放在动词之后"
+              },
+              {
+                "fr": "ceux de（指示代词）",
+                "zh": "指代前文的 les représentants，避免重复"
+              },
+              {
+                "fr": "comme（表示并列）",
+                "zh": "相当于 ainsi que，意为“以及、同样”"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133619090606469438",
+      "url": "https://x.com/PMcanadien/status/2133619090606469438",
+      "author": "PMcanadien",
+      "postedAt": "2026-12-17T17:43:26Z",
+      "excerpt": "Le premier ministre Carney lance un cadre de partenariat économique avec Singapour pour élargir les échanges commerciaux et renforcer la sécurité économique.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "加拿大总理卡尼宣布与新加坡启动经济伙伴关系框架，以扩大双边贸易往来并加强经济安全。",
+      "summaryEn": "Prime Minister Carney launches an economic partnership framework with Singapore to expand trade and strengthen economic security.",
+      "vocab": [
+        {
+          "fr": "un cadre de partenariat",
+          "zh": "伙伴关系框架",
+          "en": "a partnership framework"
+        },
+        {
+          "fr": "élargir les échanges commerciaux",
+          "zh": "扩大贸易往来",
+          "en": "to expand trade"
+        },
+        {
+          "fr": "renforcer la sécurité économique",
+          "zh": "加强经济安全",
+          "en": "to strengthen economic security"
+        }
+      ],
+      "question": {
+        "prompt": "Quels sont les objectifs du cadre de partenariat lancé avec Singapour ?",
+        "choices": [
+          "Élargir les échanges commerciaux et renforcer la sécurité économique",
+          "Créer une monnaie commune et supprimer les passeports",
+          "Réduire les importations et fermer les frontières",
+          "Remplacer les accords universitaires bilatéraux"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原帖明确指出：pour élargir les échanges commerciaux et renforcer la sécurité économique。"
+      },
+      "explain": {
+        "styleZh": "政府官方外交快讯：单句直陈式现在时报道最新举措，用 pour 引出两个并列不定式目的状语。",
+        "sentences": [
+          {
+            "fr": "Le premier ministre Carney lance un cadre de partenariat économique avec Singapour pour élargir les échanges commerciaux et renforcer la sécurité économique.",
+            "zh": "卡尼总理启动与新加坡的经济伙伴关系框架，以扩大贸易往来并加强经济安全。",
+            "structureZh": "主干是 Le premier ministre Carney lance un cadre de partenariat économique（新闻现在时）；avec Singapour 说明合作对象；pour 后接两个由 et 连接的不定式短语（élargir ... et renforcer ...）表示目的。",
+            "points": [
+              {
+                "fr": "lancer un cadre de partenariat",
+                "zh": "启动伙伴关系框架（外交与政策常用搭配）"
+              },
+              {
+                "fr": "pour + inf. et + inf.",
+                "zh": "为了做……并做……（同一主语表目的）"
+              },
+              {
+                "fr": "les échanges commerciaux",
+                "zh": "贸易往来（复数形式，注意 commercial 的复数为 commerciaux）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133821429602717829",
+      "url": "https://x.com/franceinfo/status/2133821429602717829",
+      "author": "franceinfo",
+      "postedAt": "2026-12-18T07:07:27Z",
+      "excerpt": "Laisser votre voiture durant quatre heures dans une rue du centre de Paris pourrait bientôt coûter 100€, et même jusqu’à 225€ pour les plus gros SUV. La mesure sera soumise vendredi 18 décembre au vote au Conseil de Paris. #canal16",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "巴黎拟大幅提高路边停车费：4小时最高100欧元，重型SUV可达225欧元，电动大型车也不再免费。市府希望鼓励使用地下停车场，让街道留给骑车人、公交和行人。",
+      "summaryEn": "Paris plans sharply higher street parking fees: up to 100 euros for 4 hours, 225 for heavy SUVs, and no more free parking for large electric cars.",
+      "vocab": [
+        {
+          "fr": "le stationnement",
+          "zh": "停车",
+          "en": "parking"
+        },
+        {
+          "fr": "un automobiliste",
+          "zh": "开车的人，驾车者",
+          "en": "motorist"
+        },
+        {
+          "fr": "un arrondissement",
+          "zh": "（巴黎的）区",
+          "en": "district (of Paris)"
+        },
+        {
+          "fr": "la gratuité",
+          "zh": "免费",
+          "en": "free access"
+        },
+        {
+          "fr": "un parking souterrain",
+          "zh": "地下停车场",
+          "en": "underground car park"
+        },
+        {
+          "fr": "un trottoir",
+          "zh": "人行道",
+          "en": "pavement, sidewalk"
+        }
+      ],
+      "question": {
+        "prompt": "Combien paierait demain un automobiliste garé 4 heures dans le centre de Paris ?",
+        "choices": [
+          "39 euros",
+          "75 euros",
+          "100 euros",
+          "225 euros"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频说如今在市中心停4小时要39欧元，明天将变成100欧元（Demain, ce serait 100 euros）。"
+      },
+      "explain": {
+        "styleZh": "市政民生新闻快讯：第一句用条件式预告可能上涨的停车费，第二句用被动将来时交代市议会表决时间。",
+        "sentences": [
+          {
+            "fr": "Laisser votre voiture durant quatre heures dans une rue du centre de Paris pourrait bientôt coûter 100€, et même jusqu’à 225€ pour les plus gros SUV.",
+            "zh": "将车停在巴黎市中心街头四小时，很快可能要花100欧元，大型SUV甚至高达225欧元。",
+            "structureZh": "主语是不定式短语 Laisser votre voiture ...；谓语 pourrait coûter 用 pouvoir 的条件式现在时，表示尚未通过的潜在涨价；et même jusqu’à 递进引出最高标准。",
+            "points": [
+              {
+                "fr": "laisser + nom（不定式作主语）",
+                "zh": "“把车停在……”作整个句子的主语"
+              },
+              {
+                "fr": "pourrait coûter（条件式）",
+                "zh": "可能会花费（新闻中表尚未敲定的可能性）"
+              },
+              {
+                "fr": "jusqu'à + montant",
+                "zh": "高达、最多达到……"
+              }
+            ]
+          },
+          {
+            "fr": "La mesure sera soumise vendredi 18 décembre au vote au Conseil de Paris. #canal16",
+            "zh": "该措施将于12月18日星期五提交巴黎市议会表决。",
+            "structureZh": "主干是 La mesure sera soumise au vote（被动语态简单将来时：sera + soumettre 的阴性过去分词 soumise）；vendredi 18 décembre 作时间状语，au Conseil de Paris 表地点。",
+            "points": [
+              {
+                "fr": "être soumis au vote",
+                "zh": "提交表决（soumettre 的被动用法，soumise 与 mesure 配合）"
+              },
+              {
+                "fr": "la mesure",
+                "zh": "措施、政策举措"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133692255210783213",
+      "url": "https://x.com/franceinfo/status/2133692255210783213",
+      "author": "franceinfo",
+      "postedAt": "2026-12-17T22:34:10Z",
+      "excerpt": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril. \"On ne prend pas la mesure de ce qui arrive aux enfants, du désastre intellectuel\", s'inquiète Joseph Agostini, psychologue clinicien. #ASuivreAvec #canal16",
+      "level": "C1",
+      "topic": "santé",
+      "summaryZh": "临床心理学家约瑟夫·阿戈斯蒂尼谈青少年与社交网络：他认为孩子正面临智力灾难和成瘾，短视频阻碍思考；禁止15岁以下使用虽会被违反，但法律能传递社会态度，让一些年轻人敢于不上社交网络。",
+      "summaryEn": "Psychologist Joseph Agostini on teens and social media: addiction and short formats harm thinking. A ban under 15 will be broken, but the law sets a norm.",
+      "vocab": [
+        {
+          "fr": "l'hygiène numérique",
+          "zh": "数字卫生（健康用网习惯）",
+          "en": "digital hygiene"
+        },
+        {
+          "fr": "se canaliser",
+          "zh": "集中注意力，约束自己",
+          "en": "to focus, to channel oneself"
+        },
+        {
+          "fr": "accro",
+          "zh": "上瘾的",
+          "en": "addicted"
+        },
+        {
+          "fr": "le sensationnalisme",
+          "zh": "追求轰动效应",
+          "en": "sensationalism"
+        },
+        {
+          "fr": "transgresser",
+          "zh": "违反，违背",
+          "en": "to break, to transgress"
+        },
+        {
+          "fr": "culpabiliser",
+          "zh": "感到内疚",
+          "en": "to feel guilty"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le psychologue, pourquoi certains jeunes pourraient-ils renoncer aux réseaux sociaux grâce à la loi ?",
+        "choices": [
+          "Parce que les réseaux seront supprimés",
+          "Parce qu'ils pourront le faire sans culpabiliser ni craindre le jugement des autres",
+          "Parce que leurs parents le leur interdiront",
+          "Parce que les formats courts disparaîtront"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "他说法律能让一些年轻人敢于不再上社交网络，“sans culpabiliser, sans avoir peur du jugement des autres”。"
+      },
+      "explain": {
+        "styleZh": "电视访谈预告：先用冒号结构概括政策背景，再直接引用心理专家的警句，突出议题紧迫性。",
+        "sentences": [
+          {
+            "fr": "Interdiction des réseaux sociaux aux moins de 15 ans : le gouvernement souhaite une entrée en vigueur le 1er avril.",
+            "zh": "禁止15岁以下青少年使用社交媒体：政府希望该禁令于4月1日生效。",
+            "structureZh": "冒号前是无动词话题短语（aux = à + les，les moins de 15 ans 指“15岁以下群体”）；冒号后为主谓宾完整句（直陈式现在时 souhaite）。",
+            "points": [
+              {
+                "fr": "les moins de 15 ans",
+                "zh": "15岁以下人群（形容词/比较短语名词化）"
+              },
+              {
+                "fr": "une entrée en vigueur",
+                "zh": "（法律、规定）生效、开始实施"
+              }
+            ]
+          },
+          {
+            "fr": "\"On ne prend pas la mesure de ce qui arrive aux enfants, du désastre intellectuel\", s'inquiète Joseph Agostini, psychologue clinicien. #ASuivreAvec #canal16",
+            "zh": "“人们没有充分意识到孩子们身上正在发生什么，没有意识到这场智力灾难，”临床心理学家约瑟夫·阿戈斯蒂尼担忧道。",
+            "structureZh": "引号内为直接引语，ce qui 引导主语从句，du désastre intellectuel 与 de ce qui arrive 并列作 la mesure 的补语；引号外主谓倒装 s'inquiète Joseph Agostini 引出说话人及其头衔。",
+            "points": [
+              {
+                "fr": "prendre la mesure de qch",
+                "zh": "充分意识到某事的严重性或规模"
+              },
+              {
+                "fr": "ce qui arrive à qn",
+                "zh": "发生在某人身上的事（关系代词 ce qui 作主语）"
+              },
+              {
+                "fr": "s'inquiéter（引语倒装）",
+                "zh": "担忧地说（新闻引语后常主谓倒装）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133638362648965255",
+      "url": "https://x.com/tv5mondeinfo/status/2133638362648965255",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-17T19:00:01Z",
+      "excerpt": "Abidjan et Cotonou sont devenues des destinations prisées des diasporas africaines francophones en décembre. Sur les réseaux sociaux de nombreuses vidéos circulent avec par exemple, le #babidecember, un rendez-vous pour les jeunes qui souhaitent profiter des soirées, festivals, du soleil et des plages de ces capitales francophones.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "十二月的阿比让和科托努成为法语非洲侨民的热门目的地：源于尼日利亚和加纳的Detty December，如今吸引大量二三十岁的年轻人回去聚会、看音乐节。机票虽贵，贝宁还补贴巴黎至科托努的机票。",
+      "summaryEn": "In December, Abidjan and Cotonou draw French-speaking African diasporas for parties and festivals, a trend born from Detty December in Nigeria and Ghana.",
+      "vocab": [
+        {
+          "fr": "la diaspora",
+          "zh": "侨民，散居海外的族群",
+          "en": "diaspora"
+        },
+        {
+          "fr": "prisé",
+          "zh": "受追捧的，热门的",
+          "en": "popular, sought-after"
+        },
+        {
+          "fr": "faire de l'ombre à",
+          "zh": "使……相形见绌，抢……的风头",
+          "en": "to overshadow"
+        },
+        {
+          "fr": "se produire",
+          "zh": "登台演出",
+          "en": "to perform"
+        },
+        {
+          "fr": "archi cher",
+          "zh": "贵得离谱",
+          "en": "super expensive"
+        },
+        {
+          "fr": "une réduction",
+          "zh": "折扣，优惠",
+          "en": "discount"
+        }
+      ],
+      "question": {
+        "prompt": "Où et quand a démarré cette tendance des fêtes de décembre ?",
+        "choices": [
+          "Il y a 10 ans chez les anglophones du Nigeria et du Ghana",
+          "En Côte d'Ivoire dans les années 1990",
+          "Au Bénin il y a deux ans",
+          "En Europe chez les artistes de la diaspora"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频说：Ça a démarré il y a 10 ans chez les anglophones du Nigeria et du Ghana avec le Detty December。"
+      },
+      "explain": {
+        "styleZh": "文化社会报道导语：第一句点明两座法语非洲城市在十二月走红的现象，第二句举例说明社交媒体热潮。",
+        "sentences": [
+          {
+            "fr": "Abidjan et Cotonou sont devenues des destinations prisées des diasporas africaines francophones en décembre.",
+            "zh": "阿比让和科托努在十二月成为了非洲法语侨民青睐的热门目的地。",
+            "structureZh": "主干是 Abidjan et Cotonou sont devenues des destinations（devenir 的复合过去时，用 être 作助动词，城市名作阴性复数故配合为 devenues）；prisé de 表示“受……追捧的”。",
+            "points": [
+              {
+                "fr": "sont devenues（être 助动词配合）",
+                "zh": "变成了……（devenir 复合过去时与主语性数配合）"
+              },
+              {
+                "fr": "prisé de + nom",
+                "zh": "受……青睐的、抢手的"
+              },
+              {
+                "fr": "les diasporas",
+                "zh": "海外侨民群体"
+              }
+            ]
+          },
+          {
+            "fr": "Sur les réseaux sociaux de nombreuses vidéos circulent avec par exemple, le #babidecember, un rendez-vous pour les jeunes qui souhaitent profiter des soirées, festivals, du soleil et des plages de ces capitales francophones.",
+            "zh": "社交媒体上流传着大量视频，例如 #babidecember，这是为渴望享受这些法语首都的派对、音乐节、阳光和海滩的年轻人准备的年度盛会。",
+            "structureZh": "主干是 de nombreuses vidéos circulent（现在时）；un rendez-vous 是 #babidecember 的同位语；qui souhaitent profiter de ... 是修饰 les jeunes 的关系从句，profiter de 后接四个并列宾语。",
+            "points": [
+              {
+                "fr": "circuler sur les réseaux sociaux",
+                "zh": "在社交媒体上流传"
+              },
+              {
+                "fr": "profiter de + nom",
+                "zh": "享受、充分利用……（后接介词 de，故用 des / du）"
+              },
+              {
+                "fr": "un rendez-vous",
+                "zh": "盛会、固定聚会（不限于约会）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133804458920296936",
+      "url": "https://x.com/tv5mondeinfo/status/2133804458920296936",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-18T06:00:01Z",
+      "excerpt": "Face à l'épidémie d'Ebola en RD Congo, les psychologues jouent un rôle essentiel pour accompagner les patients comme leurs proches et les aider à surmonter les lourdes conséquences psychologiques de la maladie.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "刚果（金）埃博拉疫情中，心理医生穿戴防护装备进入隔离区，陪伴被隔离的患者和焦虑的家属。心理支持已成为世卫组织疫情应对和患者治疗的组成部分。",
+      "summaryEn": "In DR Congo's Ebola outbreak, psychologists in protective gear support isolated patients and anxious families; psychological support is now part of care.",
+      "vocab": [
+        {
+          "fr": "s'équiper",
+          "zh": "装备自己，穿戴防护装备",
+          "en": "to gear up"
+        },
+        {
+          "fr": "l'isolement",
+          "zh": "隔离，孤立",
+          "en": "isolation"
+        },
+        {
+          "fr": "la prise en charge",
+          "zh": "治疗，照护",
+          "en": "care, treatment"
+        },
+        {
+          "fr": "guérir",
+          "zh": "痊愈",
+          "en": "to recover"
+        },
+        {
+          "fr": "réconforter",
+          "zh": "安慰",
+          "en": "to comfort"
+        },
+        {
+          "fr": "la riposte",
+          "zh": "（疫情）应对",
+          "en": "response"
+        }
+      ],
+      "question": {
+        "prompt": "À qui les psychologues rendent-ils visite ce jour-là ?",
+        "choices": [
+          "À un médecin de la zone rouge",
+          "À des élèves d'une école",
+          "À des soignants étrangers",
+          "À Augustin, un patient de 17 ans"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频说：Ce jour-là, ils rendent visite à Augustin, un patient de 17 ans。"
+      },
+      "explain": {
+        "styleZh": "国际医疗报道导语：单句完整结构，开篇用介词短语交代背景，再用 pour 引出两个并列目的。",
+        "sentences": [
+          {
+            "fr": "Face à l'épidémie d'Ebola en RD Congo, les psychologues jouent un rôle essentiel pour accompagner les patients comme leurs proches et les aider à surmonter les lourdes conséquences psychologiques de la maladie.",
+            "zh": "面对刚果（金）的埃博拉疫情，心理医生发挥着至关重要的作用，陪伴患者及其亲属，并帮助他们克服疾病带来的沉重心理影响。",
+            "structureZh": "Face à ... 交代背景；主干是 les psychologues jouent un rôle essentiel（现在时）；pour 引出两个并列不定式（accompagner ... et les aider à surmonter ...）；les 指代 les patients comme leurs proches。",
+            "points": [
+              {
+                "fr": "face à + nom",
+                "zh": "面对……（新闻开头高频介词短语）"
+              },
+              {
+                "fr": "jouer un rôle essentiel",
+                "zh": "发挥至关重要的作用"
+              },
+              {
+                "fr": "aider qn à + inf.",
+                "zh": "帮助某人做某事（注意介词 à）"
+              },
+              {
+                "fr": "surmonter qch",
+                "zh": "克服、度过（困难、创伤）"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
