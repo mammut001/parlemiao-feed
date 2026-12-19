@@ -1,0 +1,1202 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-19T13:12:56Z",
+  "items": [
+    {
+      "postId": "2134046116203081919",
+      "url": "https://x.com/CitImmCanFR/status/2134046116203081919",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-18T22:00:17Z",
+      "excerpt": "Le Canada recherche des travailleurs qualifiés dans les métiers spécialisés, notamment des charpentiers, des plombiers et des machinistes, pour contribuer à la construction de logements, renforcer notre main-d’œuvre et soutenir les infrastructures essentielles partout au pays. Si vous avez la formation, les titres de compétences et l’expérience dans les métiers spécialisés que nous recherchons, découvrez nos voies d’accès à l’immigration et construisez votre avenir au Canada.",
+      "level": "B2",
+      "topic": "immigration",
+      "summaryZh": "加拿大正在招募木工、水管工和机械师等技工类技术移民，以推动住房建设并加强劳动力与关键基础设施。",
+      "summaryEn": "Canada is seeking skilled trades workers such as carpenters, plumbers, and machinists to build housing, strengthen the workforce, and support key infrastructure.",
+      "vocab": [
+        {
+          "fr": "un travailleur qualifié",
+          "zh": "技术工人",
+          "en": "skilled worker"
+        },
+        {
+          "fr": "les métiers spécialisés",
+          "zh": "专业技工行业",
+          "en": "skilled trades"
+        },
+        {
+          "fr": "la main-d’œuvre",
+          "zh": "劳动力",
+          "en": "workforce"
+        },
+        {
+          "fr": "les titres de compétences",
+          "zh": "资质证书，学历与职业资格",
+          "en": "credentials"
+        },
+        {
+          "fr": "une voie d’accès",
+          "zh": "途径，通道",
+          "en": "pathway"
+        }
+      ],
+      "question": {
+        "prompt": "Dans quel objectif le Canada recherche-t-il ces travailleurs spécialisés ?",
+        "choices": [
+          "Pour réduire le nombre d’universités publiques",
+          "Pour construire des logements et soutenir les infrastructures",
+          "Pour remplacer les emplois du secteur agricole",
+          "Pour limiter l’arrivée de nouveaux résidents"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文明确说明招募目的是建设住房（construction de logements）、壮大劳动力并支撑关键基础设施。"
+      },
+      "explain": {
+        "styleZh": "加拿大移民局官方招募公告：先说明需求对象与目标，再用条件句和祈使句呼吁符合条件者申请。",
+        "sentences": [
+          {
+            "fr": "Le Canada recherche des travailleurs qualifiés dans les métiers spécialisés, notamment des charpentiers, des plombiers et des machinistes, pour contribuer à la construction de logements, renforcer notre main-d’œuvre et soutenir les infrastructures essentielles partout au pays.",
+            "zh": "加拿大正在寻找专业技工领域的技术工人，尤其是木工、水管工和机械师，以助力住房建设、壮大劳动力队伍并支撑全国各地的关键基础设施。",
+            "structureZh": "主干是 Le Canada recherche des travailleurs qualifiés（直陈式现在时表示持续招募）。notamment 引出具体举例；pour 后接三个并列动词不定式（contribuer、renforcer、soutenir）共同表目的。",
+            "points": [
+              {
+                "fr": "les métiers spécialisés",
+                "zh": "专业技工行业（加拿大移民常见高频词）"
+              },
+              {
+                "fr": "notamment",
+                "zh": "尤其，特别是（用于举例）"
+              },
+              {
+                "fr": "pour + inf.",
+                "zh": "为了……（此处引导三个并列不定式表目的）"
+              },
+              {
+                "fr": "la main-d’œuvre",
+                "zh": "劳动力（注意阴性单数及省音 d’）"
+              }
+            ]
+          },
+          {
+            "fr": "Si vous avez la formation, les titres de compétences et l’expérience dans les métiers spécialisés que nous recherchons, découvrez nos voies d’accès à l’immigration et construisez votre avenir au Canada.",
+            "zh": "如果您拥有我们所寻求的专业技工培训、资质证书和工作经验，欢迎了解我们的移民通道，并在加拿大开创您的未来。",
+            "structureZh": "Si 引导真实条件从句（直陈式现在时 avez），关系代词 que 指代 les métiers spécialisés 作 recherchons 的宾语；主句用两个并列命令式（découvrez、construisez）向读者发出邀请。",
+            "points": [
+              {
+                "fr": "si vous avez..., découvrez...",
+                "zh": "真实条件句（si + 现在时）接命令式，常用于官方指引与号召"
+              },
+              {
+                "fr": "les titres de compétences",
+                "zh": "资格证书、学历与职业资质"
+              },
+              {
+                "fr": "une voie d’accès à qch",
+                "zh": "通往某事的途径、通道"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133996466654044407",
+      "url": "https://x.com/CitImmCanFR/status/2133996466654044407",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-18T18:43:00Z",
+      "excerpt": "Avant de suivre des conseils sur l’immigration trouvés en ligne ou de communiquer vos renseignements personnels, assurez-vous d’avoir vérifié la source. Confirmez toujours les renseignements liés au système d’immigration du Canada en consultant notre site Web officiel et nos réseaux sociaux officiels.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民局提醒申请人，在听信网络建议或提供个人信息前务必核实来源，以官网和官方社媒为准。",
+      "summaryEn": "IRCC reminds applicants to verify the source before following online immigration advice or sharing personal information, and to confirm details via official channels.",
+      "vocab": [
+        {
+          "fr": "des renseignements personnels",
+          "zh": "个人信息",
+          "en": "personal information"
+        },
+        {
+          "fr": "s’assurer de + inf.",
+          "zh": "确保做某事",
+          "en": "to make sure to"
+        },
+        {
+          "fr": "vérifier la source",
+          "zh": "核实信息来源",
+          "en": "to verify the source"
+        },
+        {
+          "fr": "consulter un site Web",
+          "zh": "查阅网站",
+          "en": "to check a website"
+        }
+      ],
+      "question": {
+        "prompt": "Que recommande IRCC avant de partager ses renseignements personnels en ligne ?",
+        "choices": [
+          "De créer un nouveau compte sur un forum privé",
+          "De vérifier la source des informations",
+          "D’envoyer ses documents par courriel à un tiers",
+          "De payer un conseiller sur les réseaux sociaux"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原句强调 assurez-vous d’avoir vérifié la source，即先核实来源。"
+      },
+      "explain": {
+        "styleZh": "官方防诈骗安全提示：通篇使用礼貌命令式（vous），直接给出可执行的安全操作建议。",
+        "sentences": [
+          {
+            "fr": "Avant de suivre des conseils sur l’immigration trouvés en ligne ou de communiquer vos renseignements personnels, assurez-vous d’avoir vérifié la source.",
+            "zh": "在听从网上找到的移民建议或提供您的个人信息之前，请确保您已核实消息来源。",
+            "structureZh": "Avant de 引导两个并列不定式（suivre 和 communiquer，注意 ou 后重复介词 de）表时间先后；trouvés 是过去分词作定语修饰 conseils；主句用代动词命令式 assurez-vous，后接过去不定式 avoir vérifié 表示先完成的动作。",
+            "points": [
+              {
+                "fr": "avant de + inf.",
+                "zh": "在做……之前（前后主语一致时用不定式）"
+              },
+              {
+                "fr": "s’assurer d’avoir + participe passé",
+                "zh": "确保已经做了某事（过去不定式强调动作已完成）"
+              },
+              {
+                "fr": "les renseignements personnels",
+                "zh": "个人信息（加拿大法语高频表达）"
+              }
+            ]
+          },
+          {
+            "fr": "Confirmez toujours les renseignements liés au système d’immigration du Canada en consultant notre site Web officiel et nos réseaux sociaux officiels.",
+            "zh": "请务必通过查阅我们的官方网站和官方社交媒体来确认与加拿大移民体系相关的信息。",
+            "structureZh": "主干是命令式 Confirmez toujours les renseignements；liés au système... 是过去分词短语作后置定语；en consultant 是副动词（gérondif），表示实现确认的方式和手段。",
+            "points": [
+              {
+                "fr": "liés au système",
+                "zh": "与该体系相关的（lié à qch，此处 liés 与复数 renseignements 配合）"
+              },
+              {
+                "fr": "en consultant（副动词）",
+                "zh": "通过查阅……（en + 现在分词表示方式或手段）"
+              },
+              {
+                "fr": "les réseaux sociaux",
+                "zh": "社交媒体"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134243169663361234",
+      "url": "https://x.com/LeTemps/status/2134243169663361234",
+      "author": "LeTemps",
+      "postedAt": "2026-12-19T11:03:18Z",
+      "excerpt": "A Verbier, un duplex entièrement rénové propose une autre lecture de l’habitat alpin. Entre bois ancien, architecture épurée et influences scandinaves, les espaces s’ouvrent à la lumière et au paysage environnant.",
+      "level": "B2",
+      "topic": "logement",
+      "summaryZh": "瑞士韦尔比耶一处全面翻新的复式住宅融合了旧木、极简建筑与北欧风格，为阿尔卑斯山居空间带来新诠释。",
+      "summaryEn": "In Verbier, a fully renovated duplex offers a fresh take on Alpine housing, blending old wood, minimalist architecture, and Scandinavian influences with light and scenery.",
+      "vocab": [
+        {
+          "fr": "un duplex",
+          "zh": "复式公寓",
+          "en": "duplex apartment"
+        },
+        {
+          "fr": "entièrement rénové",
+          "zh": "全面翻新的",
+          "en": "fully renovated"
+        },
+        {
+          "fr": "l’habitat alpin",
+          "zh": "阿尔卑斯山地住宅",
+          "en": "Alpine housing"
+        },
+        {
+          "fr": "une architecture épurée",
+          "zh": "简约纯粹的建筑风格",
+          "en": "minimalist architecture"
+        },
+        {
+          "fr": "le paysage environnant",
+          "zh": "周边风景",
+          "en": "surrounding landscape"
+        }
+      ],
+      "question": {
+        "prompt": "Quels éléments caractérisent ce duplex rénové à Verbier ?",
+        "choices": [
+          "Du béton brut et une absence totale de fenêtres",
+          "Un style industriel inspiré des anciennes usines",
+          "Du bois ancien, une architecture épurée et des influences scandinaves",
+          "Une façade en verre coloré sans espace lumineux"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第二句明确提到 Entre bois ancien, architecture épurée et influences scandinaves。"
+      },
+      "explain": {
+        "styleZh": "瑞士法语报刊建筑生活导语：用精炼的名词短语和视觉化动词描绘室内设计与自然环境的融合。",
+        "sentences": [
+          {
+            "fr": "A Verbier, un duplex entièrement rénové propose une autre lecture de l’habitat alpin.",
+            "zh": "在韦尔比耶，一处全面翻新的复式住宅为阿尔卑斯山居空间提供了一种新的诠释。",
+            "structureZh": "地点状语 A Verbier 置于句首；主语是 un duplex entièrement rénové，谓语 propose 用直陈式现在时，宾语 une autre lecture 在此处是比喻义“另一种解读/诠释”。",
+            "points": [
+              {
+                "fr": "entièrement rénové",
+                "zh": "彻底翻新的（副词 entièrement 修饰过去分词）"
+              },
+              {
+                "fr": "proposer une autre lecture de qch",
+                "zh": "为某事物提供另一种解读或诠释"
+              },
+              {
+                "fr": "l’habitat",
+                "zh": "居住形态、住宅建筑（注意与 habitude 区分）"
+              }
+            ]
+          },
+          {
+            "fr": "Entre bois ancien, architecture épurée et influences scandinaves, les espaces s’ouvrent à la lumière et au paysage environnant.",
+            "zh": "在旧木材、极简建筑与北欧风格之间，室内空间向自然光线与周边风景敞开。",
+            "structureZh": "Entre... 引出三个并列无冠词名词短语作风格背景状语；主干是 les espaces s’ouvrent（代动词 s’ouvrir à 表示“向……敞开”），后接两个由 à 引导的补语（à la lumière 和缩合冠词 au = à + le paysage）。",
+            "points": [
+              {
+                "fr": "épuré",
+                "zh": "极简的、去除多余装饰的"
+              },
+              {
+                "fr": "s’ouvrir à qch",
+                "zh": "向某事物敞开、引入（光线、风景等）"
+              },
+              {
+                "fr": "environnant",
+                "zh": "周围的、周边的（注意作形容词与名词配合）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134247413938311272",
+      "url": "https://x.com/tv5mondeinfo/status/2134247413938311272",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-19T11:20:10Z",
+      "excerpt": "Canada: seul pays du G7 sans TGV, Ottawa veut rattraper son retard avec le réseau Alto et des billets au prix d'une \"pizza\"",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "作为七国集团中唯一没有高铁的国家，加拿大希望通过Alto高速铁路网和亲民票价追赶差距。",
+      "summaryEn": "As the only G7 country without high-speed rail, Canada aims to catch up through the Alto network and affordable tickets.",
+      "vocab": [
+        {
+          "fr": "un TGV",
+          "zh": "高速列车（train à grande vitesse）",
+          "en": "high-speed train"
+        },
+        {
+          "fr": "rattraper son retard",
+          "zh": "追赶落后差距",
+          "en": "to catch up"
+        },
+        {
+          "fr": "un réseau",
+          "zh": "网络（铁路网等）",
+          "en": "network"
+        },
+        {
+          "fr": "un billet",
+          "zh": "车票，票",
+          "en": "ticket"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle particularité du Canada au sein du G7 est mentionnée dans ce post ?",
+        "choices": [
+          "C’est le seul pays du G7 sans train à grande vitesse.",
+          "C’est le pays du G7 qui possède le plus de lignes TGV.",
+          "C’est le seul pays du G7 où le train est entièrement gratuit.",
+          "C’est le pays du G7 où les billets de train sont les plus chers."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原句明确说 seul pays du G7 sans TGV，即七国集团中唯一没有高铁的国家。"
+      },
+      "explain": {
+        "styleZh": "紧凑型新闻快讯标题：先用国名加冒号点明主题，再用同位语交代背景，最后用引号凸显形象比喻。",
+        "sentences": [
+          {
+            "fr": "Canada: seul pays du G7 sans TGV, Ottawa veut rattraper son retard avec le réseau Alto et des billets au prix d'une \"pizza\"",
+            "zh": "加拿大：作为七国集团中唯一没有高铁的国家，渥太华希望借助 Alto 铁路网以及“披萨价”车票追赶差距。",
+            "structureZh": "Canada: 是新闻常见主题前缀；seul pays du G7 sans TGV 是修饰 Ottawa（代指加拿大联邦政府）的同位语；主干是 Ottawa veut rattraper son retard（vouloir + 不定式），avec 引出手段，au prix de 表示“以……的价格”。",
+            "points": [
+              {
+                "fr": "rattraper son retard",
+                "zh": "弥补落后、追赶进度（高频固定搭配）"
+              },
+              {
+                "fr": "un réseau",
+                "zh": "网络、铁路网（如 le réseau ferroviaire / le réseau Alto）"
+              },
+              {
+                "fr": "au prix de qch",
+                "zh": "以……的价格（此处用引号比喻票价低廉）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133914863739289872",
+      "url": "https://x.com/laBnF/status/2133914863739289872",
+      "author": "laBnF",
+      "postedAt": "2026-12-18T13:18:44Z",
+      "excerpt": "Fermetures de fin d'année. Les sites de la BnF seront fermés les vendredis 25 décembre 2026 et 1er janvier 2027. Les sites de la BnF fermeront à 15 h les jeudis 24 et 31 décembre 2026.",
+      "level": "A2",
+      "topic": "culture",
+      "summaryZh": "法国国家图书馆公布年末闭馆安排：12月25日和1月1日全天闭馆，12月24日和31日15时提前闭馆。",
+      "summaryEn": "The National Library of France announced year-end hours: sites will be closed on Dec 25, 2026 and Jan 1, 2027, and will close at 3 p.m. on Dec 24 and 31.",
+      "vocab": [
+        {
+          "fr": "une fermeture",
+          "zh": "关闭，闭馆",
+          "en": "closure"
+        },
+        {
+          "fr": "la fin d’année",
+          "zh": "年底，岁末",
+          "en": "year-end"
+        },
+        {
+          "fr": "un site",
+          "zh": "馆区，场地",
+          "en": "site, branch"
+        },
+        {
+          "fr": "fermer à 15 h",
+          "zh": "15点关门",
+          "en": "to close at 3 p.m."
+        }
+      ],
+      "question": {
+        "prompt": "À quelle heure les sites de la BnF fermeront-ils le 24 décembre 2026 ?",
+        "choices": [
+          "À midi",
+          "À 14 h",
+          "À 15 h",
+          "Ils seront fermés toute la journée"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "最后一句说明 Les sites de la BnF fermeront à 15 h les jeudis 24 et 31 décembre 2026。"
+      },
+      "explain": {
+        "styleZh": "公共文化机构实用通知：标题简短，正文分两条用简单将来时清楚列出闭馆日期与提前关门时间。",
+        "sentences": [
+          {
+            "fr": "Fermetures de fin d'année.",
+            "zh": "年底闭馆通知。",
+            "structureZh": "无动词名词短语作小标题；de fin d'année 作定语修饰复数名词 Fermetures，d' 是介词 de 在元音开头的 année 前的省音。",
+            "points": [
+              {
+                "fr": "de fin d'année",
+                "zh": "年底的、岁末的（如 les fêtes de fin d'année）"
+              },
+              {
+                "fr": "une fermeture",
+                "zh": "关闭、闭馆（对应动词 fermer）"
+              }
+            ]
+          },
+          {
+            "fr": "Les sites de la BnF seront fermés les vendredis 25 décembre 2026 et 1er janvier 2027.",
+            "zh": "法国国家图书馆各馆区将于2026年12月25日和2027年1月1日两个周五闭馆。",
+            "structureZh": "主干是 Les sites... seront fermés，采用“être 的简单将来时 seront + 过去分词 fermés”表示将来的关闭状态（fermés 与阳性复数 sites 配合）；日期前直接用定冠词 les vendredis 无需介词。",
+            "points": [
+              {
+                "fr": "être fermé",
+                "zh": "处于关闭状态（seront fermés 是简单将来时）"
+              },
+              {
+                "fr": "1er janvier",
+                "zh": "1月1日（法语中每月1日必须用序数词 premier，写作 1er）"
+              }
+            ]
+          },
+          {
+            "fr": "Les sites de la BnF fermeront à 15 h les jeudis 24 et 31 décembre 2026.",
+            "zh": "法国国家图书馆各馆区将于2026年12月24日和31日两个周四的15时闭馆。",
+            "structureZh": "主干是 Les sites... fermeront（不及物动词 fermer 的简单将来时，强调“关门”这个动作）；à 15 h 表示具体钟点；les jeudis 24 et 31... 直接作时间状语。",
+            "points": [
+              {
+                "fr": "fermer à + heure",
+                "zh": "在几点关门（fermeront 为简单将来时第三人称复数）"
+              },
+              {
+                "fr": "les jeudis 24 et 31 décembre",
+                "zh": "12月24日和31日两个周四（具体日期前用定冠词）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134027052281913750",
+      "url": "https://x.com/Sciences_Avenir/status/2134027052281913750",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-18T20:44:32Z",
+      "excerpt": "Des fouilles près de la grotte de Marsa, dans le Quercy, cherchent à retrouver les traces des communautés qui ont édifié au Néolithique quelques 800 dolmens. Une concentration insoupçonnée de mégalithes plus petits qu'en Bretagne.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法国凯尔西地区马尔萨洞穴附近的考古发掘正在寻找新石器时代建造约800座支石墓的古人类社群遗迹。",
+      "summaryEn": "Excavations near the Marsa cave in Quercy are looking for traces of the Neolithic communities that built some 800 dolmens, an unexpected concentration of smaller megaliths.",
+      "vocab": [
+        {
+          "fr": "des fouilles",
+          "zh": "考古发掘",
+          "en": "excavations"
+        },
+        {
+          "fr": "édifier qch",
+          "zh": "建造，修建",
+          "en": "to erect, build"
+        },
+        {
+          "fr": "un dolmen",
+          "zh": "支石墓（巨石史前建筑）",
+          "en": "dolmen"
+        },
+        {
+          "fr": "insoupçonné",
+          "zh": "出乎意料的，未曾料到的",
+          "en": "unsuspected, unexpected"
+        },
+        {
+          "fr": "un mégalithe",
+          "zh": "巨石遗迹",
+          "en": "megalith"
+        }
+      ],
+      "question": {
+        "prompt": "Comment les mégalithes du Quercy sont-ils comparés à ceux de Bretagne ?",
+        "choices": [
+          "Ils sont plus récents que ceux de Bretagne.",
+          "Ils sont plus hauts que ceux de Bretagne.",
+          "Ils sont plus petits qu’en Bretagne.",
+          "Ils ont été construits en bois plutôt qu’en pierre."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第二句指出 Une concentration insoupçonnée de mégalithes plus petits qu'en Bretagne，即比布列塔尼的更小。"
+      },
+      "explain": {
+        "styleZh": "科普考古简讯：第一句用完整复合句交代发掘地点与目标，第二句用无动词名词短语补充规模与对比。",
+        "sentences": [
+          {
+            "fr": "Des fouilles près de la grotte de Marsa, dans le Quercy, cherchent à retrouver les traces des communautés qui ont édifié au Néolithique quelques 800 dolmens.",
+            "zh": "在凯尔西地区马尔萨洞穴附近进行的考古发掘，正试图寻找在新石器时代修建了约800座支石墓的古人类社群遗迹。",
+            "structureZh": "主干是 Des fouilles... cherchent à retrouver les traces（现在时表正在进行的研究）；关系代词 qui 指代 des communautés，引导复合过去时从句 ont édifié 表示史前已完成的建造动作；au Néolithique 表时代。",
+            "points": [
+              {
+                "fr": "des fouilles",
+                "zh": "考古发掘（通常用复数形式）"
+              },
+              {
+                "fr": "chercher à + inf.",
+                "zh": "试图、力图做某事"
+              },
+              {
+                "fr": "édifier qch",
+                "zh": "建造、修筑（书面语，比 construire 更庄重）"
+              },
+              {
+                "fr": "quelques + nombre",
+                "zh": "大约……（原文用 quelques，标准规范在数词前常写作无 s 的 quelque）"
+              }
+            ]
+          },
+          {
+            "fr": "Une concentration insoupçonnée de mégalithes plus petits qu'en Bretagne.",
+            "zh": "这里出人意料地集中了大量比布列塔尼地区更小的巨石遗迹。",
+            "structureZh": "新闻常见的无动词名词省略句，承接前文补充说明这800座支石墓的特征；plus petits qu'en Bretagne 是形容词比较级（qu' 是 que 在元音 en 前的省音）。",
+            "points": [
+              {
+                "fr": "insoupçonné",
+                "zh": "未曾料到的、令人意想不到的"
+              },
+              {
+                "fr": "plus + adj. + que",
+                "zh": "比……更……（plus petits qu'en Bretagne = 比在布列塔尼更小）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134009848308420823",
+      "url": "https://x.com/Sciences_Avenir/status/2134009848308420823",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-18T19:36:10Z",
+      "excerpt": "Notre horloge biologique joue un rôle dans la réponse de notre organisme aux médicaments. Selon des études menées chez la souris, l’efficacité du système immunitaire dépend en effet de l’heure de la journée.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "生物钟会影响人体对药物的反应；小鼠研究表明，免疫系统的效率实际上取决于一天中的不同时间。",
+      "summaryEn": "Our biological clock plays a role in how the body responds to medications; mouse studies show immune system effectiveness depends on the time of day.",
+      "vocab": [
+        {
+          "fr": "l’horloge biologique",
+          "zh": "生物钟",
+          "en": "biological clock"
+        },
+        {
+          "fr": "jouer un rôle dans qch",
+          "zh": "在某事中起作用",
+          "en": "to play a role in"
+        },
+        {
+          "fr": "l’organisme",
+          "zh": "机体，人体",
+          "en": "body, organism"
+        },
+        {
+          "fr": "le système immunitaire",
+          "zh": "免疫系统",
+          "en": "immune system"
+        },
+        {
+          "fr": "dépendre de qch",
+          "zh": "取决于某事",
+          "en": "to depend on"
+        }
+      ],
+      "question": {
+        "prompt": "Que montrent les études menées chez la souris ?",
+        "choices": [
+          "Que les médicaments n’ont aucun effet le soir",
+          "Que le système immunitaire ne change jamais au cours du temps",
+          "Que l’efficacité du système immunitaire dépend de l’heure de la journée",
+          "Que l’horloge biologique n’existe pas chez les animaux"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第二句指出 l’efficacité du système immunitaire dépend en effet de l’heure de la journée。"
+      },
+      "explain": {
+        "styleZh": "医学科普短讯：第一句给出核心结论，第二句用 Selon 注明研究来源并以 en effet 展开解释。",
+        "sentences": [
+          {
+            "fr": "Notre horloge biologique joue un rôle dans la réponse de notre organisme aux médicaments.",
+            "zh": "我们的生物钟在机体对药物的反应中起着重要作用。",
+            "structureZh": "单句主干是 Notre horloge biologique joue un rôle（直陈式现在时陈述科学事实）；dans... 作范围状语，其中 aux 是缩合冠词（à + les），构成 la réponse à qch（对……的反应）。",
+            "points": [
+              {
+                "fr": "l’horloge biologique",
+                "zh": "生物钟（horloge 为阴性名词，以哑音 h 开头）"
+              },
+              {
+                "fr": "jouer un rôle dans qch",
+                "zh": "在某事中发挥作用（TCF 写作高频搭配）"
+              },
+              {
+                "fr": "la réponse à qch",
+                "zh": "对某事的反应（此处 aux = à + les médicaments）"
+              }
+            ]
+          },
+          {
+            "fr": "Selon des études menées chez la souris, l’efficacité du système immunitaire dépend en effet de l’heure de la journée.",
+            "zh": "根据在小鼠身上开展的研究，免疫系统的效率实际上取决于一天中的时间。",
+            "structureZh": "Selon... 表信息来源，menées 是过去分词修饰 études（mener une étude = 开展研究）；主干是 l’efficacité... dépend de l’heure，副词短语 en effet 置于动词后表示对前一句的印证说明。",
+            "points": [
+              {
+                "fr": "mener une étude",
+                "zh": "开展一项研究（menées 与阴性复数 études 配合）"
+              },
+              {
+                "fr": "en effet",
+                "zh": "确实、实际上（用来印证或解释前一句，不要误译为“有效”）"
+              },
+              {
+                "fr": "dépendre de qch",
+                "zh": "取决于某事物"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133870104827814239",
+      "url": "https://x.com/Sciences_Avenir/status/2133870104827814239",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-18T10:20:53Z",
+      "excerpt": "Des chercheurs américains ont identifié une particularité cérébrale durant le sommeil profond, chez les souris résilientes. Des résultats qui rappellent l'importance de cette phase de sommeil réparatrice.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "美国研究人员在抗压能力强的小鼠深度睡眠期间发现了一种大脑特征，再次凸显了深度修复睡眠的重要性。",
+      "summaryEn": "American researchers identified a brain feature during deep sleep in resilient mice, underscoring the importance of this restorative sleep phase.",
+      "vocab": [
+        {
+          "fr": "une particularité cérébrale",
+          "zh": "大脑特征",
+          "en": "brain feature"
+        },
+        {
+          "fr": "le sommeil profond",
+          "zh": "深度睡眠",
+          "en": "deep sleep"
+        },
+        {
+          "fr": "résilient",
+          "zh": "抗压的，有韧性的",
+          "en": "resilient"
+        },
+        {
+          "fr": "réparateur / réparatrice",
+          "zh": "恢复精力的，修复性的",
+          "en": "restorative"
+        }
+      ],
+      "question": {
+        "prompt": "À quel moment les chercheurs ont-ils observé cette particularité cérébrale ?",
+        "choices": [
+          "Juste après le réveil",
+          "Durant le sommeil profond",
+          "Pendant un exercice physique intense",
+          "Uniquement pendant la sieste de l’après-midi"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "第一句明确写明 durant le sommeil profond，即在深度睡眠期间。"
+      },
+      "explain": {
+        "styleZh": "科学发现快报：首句用复合过去时报道研究成果，次句用带关系从句的名词短语点出其现实意义。",
+        "sentences": [
+          {
+            "fr": "Des chercheurs américains ont identifié une particularité cérébrale durant le sommeil profond, chez les souris résilientes.",
+            "zh": "美国研究人员在具有抗压韧性的小鼠深度睡眠期间，发现了一种大脑特征。",
+            "structureZh": "主干是 Des chercheurs américains ont identifié une particularité cérébrale（复合过去时表已取得的研究发现）；durant le sommeil profond 表时间，chez les souris résilientes 表实验对象。",
+            "points": [
+              {
+                "fr": "cérébral",
+                "zh": "大脑的（注意阴性形式 cérébrale）"
+              },
+              {
+                "fr": "durant + nom",
+                "zh": "在……期间（与 pendant 同义，略偏书面）"
+              },
+              {
+                "fr": "résilient",
+                "zh": "有心理韧性的、抗压恢复力强的"
+              }
+            ]
+          },
+          {
+            "fr": "Des résultats qui rappellent l'importance de cette phase de sommeil réparatrice.",
+            "zh": "这些结果再次提醒人们这一修复性睡眠阶段的重要性。",
+            "structureZh": "以名词 Des résultats 起头的省略句，后接关系代词 qui 引导的定语从句（直陈式现在时 rappellent）；réparatrice 是形容词 réparateur 的阴性形式，修饰阴性名词 phase。",
+            "points": [
+              {
+                "fr": "rappeler l'importance de qch",
+                "zh": "提醒/凸显某事的重要性"
+              },
+              {
+                "fr": "réparateur / réparatrice",
+                "zh": "恢复精力的、具有修复作用的（如 un sommeil réparateur）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134015793226486092",
+      "url": "https://x.com/PMcanadien/status/2134015793226486092",
+      "author": "PMcanadien",
+      "postedAt": "2026-12-18T19:59:47Z",
+      "excerpt": "Le premier ministre Carney salue l’octroi de la sanction royale à la Loi visant à renforcer le secteur de la défense du Canada, qui fait de l’Agence de l’investissement pour la défense une société d’État.",
+      "level": "C1",
+      "topic": "actualité",
+      "summaryZh": "加拿大总理卡尼欢迎旨在加强国防产业的法案获得御准，该法案将国防投资局正式确立为国有企业。",
+      "summaryEn": "Prime Minister Carney welcomed royal assent for the act strengthening Canada's defence sector, turning the Defence Investment Agency into a Crown corporation.",
+      "vocab": [
+        {
+          "fr": "saluer qch",
+          "zh": "对……表示欢迎、赞赏",
+          "en": "to welcome"
+        },
+        {
+          "fr": "l’octroi",
+          "zh": "授予，给予",
+          "en": "granting"
+        },
+        {
+          "fr": "la sanction royale",
+          "zh": "御准（加拿大法案生效的最终步骤）",
+          "en": "royal assent"
+        },
+        {
+          "fr": "viser à + inf.",
+          "zh": "旨在做某事",
+          "en": "to aim to"
+        },
+        {
+          "fr": "une société d’État",
+          "zh": "国有企业（加拿大称皇冠公司）",
+          "en": "Crown corporation"
+        }
+      ],
+      "question": {
+        "prompt": "Quel changement cette loi apporte-t-elle à l’Agence de l’investissement pour la défense ?",
+        "choices": [
+          "Elle la fusionne avec une entreprise privée.",
+          "Elle supprime son financement fédéral.",
+          "Elle la transfère aux gouvernements provinciaux.",
+          "Elle en fait une société d’État."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "句末明确指出 qui fait de l’Agence de l’investissement pour la défense une société d’État。"
+      },
+      "explain": {
+        "styleZh": "加拿大联邦政府官方新闻通告：单句信息密度高，包含典型的加拿大宪法与行政法术语。",
+        "sentences": [
+          {
+            "fr": "Le premier ministre Carney salue l’octroi de la sanction royale à la Loi visant à renforcer le secteur de la défense du Canada, qui fait de l’Agence de l’investissement pour la défense une société d’État.",
+            "zh": "卡尼总理对旨在加强加拿大国防产业的法案获得御准表示欢迎，该法案使国防投资局成为一家国有企业。",
+            "structureZh": "主干是 Le premier ministre Carney salue l’octroi de la sanction royale（现在时报道官方表态）；visant à renforcer... 是现在分词短语作定语修饰 la Loi；逗号后 qui 指代 la Loi，构成 faire de A B（使 A 成为 B）结构。",
+            "points": [
+              {
+                "fr": "l’octroi de la sanction royale",
+                "zh": "授予御准（加拿大联邦法案通过议会后正式成为法律的程序）"
+              },
+              {
+                "fr": "visant à + inf.",
+                "zh": "旨在……（动词 viser à 的现在分词，相当于 qui vise à）"
+              },
+              {
+                "fr": "qui fait de... une société",
+                "zh": "使……成为……（faire de A B 结构，此处指将机构确立为国有企业）"
+              },
+              {
+                "fr": "une société d’État",
+                "zh": "国有企业（加拿大法语对应英语 Crown corporation）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134214102935290000",
+      "url": "https://x.com/tv5mondeinfo/status/2134214102935290000",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-19T09:07:48Z",
+      "excerpt": "Au Nigeria, un jeu vidéo a devancé la Coupe du monde de football et la CAN dans les tendances Google en 2026. Son nom ? Lagos Life",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "尼日利亚生活模拟游戏Lagos Life走红，2026年在Google搜索中超过世界杯和非洲杯。开发者Shalom Rayhamen借助AI开发，游戏还原拉各斯日常生活，已有1180万注册用户。",
+      "summaryEn": "The Nigerian life-simulation game Lagos Life went viral, beating the World Cup and Africa Cup in Google searches in 2026. Developer Shalom Rayhamen built it with AI help.",
+      "vocab": [
+        {
+          "fr": "devancer",
+          "zh": "超过，领先于",
+          "en": "to overtake, get ahead of"
+        },
+        {
+          "fr": "le quotidien",
+          "zh": "日常生活",
+          "en": "daily life"
+        },
+        {
+          "fr": "un inscrit",
+          "zh": "注册用户",
+          "en": "registered user"
+        },
+        {
+          "fr": "faire fortune",
+          "zh": "发财",
+          "en": "to make a fortune"
+        },
+        {
+          "fr": "un embouteillage",
+          "zh": "交通堵塞",
+          "en": "traffic jam"
+        },
+        {
+          "fr": "un déboire",
+          "zh": "挫折，不如意",
+          "en": "setback, mishap"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi la créatrice de Lagos Life voulait-elle créer ce jeu ?",
+        "choices": [
+          "Parce qu'elle voulait concurrencer la Coupe du monde",
+          "Parce que dans les autres jeux, elle avait l'impression d'être une touriste",
+          "Parce que les jeux de simulation étaient interdits au Nigeria",
+          "Parce qu'un grand studio lui avait commandé le jeu"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "她说在其他游戏里感觉自己像游客（j'ai l'impression d'être une touriste），大公司不做贴近她这样的人的世界的游戏。"
+      },
+      "explain": {
+        "styleZh": "社交媒体短视频导语：先抛出一则反差感很强的数据事实，再以自问自答揭晓主题名称。",
+        "sentences": [
+          {
+            "fr": "Au Nigeria, un jeu vidéo a devancé la Coupe du monde de football et la CAN dans les tendances Google en 2026.",
+            "zh": "在尼日利亚，一款电子游戏在2026年谷歌热搜榜上超过了足球世界杯和非洲国家杯。",
+            "structureZh": "地点状语 Au Nigeria 置于句首（阳性国名前用缩合冠词 au = à + le）；主干是 un jeu vidéo a devancé la Coupe... et la CAN（复合过去时表已经发生的排名超越）；dans les tendances Google en 2026 作范围与时间状语。",
+            "points": [
+              {
+                "fr": "devancer qch",
+                "zh": "超过、领先于（此处复合过去时 a devancé）"
+              },
+              {
+                "fr": "la Coupe du monde de football",
+                "zh": "足球世界杯（la CAN = 非洲国家杯）"
+              },
+              {
+                "fr": "les tendances",
+                "zh": "热门趋势、热搜榜"
+              }
+            ]
+          },
+          {
+            "fr": "Son nom ? Lagos Life",
+            "zh": "它的名字是什么？《拉各斯生活》。",
+            "structureZh": "非常地道的新媒体省略问句（省略了 Quel est）与名词短语回答，用设问制造悬念、引出视频主角；Son 指代前一句的 un jeu vidéo。",
+            "points": [
+              {
+                "fr": "Son nom ? Lagos Life",
+                "zh": "“它的名字是？《拉各斯生活》”：省略 Quel est 的设问句，新媒体导语常用；拉各斯是尼日利亚最大城市"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133959383042203817",
+      "url": "https://x.com/RFI/status/2133959383042203817",
+      "author": "RFI",
+      "postedAt": "2026-12-18T16:15:38Z",
+      "excerpt": "Révélés par la bande dessinée mais ouverts à d’autres horizons, Philippe Druillet et Enki Bilal cheminent de concert depuis plus de cinquante ans. Une amitié et des mondes imaginaires célébrés dans une exposition face-à-face au F.E.B., à Paris, jusqu'au 9 mai 2027. #bilal #druillet #bd #cultureprime",
+      "level": "C1",
+      "topic": "culture",
+      "summaryZh": "漫画家菲利普·德鲁耶与恩基·比拉尔五十多年来并肩创作。两人谈艺术与政治、科幻、人类与神的关系，以及1969年登月带来的对地球的反思。巴黎FEB正举办二人的对照展。",
+      "summaryEn": "Comic artists Philippe Druillet and Enki Bilal have worked side by side for over fifty years. They discuss art and politics, gods and humans, and a Paris exhibition honouring them.",
+      "vocab": [
+        {
+          "fr": "la bande dessinée",
+          "zh": "漫画",
+          "en": "comic strip, comics"
+        },
+        {
+          "fr": "cheminer de concert",
+          "zh": "并肩前行",
+          "en": "to journey together"
+        },
+        {
+          "fr": "choisir son camp",
+          "zh": "选择立场",
+          "en": "to choose one's side"
+        },
+        {
+          "fr": "débridé",
+          "zh": "不受约束的",
+          "en": "unbridled"
+        },
+        {
+          "fr": "la démesure",
+          "zh": "过度，夸张",
+          "en": "excess, lack of moderation"
+        },
+        {
+          "fr": "une arme à double tranchant",
+          "zh": "双刃剑",
+          "en": "a double-edged sword"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'est-ce que Philippe Druillet dit avoir découvert en 1969, quand le LEM est arrivé sur la Lune ?",
+        "choices": [
+          "La Lune",
+          "L'espace infini",
+          "Les dieux",
+          "La Terre"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "他说自己早就认识月球，真正发现的是“这个叫作地球的奇妙星球”（cette sphère fabuleuse qui s'appelle la Terre）。"
+      },
+      "explain": {
+        "styleZh": "艺术展览推介文案：先用过去分词短语概括两位艺术家的履历与同行历程，再用名词短语介绍展览时间与地点。",
+        "sentences": [
+          {
+            "fr": "Révélés par la bande dessinée mais ouverts à d’autres horizons, Philippe Druillet et Enki Bilal cheminent de concert depuis plus de cinquante ans.",
+            "zh": "凭借漫画崭露头角而又面向更广阔艺术天地的菲利普·德鲁耶与恩基·比拉尔，五十多年来一直并肩前行。",
+            "structureZh": "句首两个并列过去分词短语（Révélés par... mais ouverts à...）作同位语修饰主语两位漫画家；主干是 Philippe Druillet et Enki Bilal cheminent（现在时配 depuis + 时长，表示动作从过去持续至今）。",
+            "points": [
+              {
+                "fr": "révéler qn",
+                "zh": "使某人崭露头角（此处被动意义过去分词 Révélés）"
+              },
+              {
+                "fr": "la bande dessinée",
+                "zh": "连环画、漫画（常简称 BD）"
+              },
+              {
+                "fr": "cheminer de concert",
+                "zh": "并肩前行、携手合作（书面雅致表达）"
+              },
+              {
+                "fr": "depuis plus de + durée",
+                "zh": "五十多年来（与现在时连用表持续至今）"
+              }
+            ]
+          },
+          {
+            "fr": "Une amitié et des mondes imaginaires célébrés dans une exposition face-à-face au F.E.B., à Paris, jusqu'au 9 mai 2027. #bilal #druillet #bd #cultureprime",
+            "zh": "这段友谊与他们的幻想世界正在巴黎 F.E.B. 的一场对照展中得到致敬，展期至2027年5月9日。",
+            "structureZh": "无动词名词省略句；中心词 Une amitié et des mondes imaginaires 后接过去分词 célébrés（与复数主语性数配合，表“被歌颂/被致敬”）；face-à-face 作定语表“面对面/对照式”，jusqu'au 表示截止日期。",
+            "points": [
+              {
+                "fr": "célébrés dans une exposition",
+                "zh": "在展览中受到致敬与呈现（过去分词作后置定语）"
+              },
+              {
+                "fr": "face-à-face",
+                "zh": "面对面的、对照式的"
+              },
+              {
+                "fr": "jusqu'au + date",
+                "zh": "直到某日期为止（jusque + à + le 缩合省音为 jusqu'au）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134151914438709551",
+      "url": "https://x.com/franceinfo/status/2134151914438709551",
+      "author": "franceinfo",
+      "postedAt": "2026-12-19T05:00:41Z",
+      "excerpt": "On jette en moyenne 12 kg de vêtements par an et par habitant dans l'Union européenne. Réparer ses vêtements permet de faire à la fois des économies et un geste pour l'environnement, mais tout le monde ne sait pas coudre. La CLCV, une association de consommateurs, propose des cours de couture à prix réduit pour rendre ce savoir-faire accessible au plus grand nombre. #franceinfoRF #couture #écologie #fashion",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "欧盟平均每人每年扔掉12公斤衣物。消费者协会CLCV合作开设平价缝纫课，教初学者自己修补衣物，既省钱又环保，也让大家重新找回家庭手工技能。",
+      "summaryEn": "People in the EU throw away 12 kg of clothes per person each year. Low-cost sewing classes linked to consumer group CLCV teach beginners to repair clothes, saving money and helping the planet.",
+      "vocab": [
+        {
+          "fr": "jeter",
+          "zh": "扔掉",
+          "en": "to throw away"
+        },
+        {
+          "fr": "la couture",
+          "zh": "缝纫",
+          "en": "sewing"
+        },
+        {
+          "fr": "un adhérent",
+          "zh": "会员",
+          "en": "member"
+        },
+        {
+          "fr": "un ourlet",
+          "zh": "（衣服的）折边，下摆",
+          "en": "hem"
+        },
+        {
+          "fr": "un retoucheur",
+          "zh": "服装修改师",
+          "en": "alterations tailor"
+        },
+        {
+          "fr": "le savoir-faire",
+          "zh": "技能，手艺",
+          "en": "know-how, skill"
+        }
+      ],
+      "question": {
+        "prompt": "Combien coûtent deux heures de cours de couture pour les adhérents de la CLCV ?",
+        "choices": [
+          "10 euros",
+          "20 euros",
+          "15 euros",
+          "25 euros"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频说CLCV会员两小时15欧元（c'est 15 euros les deux heures），非会员是20欧元。"
+      },
+      "explain": {
+        "styleZh": "民生环保短视频简介：按“问题数据—解决意义与障碍—具体公益举措”三步层层推进。",
+        "sentences": [
+          {
+            "fr": "On jette en moyenne 12 kg de vêtements par an et par habitant dans l'Union européenne.",
+            "zh": "在欧盟，平均每人每年要扔掉12公斤衣物。",
+            "structureZh": "主语是不定人称代词 On（泛指人们），谓语 jette 用直陈式现在时陈述普遍现象；en moyenne 表“平均”，par an et par habitant 表示“每年每人”。",
+            "points": [
+              {
+                "fr": "en moyenne",
+                "zh": "平均（高频统计表达）"
+              },
+              {
+                "fr": "on jette（jeter qch）",
+                "zh": "人们扔掉、丢弃（动词 jeter 在现在时单数人称双写 t）"
+              },
+              {
+                "fr": "par an et par habitant",
+                "zh": "按每年每人计算（par + 无冠词单数名词表“每……”）"
+              }
+            ]
+          },
+          {
+            "fr": "Réparer ses vêtements permet de faire à la fois des économies et un geste pour l'environnement, mais tout le monde ne sait pas coudre.",
+            "zh": "修补衣物既能省钱又能为环保出一份力，但并非人人都会缝纫。",
+            "structureZh": "并列转折复合句（由 mais 连接）。前半句用不定式短语 Réparer ses vêtements 作主语，谓语 permet de faire 后接 à la fois A et B（同时做到 A 和 B）；后半句 tout le monde ne sait pas 是部分否定，意为“不是所有人都会”。",
+            "points": [
+              {
+                "fr": "permettre de + inf.",
+                "zh": "使能够……、有助于做某事"
+              },
+              {
+                "fr": "à la fois... et...",
+                "zh": "既……又……，同时……"
+              },
+              {
+                "fr": "faire des économies",
+                "zh": "省钱、节约开支"
+              },
+              {
+                "fr": "tout le monde ne sait pas + inf.",
+                "zh": "并非每个人都会……（注意部分否定，而非“所有人都不”）"
+              }
+            ]
+          },
+          {
+            "fr": "La CLCV, une association de consommateurs, propose des cours de couture à prix réduit pour rendre ce savoir-faire accessible au plus grand nombre. #franceinfoRF #couture #écologie #fashion",
+            "zh": "消费者协会 CLCV 开设了平价缝纫课程，让这项技能惠及更多大众。",
+            "structureZh": "主语 La CLCV 后用逗号插入同位语 une association de consommateurs 解释机构性质；谓语 propose 接宾语 des cours de couture à prix réduit；pour rendre... 表目的，采用 rendre + 名词 + 形容词（使……变得……）结构。",
+            "points": [
+              {
+                "fr": "à prix réduit",
+                "zh": "以优惠价格、平价"
+              },
+              {
+                "fr": "rendre qch accessible",
+                "zh": "使某事物变得易于获得/普及（rendre + 宾语 + 形容词）"
+              },
+              {
+                "fr": "un savoir-faire",
+                "zh": "技能、专长、手艺（复数不变）"
+              },
+              {
+                "fr": "au plus grand nombre",
+                "zh": "面向尽可能多的人、惠及大众"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134212345509380285",
+      "url": "https://x.com/franceinfo/status/2134212345509380285",
+      "author": "franceinfo",
+      "postedAt": "2026-12-19T09:00:49Z",
+      "excerpt": "Alors que Wikipédia a fêté ses 25 ans en 2026, comment se porte l'encyclopédie en ligne ? Fiabilité des informations, intelligence artificielle, attaques de l'extrême droite, place des femmes ou encore \"Wikimasters\", on a posé toutes ces questions à Remy Gerbet, directeur exécutif de la fondation Wikimédia France. #FranceinfoRF #Wikipédia",
+      "level": "C1",
+      "topic": "culture",
+      "summaryZh": "维基百科迎来25周年，整体状况良好，但面临资金、AI、信息可靠性等挑战。Wikimédia France执行主任谈AI成为知识中介、虚假信息等问题，并认为维基百科仍是自由网络乌托邦的堡垒之一。",
+      "summaryEn": "As Wikipedia turns 25, it is doing well overall but faces challenges from AI, funding and reliability. Wikimédia France's executive director says it remains a bastion of the free-web utopia.",
+      "vocab": [
+        {
+          "fr": "la fiabilité",
+          "zh": "可靠性",
+          "en": "reliability"
+        },
+        {
+          "fr": "avoir les mains dans le cambouis",
+          "zh": "亲力亲为，在一线干活",
+          "en": "to have one's hands dirty, do hands-on work"
+        },
+        {
+          "fr": "chapeauter",
+          "zh": "主管，统筹",
+          "en": "to oversee, head"
+        },
+        {
+          "fr": "un intermédiaire",
+          "zh": "中介",
+          "en": "intermediary"
+        },
+        {
+          "fr": "la régulation",
+          "zh": "监管",
+          "en": "regulation"
+        },
+        {
+          "fr": "un bastion",
+          "zh": "堡垒",
+          "en": "bastion"
+        }
+      ],
+      "question": {
+        "prompt": "Selon l'invité, quelle est la première menace liée à l'IA pour Wikipédia ?",
+        "choices": [
+          "L'IA générative devient l'intermédiaire entre le public et le savoir",
+          "Wikipédia ne peut plus payer ses serveurs",
+          "Les articles sont tous traduits par l'IA",
+          "Les contributeurs refusent d'utiliser Internet"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "他说第一重威胁是生成式AI成为大众与知识之间的中介（l'IA générative devient l'intermédiaire）。"
+      },
+      "explain": {
+        "styleZh": "人物专访预告文案：先用背景从句加设问引出话题，再用连串名词短语列出访谈焦点并介绍受访嘉宾。",
+        "sentences": [
+          {
+            "fr": "Alors que Wikipédia a fêté ses 25 ans en 2026, comment se porte l'encyclopédie en ligne ?",
+            "zh": "在维基百科于2026年迎来25周年之际，这部在线百科全书近况如何？",
+            "structureZh": "Alors que 引导时间背景从句（复合过去时 a fêté）；主句是特殊疑问句 comment se porte...，用主谓倒装（se porte 置于主语 l'encyclopédie 之前），代动词 se porter 意为“状况如何”。",
+            "points": [
+              {
+                "fr": "alors que + indicatif",
+                "zh": "当……之际、在……的同时（此处表时间背景）"
+              },
+              {
+                "fr": "comment se porte...",
+                "zh": "……近况如何（se porter 常用于询问健康或运行状况）"
+              },
+              {
+                "fr": "une encyclopédie en ligne",
+                "zh": "在线百科全书"
+              }
+            ]
+          },
+          {
+            "fr": "Fiabilité des informations, intelligence artificielle, attaques de l'extrême droite, place des femmes ou encore \"Wikimasters\", on a posé toutes ces questions à Remy Gerbet, directeur exécutif de la fondation Wikimédia France. #FranceinfoRF #Wikipédia",
+            "zh": "信息可靠性、人工智能、极右翼攻击、女性代表比例乃至“Wikimasters”，我们就这些话题向法国维基媒体基金会执行主任雷米·热尔贝提出了采访。",
+            "structureZh": "句首五个无冠词名词短语并列提前（主题前置手法），由主句中的 toutes ces questions 总括指代；主干是 on a posé toutes ces questions à Remy Gerbet（复合过去时），末尾 directeur exécutif... 作同位语说明嘉宾职务。",
+            "points": [
+              {
+                "fr": "la fiabilité",
+                "zh": "可靠性、可信度（形容词 fiable）"
+              },
+              {
+                "fr": "ou encore",
+                "zh": "或者还有、以及（用于列举的最后一项，丰富表达）"
+              },
+              {
+                "fr": "poser une question à qn",
+                "zh": "向某人提问（此处复合过去时 a posé）"
+              },
+              {
+                "fr": "directeur exécutif",
+                "zh": "执行主任、执行总监"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
