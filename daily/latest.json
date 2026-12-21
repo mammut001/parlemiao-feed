@@ -1,320 +1,92 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T12:58:48Z",
+  "generatedAt": "2026-12-21T12:51:03Z",
   "items": [
     {
-      "postId": "2134287728720175240",
-      "url": "https://x.com/CitImmCanFR/status/2134287728720175240",
+      "postId": "2134665209310593214",
+      "url": "https://x.com/CitImmCanFR/status/2134665209310593214",
       "author": "CitImmCanFR",
-      "postedAt": "2026-12-19T14:00:22Z",
-      "excerpt": "Le Canada recherche des travailleurs qualifiés à l’étranger pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins variés du marché du travail partout au pays.\n\nNous utilisons un système appelé Entrée express pour gérer les demandes et inviter les travailleurs qualifiés dans des catégories prioritaires à présenter une demande de résidence permanente.",
-      "level": "B2",
+      "postedAt": "2026-12-20T15:00:20Z",
+      "excerpt": "Vous ne savez pas si vous devez fournir vos données biométriques avec votre demande? Si vous faites une demande de visa, de permis de travail ou d’études, de résidence permanente ou d’asile, vous devrez probablement fournir vos empreintes digitales et une photo.",
+      "level": "B1",
       "topic": "immigration",
-      "summaryZh": "加拿大在海外寻找技术工人，以应对劳动力严重短缺。移民局通过“快速通道”（Entrée express）管理申请，并邀请优先类别的技术工人申请永久居留。",
-      "summaryEn": "Canada is looking for skilled workers abroad to address critical labour shortages. Express Entry manages applications and invites priority skilled workers to apply for permanent residence.",
+      "summaryZh": "加拿大移民局提醒：申请签证、工签、学签、永居或庇护时，通常需要提供指纹和照片等生物识别信息。",
+      "summaryEn": "IRCC reminds applicants that those applying for a visa, work or study permit, permanent residence, or asylum will likely need to provide fingerprints and a photo.",
       "vocab": [
         {
-          "fr": "une pénurie de main-d’œuvre",
-          "zh": "劳动力短缺",
-          "en": "labour shortage"
+          "fr": "les données biométriques",
+          "zh": "生物识别信息",
+          "en": "biometric data"
         },
         {
-          "fr": "un travailleur qualifié",
-          "zh": "技术工人",
-          "en": "skilled worker"
+          "fr": "fournir qch",
+          "zh": "提供某物",
+          "en": "to provide something"
         },
         {
           "fr": "la résidence permanente",
-          "zh": "永久居留",
+          "zh": "永久居留权",
           "en": "permanent residence"
         },
         {
-          "fr": "présenter une demande",
-          "zh": "提交申请",
-          "en": "to submit an application"
+          "fr": "les empreintes digitales",
+          "zh": "指纹",
+          "en": "fingerprints"
         }
       ],
       "question": {
-        "prompt": "À quoi sert le système « Entrée express » ?",
+        "prompt": "Que doivent probablement fournir les personnes qui demandent un permis d'études ou de travail ?",
         "choices": [
-          "À organiser des cours de français gratuits",
-          "À gérer les demandes de travailleurs qualifiés et à les inviter à demander la résidence permanente",
-          "À délivrer des permis de conduire",
-          "À fixer le salaire minimum"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "原文说用 Entrée express 来管理申请，并邀请优先类别的技术工人申请永久居留。"
-      },
-      "explain": {
-        "styleZh": "加拿大移民局的官方说明：先讲招募技术工人的目的，再介绍用来管理申请的快速通道制度。",
-        "sentences": [
-          {
-            "fr": "Le Canada recherche des travailleurs qualifiés à l’étranger pour répondre aux pénuries critiques de main-d’œuvre, renforcer des secteurs clés de l’économie et répondre aux besoins variés du marché du travail partout au pays.",
-            "zh": "加拿大在海外寻找技术工人，以应对严重的劳动力短缺、加强经济的关键部门，并满足全国各地劳动力市场的多样需求。",
-            "structureZh": "主干是 Le Canada recherche des travailleurs qualifiés（直陈式现在时，表示正在进行的招募）。pour 后接三个并列不定式（répondre、renforcer、répondre）表示目的。",
-            "points": [
-              {
-                "fr": "un travailleur qualifié",
-                "zh": "技术工人，熟练工人"
-              },
-              {
-                "fr": "une pénurie de main-d’œuvre",
-                "zh": "劳动力短缺"
-              },
-              {
-                "fr": "pour + infinitif",
-                "zh": "为了……（表示目的）"
-              }
-            ]
-          },
-          {
-            "fr": "Nous utilisons un système appelé Entrée express pour gérer les demandes et inviter les travailleurs qualifiés dans des catégories prioritaires à présenter une demande de résidence permanente.",
-            "zh": "我们使用一个名为“快速通道”的系统来管理申请，并邀请优先类别的技术工人提交永久居留申请。",
-            "structureZh": "主干是 Nous utilisons un système（现在时）。appelé Entrée express 是过去分词短语作定语，修饰 système；pour gérer ... et inviter ... 是目的状语，inviter quelqu’un à faire 表示邀请某人做某事。",
-            "points": [
-              {
-                "fr": "inviter les travailleurs à présenter une demande",
-                "zh": "邀请技术工人提交申请：inviter quelqu’un à faire quelque chose"
-              },
-              {
-                "fr": "présenter une demande",
-                "zh": "提交申请"
-              },
-              {
-                "fr": "la résidence permanente",
-                "zh": "永久居留"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2134167068115157094",
-      "url": "https://x.com/Sciences_Avenir/status/2134167068115157094",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-19T06:00:54Z",
-      "excerpt": "Les effets secondaires légers causés par certains vaccins, tels que la fièvre et les maux de tête, seraient favorisés par l’effet des aliments ultratransformés sur le microbiote intestinal.",
-      "level": "B2",
-      "topic": "santé",
-      "summaryZh": "某些疫苗引起的轻微副作用，如发烧和头痛，可能因超加工食品对肠道菌群的影响而更容易出现。",
-      "summaryEn": "Mild side effects caused by some vaccines, such as fever and headaches, may be made more likely by the effect of ultra-processed foods on the gut microbiota.",
-      "vocab": [
-        {
-          "fr": "un effet secondaire",
-          "zh": "副作用",
-          "en": "side effect"
-        },
-        {
-          "fr": "les maux de tête",
-          "zh": "头痛",
-          "en": "headaches"
-        },
-        {
-          "fr": "un aliment ultratransformé",
-          "zh": "超加工食品",
-          "en": "ultra-processed food"
-        },
-        {
-          "fr": "le microbiote intestinal",
-          "zh": "肠道菌群",
-          "en": "gut microbiota"
-        }
-      ],
-      "question": {
-        "prompt": "Qu'est-ce qui favoriserait les effets secondaires légers de certains vaccins ?",
-        "choices": [
-          "Le manque de sommeil",
-          "L'effet des aliments ultratransformés sur le microbiote intestinal",
-          "La pratique du sport",
-          "Le froid de l'hiver"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "原文说这些轻微副作用“seraient favorisés par l’effet des aliments ultratransformés sur le microbiote intestinal”。"
-      },
-      "explain": {
-        "styleZh": "科普新闻的一句话导语：说明一种可能的关联，并用条件式表达谨慎。",
-        "sentences": [
-          {
-            "fr": "Les effets secondaires légers causés par certains vaccins, tels que la fièvre et les maux de tête, seraient favorisés par l’effet des aliments ultratransformés sur le microbiote intestinal.",
-            "zh": "某些疫苗引起的轻微副作用，例如发烧和头痛，可能会因超加工食品对肠道菌群的影响而更容易出现。",
-            "structureZh": "主干是 Les effets secondaires légers ... seraient favorisés（条件式现在时的被动语态，条件式表示未经证实的推测或传闻）。causés par certains vaccins 是过去分词短语作定语；tels que 引出举例。",
-            "points": [
-              {
-                "fr": "seraient favorisés (conditionnel)",
-                "zh": "条件式表示未经证实的推测，可译为“可能、据称”"
-              },
-              {
-                "fr": "être favorisé par",
-                "zh": "因……而更容易发生"
-              },
-              {
-                "fr": "tels que la fièvre",
-                "zh": "例如发烧：tels que 用来举例，并与前面的名词性数配合"
-              },
-              {
-                "fr": "un effet secondaire",
-                "zh": "副作用"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2134301851344679178",
-      "url": "https://x.com/Sciences_Avenir/status/2134301851344679178",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-19T14:56:29Z",
-      "excerpt": "Des chercheurs de Stanford ont conçu un jumeau numérique qui, grâce à l’IA, prédit l’effet des médicaments sur le système immunitaire des femmes enceintes, dont une suractivation peut accélérer le moment de l’accouchement.",
-      "level": "B2",
-      "topic": "santé",
-      "summaryZh": "斯坦福大学的研究人员设计了一个数字孪生体，借助人工智能预测药物对孕妇免疫系统的影响，免疫系统过度激活可能使分娩提前。",
-      "summaryEn": "Stanford researchers have designed a digital twin that uses AI to predict how drugs affect the immune system of pregnant women, where overactivation can bring childbirth forward.",
-      "vocab": [
-        {
-          "fr": "un jumeau numérique",
-          "zh": "数字孪生体",
-          "en": "digital twin"
-        },
-        {
-          "fr": "concevoir",
-          "zh": "设计，构思",
-          "en": "to design"
-        },
-        {
-          "fr": "une femme enceinte",
-          "zh": "孕妇",
-          "en": "pregnant woman"
-        },
-        {
-          "fr": "l’accouchement",
-          "zh": "分娩",
-          "en": "childbirth"
-        },
-        {
-          "fr": "une suractivation",
-          "zh": "过度激活",
-          "en": "overactivation"
-        }
-      ],
-      "question": {
-        "prompt": "Que prédit le jumeau numérique conçu par les chercheurs de Stanford ?",
-        "choices": [
-          "La météo des prochains jours",
-          "Le prix des médicaments",
-          "L'effet des médicaments sur le système immunitaire des femmes enceintes",
-          "Le nombre de naissances dans le monde"
+          "Uniquement un passeport expiré.",
+          "Une lettre de leur employeur actuel.",
+          "Leurs empreintes digitales et une photo.",
+          "Un relevé bancaire des cinq dernières années."
         ],
         "answerIndex": 2,
-        "explanationZh": "原文说它“prédit l’effet des médicaments sur le système immunitaire des femmes enceintes”。"
+        "explanationZh": "原文明确指出，申请签证、工签或学签等时，通常需要提供指纹和照片（vos empreintes digitales et une photo）。"
       },
       "explain": {
-        "styleZh": "科研新闻导语：一个主句介绍新工具，后面用关系从句补充其功能和背景。",
+        "styleZh": "加拿大移民局官方实用提醒：先用设问引出常见疑问，再用条件句列出需要提交生物识别信息的申请类别。",
         "sentences": [
           {
-            "fr": "Des chercheurs de Stanford ont conçu un jumeau numérique qui, grâce à l’IA, prédit l’effet des médicaments sur le système immunitaire des femmes enceintes, dont une suractivation peut accélérer le moment de l’accouchement.",
-            "zh": "斯坦福大学的研究人员设计了一个数字孪生体，它借助人工智能预测药物对孕妇免疫系统的影响；免疫系统一旦过度激活，可能使分娩时间提前。",
-            "structureZh": "主干是 Des chercheurs de Stanford ont conçu un jumeau numérique（复合过去时，表示已完成的研究成果）。qui prédit ... 是关系从句，修饰 jumeau numérique，grâce à l’IA 插入其中说明手段；dont une suractivation ... 是第二个关系从句，dont 指代 système immunitaire。",
+            "fr": "Vous ne savez pas si vous devez fournir vos données biométriques avec votre demande?",
+            "zh": "您不确定申请时是否需要提供生物识别信息吗？",
+            "structureZh": "主句是 Vous ne savez pas（您不知道），后接 si 引导的间接疑问从句 si vous devez fournir...（是否必须提供……）。devoir + 动词原形表示义务；加拿大法语习惯问号前不加空格。",
             "points": [
               {
-                "fr": "grâce à",
-                "zh": "多亏，借助于（积极含义）"
+                "fr": "ne pas savoir si + ind. (savez)",
+                "zh": "不知道是否……（引导间接疑问句，从句用直陈式）"
               },
               {
-                "fr": "dont",
-                "zh": "关系代词，相当于 de + 先行词，这里表示“其（免疫系统的）过度激活”"
+                "fr": "fournir des données biométriques",
+                "zh": "提供生物识别信息（移民申请高频搭配）"
               },
               {
-                "fr": "ont conçu",
-                "zh": "设计了：concevoir 的复合过去时"
-              },
-              {
-                "fr": "un jumeau numérique",
-                "zh": "数字孪生体，对真实对象的虚拟模型"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2134573224885108739",
-      "url": "https://x.com/Sciences_Avenir/status/2134573224885108739",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-20T08:54:49Z",
-      "excerpt": "On fête aujourd'hui ses 36 ans ! Le 20 décembre 1990 apparaissait le premier site web, une invention de chercheurs du Cern utilisant les liens hypertextes.",
-      "level": "B1",
-      "topic": "culture",
-      "summaryZh": "今天是第一个网站诞生36周年。1990年12月20日，欧洲核子研究中心的研究人员发明了使用超链接的第一个网站。",
-      "summaryEn": "Today marks 36 years since the first website appeared on 20 December 1990, an invention by researchers at CERN that used hyperlinks.",
-      "vocab": [
-        {
-          "fr": "un site web",
-          "zh": "网站",
-          "en": "website"
-        },
-        {
-          "fr": "un lien hypertexte",
-          "zh": "超链接",
-          "en": "hyperlink"
-        },
-        {
-          "fr": "fêter",
-          "zh": "庆祝",
-          "en": "to celebrate"
-        },
-        {
-          "fr": "une invention",
-          "zh": "发明",
-          "en": "invention"
-        }
-      ],
-      "question": {
-        "prompt": "Quand le premier site web est-il apparu ?",
-        "choices": [
-          "Le 20 décembre 1990",
-          "Le 1er janvier 2000",
-          "En 1980",
-          "En 1999"
-        ],
-        "answerIndex": 0,
-        "explanationZh": "原文写明“Le 20 décembre 1990 apparaissait le premier site web”。"
-      },
-      "explain": {
-        "styleZh": "纪念日式的社交媒体短讯：先用感叹句引出周年，再用一句历史陈述补充背景。",
-        "sentences": [
-          {
-            "fr": "On fête aujourd'hui ses 36 ans !",
-            "zh": "今天我们庆祝它36岁生日！",
-            "structureZh": "主干是 On fête ses 36 ans（直陈式现在时）。On 是泛指人称，语气口语化；ses 指第一个网站。感叹号加强庆祝语气。",
-            "points": [
-              {
-                "fr": "fêter",
-                "zh": "庆祝"
-              },
-              {
-                "fr": "On fête",
-                "zh": "我们庆祝：on 是泛指人称，口语中常代替 nous"
+                "fr": "une demande",
+                "zh": "申请（行政/移民语境常用）"
               }
             ]
           },
           {
-            "fr": "Le 20 décembre 1990 apparaissait le premier site web, une invention de chercheurs du Cern utilisant les liens hypertextes.",
-            "zh": "1990年12月20日，第一个网站问世，这是欧洲核子研究中心的研究人员发明的，它使用了超链接。",
-            "structureZh": "句子采用主谓倒装：时间状语 Le 20 décembre 1990 置于句首，主语 le premier site web 放在动词 apparaissait 之后。未完成过去时描述过去发生的事件，带有叙述色彩。une invention ... 是同位语，utilisant 是现在分词作定语。",
+            "fr": "Si vous faites une demande de visa, de permis de travail ou d’études, de résidence permanente ou d’asile, vous devrez probablement fournir vos empreintes digitales et une photo.",
+            "zh": "如果您申请签证、工作或学习许可、永久居留权或庇护，您很可能需要提供指纹和一张照片。",
+            "structureZh": "经典的 si 条件句：从句用直陈式现在时 faites，主句用简单将来时 devrez（devoir 的将来时），表示满足条件后会发生的结果。faire une demande de 后并列了多个 de 引导的补语。",
             "points": [
               {
-                "fr": "l’inversion du sujet",
-                "zh": "主语倒装，常见于以时间或地点开头的书面叙述句"
+                "fr": "faire une demande de + nom",
+                "zh": "提交……的申请"
               },
               {
-                "fr": "apparaissait",
-                "zh": "出现了：未完成过去时，这里用于叙述过去的事件"
+                "fr": "un permis de travail ou d'études",
+                "zh": "工作许可或学习许可（TCF Canada 高频词）"
               },
               {
-                "fr": "un lien hypertexte",
-                "zh": "超链接"
+                "fr": "les empreintes digitales",
+                "zh": "指纹"
+              },
+              {
+                "fr": "devoir（简单将来时 devrez）",
+                "zh": "将必须、将需要（不规则词干 devr-）"
               }
             ]
           }
@@ -322,78 +94,199 @@
       }
     },
     {
-      "postId": "2133932864601289048",
-      "url": "https://x.com/StatCan_fra/status/2133932864601289048",
-      "author": "StatCan_fra",
-      "postedAt": "2026-12-18T14:30:16Z",
-      "excerpt": "De 2022 à 2024, 52 % des enfants (de 5 à 11 ans) et 21 % des jeunes (de 12 à 17 ans) ont respecté la recommandation de faire au moins 60 minutes d’activité physique modérée à vigoureuse par jour\n\n#SantéCdn",
+      "postId": "2134801087186034794",
+      "url": "https://x.com/CitImmCanFR/status/2134801087186034794",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-21T00:00:16Z",
+      "excerpt": "Visiteurs, travailleurs et étudiants au Canada : Il est illégal de travailler au Canada sans autorisation. Dans la plupart des cas, vous devez avoir un permis de travail valide. Découvrez pourquoi il est important de respecter les règles relatives au travail au Canada.",
       "level": "B1",
-      "topic": "santé",
-      "summaryZh": "2022至2024年，52%的儿童（5至11岁）和21%的青少年（12至17岁）达到了每天至少60分钟中等到剧烈体育活动的建议。",
-      "summaryEn": "From 2022 to 2024, 52% of children (aged 5 to 11) and 21% of youth (aged 12 to 17) met the recommendation of at least 60 minutes of moderate to vigorous physical activity per day.",
+      "topic": "travail",
+      "summaryZh": "加拿大移民局强调：未经授权在加拿大工作属于违法行为，大多数情况下必须持有有效工作许可。",
+      "summaryEn": "IRCC reminds visitors, workers, and students that working in Canada without authorization is illegal and most people need a valid work permit.",
       "vocab": [
         {
-          "fr": "respecter une recommandation",
-          "zh": "遵循建议",
-          "en": "to meet a recommendation"
+          "fr": "une autorisation",
+          "zh": "授权，许可",
+          "en": "authorization"
         },
         {
-          "fr": "l’activité physique",
-          "zh": "体育活动",
-          "en": "physical activity"
+          "fr": "dans la plupart des cas",
+          "zh": "在大多数情况下",
+          "en": "in most cases"
         },
         {
-          "fr": "modéré",
-          "zh": "中等的",
-          "en": "moderate"
+          "fr": "un permis de travail valide",
+          "zh": "有效的工作许可",
+          "en": "a valid work permit"
         },
         {
-          "fr": "vigoureux",
-          "zh": "剧烈的",
-          "en": "vigorous"
+          "fr": "relatif à qch",
+          "zh": "与某事相关的",
+          "en": "related to something"
         }
       ],
       "question": {
-        "prompt": "Quel pourcentage des enfants de 5 à 11 ans a respecté la recommandation ?",
+        "prompt": "Quelle règle l'annonce rappelle-t-elle aux visiteurs, travailleurs et étudiants ?",
         "choices": [
-          "21 %",
-          "60 %",
-          "12 %",
-          "52 %"
+          "Il est interdit de travailler au Canada sans autorisation.",
+          "Tous les visiteurs reçoivent automatiquement un permis de travail.",
+          "Les étudiants n'ont jamais besoin de respecter les règles du travail.",
+          "Le permis de travail n'est demandé qu'aux citoyens canadiens."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文第一句直接说明：Il est illégal de travailler au Canada sans autorisation（未经授权在加拿大工作是违法的）。"
+      },
+      "explain": {
+        "styleZh": "政府合规警示通告：先点明目标受众，再用无人称句强调法律底线，最后以祈使句引导读者了解相关规定。",
+        "sentences": [
+          {
+            "fr": "Visiteurs, travailleurs et étudiants au Canada : Il est illégal de travailler au Canada sans autorisation.",
+            "zh": "在加拿大的访客、劳工和学生请注意：未经授权在加拿大工作是违法的。",
+            "structureZh": "冒号前是称呼语，点明受众。冒号后是无人称句型 Il est + 形容词 + de + 动词原形（做某事是……的），真正的主语逻辑上是 travailler au Canada sans autorisation。",
+            "points": [
+              {
+                "fr": "il est illégal de + inf.",
+                "zh": "做某事是违法的（无人称句型）"
+              },
+              {
+                "fr": "sans autorisation",
+                "zh": "未经授权、无许可（sans 后名词常省冠词）"
+              },
+              {
+                "fr": "un travailleur",
+                "zh": "劳工、工作者"
+              }
+            ]
+          },
+          {
+            "fr": "Dans la plupart des cas, vous devez avoir un permis de travail valide.",
+            "zh": "在大多数情况下，您必须持有有效的工作许可。",
+            "structureZh": "Dans la plupart des cas 作状语置于句首；主干是 vous devez avoir un permis de travail valide（直陈式现在时表示普遍规定）。valide 修饰 permis de travail。",
+            "points": [
+              {
+                "fr": "dans la plupart des cas",
+                "zh": "在大多数情况下（书面与口语高频短语）"
+              },
+              {
+                "fr": "valide",
+                "zh": "有效的（常用于证件、许可）"
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez pourquoi il est important de respecter les règles relatives au travail au Canada.",
+            "zh": "了解为什么遵守与加拿大工作相关的规定如此重要。",
+            "structureZh": "Découvrez 是 découvrir 的命令式第二人称复数，用于号召读者；后接 pourquoi 引导的间接疑问从句，内含无人称句型 il est important de + inf.；relatives 是形容词 relatif 的阴性复数，与 règles 配合。",
+            "points": [
+              {
+                "fr": "il est important de + inf.",
+                "zh": "做某事很重要"
+              },
+              {
+                "fr": "respecter les règles",
+                "zh": "遵守规定"
+              },
+              {
+                "fr": "relatif à qch",
+                "zh": "与某事相关的（此处阴性复数 relatives，au = à + le）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134748114707993025",
+      "url": "https://x.com/EmmanuelMacron/status/2134748114707993025",
+      "author": "EmmanuelMacron",
+      "postedAt": "2026-12-20T20:29:46Z",
+      "excerpt": "Championnes d'Europe ! Après une demi-finale historique face à la Norvège, nos Bleues prennent leur revanche sur l'Allemagne et remportent l'Euro féminin de handball à Katowice. Votre talent, votre détermination et votre esprit d'équipe font la fierté de la Nation.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "马克龙祝贺法国女子手球队在卡托维兹击败德国夺得欧洲杯冠军，称赞她们的才华、决心和团队精神。",
+      "summaryEn": "Emmanuel Macron congratulates the French women's handball team for beating Germany in Katowice to win the European Championship.",
+      "vocab": [
+        {
+          "fr": "prendre sa revanche sur qn",
+          "zh": "向某人雪耻，扳回一城",
+          "en": "to take revenge on / avenge a loss against"
+        },
+        {
+          "fr": "remporter qch",
+          "zh": "赢得（比赛、奖项）",
+          "en": "to win (a title/competition)"
+        },
+        {
+          "fr": "l'esprit d'équipe",
+          "zh": "团队精神",
+          "en": "team spirit"
+        },
+        {
+          "fr": "faire la fierté de qn",
+          "zh": "成为某人的骄傲",
+          "en": "to be the pride of"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle équipe la France a-t-elle battue en finale pour remporter l'Euro féminin de handball ?",
+        "choices": [
+          "La Norvège.",
+          "La Pologne.",
+          "L'Espagne.",
+          "L'Allemagne."
         ],
         "answerIndex": 3,
-        "explanationZh": "原文说“52 % des enfants (de 5 à 11 ans)”达到了建议，21% 是12至17岁青少年的比例。"
+        "explanationZh": "原文说半决赛对阵挪威后，法国队在决赛中击败德国（prennent leur revanche sur l'Allemagne）夺冠。"
       },
       "explain": {
-        "styleZh": "统计局发布的数据简讯：一句话给出时间范围和两组比例。",
+        "styleZh": "官方体育祝贺帖：先用感叹句报喜，再用叙述性现在时回顾晋级与夺冠，最后以三连排比赞扬球队精神。",
         "sentences": [
           {
-            "fr": "De 2022 à 2024, 52 % des enfants (de 5 à 11 ans) et 21 % des jeunes (de 12 à 17 ans) ont respecté la recommandation de faire au moins 60 minutes d’activité physique modérée à vigoureuse par jour",
-            "zh": "2022至2024年，52%的儿童（5至11岁）和21%的青少年（12至17岁）遵循了每天至少进行60分钟中等到剧烈体育活动的建议。",
-            "structureZh": "主干是 52 % des enfants ... et 21 % des jeunes ... ont respecté la recommandation（复合过去时，统计的是已经过去的2022至2024年）。De 2022 à 2024 表示时间段；括号内补充年龄范围；de faire ... 是不定式短语，说明建议的内容。",
+            "fr": "Championnes d'Europe !",
+            "zh": "欧洲冠军！",
+            "structureZh": "名词性省略感叹句，省略了主语和动词（Elles sont championnes d'Europe），直接突出夺冠喜讯；championnes 用阴性复数指代法国女队。",
             "points": [
               {
-                "fr": "De 2022 à 2024, 52 % des enfants",
-                "zh": "从2022年到2024年，52%的儿童：de ... à ... 表示时间范围"
-              },
-              {
-                "fr": "respecter une recommandation",
-                "zh": "遵循、达到某项建议"
-              },
-              {
-                "fr": "au moins",
-                "zh": "至少"
+                "fr": "championne d'Europe",
+                "zh": "欧洲冠军（阴性形式；d' 是 de 在元音前的省音）"
               }
             ]
           },
           {
-            "fr": "#SantéCdn",
-            "zh": "话题标签：加拿大健康。",
-            "structureZh": "这是话题标签，不是完整句子，没有谓语；由名词 santé 和加拿大的缩写 Cdn 组成，用来归类帖子主题。",
+            "fr": "Après une demi-finale historique face à la Norvège, nos Bleues prennent leur revanche sur l'Allemagne et remportent l'Euro féminin de handball à Katowice.",
+            "zh": "在与挪威队进行了一场历史性的半决赛后，我们的法国女队成功向德国队复仇，在卡托维兹夺得欧洲女子手球锦标赛冠军。",
+            "structureZh": "句首 Après... 作时间状语；主语 nos Bleues（法国女子国家队昵称），并列两个现在时谓语 prennent 和 remportent，构成“新闻叙述性现在时”，增强现场感。",
             "points": [
               {
-                "fr": "#SantéCdn",
-                "zh": "话题标签，以 # 开头，用来标注“加拿大健康”这一主题"
+                "fr": "face à qn",
+                "zh": "面对、对阵某人/某队"
+              },
+              {
+                "fr": "prendre sa revanche sur qn",
+                "zh": "向某人雪耻、成功复仇"
+              },
+              {
+                "fr": "remporter un titre",
+                "zh": "赢得冠军/赛事"
+              }
+            ]
+          },
+          {
+            "fr": "Votre talent, votre détermination et votre esprit d'équipe font la fierté de la Nation.",
+            "zh": "你们的才华、决心和团队精神是整个国家的骄傲。",
+            "structureZh": "三个并列主语（talent, détermination, esprit d'équipe）搭配复数谓语 font（faire 的现在时第三人称复数），构成固定搭配 faire la fierté de。",
+            "points": [
+              {
+                "fr": "l'esprit d'équipe",
+                "zh": "团队精神"
+              },
+              {
+                "fr": "faire la fierté de qn",
+                "zh": "令某人引以为傲、成为某人的骄傲"
+              },
+              {
+                "fr": "la détermination",
+                "zh": "决心、毅力"
               }
             ]
           }
@@ -401,93 +294,75 @@
       }
     },
     {
-      "postId": "2134589689457680694",
-      "url": "https://x.com/OIFrancophonie/status/2134589689457680694",
-      "author": "OIFrancophonie",
-      "postedAt": "2026-12-20T10:00:15Z",
-      "excerpt": "Un roman, dix pays et de nombreuses rencontres !\n\nLauréat du Prix des cinq continents de la Francophonie 2026, Alexandre Lenot est allé à la rencontre de ses lecteurs lors d’une tournée internationale organisée par l’OIF.\n\n#Francophonie #Rétrospective2026 #Prix5Continents",
+      "postId": "2134346415551701367",
+      "url": "https://x.com/PMcanadien/status/2134346415551701367",
+      "author": "PMcanadien",
+      "postedAt": "2026-12-19T17:53:34Z",
+      "excerpt": "Hier, le premier ministre Carney s’est joint à des membres du Service des incendies d’Ottawa et à des bénévoles de l’Armée du Salut lors d’un événement Toy Mountain pour aider à faire en sorte que chaque enfant ait un cadeau à déballer le matin de Noël.",
       "level": "B2",
-      "topic": "culture",
-      "summaryZh": "2026年法语国家组织“五大洲奖”得主亚历山大·勒诺参加了该组织安排的国际巡讲，走访十个国家，与读者见面。",
-      "summaryEn": "Alexandre Lenot, winner of the 2026 Prix des cinq continents de la Francophonie, met his readers during an international tour organised by the OIF.",
+      "topic": "actualité",
+      "summaryZh": "加拿大总理卡尼参加渥太华圣诞玩具捐赠活动，与消防员和救世军志愿者一起为孩子们筹集圣诞礼物。",
+      "summaryEn": "Prime Minister Carney joined Ottawa firefighters and Salvation Army volunteers at a Toy Mountain event to help ensure every child has a gift on Christmas morning.",
       "vocab": [
         {
-          "fr": "un lauréat",
-          "zh": "获奖者",
-          "en": "winner, laureate"
+          "fr": "se joindre à qn",
+          "zh": "加入某人，与某人会合",
+          "en": "to join someone"
         },
         {
-          "fr": "aller à la rencontre de",
-          "zh": "去见某人",
-          "en": "to go and meet"
+          "fr": "un bénévole",
+          "zh": "志愿者",
+          "en": "a volunteer"
         },
         {
-          "fr": "une tournée",
-          "zh": "巡回活动",
-          "en": "tour"
+          "fr": "faire en sorte que + subj.",
+          "zh": "设法使……，确保……",
+          "en": "to make sure that"
         },
         {
-          "fr": "un lecteur",
-          "zh": "读者",
-          "en": "reader"
+          "fr": "déballer un cadeau",
+          "zh": "拆开礼物",
+          "en": "to unwrap a gift"
         }
       ],
       "question": {
-        "prompt": "Qu'a fait Alexandre Lenot lors de la tournée organisée par l'OIF ?",
+        "prompt": "Quel était l'objectif de l'événement Toy Mountain auquel le premier ministre a participé ?",
         "choices": [
-          "Il a tourné un film",
-          "Il est allé à la rencontre de ses lecteurs",
-          "Il a enseigné le français",
-          "Il a écrit un dictionnaire"
+          "Recruter de nouveaux pompiers pour la ville d'Ottawa.",
+          "Faire en sorte que chaque enfant ait un cadeau à Noël.",
+          "Construire un parc de jeux en montagne.",
+          "Organiser un défilé officiel le soir du Nouvel An."
         ],
         "answerIndex": 1,
-        "explanationZh": "原文说他“est allé à la rencontre de ses lecteurs”，即去与读者见面。"
+        "explanationZh": "原文最后说明活动目的是 pour aider à faire en sorte que chaque enfant ait un cadeau à déballer le matin de Noël（让每个孩子圣诞早晨都有礼物拆）。"
       },
       "explain": {
-        "styleZh": "文化机构的回顾帖：先用名词短语作标题式开头，再用一句话介绍人物和活动，最后加话题标签。",
+        "styleZh": "官方活动简报：一句话完整交代时间、人物、合作机构与公益目的，包含高频虚拟式结构。",
         "sentences": [
           {
-            "fr": "Un roman, dix pays et de nombreuses rencontres !",
-            "zh": "一部小说，十个国家，无数次相遇！",
-            "structureZh": "名词短语并列构成的无动词句，三个名词由 et 连接，用作标题式引入，感叹号表达热情。",
+            "fr": "Hier, le premier ministre Carney s’est joint à des membres du Service des incendies d’Ottawa et à des bénévoles de l’Armée du Salut lors d’un événement Toy Mountain pour aider à faire en sorte que chaque enfant ait un cadeau à déballer le matin de Noël.",
+            "zh": "昨天，卡尼总理与渥太华消防局成员及救世军志愿者共同参加了“玩具山”活动，助力确保每个孩子在圣诞节早晨都有礼物可拆。",
+            "structureZh": "主干是 le premier ministre Carney s'est joint à...（代动词 se joindre 的复合过去时，用 être 作助动词）。lors d'un événement 表时间背景；pour aider à faire en sorte que 表目的，faire en sorte que 后必须接虚拟式，故用 avoir 的虚拟式现在时 ait。",
             "points": [
               {
-                "fr": "de nombreuses rencontres",
-                "zh": "许多次会面， nombreuses 与阴性复数 rencontres 配合"
+                "fr": "se joindre à qn",
+                "zh": "加入某人（过去分词 joint，复合过去时 s'est joint）"
               },
               {
-                "fr": "rencontres !",
-                "zh": "名词句，没有动词，常见于标题，感叹号加强语气"
-              }
-            ]
-          },
-          {
-            "fr": "Lauréat du Prix des cinq continents de la Francophonie 2026, Alexandre Lenot est allé à la rencontre de ses lecteurs lors d’une tournée internationale organisée par l’OIF.",
-            "zh": "2026年法语国家组织“五大洲奖”得主亚历山大·勒诺，在该组织安排的国际巡讲中与读者见面。",
-            "structureZh": "主干是 Alexandre Lenot est allé à la rencontre de ses lecteurs（复合过去时）。句首 Lauréat ... 是同位语，介绍主语身份；lors d’une tournée 表示时间场合；organisée par l’OIF 是被动意义的过去分词短语。",
-            "points": [
-              {
-                "fr": "un lauréat",
-                "zh": "获奖者"
+                "fr": "un bénévole",
+                "zh": "志愿者、义工（注意不要与英语 benevolent 混淆）"
               },
               {
-                "fr": "aller à la rencontre de quelqu’un",
-                "zh": "去见某人，主动去接触某人"
+                "fr": "lors de + nom",
+                "zh": "在……期间、在……之际"
               },
               {
-                "fr": "lors de",
-                "zh": "在……期间，在……之际"
-              }
-            ]
-          },
-          {
-            "fr": "#Francophonie #Rétrospective2026 #Prix5Continents",
-            "zh": "话题标签：法语国家组织、2026年回顾、五大洲奖。",
-            "structureZh": "三个话题标签并列，没有谓语，用来标注帖子所属的主题系列。",
-            "points": [
+                "fr": "faire en sorte que + subj.",
+                "zh": "设法使、确保（从句必须用虚拟式，如 ait）"
+              },
               {
-                "fr": "#Rétrospective2026",
-                "zh": "话题标签：2026年回顾（rétrospective = 回顾）"
+                "fr": "un cadeau à déballer",
+                "zh": "待拆开的礼物（nom + à + inf. 表被动含义）"
               }
             ]
           }
@@ -495,101 +370,290 @@
       }
     },
     {
-      "postId": "2134515135226196374",
-      "url": "https://x.com/ONU_fr/status/2134515135226196374",
+      "postId": "2134967125248794911",
+      "url": "https://x.com/MinistereCC/status/2134967125248794911",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-21T11:00:03Z",
+      "excerpt": "Envie de voir d’autres végétaux que des sapins de Noël ? Admirez une Victoria amazonica, nénuphar géant originaire d’Amazonie, dans les serres tropicales du Parc du moulin à tan de Sens, un jardin remarquable.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法国文化部推荐冬季出游去处：在桑斯市“杰出花园”热带温室欣赏原产亚马逊的巨型王莲。",
+      "summaryEn": "France's Ministry of Culture recommends visiting the tropical greenhouses of the Parc du moulin à tan in Sens to admire the giant Amazonian water lily Victoria amazonica.",
+      "vocab": [
+        {
+          "fr": "un végétal (pl. végétaux)",
+          "zh": "植物",
+          "en": "a plant"
+        },
+        {
+          "fr": "un nénuphar géant",
+          "zh": "巨型睡莲，王莲",
+          "en": "a giant water lily"
+        },
+        {
+          "fr": "originaire de + lieu",
+          "zh": "原产于，来自",
+          "en": "native to / originating from"
+        },
+        {
+          "fr": "une serre tropicale",
+          "zh": "热带温室",
+          "en": "a tropical greenhouse"
+        }
+      ],
+      "question": {
+        "prompt": "Où peut-on observer la Victoria amazonica mentionnée dans ce message ?",
+        "choices": [
+          "Dans les serres tropicales du Parc du moulin à tan de Sens.",
+          "Sur la place centrale de Paris devant un sapin de Noël.",
+          "Dans un musée d'histoire naturelle en Amazonie.",
+          "Au bord de la mer Méditerranée en plein air."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文明确提到地点是 dans les serres tropicales du Parc du moulin à tan de Sens（桑斯市的热带温室）。"
+      },
+      "explain": {
+        "styleZh": "文化部文旅推荐帖：先用省略式问句引起兴趣，再用命令式邀请参观，并借同位语补充景点特色。",
+        "sentences": [
+          {
+            "fr": "Envie de voir d’autres végétaux que des sapins de Noël ?",
+            "zh": "想看看圣诞树以外的其他植物吗？",
+            "structureZh": "口语/宣传常见省略问句，省略了 Avez-vous（完整为 Avez-vous envie de...）。d'autres... que... 表示“除……之外的其他……”；d'autres 是复数不定冠词 des 在前置形容词 autres 前变成 de 并省音的结果。",
+            "points": [
+              {
+                "fr": "avoir envie de + inf.",
+                "zh": "想要做某事（宣传语中常省略 avoir）"
+              },
+              {
+                "fr": "autre ... que ...",
+                "zh": "除……之外的其他……（复数前 des 变为 d'）"
+              },
+              {
+                "fr": "un végétal",
+                "zh": "植物（复数不规则变化为 végétaux）"
+              }
+            ]
+          },
+          {
+            "fr": "Admirez une Victoria amazonica, nénuphar géant originaire d’Amazonie, dans les serres tropicales du Parc du moulin à tan de Sens, un jardin remarquable.",
+            "zh": "欢迎在桑斯市的“杰出花园”——磨坊公园热带温室里，欣赏原产于亚马逊的巨型王莲。",
+            "structureZh": "主句以命令式 Admirez（admirer 的您形式）开头，直接号召参观；nénuphar géant originaire d'Amazonie 作同位语解释前面的拉丁学名；末尾 un jardin remarquable 作同位语介绍该公园获得的法国官方认证称号。",
+            "points": [
+              {
+                "fr": "admirer qch",
+                "zh": "欣赏、赞叹某物"
+              },
+              {
+                "fr": "originaire de + lieu",
+                "zh": "原产于、来自某地"
+              },
+              {
+                "fr": "une serre tropicale",
+                "zh": "热带温室"
+              },
+              {
+                "fr": "remarquable",
+                "zh": "卓越的、值得注意的（jardin remarquable 是法国文化部官方标签）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134422431129378831",
+      "url": "https://x.com/CNES/status/2134422431129378831",
+      "author": "CNES",
+      "postedAt": "2026-12-19T22:55:37Z",
+      "excerpt": "En raison de vents en haute altitude, le lancement VA272 d’Ariane 6 est reprogrammé dans la nuit du 21 au 22 décembre 2026. Décollage prévu à 1h36, heure de Paris, 21h36 à Kourou. Ariane 6 et le satellite Metop-SG B1 sont en sécurité.",
+      "level": "B1",
+      "topic": "météo",
+      "summaryZh": "法国国家太空研究中心通报：因高空风力原因，阿丽亚娜6号火箭VA272发射改期至12月21日至22日夜间，火箭与卫星均处于安全状态。",
+      "summaryEn": "CNES announces that due to high-altitude winds, Ariane 6 launch VA272 is rescheduled to the night of December 21–22, 2026, with both rocket and satellite safe.",
+      "vocab": [
+        {
+          "fr": "en raison de + nom",
+          "zh": "由于，因为",
+          "en": "due to / because of"
+        },
+        {
+          "fr": "un lancement",
+          "zh": "发射，启动",
+          "en": "a launch"
+        },
+        {
+          "fr": "reprogrammer qch",
+          "zh": "重新安排，改期",
+          "en": "to reschedule"
+        },
+        {
+          "fr": "un décollage",
+          "zh": "起飞，发射升空",
+          "en": "liftoff / takeoff"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi le lancement VA272 d'Ariane 6 a-t-il été reprogrammé ?",
+        "choices": [
+          "À cause d'une panne technique sur le satellite Metop-SG B1.",
+          "En raison d'une grève au centre spatial de Kourou.",
+          "En raison de vents en haute altitude.",
+          "Pour attendre la fin du mois de janvier 2027."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第一句开头直接给出原因：En raison de vents en haute altitude（由于高空风力原因）。"
+      },
+      "explain": {
+        "styleZh": "航天发射改期通告：三句依次交代原因与新日期、具体发射时刻、设备安全状况，简洁规范。",
+        "sentences": [
+          {
+            "fr": "En raison de vents en haute altitude, le lancement VA272 d’Ariane 6 est reprogrammé dans la nuit du 21 au 22 décembre 2026.",
+            "zh": "由于高空风力原因，阿丽亚娜6号火箭的VA272次发射改期至2026年12月21日至22日夜间。",
+            "structureZh": "En raison de... 作原因状语；主干是 le lancement... est reprogrammé（现在时被动语态，être + 过去分词）；dans la nuit du 21 au 22... 是法语表示“某日至次日夜间”的标准表达，du = de + le，au = à + le。",
+            "points": [
+              {
+                "fr": "en raison de + nom",
+                "zh": "由于、因为（正式书面语，常用于官方通告）"
+              },
+              {
+                "fr": "en haute altitude",
+                "zh": "在高空"
+              },
+              {
+                "fr": "reprogrammer qch",
+                "zh": "重新安排时间、改期"
+              },
+              {
+                "fr": "dans la nuit du ... au ...",
+                "zh": "在……日至……日夜间"
+              }
+            ]
+          },
+          {
+            "fr": "Décollage prévu à 1h36, heure de Paris, 21h36 à Kourou.",
+            "zh": "预计于巴黎时间1点36分、库鲁时间21点36分发射升空。",
+            "structureZh": "简报体无动词省略句（省略了 Le 和 est，完整为 Le décollage est prévu à...）。prévu 是 prévoir 的过去分词，在此作形容词修饰 Décollage。",
+            "points": [
+              {
+                "fr": "un décollage",
+                "zh": "起飞、火箭发射升空"
+              },
+              {
+                "fr": "prévu à + heure",
+                "zh": "预计在某时间（prévoir 的过去分词）"
+              }
+            ]
+          },
+          {
+            "fr": "Ariane 6 et le satellite Metop-SG B1 sont en sécurité.",
+            "zh": "阿丽亚娜6号火箭和Metop-SG B1卫星均处于安全状态。",
+            "structureZh": "简单主系表结构，两个并列主语搭配复数系动词 sont，表语是介词短语 en sécurité。",
+            "points": [
+              {
+                "fr": "être en sécurité",
+                "zh": "处于安全状态、安全无恙"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2134877019737653384",
+      "url": "https://x.com/ONU_fr/status/2134877019737653384",
       "author": "ONU_fr",
-      "postedAt": "2026-12-20T05:04:00Z",
-      "excerpt": "« Chez-soi », un lieu, une étreinte familière ou un sentiment d'appartenance?\n\nLa nouvelle exposition « HOME » de l'ONU en explore les multiples significations à travers des images fortes & des témoignages personnels.\n\nPlus au siège de l'ONU ou en ligne :",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "“家”是一个地方、一个熟悉的拥抱，还是一种归属感？联合国的新展览“HOME”通过有力的图像和个人讲述，探讨它的多重含义。",
-      "summaryEn": "Is home a place, a familiar embrace or a sense of belonging? The UN's new exhibition HOME explores its many meanings through striking images and personal stories.",
+      "postedAt": "2026-12-21T05:02:00Z",
+      "excerpt": "La méditation peut favoriser le bien-être mental et physique, particulièrement en période de stress. Elle peut contribuer à développer l'empathie et promouvoir un sentiment d'objectif commun. Lundi, c'est la Journée mondiale de la méditation.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "联合国介绍世界冥想日：冥想有助于促进身心健康，尤其在压力时期，还能培养同理心并增强共同目标感。",
+      "summaryEn": "The UN marks World Meditation Day, noting that meditation can support mental and physical well-being, especially under stress, and foster empathy and shared purpose.",
       "vocab": [
         {
-          "fr": "le chez-soi",
-          "zh": "家，自己的住处",
-          "en": "home"
+          "fr": "favoriser qch",
+          "zh": "促进，有利于",
+          "en": "to promote / foster"
         },
         {
-          "fr": "une étreinte",
-          "zh": "拥抱",
-          "en": "embrace"
+          "fr": "le bien-être",
+          "zh": "身心健康，幸福感",
+          "en": "well-being"
         },
         {
-          "fr": "un sentiment d'appartenance",
-          "zh": "归属感",
-          "en": "sense of belonging"
+          "fr": "contribuer à + inf.",
+          "zh": "有助于做某事",
+          "en": "to contribute to doing"
         },
         {
-          "fr": "un témoignage",
-          "zh": "见证，个人讲述",
-          "en": "testimony, personal account"
+          "fr": "l'empathie",
+          "zh": "同理心，共情",
+          "en": "empathy"
         }
       ],
       "question": {
-        "prompt": "Que présente l'exposition « HOME » de l'ONU ?",
+        "prompt": "Selon l'ONU, quel effet positif la méditation peut-elle avoir ?",
         "choices": [
-          "Les multiples significations du « chez-soi »",
-          "Les plans d'un nouveau siège",
-          "Des résultats sportifs",
-          "Des prévisions météo"
+          "Remplacer complètement tout traitement médical.",
+          "Éliminer définitivement toute forme de stress au travail.",
+          "Garantir une réussite immédiate aux examens.",
+          "Favoriser le bien-être mental et physique et développer l'empathie."
         ],
-        "answerIndex": 0,
-        "explanationZh": "原文说展览“en explore les multiples significations”，即探讨“家”的多重含义。"
+        "answerIndex": 3,
+        "explanationZh": "原文前两句指出冥想可以促进身心健康（favoriser le bien-être mental et physique）并有助于培养同理心（développer l'empathie）。"
       },
       "explain": {
-        "styleZh": "展览推介帖：先用问句引发思考，再介绍展览内容，最后留下参观方式的引导语。",
+        "styleZh": "国际日科普宣传帖：前两句用 peut 客观说明冥想的益处，最后一句点出“世界冥想日”主题。",
         "sentences": [
           {
-            "fr": "« Chez-soi », un lieu, une étreinte familière ou un sentiment d'appartenance?",
-            "zh": "“家”，是一个地方、一个熟悉的拥抱，还是一种归属感？",
-            "structureZh": "无动词的疑问句：先提出主题 « Chez-soi »，再用 ou 连接三种可能的定义。这是修辞性提问，用来引发读者思考。",
+            "fr": "La méditation peut favoriser le bien-être mental et physique, particulièrement en période de stress.",
+            "zh": "冥想可以促进身心健康，尤其是在压力时期。",
+            "structureZh": "主干是 La méditation peut favoriser le bien-être...；情态动词 pouvoir（peut）表示客观可能性，措辞严谨；particulièrement 修饰时间状语 en période de stress。",
             "points": [
               {
-                "fr": "le chez-soi",
-                "zh": "家，自己的住所（名词化的表达）"
+                "fr": "favoriser qch",
+                "zh": "促进、有利于某事"
               },
               {
-                "fr": "un sentiment d'appartenance",
-                "zh": "归属感"
+                "fr": "le bien-être mental et physique",
+                "zh": "身心健康"
               },
               {
-                "fr": "une étreinte",
-                "zh": "拥抱"
+                "fr": "en période de stress",
+                "zh": "在压力时期（en période de 后名词不加冠词）"
               }
             ]
           },
           {
-            "fr": "La nouvelle exposition « HOME » de l'ONU en explore les multiples significations à travers des images fortes & des témoignages personnels.",
-            "zh": "联合国的新展览“HOME”通过有力的图像和个人讲述，探讨它的多重含义。",
-            "structureZh": "主干是 La nouvelle exposition « HOME » de l'ONU explore les multiples significations（直陈式现在时）。代词 en 代替 de « chez-soi »，表示“它的”；à travers 引出展示方式。& 是 et 的符号写法。",
+            "fr": "Elle peut contribuer à développer l'empathie et promouvoir un sentiment d'objectif commun.",
+            "zh": "它有助于培养同理心，并增进一种共同目标感。",
+            "structureZh": "主语 Elle 指代前一句的 La méditation；peut contribuer à 后并列了两个不定式 développer 和 promouvoir（共享介词 à）。",
             "points": [
               {
-                "fr": "explorer",
-                "zh": "探索，探讨"
+                "fr": "contribuer à + inf.",
+                "zh": "有助于做某事（注意介词用 à）"
               },
               {
-                "fr": "à travers",
-                "zh": "通过，透过"
+                "fr": "l'empathie",
+                "zh": "同理心、共情能力"
               },
               {
-                "fr": "en explore",
-                "zh": "en 是副代词，代替 de + 名词，这里指“家”的含义"
+                "fr": "promouvoir qch",
+                "zh": "促进、推广某事"
+              },
+              {
+                "fr": "un objectif commun",
+                "zh": "共同目标"
               }
             ]
           },
           {
-            "fr": "Plus au siège de l'ONU ou en ligne :",
-            "zh": "更多信息请到联合国总部或网上查看：",
-            "structureZh": "省略句，完整形式类似“Plus d’informations au siège de l’ONU ou en ligne”。冒号引出后面被删去的链接。",
+            "fr": "Lundi, c'est la Journée mondiale de la méditation.",
+            "zh": "星期一是世界冥想日。",
+            "structureZh": "时间状语 Lundi 置于句首强调，后接呈现句型 c'est + 名词短语，用于介绍节日或纪念日。",
             "points": [
               {
-                "fr": "le siège",
-                "zh": "总部，所在地"
-              },
-              {
-                "fr": "en ligne",
-                "zh": "在线，网上"
+                "fr": "la Journée mondiale de + nom",
+                "zh": "世界……日（联合国官方常用命名格式）"
               }
             ]
           }
@@ -597,204 +661,101 @@
       }
     },
     {
-      "postId": "2134267410265899336",
-      "url": "https://x.com/LeTemps/status/2134267410265899336",
-      "author": "LeTemps",
-      "postedAt": "2026-12-19T12:39:38Z",
-      "excerpt": "Les touristes du week-end en font le constat amer: depuis quelques années, les musées parisiens sont pris d’assaut, au point qu’il faut parfois réserver des semaines à l’avance pour espérer y entrer. L’âge de la flânerie est-il...",
+      "postId": "2134638221841895868",
+      "url": "https://x.com/Sciences_Avenir/status/2134638221841895868",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-20T13:13:06Z",
+      "excerpt": "Des légumineuses, des fruits à coque, pas de viande rouge… Ce serait le trio gagnant, selon une méta-étude internationale. Avec des fruits et légumes en plus, cette assiette rallongerait l'espérance de vie. Une bonne résolution pour 2027 ?",
       "level": "B2",
-      "topic": "culture",
-      "summaryZh": "周末游客痛心地发现，近年来巴黎的博物馆人满为患，有时要提前几周预订才有希望进入。悠闲漫步的时代是否已经……",
-      "summaryEn": "Weekend tourists note with regret that Paris museums have been overrun in recent years, to the point that booking weeks ahead is sometimes needed to get in.",
+      "topic": "santé",
+      "summaryZh": "一项国际荟萃研究表明，豆类、坚果加上不吃红肉，再搭配蔬果，或有助于延长预期寿命。",
+      "summaryEn": "According to an international meta-study, legumes, nuts, and no red meat—alongside fruits and vegetables—could lengthen life expectancy.",
       "vocab": [
         {
-          "fr": "un constat amer",
-          "zh": "令人苦涩的发现",
-          "en": "a bitter observation"
+          "fr": "les légumineuses",
+          "zh": "豆类",
+          "en": "legumes"
         },
         {
-          "fr": "prendre d’assaut",
-          "zh": "蜂拥而至，攻占",
-          "en": "to storm, to overrun"
+          "fr": "les fruits à coque",
+          "zh": "坚果",
+          "en": "nuts"
         },
         {
-          "fr": "à l’avance",
-          "zh": "提前",
-          "en": "in advance"
+          "fr": "rallonger qch",
+          "zh": "延长某物",
+          "en": "to lengthen / extend"
         },
         {
-          "fr": "la flânerie",
-          "zh": "漫步，闲逛",
-          "en": "strolling"
+          "fr": "l'espérance de vie",
+          "zh": "预期寿命",
+          "en": "life expectancy"
         }
       ],
       "question": {
-        "prompt": "Que doivent parfois faire les visiteurs pour espérer entrer dans les musées parisiens ?",
+        "prompt": "Selon cette méta-étude internationale, quels aliments composent le « trio gagnant » ?",
         "choices": [
-          "Venir uniquement le lundi",
-          "Réserver des semaines à l’avance",
-          "Acheter un billet à la gare",
-          "Attendre la fermeture"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "原文说“il faut parfois réserver des semaines à l’avance pour espérer y entrer”。"
-      },
-      "explain": {
-        "styleZh": "报纸导语：先概括现象，再展开说明，最后用一个被截断的问句制造悬念。",
-        "sentences": [
-          {
-            "fr": "Les touristes du week-end en font le constat amer: depuis quelques années, les musées parisiens sont pris d’assaut, au point qu’il faut parfois réserver des semaines à l’avance pour espérer y entrer.",
-            "zh": "周末游客痛心地发现：近年来，巴黎的博物馆人满为患，以至于有时必须提前几周预订，才有希望进去。",
-            "structureZh": "主干是 Les touristes du week-end font le constat amer（现在时）。代词 en 指后面所说的情况；冒号引出具体内容。sont pris d’assaut 是被动语态；au point que 引出结果从句，从句用直陈式，因为结果是真实的。",
-            "points": [
-              {
-                "fr": "faire le constat",
-                "zh": "观察到，确认一个事实"
-              },
-              {
-                "fr": "prendre d’assaut",
-                "zh": "攻占；引申为蜂拥而至"
-              },
-              {
-                "fr": "au point que",
-                "zh": "以至于（引出结果）"
-              },
-              {
-                "fr": "à l’avance",
-                "zh": "提前"
-              }
-            ]
-          },
-          {
-            "fr": "L’âge de la flânerie est-il...",
-            "zh": "悠闲漫步的时代是否已经……",
-            "structureZh": "主谓倒装的疑问句，est-il 中 il 复指主语 L’âge de la flânerie。省略号表示句子在帖子中被截断，留下悬念。",
-            "points": [
-              {
-                "fr": "la flânerie",
-                "zh": "漫步，闲逛"
-              },
-              {
-                "fr": "L’âge de la flânerie est-il",
-                "zh": "疑问句中主语和动词倒装（est-il），并用连字符连接"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2134378732735656380",
-      "url": "https://x.com/franceinfo/status/2134378732735656380",
-      "author": "franceinfo",
-      "postedAt": "2026-12-19T20:01:59Z",
-      "excerpt": "Longtemps incontournable puis délaissé, le roman-photo revient sur le devant de la scène et s’invite à nouveau dans les rayons des librairies. Un petit goût de nostalgie, une touche de kitsch assumée et de nouvelles façons de lire ces histoires. Et vous, vous êtes nostalgique au point d’y replonger ? #RomanPhoto #Nostalgie #Vintage",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "曾风靡一时后被冷落的照片小说重回书店货架，带着怀旧气息、刻意的俗气风格和新的阅读方式。",
-      "summaryEn": "Once hugely popular then abandoned, the photo-novel is back on bookshop shelves, with nostalgia, deliberate kitsch and new ways of reading.",
-      "vocab": [
-        {
-          "fr": "incontournable",
-          "zh": "绕不开的，必看的",
-          "en": "unavoidable, must-see"
-        },
-        {
-          "fr": "délaissé",
-          "zh": "被冷落的",
-          "en": "abandoned, neglected"
-        },
-        {
-          "fr": "revenir sur le devant de la scène",
-          "zh": "重新回到台前",
-          "en": "to come back into the spotlight"
-        },
-        {
-          "fr": "un rayon",
-          "zh": "（书店的）书架区",
-          "en": "shelf, section"
-        },
-        {
-          "fr": "replonger",
-          "zh": "重新投入",
-          "en": "to dive back in"
-        }
-      ],
-      "question": {
-        "prompt": "Que demande la fin du texte aux lecteurs ?",
-        "choices": [
-          "S'ils veulent acheter une librairie",
-          "S'ils sont nostalgiques au point de replonger dans le roman-photo",
-          "S'ils préfèrent la bande dessinée",
-          "S'ils lisent en anglais"
+          "La viande rouge, les produits laitiers et le sucre.",
+          "Des légumineuses, des fruits à coque et pas de viande rouge.",
+          "Uniquement des jus de fruits et des céréales raffinées.",
+          "Du poisson cru, du fromage et du café."
         ],
         "answerIndex": 1,
-        "explanationZh": "结尾问“vous êtes nostalgique au point d’y replonger ?”，即是否怀旧到想重新读照片小说。"
+        "explanationZh": "开头第一句即指出 trio gagnant（最佳组合）是 Des légumineuses, des fruits à coque, pas de viande rouge。"
       },
       "explain": {
-        "styleZh": "文化报道的社交媒体导语：先交代兴衰背景，再用名词短语列举回归的特点，最后用问句与读者互动。",
+        "styleZh": "科学杂志健康短讯：用新闻条件式转述研究结论，谨慎表达尚未绝对证实的发现，末尾用轻松问句互动。",
         "sentences": [
           {
-            "fr": "Longtemps incontournable puis délaissé, le roman-photo revient sur le devant de la scène et s’invite à nouveau dans les rayons des librairies.",
-            "zh": "照片小说曾长期必不可少，后来被冷落，如今重新回到台前，再次出现在书店的书架上。",
-            "structureZh": "主干是 le roman-photo revient sur le devant de la scène et s’invite ...（现在时表示当前的回归）。句首 Longtemps incontournable puis délaissé 是分词和形容词构成的插入语，交代主语过去的经历。",
+            "fr": "Des légumineuses, des fruits à coque, pas de viande rouge… Ce serait le trio gagnant, selon une méta-étude internationale.",
+            "zh": "豆类、坚果、不吃红肉……根据一项国际荟萃研究，这可能是最佳组合。",
+            "structureZh": "前半句列举三项饮食要素；后半句用 Ce serait（être 的条件式现在时）引出“新闻条件式”，表示转述研究结果且保持科学谨慎；selon 引出消息来源。",
             "points": [
               {
-                "fr": "incontournable",
-                "zh": "绕不开的，必看的"
+                "fr": "les légumineuses",
+                "zh": "豆类（如扁豆、鹰嘴豆等）"
               },
               {
-                "fr": "revenir sur le devant de la scène",
-                "zh": "重新回到台前，再度受到关注"
+                "fr": "les fruits à coque",
+                "zh": "坚果（核桃、杏仁等带硬壳果实）"
               },
               {
-                "fr": "s’inviter",
-                "zh": "不请自来；这里指再次出现在某处"
+                "fr": "ce serait（条件式表转述）",
+                "zh": "据称可能是……（新闻法语常用条件式表未最终定论）"
+              },
+              {
+                "fr": "selon + source",
+                "zh": "根据……（引出研究或消息来源）"
               }
             ]
           },
           {
-            "fr": "Un petit goût de nostalgie, une touche de kitsch assumée et de nouvelles façons de lire ces histoires.",
-            "zh": "一点怀旧的味道，一抹坦然承认的俗气，以及阅读这些故事的新方式。",
-            "structureZh": "三个名词短语并列的无动词句，补充说明回归的特点。assumée 是过去分词作形容词，与阴性的 touche 配合。",
+            "fr": "Avec des fruits et légumes en plus, cette assiette rallongerait l'espérance de vie.",
+            "zh": "如果再加上水果和蔬菜，这样的饮食搭配或能延长预期寿命。",
+            "structureZh": "Avec... en plus 隐含条件含义（相当于 si on ajoute...），主句动词 rallongerait 继续使用条件式现在时，既呼应隐含条件又体现研究推测语气。",
             "points": [
               {
-                "fr": "une touche de",
-                "zh": "一点，一抹"
+                "fr": "en plus",
+                "zh": "另外、再加上"
               },
               {
-                "fr": "assumée",
-                "zh": "被坦然接受的，不掩饰的"
+                "fr": "rallonger qch",
+                "zh": "延长某物（此处条件式 rallongerait 表示“可能会延长”）"
               },
               {
-                "fr": "la nostalgie",
-                "zh": "怀旧"
+                "fr": "l'espérance de vie",
+                "zh": "预期寿命（健康与社会类高频词）"
               }
             ]
           },
           {
-            "fr": "Et vous, vous êtes nostalgique au point d’y replonger ?",
-            "zh": "那么您呢，您会怀旧到想重新沉浸其中吗？",
-            "structureZh": "疑问句，靠语调提问，语序不变，语气口语化。Et vous 用来称呼读者；au point de + 不定式表示程度；y 代替 dans le roman-photo。",
+            "fr": "Une bonne résolution pour 2027 ?",
+            "zh": "要不要把它当作2027年的好决心？",
+            "structureZh": "省略式疑问句（完整可理解为 Est-ce une bonne résolution pour 2027 ?），拉近与读者距离。",
             "points": [
               {
-                "fr": "au point de + infinitif",
-                "zh": "到了……的程度"
-              },
-              {
-                "fr": "replonger",
-                "zh": "再次跳入，重新投入"
-              }
-            ]
-          },
-          {
-            "fr": "#RomanPhoto #Nostalgie #Vintage",
-            "zh": "话题标签：照片小说、怀旧、复古。",
-            "structureZh": "三个话题标签并列，没有谓语，用来标注帖子主题。",
-            "points": [
-              {
-                "fr": "#Vintage",
-                "zh": "话题标签，vintage 指复古风格"
+                "fr": "une bonne résolution",
+                "zh": "新年决心、好打算"
               }
             ]
           }
@@ -802,78 +763,90 @@
       }
     },
     {
-      "postId": "2134363350264119497",
-      "url": "https://x.com/franceinfo/status/2134363350264119497",
-      "author": "franceinfo",
-      "postedAt": "2026-12-19T19:00:51Z",
-      "excerpt": "L’écrivain et aventurier Sylvain Tesson raconte sa fascination pour les stacks, ces piliers de la mer qu’il escalade pour se sentir libre.\n\n#franceinfoRF #stack #nature #tesson",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "作家兼探险家西尔万·泰松讲述他对海蚀柱的着迷：他攀登这些矗立海中的石柱，以感受自由。",
-      "summaryEn": "Writer and adventurer Sylvain Tesson talks about his fascination with stacks, the sea pillars he climbs to feel free.",
+      "postId": "2134986218962382852",
+      "url": "https://x.com/Sciences_Avenir/status/2134986218962382852",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-21T12:15:55Z",
+      "excerpt": "Fusionner la matière de sorte qu'elle libère plus d'énergie qu'on ne lui en a apporté. C'est la première condition pour exploiter une source d'énergie quasi inépuisable à l'échelle de l'humanité.",
+      "level": "C1",
+      "topic": "actualité",
+      "summaryZh": "《科学与未来》科普核聚变核心门槛：让物质聚变释放出多于输入的能量，这是人类开发近乎取之不尽能源的首要条件。",
+      "summaryEn": "Sciences et Avenir explains that making matter fuse to release more energy than was put in is the first condition for harnessing a nearly inexhaustible energy source for humanity.",
       "vocab": [
         {
-          "fr": "un aventurier",
-          "zh": "探险家",
-          "en": "adventurer"
+          "fr": "fusionner qch",
+          "zh": "使聚变，融合",
+          "en": "to fuse"
         },
         {
-          "fr": "la fascination",
-          "zh": "着迷",
-          "en": "fascination"
+          "fr": "de sorte que + subj.",
+          "zh": "以便，使得",
+          "en": "so that"
         },
         {
-          "fr": "un pilier",
-          "zh": "柱子",
-          "en": "pillar"
+          "fr": "exploiter une source d'énergie",
+          "zh": "开发利用能源",
+          "en": "to harness an energy source"
         },
         {
-          "fr": "escalader",
-          "zh": "攀登",
-          "en": "to climb"
+          "fr": "inépuisable",
+          "zh": "取之不尽的，无穷的",
+          "en": "inexhaustible"
         }
       ],
       "question": {
-        "prompt": "Pourquoi Sylvain Tesson escalade-t-il les stacks ?",
+        "prompt": "Quelle est la première condition pour exploiter cette source d'énergie quasi inépuisable ?",
         "choices": [
-          "Pour se sentir libre",
-          "Pour chercher des fossiles",
-          "Pour installer des phares",
-          "Pour fuir la ville"
+          "Supprimer entièrement l'apport initial d'énergie.",
+          "Remplacer la matière par des combustibles fossiles.",
+          "Obtenir plus d'énergie libérée que celle apportée lors de la fusion.",
+          "Limiter la production d'énergie à un seul laboratoire."
         ],
-        "answerIndex": 0,
-        "explanationZh": "原文说他攀登这些海中石柱“pour se sentir libre”，即为了感受自由。"
+        "answerIndex": 2,
+        "explanationZh": "第一句说明首要条件是让聚变释放的能量多于输入的能量（libère plus d'énergie qu'on ne lui en a apporté）。"
       },
       "explain": {
-        "styleZh": "电视节目预告式短讯：一句话介绍人物、对象和动机，后面附话题标签。",
+        "styleZh": "科普导语：两句话精准定义核聚变“能量净增益”条件，包含目的状语从句、赘词 ne 以及双代词 lui en。",
         "sentences": [
           {
-            "fr": "L’écrivain et aventurier Sylvain Tesson raconte sa fascination pour les stacks, ces piliers de la mer qu’il escalade pour se sentir libre.",
-            "zh": "作家兼探险家西尔万·泰松讲述他对海蚀柱的着迷，他攀登这些矗立在海中的石柱，为的是感受自由。",
-            "structureZh": "主干是 Sylvain Tesson raconte sa fascination（现在时）。L’écrivain et aventurier 是同位语，介绍身份；ces piliers de la mer 是 stacks 的同位语；qu’il escalade 是关系从句；pour se sentir libre 表示目的。",
+            "fr": "Fusionner la matière de sorte qu'elle libère plus d'énergie qu'on ne lui en a apporté.",
+            "zh": "使物质发生聚变，以便它释放出比人们输入给它的更多的能量。",
+            "structureZh": "不定式短语作标题式独立句；de sorte que 引导目的状语从句（用虚拟式 libère，elle 指代 la matière）；plus... que... 比较从句中出现雅语“赘词 ne”（无否定意义），lui 指代 la matière，en 指代 de l'énergie。",
             "points": [
               {
-                "fr": "la fascination pour",
-                "zh": "对……的着迷"
+                "fr": "fusionner la matière",
+                "zh": "使物质聚变"
               },
               {
-                "fr": "escalader",
-                "zh": "攀登"
+                "fr": "de sorte que + subj.",
+                "zh": "以便、为了使（表目的时后接虚拟式）"
               },
               {
-                "fr": "pour + infinitif",
-                "zh": "为了……（表示目的）"
+                "fr": "plus ... qu'on ne ...（赘词 ne）",
+                "zh": "比……更……（正式书面语比较从句中的赘词 ne，不表否定）"
+              },
+              {
+                "fr": "apporter qch à qch",
+                "zh": "向某物输入/提供某物（此处用双代词 lui en 代替）"
               }
             ]
           },
           {
-            "fr": "#franceinfoRF #stack #nature #tesson",
-            "zh": "话题标签：节目名、海蚀柱、自然、泰松。",
-            "structureZh": "四个话题标签并列，没有谓语，用来标注节目和主题。",
+            "fr": "C'est la première condition pour exploiter une source d'énergie quasi inépuisable à l'échelle de l'humanité.",
+            "zh": "这是在人类尺度上开发利用一种近乎取之不尽的能源的首要条件。",
+            "structureZh": "C'est... pour + inf. 结构总结前句内容（C' 指代整个前句的聚变净增益）；quasi 是副词，修饰形容词 inépuisable；à l'échelle de... 表示“在……的尺度/范围内”。",
             "points": [
               {
-                "fr": "#nature",
-                "zh": "话题标签，nature 意为自然"
+                "fr": "exploiter une source d'énergie",
+                "zh": "开发利用能源"
+              },
+              {
+                "fr": "quasi inépuisable",
+                "zh": "几乎取之不尽的（quasi 为书面常用副词，意为“几乎”）"
+              },
+              {
+                "fr": "à l'échelle de + nom",
+                "zh": "在……的尺度上、就……范围而言"
               }
             ]
           }
@@ -881,86 +854,97 @@
       }
     },
     {
-      "postId": "2134348378465005920",
-      "url": "https://x.com/tv5mondeinfo/status/2134348378465005920",
-      "author": "tv5mondeinfo",
-      "postedAt": "2026-12-19T18:01:22Z",
-      "excerpt": "Direction le sud du Maroc où vient de se dérouler le festival Zamane dédié aux musiques nées dans le Sahara . La musique comme élan pour valoriser un territoire isolé, et ses talents !",
+      "postId": "2134317948353318941",
+      "url": "https://x.com/StatCan_fra/status/2134317948353318941",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-19T16:00:27Z",
+      "excerpt": "Cela fait 25 ans que « Le Seigneur des anneaux : La Communauté de l’anneau » prenait l’affiche au cinéma. La route continue, et les données suivent leur chemin. Poursuivez votre aventure et découvrez encore plus de données.",
       "level": "B1",
       "topic": "culture",
-      "summaryZh": "镜头转向摩洛哥南部刚刚举行的Zamane音乐节，该音乐节聚焦撒哈拉音乐，以音乐为动力彰显这片偏远土地及其人才。",
-      "summaryEn": "The post heads to southern Morocco for the Zamane festival dedicated to music born in the Sahara, using music to showcase an isolated region and its talent.",
+      "summaryZh": "加拿大统计局借《指环王：护戒使者》上映25周年之际，邀请公众继续探索更多统计数据。",
+      "summaryEn": "Statistics Canada marks 25 years since The Lord of the Rings: The Fellowship of the Ring hit theaters, inviting readers to keep exploring more data.",
       "vocab": [
         {
-          "fr": "se dérouler",
-          "zh": "举行，进行",
-          "en": "to take place"
+          "fr": "cela fait ... que",
+          "zh": "已经有……（时间）了",
+          "en": "it has been ... since"
         },
         {
-          "fr": "dédié à",
-          "zh": "专门用于，献给",
-          "en": "dedicated to"
+          "fr": "prendre l'affiche",
+          "zh": "（电影）上映（魁北克/加拿大常用）",
+          "en": "to open in theaters / hit the big screen"
         },
         {
-          "fr": "un élan",
-          "zh": "动力，冲劲",
-          "en": "driving force"
+          "fr": "suivre son chemin",
+          "zh": "继续前行，沿路前进",
+          "en": "to continue on one's way"
         },
         {
-          "fr": "valoriser",
-          "zh": "凸显价值，彰显",
-          "en": "to showcase, to promote"
+          "fr": "poursuivre une aventure",
+          "zh": "继续冒险/旅程",
+          "en": "to continue an adventure"
         }
       ],
       "question": {
-        "prompt": "À quoi est dédié le festival Zamane ?",
+        "prompt": "Quel anniversaire Statistique Canada souligne-t-il dans cette publication ?",
         "choices": [
-          "Au cinéma",
-          "Aux musiques nées dans le Sahara",
-          "À la cuisine marocaine",
-          "À la littérature"
+          "Les 50 ans de la création de Statistique Canada.",
+          "Les 25 ans de la sortie au cinéma du premier film du Seigneur des anneaux.",
+          "Les 10 ans de l'ouverture d'un nouveau cinéma à Ottawa.",
+          "Les 25 ans de la publication du dernier recensement canadien."
         ],
         "answerIndex": 1,
-        "explanationZh": "原文说该音乐节“dédié aux musiques nées dans le Sahara”。"
+        "explanationZh": "第一句指出《指环王：护戒使者》在影院上映已有25年（Cela fait 25 ans que... prenait l'affiche au cinéma）。"
       },
       "explain": {
-        "styleZh": "电视报道的导语：先交代地点和活动，再用一个无动词的名词句点明主题。",
+        "styleZh": "加拿大统计局趣味文化联动帖：借经典电影25周年纪念，融入加拿大法语地道表达“prendre l'affiche”。",
         "sentences": [
           {
-            "fr": "Direction le sud du Maroc où vient de se dérouler le festival Zamane dédié aux musiques nées dans le Sahara .",
-            "zh": "镜头转向摩洛哥南部，那里刚刚举办了以撒哈拉音乐为主题的Zamane音乐节。",
-            "structureZh": "Direction ... 是新闻用语，省略动词，意为“前往”。où 引导关系从句，修饰 le sud du Maroc；vient de se dérouler 是最近过去时（venir de + 不定式）；dédié 和 nées 是过去分词作定语。",
+            "fr": "Cela fait 25 ans que « Le Seigneur des anneaux : La Communauté de l’anneau » prenait l’affiche au cinéma.",
+            "zh": "《指环王：护戒使者》在电影院上映至今已经25年了。",
+            "structureZh": "主干是 Cela fait 25 ans que...（距离某事发生已经25年了）。从句谓语 prenait l'affiche 使用未完成过去时（加拿大新闻常见回顾用法），prendre l'affiche 是魁北克及加拿大法语表示“电影上映”的地道表达。",
             "points": [
               {
-                "fr": "vient de se dérouler",
-                "zh": "刚刚举行：venir de + 不定式表示最近过去"
+                "fr": "cela fait + durée + que",
+                "zh": "……已经有多久了（等同于 il y a ... que）"
               },
               {
-                "fr": "se dérouler",
-                "zh": "举行，进行"
+                "fr": "prendre l'affiche",
+                "zh": "（电影、演出）上映、上演（加拿大法语高频表达）"
               },
               {
-                "fr": "dédié à",
-                "zh": "专门用于，献给"
+                "fr": "un anneau",
+                "zh": "戒指、环（复数不规则加 x：anneaux）"
               }
             ]
           },
           {
-            "fr": "La musique comme élan pour valoriser un territoire isolé, et ses talents !",
-            "zh": "音乐成为一种动力，用来彰显一片偏远的土地及其人才！",
-            "structureZh": "无动词的名词句，comme 表示“作为”；pour valoriser 是不定式目的状语；感叹号加强赞赏语气。",
+            "fr": "La route continue, et les données suivent leur chemin.",
+            "zh": "旅程仍在继续，数据也沿着自己的道路前行。",
+            "structureZh": "两个由 et 连接的并列简单句，均用直陈式现在时（continue, suivent），借用《指环王》中的“旅程”意象比喻统计数据的持续更新。",
             "points": [
               {
-                "fr": "un élan",
-                "zh": "冲劲，动力"
+                "fr": "suivre son chemin",
+                "zh": "继续走自己的路、持续推进（suivre 第三人称复数为 suivent）"
               },
               {
-                "fr": "valoriser",
-                "zh": "使增值，彰显价值"
+                "fr": "les données",
+                "zh": "数据（阴性复数，常见于统计与科技语境）"
+              }
+            ]
+          },
+          {
+            "fr": "Poursuivez votre aventure et découvrez encore plus de données.",
+            "zh": "继续您的探索之旅，发现更多数据吧。",
+            "structureZh": "两个命令式动词 Poursuivez 和 découvrez 并列，直接号召读者点击探索；encore plus de + 名词表示“甚至更多的……”。",
+            "points": [
+              {
+                "fr": "poursuivre qch",
+                "zh": "继续进行某事（不要误解为“追捕”）"
               },
               {
-                "fr": "isolé",
-                "zh": "孤立的，偏远的"
+                "fr": "encore plus de + nom",
+                "zh": "更多……"
               }
             ]
           }
@@ -968,82 +952,402 @@
       }
     },
     {
-      "postId": "2133981846102741172",
-      "url": "https://x.com/tv5mondeinfo/status/2133981846102741172",
-      "author": "tv5mondeinfo",
-      "postedAt": "2026-12-18T17:44:54Z",
-      "excerpt": "Cette année 2026  était celle du centenaire de Claude Monet. Le célèbre peintre impressionniste, pendant 3 ans, a eu une passion dévorante... pour une cathédrale.",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "2026年是克劳德·莫奈逝世一百周年。这位著名的印象派画家曾在三年间对一座大教堂怀有强烈的痴迷。",
-      "summaryEn": "2026 marked the centenary of Claude Monet. For three years, the famous Impressionist painter had a consuming passion for a cathedral.",
+      "postId": "2134986038938390999",
+      "url": "https://x.com/franceinfo/status/2134986038938390999",
+      "author": "franceinfo",
+      "postedAt": "2026-12-21T12:15:12Z",
+      "excerpt": "A quelques jours des retrouvailles en famille, gare aux virus : grippe, Covid ou encore bronchiolite... Les médecins sont débordés, et les urgences sous tension.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "节日家庭团聚前夕，法国流感、新冠与细支气管炎齐发，诊所和急诊室承受巨大压力，医生呼吁重拾防护习惯。",
+      "summaryEn": "Ahead of holiday family gatherings, flu, Covid, and bronchiolitis are overwhelming French doctors and ERs, prompting reminders of basic precautions.",
       "vocab": [
         {
-          "fr": "le centenaire",
-          "zh": "一百周年",
-          "en": "centenary"
+          "fr": "être débordé",
+          "zh": "忙得不可开交，不堪重负",
+          "en": "to be overwhelmed"
         },
         {
-          "fr": "un peintre",
-          "zh": "画家",
-          "en": "painter"
+          "fr": "un généraliste",
+          "zh": "全科医生",
+          "en": "a general practitioner (GP)"
         },
         {
-          "fr": "impressionniste",
-          "zh": "印象派的",
-          "en": "Impressionist"
+          "fr": "les gestes barrières",
+          "zh": "防疫防护措施",
+          "en": "preventive hygiene measures"
         },
         {
-          "fr": "une passion dévorante",
-          "zh": "强烈的痴迷",
-          "en": "a consuming passion"
+          "fr": "un brancard",
+          "zh": "担架床",
+          "en": "a stretcher / gurney"
+        },
+        {
+          "fr": "renforcer les effectifs",
+          "zh": "增派人手",
+          "en": "to reinforce staffing"
         }
       ],
       "question": {
-        "prompt": "Pour quoi Monet a-t-il eu une passion dévorante pendant 3 ans ?",
+        "prompt": "Selon ce reportage, quelle mesure de nombreux hôpitaux ont-ils prise face aux épidémies hivernales ?",
         "choices": [
-          "Pour les jardins",
-          "Pour une cathédrale",
-          "Pour les portraits",
-          "Pour la mer"
+          "Ils ont fermé leurs services d'urgence pendant les fêtes.",
+          "Ils ont rendu le port du masque obligatoire.",
+          "Ils ont interdit l'accès aux médecins généralistes.",
+          "Ils ont supprimé les consultations pour les enfants."
         ],
         "answerIndex": 1,
-        "explanationZh": "原文说他“a eu une passion dévorante... pour une cathédrale”。"
+        "explanationZh": "报道中提到，许多医院已强制要求佩戴口罩（ont rendu le port du masque obligatoire），并可能由医学生增援。"
       },
       "explain": {
-        "styleZh": "艺术报道的导语：先点明纪念年份，再用省略号制造停顿，引出令人意外的对象。",
+        "styleZh": "电视新闻导语：用警示短语 gare à 引出冬季多种病毒并行的现状，再以简短并列句点明医疗系统承压。",
         "sentences": [
           {
-            "fr": "Cette année 2026  était celle du centenaire de Claude Monet.",
-            "zh": "2026年是克劳德·莫奈的百年纪念之年。",
-            "structureZh": "主干是 Cette année 2026 était celle du centenaire（未完成过去时，把这一年作为背景来介绍）。celle 是指示代词，代替 année，避免重复。",
+            "fr": "A quelques jours des retrouvailles en famille, gare aux virus : grippe, Covid ou encore bronchiolite...",
+            "zh": "距离家庭团聚还有几天，谨防病毒：流感、新冠，还有细支气管炎……",
+            "structureZh": "À quelques jours de... 作时间状语；主干是感叹警示句 gare aux virus（aux = à + les），省略动词；冒号后列举三种冬季常见病毒，ou encore 表示“或者还有”。",
             "points": [
               {
-                "fr": "celle",
-                "zh": "指示代词，代替阴性名词，这里指“那一年”"
+                "fr": "à quelques jours de + nom",
+                "zh": "在距离……还有几天之际"
               },
               {
-                "fr": "le centenaire",
-                "zh": "一百周年纪念"
+                "fr": "les retrouvailles",
+                "zh": "重逢、团聚（常用复数）"
+              },
+              {
+                "fr": "gare à + nom",
+                "zh": "小心、当心某事（新闻标题高频警示语）"
               }
             ]
           },
           {
-            "fr": "Le célèbre peintre impressionniste, pendant 3 ans, a eu une passion dévorante... pour une cathédrale.",
-            "zh": "这位著名的印象派画家，在三年间对一座大教堂怀有强烈的痴迷。",
-            "structureZh": "主干是 Le célèbre peintre impressionniste a eu une passion dévorante（复合过去时，表示过去一段时间内的经历）。pendant 3 ans 插入主语和谓语之间，表示持续时间；省略号制造悬念，pour une cathédrale 最后揭晓对象。",
+            "fr": "Les médecins sont débordés, et les urgences sous tension.",
+            "zh": "医生们不堪重负，急诊室也处于高度紧张状态。",
+            "structureZh": "两个并列分句：前句主系表 Les médecins sont débordés；后句承前省略系动词 sont（完整为 les urgences sont sous tension），节奏紧凑。",
             "points": [
               {
-                "fr": "une passion dévorante",
-                "zh": "强烈的、吞噬人心的痴迷"
+                "fr": "être débordé",
+                "zh": "忙得不可开交、应接不暇"
               },
               {
-                "fr": "pendant + durée",
-                "zh": "在……期间，表示持续的时间"
+                "fr": "sous tension",
+                "zh": "处于紧张/承压状态（新闻常用医疗与社会表达）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133613320456273929",
+      "url": "https://x.com/tv5mondeinfo/status/2133613320456273929",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-17T17:20:30Z",
+      "excerpt": "Ce serait une révolution ! Au Royaume-Uni, Andy Burnham veut en finir avec la Chambre des Lords. Le 1er ministre britannique annonce un projet de loi visant à là remplacer.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "英国首相安迪·伯纳姆宣布法案，计划废除任命制的上议院，改设由间接选举产生的“民族与地区参议院”。",
+      "summaryEn": "UK Prime Minister Andy Burnham announces a bill to abolish the appointed House of Lords and replace it with an indirectly elected Senate of Nations and Regions.",
+      "vocab": [
+        {
+          "fr": "en finir avec qch",
+          "zh": "彻底结束某事，废除某事",
+          "en": "to put an end to / do away with"
+        },
+        {
+          "fr": "un projet de loi",
+          "zh": "法律草案，法案",
+          "en": "a bill (draft law)"
+        },
+        {
+          "fr": "un plafond",
+          "zh": "上限，封顶",
+          "en": "a cap / ceiling"
+        },
+        {
+          "fr": "siéger de droit",
+          "zh": "当然任职，依法拥有席位",
+          "en": "to sit ex officio / by right"
+        },
+        {
+          "fr": "la suprématie",
+          "zh": "至高地位，主导权",
+          "en": "supremacy"
+        }
+      ],
+      "question": {
+        "prompt": "Par quelle institution le premier ministre britannique souhaite-t-il remplacer la Chambre des lords ?",
+        "choices": [
+          "Par une cour constitutionnelle nommée par le palais de Buckingham.",
+          "Par une assemblée unique fusionnée avec la Chambre des communes.",
+          "Par un sénat des nations et des régions élu indirectement.",
+          "Par un conseil composé uniquement d'anciens professeurs."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "记者解释说，伯纳姆希望用间接选举产生的“民族与地区参议院”（un sénat des nations et des régions）取代上议院。"
+      },
+      "explain": {
+        "styleZh": "国际新闻快讯：先以条件式引出轰动效应，再用现在时说明英国首相废除并取代上议院的立法动向。",
+        "sentences": [
+          {
+            "fr": "Ce serait une révolution !",
+            "zh": "这将是一场革命！",
+            "structureZh": "主语 Ce 指代后文提到的改革计划；serait 是 être 的条件式现在时，表示假设或尚未成为现实的重大影响。",
+            "points": [
+              {
+                "fr": "ce serait（条件式表假设）",
+                "zh": "这将会是……（用于尚未落地的改革或设想）"
+              }
+            ]
+          },
+          {
+            "fr": "Au Royaume-Uni, Andy Burnham veut en finir avec la Chambre des Lords.",
+            "zh": "在英国，安迪·伯纳姆希望彻底废除上议院。",
+            "structureZh": "地点状语 Au Royaume-Uni（au = à + le）置于句首；主干 Andy Burnham veut en finir avec...，固定动词短语 en finir avec 表示“彻底结束/解决”。",
+            "points": [
+              {
+                "fr": "en finir avec qch",
+                "zh": "彻底结束、废除某事（代词 en 已固化在短语中）"
               },
               {
-                "fr": "impressionniste",
-                "zh": "印象派的"
+                "fr": "la Chambre des Lords",
+                "zh": "英国上议院"
+              }
+            ]
+          },
+          {
+            "fr": "Le 1er ministre britannique annonce un projet de loi visant à là remplacer.",
+            "zh": "英国首相宣布了一项旨在取代上议院的法律草案。",
+            "structureZh": "主干是 Le 1er ministre britannique annonce un projet de loi；现在分词短语 visant à la remplacer 作后置定语修饰 projet de loi（原帖将代词 la 误拼作带重音的 là，指代前句的 la Chambre des Lords）。",
+            "points": [
+              {
+                "fr": "un projet de loi",
+                "zh": "法律草案、法案（由政府提出）"
+              },
+              {
+                "fr": "viser à + inf. (visant à)",
+                "zh": "旨在做某事（现在分词 visant 常用于书面定语）"
+              },
+              {
+                "fr": "remplacer qch",
+                "zh": "取代、替代某物"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2133253578684834127",
+      "url": "https://x.com/tv5mondeinfo/status/2133253578684834127",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-16T17:31:01Z",
+      "excerpt": "Rien ne va plus entre l’Union européenne et le Comité International Olympique basé à Lausanne. Le différend porte sur la participation des athlètes russes à des compétitions en Europe. Explications de notre correspondant Paul Germain, au Parlement européen à Strasbourg.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "欧盟与国际奥委会就俄罗斯运动员参加欧洲赛事及2028年奥运会资格赛产生分歧，双方陷入僵局。",
+      "summaryEn": "Tensions rise between the EU and the Lausanne-based IOC over Russian athletes competing in Europe and qualifying for the 2028 Olympics.",
+      "vocab": [
+        {
+          "fr": "un différend",
+          "zh": "分歧，争端",
+          "en": "a dispute / disagreement"
+        },
+        {
+          "fr": "un bras de fer",
+          "zh": "较量，僵持",
+          "en": "a standoff / tug-of-war"
+        },
+        {
+          "fr": "assouplir les règles",
+          "zh": "放宽规定",
+          "en": "to relax the rules"
+        },
+        {
+          "fr": "sous bannière neutre",
+          "zh": "以中立身份",
+          "en": "under a neutral banner"
+        },
+        {
+          "fr": "une ingérence politique",
+          "zh": "政治干预",
+          "en": "political interference"
+        }
+      ],
+      "question": {
+        "prompt": "Sur quel point l'Union européenne et le Comité international olympique s'opposent-ils ?",
+        "choices": [
+          "Sur le choix de la ville hôte des Jeux olympiques de 2028.",
+          "Sur le financement du Parlement européen à Strasbourg.",
+          "Sur le déménagement du siège du CIO hors de Suisse.",
+          "Sur la participation des équipes russes aux compétitions en Europe."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "报道指出，欧盟维持禁止俄罗斯国家队参加欧洲赛事的立场，而国际奥委会放宽规定允许其参加2028年奥运资格赛，双方因此产生分歧。"
+      },
+      "explain": {
+        "styleZh": "电视新闻连线导语：先用习语点明双方关系恶化，再概括争端核心，最后引出驻欧洲议会记者的现场解读。",
+        "sentences": [
+          {
+            "fr": "Rien ne va plus entre l’Union européenne et le Comité International Olympique basé à Lausanne.",
+            "zh": "欧盟与总部位于洛桑的国际奥委会之间关系彻底恶化。",
+            "structureZh": "固定表达 Rien ne va plus（情况彻底糟透了/关系破裂）作主句；entre... et... 点明双方；过去分词短语 basé à Lausanne 修饰国际奥委会。",
+            "points": [
+              {
+                "fr": "rien ne va plus",
+                "zh": "一切都糟透了、关系彻底恶化（新闻高频习语）"
+              },
+              {
+                "fr": "basé à + lieu",
+                "zh": "总部设在某地、驻扎在某地"
+              }
+            ]
+          },
+          {
+            "fr": "Le différend porte sur la participation des athlètes russes à des compétitions en Europe.",
+            "zh": "分歧聚焦于俄罗斯运动员参加欧洲赛事的问题。",
+            "structureZh": "主干 Le différend porte sur...，porter sur 是书面高频动词短语，意为“涉及、围绕”；注意 différend（名词，分歧）与 différent（形容词，不同的）的拼写区分。",
+            "points": [
+              {
+                "fr": "un différend",
+                "zh": "分歧、争端（注意词尾是 d，不同于形容词 différent）"
+              },
+              {
+                "fr": "porter sur qch",
+                "zh": "涉及、围绕某主题"
+              },
+              {
+                "fr": "la participation à qch",
+                "zh": "参与某事（搭配介词 à）"
+              }
+            ]
+          },
+          {
+            "fr": "Explications de notre correspondant Paul Germain, au Parlement européen à Strasbourg.",
+            "zh": "以下是本台驻斯特拉斯堡欧洲议会记者保罗·热尔曼的解读。",
+            "structureZh": "新闻引语常见的无动词名词句（省略了 Voici les...），简洁自然地过渡到记者出镜报道。",
+            "points": [
+              {
+                "fr": "un correspondant",
+                "zh": "驻外记者、特派记者"
+              },
+              {
+                "fr": "une explication",
+                "zh": "解释、解读（复数常用于新闻导语）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2132868706510274800",
+      "url": "https://x.com/RFI/status/2132868706510274800",
+      "author": "RFI",
+      "postedAt": "2026-12-15T16:01:41Z",
+      "excerpt": "Retour sur les rings pour la championne olympique algérienne Imane Khelif. A l'occasion de son premier combat professionnel, elle affronte la Française Elsa Hemat ce mardi 15 décembre à Paris. Aujourd'hui, à 27 ans, Imane Khelif veut laisser les polémiques derrière elle. Elle ne retient que le positif de cette période.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "阿尔及利亚奥运拳击冠军伊曼·哈利夫在巴黎迎来职业首秀前接受RFI采访，表示只珍藏夺冠回忆并感谢祖国人民的支持。",
+      "summaryEn": "Ahead of her pro boxing debut in Paris, Algerian Olympic champion Imane Khelif tells RFI she keeps only positive Olympic memories and feels proud of Algeria's support.",
+      "vocab": [
+        {
+          "fr": "une polémique",
+          "zh": "争议，风波",
+          "en": "a controversy"
+        },
+        {
+          "fr": "souder qn",
+          "zh": "使团结，凝聚",
+          "en": "to unite / bring together"
+        },
+        {
+          "fr": "soutenir qn",
+          "zh": "支持某人",
+          "en": "to support someone"
+        },
+        {
+          "fr": "être fier de + inf.",
+          "zh": "为……感到自豪",
+          "en": "to be proud of"
+        }
+      ],
+      "question": {
+        "prompt": "Que choisit de retenir Imane Khelif de son expérience aux Jeux olympiques ?",
+        "choices": [
+          "Sa médaille olympique, sa bonne performance et le soutien du peuple algérien.",
+          "Son souhait d'arrêter définitivement la boxe professionnelle.",
+          "Les polémiques médiatiques qu'elle veut continuer à commenter.",
+          "Le regret de ne pas avoir combattu hors de Paris."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "她在采访中表示自己只保留美好回忆、奥运金牌、出色表现以及阿尔及利亚人民的支持。"
+      },
+      "explain": {
+        "styleZh": "体育人物采访导语：先用无动词句点出复出消息，再用现在时交代比赛时间地点与人物心态。",
+        "sentences": [
+          {
+            "fr": "Retour sur les rings pour la championne olympique algérienne Imane Khelif.",
+            "zh": "阿尔及利亚奥运冠军伊曼·哈利夫重返拳击台。",
+            "structureZh": "新闻标题式无动词名词句（省略了 C'est le...），突出核心事件 Retour sur les rings；pour 引出事件主角。",
+            "points": [
+              {
+                "fr": "le retour sur les rings",
+                "zh": "重返拳击赛场（ring 来自英语，指拳击台）"
+              },
+              {
+                "fr": "une championne olympique",
+                "zh": "奥运女冠军"
+              }
+            ]
+          },
+          {
+            "fr": "A l'occasion de son premier combat professionnel, elle affronte la Française Elsa Hemat ce mardi 15 décembre à Paris.",
+            "zh": "在她的首场职业比赛中，她于12月15日周二在巴黎迎战法国选手艾尔莎·埃马。",
+            "structureZh": "À l'occasion de... 作时间背景状语；主干 elle affronte... 用直陈式现在时报道赛事；ce mardi 15 décembre 与 à Paris 分别交代时间与地点。",
+            "points": [
+              {
+                "fr": "à l'occasion de + nom",
+                "zh": "值此……之际、在……场合"
+              },
+              {
+                "fr": "affronter qn",
+                "zh": "迎战、面对某对手"
+              }
+            ]
+          },
+          {
+            "fr": "Aujourd'hui, à 27 ans, Imane Khelif veut laisser les polémiques derrière elle.",
+            "zh": "如今27岁的伊曼·哈利夫希望将争议抛在脑后。",
+            "structureZh": "时间与年龄状语置于句首；主干 Imane Khelif veut laisser... derrière elle，其中 elle 是重读人称代词，指代主语自身。",
+            "points": [
+              {
+                "fr": "laisser qch derrière soi",
+                "zh": "将某事抛在脑后、翻篇"
+              },
+              {
+                "fr": "une polémique",
+                "zh": "争议、论战"
+              }
+            ]
+          },
+          {
+            "fr": "Elle ne retient que le positif de cette période.",
+            "zh": "对那段时期，她只记住积极的一面。",
+            "structureZh": "主干使用限定结构 ne... que...（仅仅、只），注意这不是否定句；形容词 positif 加定冠词 le 名词化，意为“积极的一面”。",
+            "points": [
+              {
+                "fr": "ne ... que (ne retient que)",
+                "zh": "只、仅仅（限定结构，非否定）"
+              },
+              {
+                "fr": "retenir qch (retient)",
+                "zh": "记住、铭记某事"
+              },
+              {
+                "fr": "le positif",
+                "zh": "积极的一面（形容词名词化用法）"
               }
             ]
           }
