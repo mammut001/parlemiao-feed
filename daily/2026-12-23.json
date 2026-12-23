@@ -1,0 +1,1375 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-23T12:43:46Z",
+  "items": [
+    {
+      "postId": "2135708861902487638",
+      "url": "https://x.com/franceinfo/status/2135708861902487638",
+      "author": "franceinfo",
+      "postedAt": "2026-12-23T12:07:26Z",
+      "excerpt": "Plus de 70 personnes ont été placées en quarantaine près de Bâle, en Suisse, après avoir été en contact avec des personnes atteintes de la rougeole. Des cas contacts ont également été signalés en France et en Allemagne.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "瑞士巴塞尔附近73人因接触麻疹患者被隔离，病例接触者还涉及法国和德国；麻疹传染性极强，世卫组织呼吁加快疫苗接种。",
+      "summaryEn": "Near Basel, Switzerland, 73 people were quarantined after contact with measles cases, with contacts also reported in France and Germany; authorities urge faster vaccination.",
+      "vocab": [
+        {
+          "fr": "la rougeole",
+          "zh": "麻疹",
+          "en": "measles"
+        },
+        {
+          "fr": "un cas contact",
+          "zh": "密切接触者",
+          "en": "contact case"
+        },
+        {
+          "fr": "contagieux, contagieuse",
+          "zh": "传染性的",
+          "en": "contagious"
+        },
+        {
+          "fr": "par voie aérienne",
+          "zh": "通过空气传播",
+          "en": "by air / airborne"
+        },
+        {
+          "fr": "la vaccination",
+          "zh": "疫苗接种",
+          "en": "vaccination"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de personnes ont été placées en quarantaine à Bâle ?",
+        "choices": [
+          "73",
+          "12",
+          "17",
+          "22"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "视频开头提到，在巴塞尔有73人被隔离。"
+      },
+      "explain": {
+        "styleZh": "公共卫生新闻简讯：两句均采用复合过去时被动语态，客观通报隔离措施与跨国接触者追踪进展。",
+        "sentences": [
+          {
+            "fr": "Plus de 70 personnes ont été placées en quarantaine près de Bâle, en Suisse, après avoir été en contact avec des personnes atteintes de la rougeole.",
+            "zh": "在瑞士巴塞尔附近，超过70人因与麻疹患者有过接触而被隔离。",
+            "structureZh": "主语 Plus de 70 personnes，谓语 ont été placées 是复合过去时被动语态（与阴性复数主语 personnes 配合）。après + 过去不定式（avoir été）表示“在……之后”，说明隔离发生在接触病例之后。atteintes de la rougeole 是过去分词短语修饰 des personnes。",
+            "points": [
+              {
+                "fr": "ont été placées en quarantaine",
+                "zh": "被置于隔离状态；复合过去时被动语态，placées 与 personnes 配合"
+              },
+              {
+                "fr": "après avoir été en contact avec",
+                "zh": "在接触过……之后；après 后接动词必须用过去不定式"
+              },
+              {
+                "fr": "atteintes de + maladie",
+                "zh": "患上某种疾病（atteindre 的过去分词，阴性复数 atteintes）"
+              },
+              {
+                "fr": "la rougeole",
+                "zh": "麻疹（公共卫生高频词汇）"
+              }
+            ]
+          },
+          {
+            "fr": "Des cas contacts ont également été signalés en France et en Allemagne.",
+            "zh": "法国和德国也报告了密切接触者病例。",
+            "structureZh": "主语 Des cas contacts，谓语 ont été signalés 为复合过去时被动语态（signalés 与阳性复数主语配合），副词 également（也、同样）插在助动词 ont 和 été 之间。en France et en Allemagne 表地点（阴性国名用 en）。",
+            "points": [
+              {
+                "fr": "des cas contacts",
+                "zh": "密切接触者（疫情与公卫报道常用术语）"
+              },
+              {
+                "fr": "ont également été signalés",
+                "zh": "也已被报告；副词 également 位于助动词后"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135616394557366282",
+      "url": "https://x.com/tv5mondeinfo/status/2135616394557366282",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-23T06:00:00Z",
+      "excerpt": "Comment transformer un plat du terroir en plat de gala, et un apprenti en professionnel de la gastronomie en une semaine ? C'est le pari relevé par une vingtaine de jeunes restaurateurs camerounais, lors de la première édition de La Grande Table de Yaoundé. Une initiative portée par la sommelière Marie-Louise Ticki Etonde.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "在雅温得首届“La Grande Table”活动中，二十来名喀麦隆青年厨师在一周内学习将本地菜肴提升为晚宴佳肴，并掌握侍酒与餐桌礼仪。",
+      "summaryEn": "At the first Grande Table de Yaoundé, about twenty young Cameroonian restaurateurs learned in one week to turn local dishes into gala fare and master wine service and table etiquette.",
+      "vocab": [
+        {
+          "fr": "un plat du terroir",
+          "zh": "地方特色菜、乡土菜",
+          "en": "a local / regional dish"
+        },
+        {
+          "fr": "revisiter (un plat)",
+          "zh": "重新演绎（一道菜）",
+          "en": "to reinterpret (a dish)"
+        },
+        {
+          "fr": "la sommellerie",
+          "zh": "侍酒、品酒服务",
+          "en": "wine service / sommelier work"
+        },
+        {
+          "fr": "l'art de la table",
+          "zh": "餐桌礼仪与摆台艺术",
+          "en": "table etiquette / table art"
+        },
+        {
+          "fr": "l'accord mets-vins",
+          "zh": "菜肴与葡萄酒的搭配",
+          "en": "food and wine pairing"
+        },
+        {
+          "fr": "un convive",
+          "zh": "宾客、同席用餐者",
+          "en": "a guest / diner"
+        }
+      ],
+      "question": {
+        "prompt": "Avec quel vin le koki se marie-t-il mieux, selon ce que découvre l'invité ?",
+        "choices": [
+          "Avec du vin rouge",
+          "Avec du vin blanc",
+          "Avec du vin rosé",
+          "Avec du champagne"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "受访者说，他当晚发现科基豆饼与白葡萄酒更搭配。"
+      },
+      "explain": {
+        "styleZh": "文化美食报道导语：先以反问式提问抛出挑战，再用“C'est le pari relevé par...”引出主角和发起人。",
+        "sentences": [
+          {
+            "fr": "Comment transformer un plat du terroir en plat de gala, et un apprenti en professionnel de la gastronomie en une semaine ?",
+            "zh": "如何在一周内把一道地方土菜变成晚宴佳肴，把一名学徒培养成美食专业人士？",
+            "structureZh": "这是一个以疑问副词 Comment + 不定式 transformer 构成的设问句（表示“如何做到……”）。并列两组 transformer A en B 结构（第二组省略了重复的 transformer），句末 en une semaine 表示完成转变所需的时长。",
+            "points": [
+              {
+                "fr": "transformer qch en qch",
+                "zh": "把某物转变为另一物；后接名词通常不加冠词"
+              },
+              {
+                "fr": "un plat du terroir",
+                "zh": "地方特色菜、乡土风味菜（terroir 指风土、产地）"
+              },
+              {
+                "fr": "un apprenti",
+                "zh": "学徒、见习生"
+              },
+              {
+                "fr": "en une semaine",
+                "zh": "在一周时间内（en + 时长，强调完成动作所花时间）"
+              }
+            ]
+          },
+          {
+            "fr": "C'est le pari relevé par une vingtaine de jeunes restaurateurs camerounais, lors de la première édition de La Grande Table de Yaoundé.",
+            "zh": "这正是二十来位喀麦隆年轻餐饮人在首届“雅温得盛宴”活动中所迎接的挑战。",
+            "structureZh": "强调句型 C'est le pari... 中 Ce 回指前句的问题。relevé par... 是过去分词作被动定语，修饰 le pari（对应固定搭配 relever un pari）。lors de 引出活动背景时间。",
+            "points": [
+              {
+                "fr": "relever un pari",
+                "zh": "迎接挑战、完成大胆的尝试（此处用过去分词 relevé）"
+              },
+              {
+                "fr": "une vingtaine de",
+                "zh": "大约二十个（法语约数名词，后接复数名词）"
+              },
+              {
+                "fr": "lors de + événement",
+                "zh": "在某活动期间（比 pendant 更正式，常用于新闻）"
+              }
+            ]
+          },
+          {
+            "fr": "Une initiative portée par la sommelière Marie-Louise Ticki Etonde.",
+            "zh": "这项倡议由侍酒师玛丽-路易丝·蒂基·埃通德发起推动。",
+            "structureZh": "无动词名词短语（新闻补充句），以过去分词 portée par... 说明该倡议的主导者与发起人（与阴性 initiative 配合）。",
+            "points": [
+              {
+                "fr": "une initiative portée par qn",
+                "zh": "由某人牵头/推动的倡议（porter un projet = 负责推动项目）"
+              },
+              {
+                "fr": "une sommelière",
+                "zh": "女侍酒师（阳性为 un sommelier）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135601484981059972",
+      "url": "https://x.com/franceinfo/status/2135601484981059972",
+      "author": "franceinfo",
+      "postedAt": "2026-12-23T05:00:46Z",
+      "excerpt": "À l'approche de Noël, le marché du jouet d'occasion est en plein essor. Si les plateformes comme Vinted et Leboncoin concentrent l'essentiel des ventes, d'autres acteurs se positionnent avec un argument de poids : des prix souvent bien inférieurs à ceux du neuf.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "圣诞临近，法国二手玩具市场蓬勃发展：五年翻倍，Vinted和Leboncoin占一半份额，大型零售商也开始上架二手玩具，而慈善机构收到的捐赠玩具质量下降。",
+      "summaryEn": "Ahead of Christmas, France's second-hand toy market is booming: doubled in five years, Vinted and Leboncoin hold half, big retailers stock used toys, charities see lower-quality donations.",
+      "vocab": [
+        {
+          "fr": "le jouet d'occasion",
+          "zh": "二手玩具",
+          "en": "second-hand toy"
+        },
+        {
+          "fr": "avoir la cote",
+          "zh": "受欢迎、走俏",
+          "en": "to be popular / in demand"
+        },
+        {
+          "fr": "la seconde main",
+          "zh": "二手",
+          "en": "second hand"
+        },
+        {
+          "fr": "une ressourcerie",
+          "zh": "回收再利用商店",
+          "en": "a reuse / recycling centre"
+        },
+        {
+          "fr": "reconditionner",
+          "zh": "翻新、重新整备",
+          "en": "to refurbish"
+        },
+        {
+          "fr": "la grande distribution",
+          "zh": "大型零售业",
+          "en": "mass retail"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle part du marché du jouet d'occasion représentent Vinted et Leboncoin ?",
+        "choices": [
+          "8 %",
+          "25 %",
+          "50 %",
+          "80 %"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "报道指出，这两个在线转售平台占二手玩具市场的50%。"
+      },
+      "explain": {
+        "styleZh": "消费经济新闻导语：第一句点明节日消费趋势，第二句用 Si 让步对比和冒号突出竞争卖点。",
+        "sentences": [
+          {
+            "fr": "À l'approche de Noël, le marché du jouet d'occasion est en plein essor.",
+            "zh": "圣诞节临近，二手玩具市场正蓬勃发展。",
+            "structureZh": "句首 À l'approche de Noël 作时间状语；主干是 le marché du jouet d'occasion est en plein essor（直陈式现在时，描述当前市场态势）。du = de + le，d'occasion 修饰 jouet。",
+            "points": [
+              {
+                "fr": "à l'approche de + date",
+                "zh": "在……临近之际（节日前夕新闻极常用）"
+              },
+              {
+                "fr": "d'occasion",
+                "zh": "二手的（反义词为 neuf / neufve，全新的）"
+              },
+              {
+                "fr": "être en plein essor",
+                "zh": "正处于蓬勃发展期、方兴未艾"
+              }
+            ]
+          },
+          {
+            "fr": "Si les plateformes comme Vinted et Leboncoin concentrent l'essentiel des ventes, d'autres acteurs se positionnent avec un argument de poids : des prix souvent bien inférieurs à ceux du neuf.",
+            "zh": "尽管像Vinted和Leboncoin这样的平台集中了大部分销量，但其他参与者正凭借一大有力卖点布局市场：价格往往远低于新品。",
+            "structureZh": "Si 在此处表让步对比（“虽然……但……”）。主句主语 d'autres acteurs，谓语 se positionnent（代词式动词，表“定位/布局”）。冒号后解释 un argument de poids；指示代词 ceux 指代前面的 des prix，bien 加强比较级 inférieurs。",
+            "points": [
+              {
+                "fr": "concentrer l'essentiel de qch",
+                "zh": "集中了某事物的大部分/核心份额"
+              },
+              {
+                "fr": "se positionner",
+                "zh": "（商业语境）明确自身定位、切入市场"
+              },
+              {
+                "fr": "un argument de poids",
+                "zh": "极具分量的论据/卖点（poids 原意为重量）"
+              },
+              {
+                "fr": "bien inférieurs à ceux du neuf",
+                "zh": "远低于新品的价格；ceux 指代 les prix，bien 加强程度"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135661714171371923",
+      "url": "https://x.com/CEA_Officiel/status/2135661714171371923",
+      "author": "CEA_Officiel",
+      "postedAt": "2026-12-23T09:00:05Z",
+      "excerpt": "Et si Einstein n'avait pas décroché son prix Nobel sans les découvertes d'autres scientifiques ? De l'effet photoélectrique aux débuts de la physique quantique, découvrez comment la science se construit collectivement. Et tout ça en moins de 3 minutes.",
+      "level": "C1",
+      "topic": "culture",
+      "summaryZh": "爱因斯坦因解释光电效应获得诺贝尔奖，但他的发现建立在勒纳德、麦克斯韦和普朗克等人的成果之上，说明科学是集体协作的成果。",
+      "summaryEn": "Einstein won the Nobel Prize for explaining the photoelectric effect, but his work built on Lenard, Maxwell and Planck, showing that science is a collective endeavour.",
+      "vocab": [
+        {
+          "fr": "l'effet photoélectrique",
+          "zh": "光电效应",
+          "en": "photoelectric effect"
+        },
+        {
+          "fr": "une onde électromagnétique",
+          "zh": "电磁波",
+          "en": "electromagnetic wave"
+        },
+        {
+          "fr": "un effet de seuil",
+          "zh": "阈值效应",
+          "en": "threshold effect"
+        },
+        {
+          "fr": "le rayonnement de corps noir",
+          "zh": "黑体辐射",
+          "en": "black-body radiation"
+        },
+        {
+          "fr": "un quanta",
+          "zh": "量子",
+          "en": "a quantum"
+        },
+        {
+          "fr": "se casser les dents sur",
+          "zh": "在……上碰壁",
+          "en": "to struggle and fail at"
+        }
+      ],
+      "question": {
+        "prompt": "Selon la vidéo, qui a émis l'hypothèse des quanta ?",
+        "choices": [
+          "Einstein",
+          "Maxwell",
+          "Lenard",
+          "Planck"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频指出，普朗克在黑体辐射定律中提出能量以量子形式发射的假设。"
+      },
+      "explain": {
+        "styleZh": "科普视频推荐帖：用“Et si + 愈过去时”提出反事实设想，再用命令式邀请读者观看三分钟短片。",
+        "sentences": [
+          {
+            "fr": "Et si Einstein n'avait pas décroché son prix Nobel sans les découvertes d'autres scientifiques ?",
+            "zh": "如果没有其他科学家的发现，爱因斯坦会不会就拿不到诺贝尔奖呢？",
+            "structureZh": "Et si + 愈过去时（n'avait pas décroché）是法语中极为地道的反事实设问句型，用来引出“如果当初不是那样会怎样”的思考。sans les découvertes... 相当于隐含条件，表示“要是没有这些发现”。",
+            "points": [
+              {
+                "fr": "n'avait pas décroché（愈过去时）",
+                "zh": "Et si + 愈过去时表示对过去的反事实设想；décrocher un prix = 斩获/赢得奖项"
+              },
+              {
+                "fr": "les découvertes scientifiques",
+                "zh": "科学发现（注意陰性复数 découvertes 与形容词 scientifiques）"
+              }
+            ]
+          },
+          {
+            "fr": "De l'effet photoélectrique aux débuts de la physique quantique, découvrez comment la science se construit collectivement.",
+            "zh": "从光电效应到量子物理的开端，来探索科学是如何通过集体协作建构起来的。",
+            "structureZh": "De A à B（aux = à + les）交代内容跨度；主句用第二人称复数命令式 découvrez（发现/了解），后接间接疑问从句 comment la science se construit（代词式动词 se construire 表被动含义“被建构起来”）。",
+            "points": [
+              {
+                "fr": "de l'effet... aux débuts",
+                "zh": "从……到……（aux = à + les，缩合冠词）"
+              },
+              {
+                "fr": "découvrez comment",
+                "zh": "命令式“快来了解如何……”，科普导语常用互动句式"
+              },
+              {
+                "fr": "se construire collectivement",
+                "zh": "以集体方式建构起来；代词式动词表被动意义"
+              }
+            ]
+          },
+          {
+            "fr": "Et tout ça en moins de 3 minutes.",
+            "zh": "而这一切只需不到3分钟。",
+            "structureZh": "口语化的省略句，tout ça 指代前文所有科普内容，en moins de 3 minutes 强调视频节奏紧凑、耗时短。",
+            "points": [
+              {
+                "fr": "en moins de + durée",
+                "zh": "在不到……的时间内（强调高效快捷）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135405033134891276",
+      "url": "https://x.com/CitImmCanFR/status/2135405033134891276",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-22T16:00:08Z",
+      "excerpt": "Puis-je être rémunéré pour fournir des conseils en matière d'immigration ? Ce n'est pas le cas de tout le monde. Notre vidéo de la série IRCC explique révèle qui peut fournir des conseils ou assurer une représentation, les règles à respecter et les conséquences d'une infraction à la loi.",
+      "level": "B2",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民部介绍谁可以收费提供移民或公民身份咨询或代理，以及违规的后果，包括罚款和在移民部网站上公布信息。",
+      "summaryEn": "IRCC explains who may charge for immigration or citizenship advice or representation, and the consequences of breaking the law, including fines and publication on the IRCC website.",
+      "vocab": [
+        {
+          "fr": "moyennant des frais",
+          "zh": "收取费用",
+          "en": "for a fee"
+        },
+        {
+          "fr": "un membre en règle",
+          "zh": "资格有效的会员、合规会员",
+          "en": "a member in good standing"
+        },
+        {
+          "fr": "un barreau",
+          "zh": "律师协会",
+          "en": "a law society / bar association"
+        },
+        {
+          "fr": "inciter quelqu'un à",
+          "zh": "怂恿某人做某事",
+          "en": "to encourage / induce someone to"
+        },
+        {
+          "fr": "une amende",
+          "zh": "罚款",
+          "en": "a fine"
+        },
+        {
+          "fr": "décourager la fraude",
+          "zh": "遏制欺诈",
+          "en": "to deter fraud"
+        }
+      ],
+      "question": {
+        "prompt": "Qui n'est PAS autorisé, selon la vidéo, à offrir des conseils en immigration moyennant des frais ?",
+        "choices": [
+          "Les membres en règle d'un barreau provincial",
+          "Les notaires du Québec",
+          "Toute personne sans autorisation",
+          "Les stagiaires en droit sous supervision"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频说明，未经授权收费提供移民服务是违法的；只有律师、魁北克公证员、受监督的法律实习生和持牌顾问可以收费。"
+      },
+      "explain": {
+        "styleZh": "加拿大移民部政务科普贴：以第一人称疑问开篇，紧接着直接否定常见误解，再用长句列举视频涵盖的三大要点。",
+        "sentences": [
+          {
+            "fr": "Puis-je être rémunéré pour fournir des conseils en matière d'immigration ?",
+            "zh": "我可以收取报酬来提供移民咨询建议吗？",
+            "structureZh": "主谓倒装疑问句 Puis-je（pouvoir 第一人称单数倒装专用形式，不能说 Peux-je），后接被动不定式 être rémunéré（获得报酬）。pour fournir... 表原因/用途，en matière de 为正式介词短语。",
+            "points": [
+              {
+                "fr": "puis-je + inf.",
+                "zh": "我可以……吗？（pouvoir 倒装疑问的唯一规范形式）"
+              },
+              {
+                "fr": "être rémunéré pour + inf.",
+                "zh": "因做某事而获得报酬（被动不定式）"
+              },
+              {
+                "fr": "fournir des conseils",
+                "zh": "提供咨询建议（正式搭配，比 donner 更书面）"
+              },
+              {
+                "fr": "en matière d'immigration",
+                "zh": "在移民事务方面（en matière de + 无冠词名词，政务高频）"
+              }
+            ]
+          },
+          {
+            "fr": "Ce n'est pas le cas de tout le monde.",
+            "zh": "并非所有人都可以。",
+            "structureZh": "主语 Ce 指代前句“可以收费提供移民咨询”这件事，否定句 n'est pas le cas de... 委婉而明确地表示“并非对所有人都适用”。",
+            "points": [
+              {
+                "fr": "n'est pas le cas de tout le monde",
+                "zh": "并非所有人的情况、并非人人适用（ce n'est pas le cas de + 群体）"
+              },
+              {
+                "fr": "tout le monde",
+                "zh": "所有人（虽指大家，但语法上始终按第三人称单数配合）"
+              }
+            ]
+          },
+          {
+            "fr": "Notre vidéo de la série IRCC explique révèle qui peut fournir des conseils ou assurer une représentation, les règles à respecter et les conséquences d'une infraction à la loi.",
+            "zh": "我们的“IRCC解析”系列视频将揭示谁可以提供咨询或担任代理、必须遵守的规则以及违法的后果。",
+            "structureZh": "主语 Notre vidéo de la série IRCC explique，谓语 révèle（揭示）带三个并列宾语：间接疑问从句 qui peut fournir... ou assurer...、名词短语 les règles à respecter（à + 不定式表“需要被遵守的”）以及 les conséquences d'une infraction à la loi。",
+            "points": [
+              {
+                "fr": "assurer une représentation",
+                "zh": "提供代理服务（移民法律语境下指代表申请人办理事务）"
+              },
+              {
+                "fr": "les règles à respecter",
+                "zh": "必须遵守的规则（nom + à + inf. 表被动义务）"
+              },
+              {
+                "fr": "une infraction à la loi",
+                "zh": "违法行为、触犯法律（注意介词搭配 à la loi）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135390098376081634",
+      "url": "https://x.com/StatCan_fra/status/2135390098376081634",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-22T15:00:47Z",
+      "excerpt": "En novembre 2026, moins de 3 travailleurs âgés de 25 à 54 ans sur 10 (27,9 %) avaient suivi une formation en dehors du système d’éducation régulier au cours des 12 mois précédents.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "加拿大统计局数据显示，2026年11月，25至54岁劳动者中不到三成在过去一年内参加过非正规教育体系的培训。",
+      "summaryEn": "In November 2026, fewer than 3 in 10 Canadian workers aged 25 to 54 (27.9%) had taken training outside the regular education system in the prior 12 months.",
+      "vocab": [
+        {
+          "fr": "suivre une formation",
+          "zh": "参加培训",
+          "en": "to take a training course"
+        },
+        {
+          "fr": "en dehors de",
+          "zh": "在……之外",
+          "en": "outside of"
+        },
+        {
+          "fr": "au cours de",
+          "zh": "在……期间",
+          "en": "during / over the course of"
+        },
+        {
+          "fr": "âgé de",
+          "zh": "年龄为……岁的",
+          "en": "aged"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle proportion des travailleurs de 25 à 54 ans avaient suivi une formation hors du système régulier ?",
+        "choices": [
+          "Plus de la moitié d'entre eux.",
+          "Moins de trois sur dix, soit 27,9 %.",
+          "Exactement 54 % des répondants.",
+          "Près de sept travailleurs sur dix."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文明确说明 moins de 3 travailleurs sur 10 (27,9 %)，即不到十分之三（27.9%）。"
+      },
+      "explain": {
+        "styleZh": "官方统计简报句：用精确的时间、群体和比例数据概括一项劳动力市场调查结果。",
+        "sentences": [
+          {
+            "fr": "En novembre 2026, moins de 3 travailleurs âgés de 25 à 54 ans sur 10 (27,9 %) avaient suivi une formation en dehors du système d’éducation régulier au cours des 12 mois précédents.",
+            "zh": "2026年11月，在25至54岁的劳动者中，不到十分之三（27.9%）在之前的12个月内参加过正规教育体系之外的培训。",
+            "structureZh": "主语是 moins de 3 travailleurs âgés de 25 à 54 ans sur 10（不到十分之三的25至54岁劳动者），其中 âgés de... 是过去分词短语作定语。谓语 avaient suivi 是愈过去时（plus-que-parfait），因为参加培训发生在2026年11月调查时点之前的12个月内。en dehors du... 修饰 une formation，au cours des 12 mois précédents 作时间状语。",
+            "points": [
+              {
+                "fr": "moins de X sur Y",
+                "zh": "不到Y分之X（统计中常用的比例表达）"
+              },
+              {
+                "fr": "avaient suivi（愈过去时）",
+                "zh": "avaient suivi 表示在过去某一时间点之前已经完成的动作"
+              },
+              {
+                "fr": "suivre une formation",
+                "zh": "参加培训；注意搭配动词 suivre，不是 prendre"
+              },
+              {
+                "fr": "en dehors de + nom",
+                "zh": "在……之外；此处指正规学校教育体系以外"
+              },
+              {
+                "fr": "au cours de + durée",
+                "zh": "在……期间（比 pendant 更正式，常用于报告和新闻）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135693148986790140",
+      "url": "https://x.com/ONU_fr/status/2135693148986790140",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-23T11:05:00Z",
+      "excerpt": "El Niño réchauffe les eaux de surface, perturbant les précipitations et les températures mondiales, avec des effets sur les récoltes et l'énergie. Si les pays ne peuvent empêcher ces perturbations, ils peuvent en atténuer les effets.",
+      "level": "B2",
+      "topic": "météo",
+      "summaryZh": "联合国指出，厄尔尼诺现象会升温表层海水并扰乱全球降水与气温，各国虽无法阻止，但可减轻其影响。",
+      "summaryEn": "The UN notes that El Niño warms surface waters, disrupting global rainfall and temperatures; while countries cannot prevent these disruptions, they can mitigate their effects.",
+      "vocab": [
+        {
+          "fr": "les eaux de surface",
+          "zh": "表层海水",
+          "en": "surface waters"
+        },
+        {
+          "fr": "les précipitations",
+          "zh": "降水量、降水",
+          "en": "precipitation / rainfall"
+        },
+        {
+          "fr": "une récolte",
+          "zh": "农作物收成",
+          "en": "harvest / crop"
+        },
+        {
+          "fr": "atténuer qch",
+          "zh": "减轻、缓和某事",
+          "en": "to mitigate / alleviate"
+        }
+      ],
+      "question": {
+        "prompt": "Que peuvent faire les pays face aux perturbations causées par El Niño ?",
+        "choices": [
+          "Les empêcher complètement dès le départ.",
+          "Refroidir directement les eaux de surface.",
+          "En atténuer les effets malgré l'impossibilité de les empêcher.",
+          "Supprimer tout impact sur l'énergie mondiale."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第二句说各国虽不能阻止这些扰动（ne peuvent empêcher），但可以减轻其影响（peuvent en atténuer les effets）。"
+      },
+      "explain": {
+        "styleZh": "国际组织科普贴：第一句说明自然现象的成因与连锁影响，第二句用让步结构提出应对思路。",
+        "sentences": [
+          {
+            "fr": "El Niño réchauffe les eaux de surface, perturbant les précipitations et les températures mondiales, avec des effets sur les récoltes et l'énergie.",
+            "zh": "厄尔尼诺现象使表层海水升温，扰乱全球降水和气温，并对收成与能源产生影响。",
+            "structureZh": "主干是 El Niño réchauffe les eaux de surface（直陈式现在时，陈述普遍自然规律）。逗号后的 perturbant 是现在分词（participe présent），表示前面升温动作直接引发的结果。avec des effets sur... 补充说明受影响的具体领域。",
+            "points": [
+              {
+                "fr": "réchauffer qch",
+                "zh": "使……变暖、升温"
+              },
+              {
+                "fr": "perturber qch（现在分词）",
+                "zh": "perturbant 意为“从而扰乱……”，现在分词表伴随结果"
+              },
+              {
+                "fr": "les précipitations",
+                "zh": "降水（气象常用复数名词，包括雨雪等）"
+              },
+              {
+                "fr": "les récoltes",
+                "zh": "收成、农作物产量"
+              }
+            ]
+          },
+          {
+            "fr": "Si les pays ne peuvent empêcher ces perturbations, ils peuvent en atténuer les effets.",
+            "zh": "虽然各国无法阻止这些扰动，但他们可以减轻其影响。",
+            "structureZh": "这里的 Si 并非假设“如果”，而是表示让步对比，相当于“虽然……但是……”。从句 ne peuvent empêcher 省略了 pas（书面语中 pouvoir 否定常只用 ne）。主句中的代词 en 代替 de ces perturbations，放在不定式 atténuer 之前。",
+            "points": [
+              {
+                "fr": "empêcher ces perturbations",
+                "zh": "阻止这些扰动；前面 Si 表让步“虽然……但是……”"
+              },
+              {
+                "fr": "ne peuvent empêcher（省 pas）",
+                "zh": "书面语中 pouvoir 否定常省去 pas，等同于 ne peuvent pas empêcher"
+              },
+              {
+                "fr": "en atténuer les effets",
+                "zh": "减轻其影响；代词 en 代替 de ces perturbations，放在不定式前"
+              },
+              {
+                "fr": "atténuer qch",
+                "zh": "减轻、缓和（负面影响、风险等）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135476721147380170",
+      "url": "https://x.com/ONUinfo/status/2135476721147380170",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-22T20:45:00Z",
+      "excerpt": "Une femme à la tête de l'ONU ? Ce serait une première. Le Conseil de sécurité recommande Catherine Pollard, du Guyana, au poste de Secrétaire générale des Nations Unies par intérim. L'Assemblée générale doit encore la nommer.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "安理会推荐圭亚那籍的凯瑟琳·波拉德担任联合国代理秘书长，若获联大任命，她将成为首位女性联合国负责人。",
+      "summaryEn": "The UN Security Council recommends Guyana's Catherine Pollard as Acting UN Secretary-General; the General Assembly must still appoint her for what would be a historic first.",
+      "vocab": [
+        {
+          "fr": "à la tête de",
+          "zh": "执掌、担任……的负责人",
+          "en": "at the head of"
+        },
+        {
+          "fr": "être une première",
+          "zh": "成为史无前例的首次",
+          "en": "to be a first"
+        },
+        {
+          "fr": "par intérim",
+          "zh": "代理的、临时的",
+          "en": "acting / interim"
+        },
+        {
+          "fr": "nommer qn",
+          "zh": "任命某人",
+          "en": "to appoint someone"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle étape reste nécessaire avant que Catherine Pollard prenne ce poste ?",
+        "choices": [
+          "L'Assemblée générale doit encore la nommer.",
+          "Le Conseil de sécurité doit encore voter.",
+          "Le Guyana doit approuver sa candidature.",
+          "Elle a déjà été nommée définitivement."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "最后一句明确写出 L'Assemblée générale doit encore la nommer，联大仍需正式任命她。"
+      },
+      "explain": {
+        "styleZh": "社交媒体新闻导语：先用设问和条件式吸睛，再用两句简洁的陈述句交代推荐主体、人选和下一步程序。",
+        "sentences": [
+          {
+            "fr": "Une femme à la tête de l'ONU ?",
+            "zh": "一位女性执掌联合国？",
+            "structureZh": "这是一个无动词的省略疑问句（phrase nominale），在新闻标题和导语中用来制造悬念。à la tête de 是固定介词短语，修饰 une femme。",
+            "points": [
+              {
+                "fr": "à la tête de + nom",
+                "zh": "担任……的领导、执掌某机构"
+              },
+              {
+                "fr": "une femme à la tête",
+                "zh": "由女性执掌领导岗位（无动词省略疑问句，新闻导语常用）"
+              }
+            ]
+          },
+          {
+            "fr": "Ce serait une première.",
+            "zh": "这将是史无前例的第一次。",
+            "structureZh": "主语 Ce 指代前句“女性执掌联合国”这件事；谓语 serait 是 être 的条件式现在时，因为任命尚未最终敲定，用来表达假设或尚未成真的前景。",
+            "points": [
+              {
+                "fr": "être（条件式 serait）",
+                "zh": "条件式现在时表示尚未实现的假设或潜在结果“将会是”"
+              },
+              {
+                "fr": "une première",
+                "zh": "首次、创举（阴性名词化的形容词）"
+              }
+            ]
+          },
+          {
+            "fr": "Le Conseil de sécurité recommande Catherine Pollard, du Guyana, au poste de Secrétaire générale des Nations Unies par intérim.",
+            "zh": "安全理事会推荐来自圭亚那的凯瑟琳·波拉德担任联合国代理秘书长一职。",
+            "structureZh": "主干是 Le Conseil de sécurité recommande Catherine Pollard au poste de...（直陈式现在时，新闻报道刚发生的决定）。du Guyana 作插入语交代国籍（du = de + le，因 Guyana 为阳性国名）。par intérim 修饰职务。",
+            "points": [
+              {
+                "fr": "recommander qn au poste de",
+                "zh": "推荐某人担任……职位（au = à + le）"
+              },
+              {
+                "fr": "par intérim",
+                "zh": "代理的、临时的（如 président par intérim）"
+              }
+            ]
+          },
+          {
+            "fr": "L'Assemblée générale doit encore la nommer.",
+            "zh": "联合国大会仍需正式任命她。",
+            "structureZh": "主语 L'Assemblée générale，谓语 doit + 不定式 nommer 表示“必须/仍需”。副词 encore 强调程序尚未完成；直接宾语代词 la 指代 Catherine Pollard，位于不定式 nommer 之前。",
+            "points": [
+              {
+                "fr": "devoir encore + inf.",
+                "zh": "还需要做某事（强调后续必要步骤）"
+              },
+              {
+                "fr": "nommer qn",
+                "zh": "任命某人（不要与“命名”混淆，在职场上指正式任命）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135346296751788507",
+      "url": "https://x.com/OIFrancophonie/status/2135346296751788507",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-22T12:06:44Z",
+      "excerpt": "La Secrétaire générale de la Francophonie adresse ses chaleureuses félicitations à M. Mohamed Abdallah Mahyoub pour sa désignation au poste de Secrétaire général de la CONFEMEN. Cette désignation vient saluer un parcours remarquable, marqué notamment par 20 années au poste de Secrétaire général du ministère de l’Éducation nationale de Djibouti, et un engagement constant au service de l’éducation.",
+      "level": "C1",
+      "topic": "culture",
+      "summaryZh": "法语国家国际组织秘书长祝贺穆罕默德·阿卜杜拉·马尤布出任法语国家教育部长会议秘书长，肯定其在吉布提二十年的教育贡献。",
+      "summaryEn": "The OIF Secretary-General congratulates Mohamed Abdallah Mahyoub on his appointment as CONFEMEN Secretary-General, praising his 20-year career in Djibouti's Education Ministry.",
+      "vocab": [
+        {
+          "fr": "adresser ses félicitations à qn",
+          "zh": "向某人致以祝贺",
+          "en": "to extend congratulations to"
+        },
+        {
+          "fr": "une désignation",
+          "zh": "指定、任命",
+          "en": "designation / appointment"
+        },
+        {
+          "fr": "venir + inf.",
+          "zh": "（用于书面语）起到……的作用、正好……",
+          "en": "to come to / serve to"
+        },
+        {
+          "fr": "au service de",
+          "zh": "为……服务",
+          "en": "in the service of"
+        }
+      ],
+      "question": {
+        "prompt": "Quel élément du parcours de M. Mahyoub est particulièrement souligné dans ce message ?",
+        "choices": [
+          "Son expérience comme ambassadeur en France.",
+          "Ses vingt années au ministère de l'Éducation nationale de Djibouti.",
+          "Sa création d'une nouvelle université internationale.",
+          "Son mandat de dix ans à la tête de la Francophonie."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "第二句指出他的履历以在吉布提国民教育部担任20年秘书长为显著特点（20 années au poste de Secrétaire général...）。"
+      },
+      "explain": {
+        "styleZh": "正式外交贺信体：用词庄重典雅（adresser ses chaleureuses félicitations、venir saluer），多用长定语修饰履历。",
+        "sentences": [
+          {
+            "fr": "La Secrétaire générale de la Francophonie adresse ses chaleureuses félicitations à M. Mohamed Abdallah Mahyoub pour sa désignation au poste de Secrétaire général de la CONFEMEN.",
+            "zh": "法语国家国际组织秘书长向穆罕默德·阿卜杜拉·马尤布先生致以热烈祝贺，祝贺他被任命为法语国家教育部长会议秘书长。",
+            "structureZh": "主干是 La Secrétaire générale adresse ses félicitations à M. Mahyoub（直陈式现在时，公文祝贺套语）。pour sa désignation 说明祝贺的缘由，au poste de... 交代具体职务（au = à + le）。",
+            "points": [
+              {
+                "fr": "adresser ses félicitations à qn pour qch",
+                "zh": "就某事向某人致以祝贺（正式书面语）"
+              },
+              {
+                "fr": "une désignation",
+                "zh": "任命、推选、指定"
+              },
+              {
+                "fr": "au poste de + titre",
+                "zh": "担任……一职（注意职位前不加冠词）"
+              }
+            ]
+          },
+          {
+            "fr": "Cette désignation vient saluer un parcours remarquable, marqué notamment par 20 années au poste de Secrétaire général du ministère de l’Éducation nationale de Djibouti, et un engagement constant au service de l’éducation.",
+            "zh": "这项任命高度肯定了他卓越的职业履历——特别是他在吉布提国民教育部担任秘书长长达20年的经历——以及他投身教育事业的持久奉献。",
+            "structureZh": "主干是 Cette désignation vient saluer un parcours remarquable et un engagement constant。这里 venir + 不定式不是“刚刚做了某事”（那是 venir de），而是书面语的强调结构“起到肯定/表彰的作用”。marqué par... 是过去分词短语，补充说明 parcours 的亮点。",
+            "points": [
+              {
+                "fr": "vient saluer（venir + inf.）",
+                "zh": "书面语中用于强化动作意义，vient saluer 相当于“正是对……的肯定”"
+              },
+              {
+                "fr": "marqué par qch",
+                "zh": "以……为显著特征、留下……印记"
+              },
+              {
+                "fr": "notamment",
+                "zh": "尤其是、特别是（高频书面副词）"
+              },
+              {
+                "fr": "au service de qch",
+                "zh": "致力于……、为……服务"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135469195349361090",
+      "url": "https://x.com/CNES/status/2135469195349361090",
+      "author": "CNES",
+      "postedAt": "2026-12-22T20:15:05Z",
+      "excerpt": "Mise à jour vol VA272 : À la suite de l’événement technique survenu mardi 22 décembre et ayant affecté les moyens sol du lanceur, le lancement VA272 est reporté à début janvier 2027. Ariane 6 et son passager, le satellite Metop-SGB1, sont toujours stables et en sécurité.",
+      "level": "B2",
+      "topic": "transport",
+      "summaryZh": "法国国家空间研究中心通报，因地面设备技术状况，阿丽亚娜6号VA272发射任务推迟至2027年1月初，火箭与卫星均安全稳定。",
+      "summaryEn": "CNES reports that following a technical event affecting ground systems on December 22, the Ariane 6 VA272 launch is postponed to early January 2027; rocket and satellite remain safe.",
+      "vocab": [
+        {
+          "fr": "une mise à jour",
+          "zh": "最新通报、更新",
+          "en": "update"
+        },
+        {
+          "fr": "à la suite de",
+          "zh": "在……之后、由于",
+          "en": "following / as a result of"
+        },
+        {
+          "fr": "survenir",
+          "zh": "突然发生",
+          "en": "to occur / happen"
+        },
+        {
+          "fr": "reporter qch à",
+          "zh": "将某事推迟至……",
+          "en": "to postpone something to"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi le lancement VA272 d'Ariane 6 est-il reporté à début janvier 2027 ?",
+        "choices": [
+          "En raison d'une tempête tropicale sur la base.",
+          "Parce que le satellite Metop-SGB1 a été endommagé.",
+          "À cause d'un événement technique ayant affecté les moyens sol du lanceur.",
+          "Pour attendre un deuxième satellite passager."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第一句说明是由于12月22日发生的技术事件影响了运载火箭的地面设备（les moyens sol du lanceur）。"
+      },
+      "explain": {
+        "styleZh": "航天任务官方公告：用“Mise à jour”引出，先用分词结构高度浓缩原因，再给出延期决定和安全状态。",
+        "sentences": [
+          {
+            "fr": "Mise à jour vol VA272 : À la suite de l’événement technique survenu mardi 22 décembre et ayant affecté les moyens sol du lanceur, le lancement VA272 est reporté à début janvier 2027.",
+            "zh": "VA272次飞行最新通报：由于12月22日周二发生并影响火箭地面设备的技术状况，VA272次发射推迟至2027年1月初。",
+            "structureZh": "冒号前是公告标题。主干是 le lancement VA272 est reporté à début janvier 2027（现在时被动语态，表当前已作出的延期决定）。前面的原因状语 À la suite de l'événement technique 后并列两个分词定语：过去分词 survenu 和复合现在分词 ayant affecté（强调“已经影响了”）。",
+            "points": [
+              {
+                "fr": "à la suite de + nom",
+                "zh": "在……之后、由于……（正式因果/时间介词短语）"
+              },
+              {
+                "fr": "survenir",
+                "zh": "（意外、事件）发生；复合时态用 être，此处 survenu 为过去分词作定语"
+              },
+              {
+                "fr": "ayant + participe passé",
+                "zh": "复合现在分词，ayant affecté 表示在延期决定之前已经造成影响"
+              },
+              {
+                "fr": "être reporté à + date",
+                "zh": "被推迟到某日期（被动语态）"
+              }
+            ]
+          },
+          {
+            "fr": "Ariane 6 et son passager, le satellite Metop-SGB1, sont toujours stables et en sécurité.",
+            "zh": "阿丽亚娜6号火箭及其搭载的Metop-SGB1卫星目前均保持稳定且安全。",
+            "structureZh": "复数并列主语 Ariane 6 et son passager（同位语 le satellite Metop-SGB1 解释 passager），系动词 sont 后接形容词 stables（复数配合）和介词短语 en sécurité。副词 toujours 此处意为“依然、目前仍”。",
+            "points": [
+              {
+                "fr": "toujours（依然）",
+                "zh": "在状态句中常译为“依然、仍然”，而不是“总是”"
+              },
+              {
+                "fr": "en sécurité",
+                "zh": "处于安全状态"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135708924187738220",
+      "url": "https://x.com/Sciences_Avenir/status/2135708924187738220",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-23T12:07:41Z",
+      "excerpt": "Si c'est votre anniversaire aujourd'hui, vous le partagez avec Jean-François Champollion, le Français qui a craqué le code des hiéroglyphes et permis l'essor de l'égyptologie. (Et joyeux anniversaire !)",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "《科学与未来》科普：12月23日是破译古埃及象形文字、推动埃及学兴起的法国学者商博良的诞辰。",
+      "summaryEn": "Sciences et Avenir notes that December 23 is the birthday of Jean-François Champollion, the Frenchman who cracked the code of hieroglyphs and launched Egyptology.",
+      "vocab": [
+        {
+          "fr": "partager qch avec qn",
+          "zh": "与某人共享某物",
+          "en": "to share something with someone"
+        },
+        {
+          "fr": "craquer un code",
+          "zh": "破解密码（口语化生动表达）",
+          "en": "to crack a code"
+        },
+        {
+          "fr": "l'essor",
+          "zh": "兴起、蓬勃发展",
+          "en": "rise / boom"
+        },
+        {
+          "fr": "permettre qch",
+          "zh": "使某事成为可能、促成",
+          "en": "to enable / make possible"
+        }
+      ],
+      "question": {
+        "prompt": "Pour quelle réalisation Jean-François Champollion est-il célèbre selon ce message ?",
+        "choices": [
+          "Avoir découvert la tombe de Toutânkhamon.",
+          "Avoir fondé le musée du Louvre à Paris.",
+          "Avoir construit le premier observatoire d'Égypte.",
+          "Avoir déchiffré le code des hiéroglyphes et permis l'essor de l'égyptologie."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文明确说他是破解象形文字密码并促成埃及学兴起的法国人（qui a craqué le code des hiéroglyphes et permis l'essor de l'égyptologie）。"
+      },
+      "explain": {
+        "styleZh": "轻快亲切的历史科普贴：用“如果今天是你的生日”拉近读者距离，并借括弧送上祝福。",
+        "sentences": [
+          {
+            "fr": "Si c'est votre anniversaire aujourd'hui, vous le partagez avec Jean-François Champollion, le Français qui a craqué le code des hiéroglyphes et permis l'essor de l'égyptologie.",
+            "zh": "如果今天是你的生日，那你与让-弗朗索瓦·商博良同一天出生——正是这位法国人破解了象形文字的密码，促成了埃及学的兴起。",
+            "structureZh": "Si + 直陈式现在时，主句也用现在时（vous le partagez），表示真实条件。直接宾语代词 le 指代 votre anniversaire。同位语 le Français 后接关系从句 qui a craqué... et permis...，两个复合过去时动作共用助动词 a。",
+            "points": [
+              {
+                "fr": "votre anniversaire aujourd'hui",
+                "zh": "你今天的生日；Si + 现在时，主句现在时，表示真实条件"
+              },
+              {
+                "fr": "partager qch avec qn",
+                "zh": "与某人共享……；此处 le 指代 votre anniversaire"
+              },
+              {
+                "fr": "craquer le code",
+                "zh": "破解密码（较口语化、生动的用法，正式说法为 déchiffrer）"
+              },
+              {
+                "fr": "l'essor de qch",
+                "zh": "某事物的兴起、腾飞（阳性名词，注意缩合 l'）"
+              }
+            ]
+          },
+          {
+            "fr": "(Et joyeux anniversaire !)",
+            "zh": "（顺祝生日快乐！）",
+            "structureZh": "括号里的省略感叹句，以 Et 开头模拟口语中的顺便补充，语气亲切轻松。",
+            "points": [
+              {
+                "fr": "joyeux anniversaire",
+                "zh": "生日快乐（固定祝福语，与 bon anniversaire 同义）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135446471096897587",
+      "url": "https://x.com/Sciences_Avenir/status/2135446471096897587",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-22T18:44:48Z",
+      "excerpt": "La sonde Voyager 1, en périple spatial depuis près de 50 ans, a atteint la distance record d'un jour-lumière. Cela constitue la plus longue distance parcourue par un objet conçu par l'humain.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "在太空航行近50年的“旅行者1号”探测器达到1光日的创纪录距离，创下人造物体飞行最远纪录。",
+      "summaryEn": "The Voyager 1 probe, traveling in space for nearly 50 years, has reached the record distance of one light-day—the farthest ever traveled by a human-made object.",
+      "vocab": [
+        {
+          "fr": "une sonde",
+          "zh": "太空探测器",
+          "en": "space probe"
+        },
+        {
+          "fr": "un périple",
+          "zh": "漫长旅程、远征",
+          "en": "long journey / odyssey"
+        },
+        {
+          "fr": "atteindre qch",
+          "zh": "达到（某高度、距离、目标）",
+          "en": "to reach"
+        },
+        {
+          "fr": "concevoir qch",
+          "zh": "设计、构思（过去分词 conçu）",
+          "en": "to design / conceive"
+        }
+      ],
+      "question": {
+        "prompt": "Quel record la sonde Voyager 1 vient-elle d'atteindre ?",
+        "choices": [
+          "Elle a dépassé la distance d'un jour-lumière, un record pour un objet humain.",
+          "Elle vient de fêter son centième anniversaire dans l'espace.",
+          "Elle est devenue la première sonde à revenir sur Terre.",
+          "Elle a atteint une vitesse supérieure à celle de la lumière."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文指出旅行者1号达到了一光日（un jour-lumière）的创纪录距离，是人类制造的物体所走过的最远距离。"
+      },
+      "explain": {
+        "styleZh": "科技新闻短讯：第一句用插入语交代背景并宣布纪录，第二句用 Cela 概括这一成就的历史意义。",
+        "sentences": [
+          {
+            "fr": "La sonde Voyager 1, en périple spatial depuis près de 50 ans, a atteint la distance record d'un jour-lumière.",
+            "zh": "在太空远航近50年的“旅行者1号”探测器已达到一光日的创纪录距离。",
+            "structureZh": "主干是 La sonde Voyager 1 a atteint la distance record d'un jour-lumière（复合过去时 a atteint，表示刚达成的里程碑）。两个逗号之间的 en périple spatial depuis près de 50 ans 是插入定语，交代探测器持续至今的航行时长。",
+            "points": [
+              {
+                "fr": "un périple",
+                "zh": "漫长的旅程、远征（比 voyage 更具史诗感）"
+              },
+              {
+                "fr": "depuis près de + durée",
+                "zh": "将近……以来（près de = 接近、将近）"
+              },
+              {
+                "fr": "atteindre（复合过去时 a atteint）",
+                "zh": "达到；注意不规则过去分词 atteint"
+              }
+            ]
+          },
+          {
+            "fr": "Cela constitue la plus longue distance parcourue par un objet conçu par l'humain.",
+            "zh": "这构成了人类制造的物体所航行过的最远距离。",
+            "structureZh": "指示代词 Cela 指代前句“达到一光日”这一事实，谓语 constitue（构成）。宾语 la plus longue distance 用了形容词最高级，后面嵌套两个过去分词作被动定语：parcourue（与阴性 distance 配合）和 conçu（与阳性 objet 配合）。",
+            "points": [
+              {
+                "fr": "la plus longue（最高级）",
+                "zh": "最长的；阴性最高级修饰 distance"
+              },
+              {
+                "fr": "parcourir une distance",
+                "zh": "走过/航行一段距离（过去分词 parcourue 作定语）"
+              },
+              {
+                "fr": "concevoir qch（过去分词 conçu）",
+                "zh": "设计、制造；conçu par l'humain = 人类设计的"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135712466973933920",
+      "url": "https://x.com/LeTemps/status/2135712466973933920",
+      "author": "LeTemps",
+      "postedAt": "2026-12-23T12:21:46Z",
+      "excerpt": "Un matériel défectueux, un deuxième centre de données qui ne prend pas le relais: ce 21 décembre, presque toutes les applications des Hôpitaux universitaires de Genève ont été touchées par une panne.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "瑞士《时报》报道，因硬件故障且备用数据中心未能接替，12月21日日内瓦大学医院几乎所有应用系统遭遇宕机。",
+      "summaryEn": "Due to faulty hardware and a backup data center failing to take over, nearly all applications at Geneva University Hospitals were hit by an outage on December 21.",
+      "vocab": [
+        {
+          "fr": "défectueux",
+          "zh": "有故障的、有缺陷的",
+          "en": "faulty / defective"
+        },
+        {
+          "fr": "prendre le relais",
+          "zh": "接替、顶上",
+          "en": "to take over / step in"
+        },
+        {
+          "fr": "une panne",
+          "zh": "故障、宕机",
+          "en": "outage / breakdown"
+        },
+        {
+          "fr": "un centre de données",
+          "zh": "数据中心",
+          "en": "data center"
+        }
+      ],
+      "question": {
+        "prompt": "Quelles sont les deux causes de la panne informatique aux Hôpitaux universitaires de Genève ?",
+        "choices": [
+          "Une cyberattaque et une coupure d'électricité générale.",
+          "Un matériel défectueux et un deuxième centre de données qui n'a pas pris le relais.",
+          "Une mise à jour logicielle et un manque de personnel.",
+          "Un incendie dans le bâtiment principal et une erreur humaine."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "冒号前列出了两大原因：硬件故障（Un matériel défectueux）以及第二个数据中心未能接替（qui ne prend pas le relais）。"
+      },
+      "explain": {
+        "styleZh": "瑞士法语报刊导语：冒号前用两个名词短语紧凑铺垫原因，冒号后用被动语态陈述故障结果。",
+        "sentences": [
+          {
+            "fr": "Un matériel défectueux, un deuxième centre de données qui ne prend pas le relais: ce 21 décembre, presque toutes les applications des Hôpitaux universitaires de Genève ont été touchées par une panne.",
+            "zh": "一套故障硬件，一个未能接替运行的备用数据中心：12月21日，日内瓦大学医院几乎所有应用程序都遭遇了宕机故障。",
+            "structureZh": "冒号前是两个并列名词短语交代双重原因（第二个带有关系从句 qui ne prend pas le relais）。冒号后是完整主句：主语 presque toutes les applications des HUG，谓语 ont été touchées 是复合过去时的被动语态（être 的复合过去时 + 过去分词 touchées，与阴性复数主语配合），par une panne 引出施事。",
+            "points": [
+              {
+                "fr": "défectueux / défectueuse",
+                "zh": "有故障的、损坏的（常修饰设备、零件）"
+              },
+              {
+                "fr": "prendre le relais",
+                "zh": "接棒、接替运行（原指接力赛交棒，也常用于备用系统接管）"
+              },
+              {
+                "fr": "ont été touchées（复合过去时被动）",
+                "zh": "ont été touchées = 受到了影响；注意 touchées 阴性复数配合"
+              },
+              {
+                "fr": "une panne",
+                "zh": "故障、停机、停电（高频生活与新闻词汇）"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135484265785864470",
+      "url": "https://x.com/PaulPlamondon/status/2135484265785864470",
+      "author": "PaulPlamondon",
+      "postedAt": "2026-12-22T21:14:58Z",
+      "excerpt": "Pendant le temps des fêtes, @yohannstpierre, député de Rimouski, soigne les enfants malades du Bas-St-Laurent. Pédiatre, il joint son emploi de député à son expertise médicale sans prendre de congé pour combler les besoins de notre réseau de la santé. On ne peut que saluer son dévouement ! Je remercie d’ailleurs tout le personnel soignant qui nous permet de nous reposer pendant le temps des fêtes. Un immense merci.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "魁北克政界人士在节日期间致谢兼任儿科医生的议员及全体医护人员，感谢他们在假期坚守岗位、保障医疗系统运转。",
+      "summaryEn": "A Quebec politician thanks a Rimouski MNA who works as a pediatrician over the holidays without taking leave, as well as all healthcare staff keeping the health network running.",
+      "vocab": [
+        {
+          "fr": "le temps des fêtes",
+          "zh": "（魁北克常用）圣诞新年假期",
+          "en": "the holiday season (Quebec)"
+        },
+        {
+          "fr": "combler des besoins",
+          "zh": "填补需求、满足缺口",
+          "en": "to meet / fill needs"
+        },
+        {
+          "fr": "le dévouement",
+          "zh": "奉献精神、尽心尽力",
+          "en": "dedication / devotion"
+        },
+        {
+          "fr": "le personnel soignant",
+          "zh": "医护人员",
+          "en": "healthcare staff"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi l'auteur remercie-t-il tout le personnel soignant à la fin du message ?",
+        "choices": [
+          "Parce qu'ils organisent des concerts de Noël à Rimouski.",
+          "Parce qu'ils prennent tous congé en même temps.",
+          "Parce qu'ils permettent à la population de se reposer pendant le temps des fêtes.",
+          "Parce qu'ils construisent un nouvel hôpital au Bas-St-Laurent."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "倒数第二句说感谢所有医护人员，因为他们让大家在节日期间能够安心休息（qui nous permet de nous reposer pendant le temps des fêtes）。"
+      },
+      "explain": {
+        "styleZh": "魁北克节日致谢帖：先举具体事例赞扬坚守岗位的儿科医生议员，再扩展到向全体医护人员道谢，语气真诚。",
+        "sentences": [
+          {
+            "fr": "Pendant le temps des fêtes, @yohannstpierre, député de Rimouski, soigne les enfants malades du Bas-St-Laurent.",
+            "zh": "在圣诞新年假期期间，里穆斯基选区议员 @yohannstpierre 正在照料下圣劳伦斯地区的患病儿童。",
+            "structureZh": "时间状语 Pendant le temps des fêtes 置于句首；主语 @yohannstpierre 后以同位语 député de Rimouski 介绍身份；谓语 soigne（直陈式现在时）表示当前假期正在进行的行动。du = de + le。",
+            "points": [
+              {
+                "fr": "le temps des fêtes",
+                "zh": "圣诞和新年假期（魁北克法语极高频表达，TCF Canada 常见）"
+              },
+              {
+                "fr": "soigner qn",
+                "zh": "照料、医治某人"
+              }
+            ]
+          },
+          {
+            "fr": "Pédiatre, il joint son emploi de député à son expertise médicale sans prendre de congé pour combler les besoins de notre réseau de la santé.",
+            "zh": "身为儿科医生，他没有休假，将议员工作与医学专长结合起来，以填补我们医疗系统的需求缺口。",
+            "structureZh": "句首名词 Pédiatre 作主语 il 的同位语（无冠词，表职业）。主干是 il joint A à B（将A与B结合）；sans prendre de congé 表方式（否定含义，故用 de 而非 un）；pour combler... 表目的。",
+            "points": [
+              {
+                "fr": "joindre qch à qch",
+                "zh": "将某事与另一事结合起来（第三组动词，单数现在时变位 joint）"
+              },
+              {
+                "fr": "sans prendre de congé",
+                "zh": "不休假；sans + 不定式，且否定概念后直接宾语用 de"
+              },
+              {
+                "fr": "combler les besoins",
+                "zh": "满足需求、填补缺口"
+              },
+              {
+                "fr": "le réseau de la santé",
+                "zh": "医疗卫生系统（魁北克官方常用说法）"
+              }
+            ]
+          },
+          {
+            "fr": "On ne peut que saluer son dévouement !",
+            "zh": "人们对他的奉献精神唯有致敬！",
+            "structureZh": "ne... que 是限制结构（“只、唯有”），与 pouvoir 搭配构成固定句型 On ne peut que + inf.，意为“人们只能/不由得……”，表达强烈赞叹。",
+            "points": [
+              {
+                "fr": "ne peut que saluer（ne... que）",
+                "zh": "只能、唯有……（强烈赞同或感叹的常用句型）"
+              },
+              {
+                "fr": "saluer qch",
+                "zh": "高度赞扬、致敬某事（不仅指打招呼）"
+              },
+              {
+                "fr": "le dévouement",
+                "zh": "无私奉献、尽职尽责"
+              }
+            ]
+          },
+          {
+            "fr": "Je remercie d’ailleurs tout le personnel soignant qui nous permet de nous reposer pendant le temps des fêtes.",
+            "zh": "顺便我也感谢全体医护人员，是他们让我们得以在节日期间安心休息。",
+            "structureZh": "主干是 Je remercie tout le personnel soignant；副词 d'ailleurs（此外、顺便一提）自然过渡到更广泛的群体。关系从句 qui nous permet de nous reposer 修饰 personnel soignant，其中 permettre à qn de + inf. 为核心搭配，nous reposer 是代词式动词。",
+            "points": [
+              {
+                "fr": "d'ailleurs",
+                "zh": "此外、顺便说一句（用于自然延伸话题，带省音 d'）"
+              },
+              {
+                "fr": "le personnel soignant",
+                "zh": "医护人员（集合名词，搭配单数动词 permet）"
+              },
+              {
+                "fr": "permettre à qn de + inf.",
+                "zh": "使某人能够做某事；此处 nous 为间接宾语"
+              },
+              {
+                "fr": "se reposer",
+                "zh": "休息（代词式动词，随 nous 变为 nous reposer）"
+              }
+            ]
+          },
+          {
+            "fr": "Un immense merci.",
+            "zh": "致以万分感谢。",
+            "structureZh": "简短有力的名词感叹句，以形容词 immense（巨大的）强化 merci 的感激程度。",
+            "points": [
+              {
+                "fr": "un immense merci",
+                "zh": "万分感谢、深表谢意（比 merci beaucoup 更诚挚）"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
