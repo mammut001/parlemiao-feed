@@ -22,12 +22,13 @@ Text posts and video posts come from **one run**, started at about 07:00 Toronto
 
 ## Detailed explanation (`explain`)
 
-Every item may carry an `explain` object: the excerpt taught sentence by sentence for Chinese-speaking learners. It is optional; an invalid `explain` is dropped on its own and the item still goes live.
+Every item may carry an `explain` object: the excerpt taught sentence by sentence, in Chinese and in English (the site has both languages). It is optional; an invalid `explain` is dropped on its own and the item still goes live.
 
 - `sentences`: 1–8 entries that cover the whole `excerpt` in order. Each `fr` is copied character for character from `excerpt` (same accents, apostrophes and punctuation).
 - `zh`: Chinese translation of the sentence. `structureZh`: Chinese explanation of the main clause, what each clause does, and the tense or mood and why.
 - `points`: 1–5 per sentence, each taken from that sentence: an expression, a verb construction in dictionary form (`ne pas se contenter de + inf.`), a grammar point, or a word a B1 learner would not know. A point must name a word of its sentence, or be written as a pattern with `+` (`être + participe passé`); other points are dropped one by one.
 - `styleZh` (optional): what kind of text it is and how it is built.
+- **English version (every item):** next to each Chinese field, add its English counterpart: `styleEn`, and in every sentence `en` (translation), `structureEn`, and `en` in every point. Also add `question.explanationEn`. Write them for an English-speaking learner, translating from the French, not from the Chinese. No Chinese characters and no mention of the Chinese language in English fields. A bad English field is dropped on its own; the Chinese part stays.
 - For video items, explain the post text, not the video.
 - See `daily/example.json` for a full sample.
 
@@ -63,12 +64,16 @@ Every item may carry an `explain` object: the excerpt taught sentence by sentenc
 | `question.choices` | exactly 4 |
 | `question.answerIndex` | 0–3 |
 | `question.explanationZh` | at most 120 characters |
+| `question.explanationEn` | at most 300 characters, English |
 | `explain.styleZh` | at most 150 characters, optional |
+| `explain.styleEn` | at most 300 characters, English, whenever `styleZh` is given |
 | `explain.sentences` | 1–8 items, together the whole `excerpt` |
 | `explain.sentences[].zh` | at most 200 characters, Chinese |
 | `explain.sentences[].structureZh` | at most 300 characters, Chinese |
-| `explain.sentences[].points` | 1–5 items; `fr` at most 80, `zh` at most 120 characters |
-| `explain` (whole object) | at most 8 KB |
+| `explain.sentences[].en` | at most 400 characters, English |
+| `explain.sentences[].structureEn` | at most 600 characters, English |
+| `explain.sentences[].points` | 1–5 items; `fr` at most 80, `zh` at most 120, `en` at most 240 characters |
+| `explain` (whole object) | at most 16 KB |
 
 The backend validates every field again. Invalid items are dropped, and valid ones go live automatically.
 ## Licensing
