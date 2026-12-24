@@ -1,0 +1,1699 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T12:49:28Z",
+  "items": [
+    {
+      "postId": "2135933528353243346",
+      "url": "https://x.com/CitImmCanFR/status/2135933528353243346",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-24T03:00:11Z",
+      "excerpt": "Alerte à l'arnaque! Ne tombez pas dans le piège des faux sondages. IRCC recueille régulièrement des commentaires des clients pour améliorer nos services. Votre participation aux sondages est volontaire. Vos réponses demeureront confidentielles et ce que vous nous dites n’aura aucune incidence sur les applications passées, actuelles ou futures.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大移民局提醒防范虚假问卷诈骗：官方调查均属自愿且严格保密，不会对任何移民申请产生影响。",
+      "summaryEn": "IRCC warns against fake survey scams: official client surveys are voluntary, confidential, and have no impact on past, current, or future applications.",
+      "vocab": [
+        {
+          "fr": "une arnaque",
+          "zh": "骗局，诈骗",
+          "en": "a scam"
+        },
+        {
+          "fr": "tomber dans le piège",
+          "zh": "掉进陷阱",
+          "en": "to fall into the trap"
+        },
+        {
+          "fr": "un sondage",
+          "zh": "问卷调查，民意调查",
+          "en": "a survey"
+        },
+        {
+          "fr": "demeurer confidentiel",
+          "zh": "保持机密",
+          "en": "to remain confidential"
+        },
+        {
+          "fr": "avoir une incidence sur",
+          "zh": "对……产生影响",
+          "en": "to have an impact on"
+        }
+      ],
+      "question": {
+        "prompt": "Selon ce message d'IRCC, quel effet les réponses à un sondage officiel ont-elles sur une demande d'immigration ?",
+        "choices": [
+          "Elles accélèrent le traitement du dossier en cours.",
+          "Elles sont obligatoires pour conserver son statut.",
+          "Elles n'ont aucun effet sur les demandes passées, actuelles ou futures.",
+          "Elles sont publiées avec le nom du participant."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文明确指出 ce que vous nous dites n'aura aucune incidence sur les applications passées, actuelles ou futures，即不会产生任何影响。",
+        "explanationEn": "The post states that what you tell IRCC n'aura aucune incidence sur les applications passées, actuelles ou futures, meaning it has no effect on applications."
+      },
+      "explain": {
+        "styleZh": "加拿大政府机构发布的防诈骗公告：先用感叹句和祈使句警示，再用正式陈述句说明官方问卷的原则。",
+        "styleEn": "A public scam alert from a Canadian government agency: it opens with an exclamation and an imperative warning, then uses formal statements to explain official survey rules.",
+        "sentences": [
+          {
+            "fr": "Alerte à l'arnaque!",
+            "zh": "谨防诈骗！",
+            "en": "Scam alert!",
+            "structureZh": "无动词的名词短语感叹句（省略句），常用于官方警报标题；à l'arnaque 中 l' 是阴性定冠词 la 在元音前的省音。",
+            "structureEn": "A verbless nominal exclamation commonly used in official warnings; in à l'arnaque, l' is the elided feminine article la before a vowel.",
+            "points": [
+              {
+                "fr": "alerte à + nom",
+                "zh": "……警报，谨防……",
+                "en": "alert for / warning about"
+              },
+              {
+                "fr": "une arnaque",
+                "zh": "骗局，诈骗",
+                "en": "a scam, a fraud"
+              }
+            ]
+          },
+          {
+            "fr": "Ne tombez pas dans le piège des faux sondages.",
+            "zh": "不要掉进虚假问卷的陷阱。",
+            "en": "Do not fall into the trap of fake surveys.",
+            "structureZh": "否定命令式（impératif présent，vous 人称）：Ne tombez pas 表示劝告与提醒；des 是缩合冠词 de + les，引导名词补语 des faux sondages。",
+            "structureEn": "A negative imperative in the vous form (Ne tombez pas) giving a warning; des contracts de + les to introduce the complement des faux sondages.",
+            "points": [
+              {
+                "fr": "ne ... pas + impératif",
+                "zh": "否定命令式：不要……",
+                "en": "negative imperative: do not ..."
+              },
+              {
+                "fr": "tomber dans le piège de qch",
+                "zh": "掉进某事的陷阱",
+                "en": "to fall into the trap of something"
+              },
+              {
+                "fr": "un sondage",
+                "zh": "问卷调查，民调",
+                "en": "a survey, a poll"
+              }
+            ]
+          },
+          {
+            "fr": "IRCC recueille régulièrement des commentaires des clients pour améliorer nos services.",
+            "zh": "加拿大移民局会定期收集客户反馈，以改进我们的服务。",
+            "en": "IRCC regularly collects client feedback to improve our services.",
+            "structureZh": "主干是 IRCC recueille des commentaires（直陈式现在时，表示惯常行为）；régulièrement 修饰动词；pour améliorer nos services 是目的状语（pour + 不定式）。",
+            "structureEn": "The main clause is IRCC recueille des commentaires in the present indicative for habitual action; régulièrement modifies the verb, and pour améliorer nos services expresses purpose (pour + infinitive).",
+            "points": [
+              {
+                "fr": "recueillir qch",
+                "zh": "收集，搜集（意见、信息等）",
+                "en": "to collect, to gather (feedback, data)"
+              },
+              {
+                "fr": "pour + infinitif",
+                "zh": "为了……（表示目的）",
+                "en": "in order to + infinitive (expresses purpose)"
+              }
+            ]
+          },
+          {
+            "fr": "Votre participation aux sondages est volontaire.",
+            "zh": "您参与这些问卷调查完全是自愿的。",
+            "en": "Your participation in the surveys is voluntary.",
+            "structureZh": "简单的主系表结构：主语 Votre participation aux sondages（aux = à + les），系动词 est（现在时），表语形容词 volontaire 修饰阴性单数主语 participation。",
+            "structureEn": "A straightforward subject-linking verb-adjective structure: Votre participation aux sondages (aux = à + les) + est + volontaire.",
+            "points": [
+              {
+                "fr": "la participation aux sondages",
+                "zh": "参与问卷调查（aux = à + les）",
+                "en": "participation in the surveys (aux = à + les)"
+              },
+              {
+                "fr": "volontaire",
+                "zh": "自愿的（注意并非仅指“志愿者”）",
+                "en": "voluntary, optional"
+              }
+            ]
+          },
+          {
+            "fr": "Vos réponses demeureront confidentielles et ce que vous nous dites n’aura aucune incidence sur les applications passées, actuelles ou futures.",
+            "zh": "您的回答将保持机密，您向我们提供的意见不会对过去、当前或未来的申请产生任何影响。",
+            "en": "Your answers will remain confidential and what you tell us will have no impact on past, current, or future applications.",
+            "structureZh": "由 et 连接的两个并列分句，主句动词 demeureront 和 aura 均用简单将来时（futur simple），表达官方承诺；ce que vous nous dites 是关系从句作主语；ne ... aucune 构成加强否定。",
+            "structureEn": "Two clauses joined by et, both using the futur simple (demeureront, aura) to state an official guarantee; ce que vous nous dites is a nominal relative clause acting as subject, and ne ... aucune forms an emphatic negation.",
+            "points": [
+              {
+                "fr": "demeurer + adjectif",
+                "zh": "保持……状态（较正式的 rester）",
+                "en": "to remain + adjective (formal equivalent of rester)"
+              },
+              {
+                "fr": "ce que + proposition",
+                "zh": "……的事情/内容",
+                "en": "what / that which + clause"
+              },
+              {
+                "fr": "n'avoir aucune incidence sur qch",
+                "zh": "对某事没有任何影响",
+                "en": "to have no impact on something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136058105343426829",
+      "url": "https://x.com/OIFrancophonie/status/2136058105343426829",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-24T11:15:13Z",
+      "excerpt": "L’intelligence artificielle offre de plus en plus de possibilités, mais son développement risque de marginaliser certaines langues et cultures. En marge de la 81e Assemblée générale de l’ONU, l’OIF a plaidé pour une participation accrue des pays francophones au développement d’une IA respectueuse de cette diversité.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "法语国家国际组织在联合国大会期间呼吁法语国家更多参与人工智能发展，防止部分语言和文化被边缘化。",
+      "summaryEn": "On the sidelines of the 81st UN General Assembly, the OIF called for greater Francophone participation in developing AI that respects linguistic and cultural diversity.",
+      "vocab": [
+        {
+          "fr": "marginaliser",
+          "zh": "使边缘化",
+          "en": "to marginalize"
+        },
+        {
+          "fr": "en marge de",
+          "zh": "在……期间，在……场外",
+          "en": "on the sidelines of"
+        },
+        {
+          "fr": "plaider pour",
+          "zh": "呼吁，主张",
+          "en": "to advocate for"
+        },
+        {
+          "fr": "accru",
+          "zh": "增强的，加大的",
+          "en": "increased, greater"
+        },
+        {
+          "fr": "respectueux de",
+          "zh": "尊重……的",
+          "en": "respectful of"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi l'OIF souhaite-t-elle une participation accrue des pays francophones au développement de l'IA ?",
+        "choices": [
+          "Pour limiter l'accès à l'intelligence artificielle dans les écoles.",
+          "Pour éviter que certaines langues et cultures soient marginalisées.",
+          "Pour remplacer l'Assemblée générale de l'ONU par une agence numérique.",
+          "Pour imposer une seule langue de programmation mondiale."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "第一句指出人工智能的发展可能边缘化部分语言和文化，因此法语国家国际组织呼吁打造尊重多样性的AI。",
+        "explanationEn": "The first sentence notes that AI development risks marginalizing certain languages and cultures, so the OIF advocated for AI that respects this diversity."
+      },
+      "explain": {
+        "styleZh": "国际组织年度回顾简讯：第一句先提出问题与转折，第二句交代该组织的具体立场与行动。",
+        "styleEn": "An international organization's year-in-review brief: the first sentence sets up the opportunity and risk, and the second reports the organization's stance.",
+        "sentences": [
+          {
+            "fr": "L’intelligence artificielle offre de plus en plus de possibilités, mais son développement risque de marginaliser certaines langues et cultures.",
+            "zh": "人工智能提供了越来越多的可能性，但它的发展有可能使某些语言和文化被边缘化。",
+            "en": "Artificial intelligence offers more and more possibilities, but its development risks marginalizing certain languages and cultures.",
+            "structureZh": "由 mais 连接的两个转折并列句，动词 offre 和 risque 均为直陈式现在时，陈述普遍现状；son 指代 l'intelligence artificielle；risque de + 不定式表示潜在负面风险。",
+            "structureEn": "Two contrasting clauses joined by mais, both in the present indicative (offre, risque) for a general truth; son refers to l'intelligence artificielle, and risque de + infinitive expresses a potential negative outcome.",
+            "points": [
+              {
+                "fr": "de plus en plus de + nom",
+                "zh": "越来越多的……",
+                "en": "more and more + noun"
+              },
+              {
+                "fr": "risquer de + infinitif",
+                "zh": "有可能（面临负面结果）",
+                "en": "to risk + -ing"
+              },
+              {
+                "fr": "marginaliser qch",
+                "zh": "使某事物边缘化",
+                "en": "to marginalize something"
+              }
+            ]
+          },
+          {
+            "fr": "En marge de la 81e Assemblée générale de l’ONU, l’OIF a plaidé pour une participation accrue des pays francophones au développement d’une IA respectueuse de cette diversité.",
+            "zh": "在第81届联合国大会期间，法语国家国际组织呼吁法语国家更多地参与开发尊重这种多样性的人工智能。",
+            "en": "On the sidelines of the 81st UN General Assembly, the OIF advocated for greater participation by Francophone countries in developing AI that respects this diversity.",
+            "structureZh": "句首 En marge de... 作时间与场合状语；主干是 l'OIF a plaidé pour une participation accrue（复合过去时 a plaidé 表示已完成的公开表态）；au = à + le，d' = de 的省音；cette diversité 回指前句的语言和文化多样性。",
+            "structureEn": "The opening En marge de... sets the occasion; the main clause is l'OIF a plaidé pour une participation accrue in the passé composé for a completed action; au contracts à + le, and cette diversité refers back to linguistic and cultural diversity.",
+            "points": [
+              {
+                "fr": "en marge de + nom",
+                "zh": "在……期间（指大型会议的场外或周边活动）",
+                "en": "on the sidelines of (a major conference or summit)"
+              },
+              {
+                "fr": "plaider pour qch",
+                "zh": "为某事呼吁，力主某事",
+                "en": "to advocate for something"
+              },
+              {
+                "fr": "accrue",
+                "zh": "增加的，扩大的（accroître 的过去分词作形容词，阴性配合 participation）",
+                "en": "increased, heightened (past participle of accroître agreeing with participation)"
+              },
+              {
+                "fr": "respectueuse de qch",
+                "zh": "尊重某事物的（阴性形容词修饰 IA）",
+                "en": "respectful of something (feminine adjective modifying IA)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135833783157064140",
+      "url": "https://x.com/ONUinfo/status/2135833783157064140",
+      "author": "ONUinfo",
+      "postedAt": "2026-12-23T20:23:50Z",
+      "excerpt": "L'Assemblée générale nomme Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU jusqu'au 28 février 2027. Mme Pollard sera la première femme à prendre les rênes de l'organisation, le temps de finaliser le processus de sélection du successeur d’António Guterres.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "联合国大会任命凯瑟琳·波拉德为代理秘书长，任期至2027年2月底，她将成为首位执掌联合国的女性。",
+      "summaryEn": "The UN General Assembly appointed Catherine Pollard as acting Secretary-General through February 28, 2027, making her the first woman to lead the organization.",
+      "vocab": [
+        {
+          "fr": "par intérim",
+          "zh": "代理的，临时的",
+          "en": "acting, interim"
+        },
+        {
+          "fr": "prendre les rênes",
+          "zh": "执掌，掌舵",
+          "en": "to take the reins"
+        },
+        {
+          "fr": "le temps de",
+          "zh": "趁着……的时间，在……期间",
+          "en": "long enough to, while"
+        },
+        {
+          "fr": "finaliser",
+          "zh": "最终完成，敲定",
+          "en": "to finalize"
+        },
+        {
+          "fr": "un successeur",
+          "zh": "继任者",
+          "en": "a successor"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi Catherine Pollard est-elle nommée pour une période limitée jusqu'au 28 février 2027 ?",
+        "choices": [
+          "Parce que l'ONU souhaite supprimer définitivement ce poste.",
+          "Parce que son mandat doit laisser le temps de finir la sélection du successeur d'António Guterres.",
+          "Parce qu'elle doit retourner diriger l'Assemblée générale en mars.",
+          "Parce que le mandat d'un secrétaire général ne dure jamais plus de deux mois."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "第二句说明她是临时执掌联合国，以便完成古特雷斯继任者的遴选程序（le temps de finaliser le processus de sélection）。",
+        "explanationEn": "The second sentence explains she will lead the organization le temps de finaliser le processus de sélection du successeur d'António Guterres."
+      },
+      "explain": {
+        "styleZh": "联合国官方新闻快讯：第一句用新闻现在时宣布任命事实，第二句用将来时补充历史意义与过渡期限。",
+        "styleEn": "An official UN news brief: the first sentence announces the appointment in the journalistic present, and the second uses the future tense to add its historical significance and transition period.",
+        "sentences": [
+          {
+            "fr": "L'Assemblée générale nomme Catherine Pollard au poste de Secrétaire générale par intérim de l’ONU jusqu'au 28 février 2027.",
+            "zh": "联合国大会任命凯瑟琳·波拉德担任联合国代理秘书长，任期至2027年2月28日。",
+            "en": "The General Assembly appoints Catherine Pollard as acting Secretary-General of the UN until February 28, 2027.",
+            "structureZh": "主干是 L'Assemblée générale nomme Catherine Pollard（直陈式现在时作新闻报导时态）；au poste de... 说明所任职务（au = à + le）；jusqu'au 28 février 2027 为时间终点状语。",
+            "structureEn": "The main clause is L'Assemblée générale nomme Catherine Pollard in the journalistic present; au poste de... specifies the office (au = à + le), and jusqu'au 28 février 2027 marks the end date.",
+            "points": [
+              {
+                "fr": "nommer qn au poste de + titre",
+                "zh": "任命某人担任……职务",
+                "en": "to appoint someone to the post of ..."
+              },
+              {
+                "fr": "par intérim",
+                "zh": "代理的，临时的",
+                "en": "acting, interim"
+              },
+              {
+                "fr": "jusqu'au + date",
+                "zh": "直到某日期为止（jusque + à + le）",
+                "en": "until + date (jusque + à + le)"
+              }
+            ]
+          },
+          {
+            "fr": "Mme Pollard sera la première femme à prendre les rênes de l'organisation, le temps de finaliser le processus de sélection du successeur d’António Guterres.",
+            "zh": "波拉德女士将成为首位执掌该组织的女性，期间将完成安东尼奥·古特雷斯继任者的遴选程序。",
+            "en": "Ms. Pollard will be the first woman to take the reins of the organization, while the selection process for António Guterres's successor is finalized.",
+            "structureZh": "主句 Mme Pollard sera la première femme 用简单将来时（sera），因为任期尚未开始；à prendre les rênes 构成“le premier / la première + 名词 + à + 不定式”结构；逗号后 le temps de finaliser... 作时间目的状语。",
+            "structureEn": "The main clause uses the futur simple (sera) because the term has not yet begun; la première femme à prendre follows the pattern premier/première + noun + à + infinitive, and le temps de finaliser... states the transition period.",
+            "points": [
+              {
+                "fr": "la première + nom + à + infinitif",
+                "zh": "第一个做某事的……",
+                "en": "the first + noun + to + infinitive"
+              },
+              {
+                "fr": "prendre les rênes de qch",
+                "zh": "执掌某机构，掌管某事",
+                "en": "to take the reins of something"
+              },
+              {
+                "fr": "le temps de + infinitif",
+                "zh": "利用这段时间来……，足够……的时间",
+                "en": "long enough to / while + -ing"
+              },
+              {
+                "fr": "finaliser qch",
+                "zh": "最终敲定，完成某事",
+                "en": "to finalize something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135812692288180375",
+      "url": "https://x.com/StatCan_fra/status/2135812692288180375",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-23T19:00:01Z",
+      "excerpt": "Le nombre d'employés recevant une rémunération et des avantages sociaux de leur employeur a augmenté légèrement en octobre 2026 (+14 400; +0,1 %), après avoir progressé de 22 000 (+0,1 %) en septembre.",
+      "level": "B1",
+      "topic": "travail",
+      "summaryZh": "加拿大统计局数据显示，2026年10月领薪员工人数小幅增加14400人（+0.1%），延续9月增势。",
+      "summaryEn": "Statistics Canada reports that payroll employment rose slightly in October 2026 (+14,400; +0.1%), following a gain of 22,000 (+0.1%) in September.",
+      "vocab": [
+        {
+          "fr": "une rémunération",
+          "zh": "薪酬，报酬",
+          "en": "remuneration, pay"
+        },
+        {
+          "fr": "des avantages sociaux",
+          "zh": "员工福利",
+          "en": "employee benefits"
+        },
+        {
+          "fr": "un employeur",
+          "zh": "雇主",
+          "en": "an employer"
+        },
+        {
+          "fr": "augmenter légèrement",
+          "zh": "小幅增长",
+          "en": "to increase slightly"
+        },
+        {
+          "fr": "progresser de",
+          "zh": "增长了（某数量）",
+          "en": "to rise by"
+        }
+      ],
+      "question": {
+        "prompt": "Comment le nombre d'employés rémunérés a-t-il évolué en octobre 2026 par rapport au mois précédent ?",
+        "choices": [
+          "Il a légèrement augmenté de 14 400 personnes.",
+          "Il a fortement diminué après la hausse de septembre.",
+          "Il est resté exactement identique sans aucun changement.",
+          "Il a augmenté de 22 000 personnes en octobre."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原句表明2026年10月小幅增加了14400人（+0.1%），而22000人是9月的增幅。",
+        "explanationEn": "The post states payroll employment increased slightly by 14,400 (+0.1%) in October 2026, while 22,000 was September's gain."
+      },
+      "explain": {
+        "styleZh": "加拿大统计局标准经济数据快讯：一句完整呈现当月变化、括号数据及上月对比。",
+        "styleEn": "A standard Statistics Canada economic release: a single sentence giving the monthly change, parenthetical figures, and the prior month's comparison.",
+        "sentences": [
+          {
+            "fr": "Le nombre d'employés recevant une rémunération et des avantages sociaux de leur employeur a augmenté légèrement en octobre 2026 (+14 400; +0,1 %), après avoir progressé de 22 000 (+0,1 %) en septembre.",
+            "zh": "2026年10月，从雇主处领取薪酬和福利的员工人数小幅增加了14400人（+0.1%），此前9月曾增加22000人（+0.1%）。",
+            "en": "The number of employees receiving pay and benefits from their employer increased slightly in October 2026 (+14,400; +0.1%), after rising by 22,000 (+0.1%) in September.",
+            "structureZh": "主语中心词是单数 Le nombre，因此谓语用单数复合过去时 a augmenté；recevant 是现在分词（participe présent），相当于 qui reçoivent，修饰 employés；逗号后 après avoir progressé 是过去不定式，表示先于主句发生的9月动作。",
+            "structureEn": "The head noun is singular Le nombre, so the main verb is singular passé composé (a augmenté); recevant is a present participle (equivalent to qui reçoivent) modifying employés, and après avoir progressé is a past infinitive marking the earlier September gain.",
+            "points": [
+              {
+                "fr": "recevant",
+                "zh": "现在分词（recevoir），相当于 qui reçoivent，作定语修饰前文名词",
+                "en": "present participle of recevoir (equivalent to qui reçoivent), modifying employés"
+              },
+              {
+                "fr": "une rémunération",
+                "zh": "薪酬，工资报酬",
+                "en": "pay, remuneration"
+              },
+              {
+                "fr": "des avantages sociaux",
+                "zh": "社会福利，员工福利（如医保、带薪假等）",
+                "en": "employee benefits"
+              },
+              {
+                "fr": "après + infinitif passé",
+                "zh": "在……之后（avoir progressé 表示动作更早完成）",
+                "en": "after + past infinitive (avoir progressé shows an earlier completed action)"
+              },
+              {
+                "fr": "progresser de + nombre",
+                "zh": "增长了多少（介词 de 引出增减幅度）",
+                "en": "to rise by + number (de introduces the amount of change)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135858161915486676",
+      "url": "https://x.com/Sciences_Avenir/status/2135858161915486676",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-23T22:00:42Z",
+      "excerpt": "Dubreuillosaurus valesdunensis, un dinosaure carnivore vieux de 167 millions d'années découvert en 1994 en France devait être vendu aux enchères. Il va finalement faire partie des collections nationales !",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "1994年在法国发现的1.67亿年前肉食恐龙化石原本要被拍卖，最终将纳入法国国家馆藏。",
+      "summaryEn": "A 167-million-year-old carnivorous dinosaur discovered in France in 1994 was set to be auctioned, but will instead enter the national collections.",
+      "vocab": [
+        {
+          "fr": "vieux de",
+          "zh": "有……年历史的",
+          "en": "years old, dating back"
+        },
+        {
+          "fr": "vendre aux enchères",
+          "zh": "拍卖",
+          "en": "to sell at auction"
+        },
+        {
+          "fr": "finalement",
+          "zh": "最终，结果",
+          "en": "ultimately, in the end"
+        },
+        {
+          "fr": "faire partie de",
+          "zh": "成为……的一部分",
+          "en": "to be part of"
+        },
+        {
+          "fr": "les collections nationales",
+          "zh": "国家馆藏",
+          "en": "the national collections"
+        }
+      ],
+      "question": {
+        "prompt": "Que va-t-il finalement arriver au fossile de Dubreuillosaurus valesdunensis ?",
+        "choices": [
+          "Il va être vendu à un collectionneur privé aux enchères.",
+          "Il va être envoyé dans un musée hors de France.",
+          "Il va être détruit pour des analyses scientifiques.",
+          "Il va intégrer les collections nationales."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "第二句明确说 Il va finalement faire partie des collections nationales，即最终将进入国家馆藏，而不会被拍卖。",
+        "explanationEn": "The second sentence states Il va finalement faire partie des collections nationales, meaning it will enter the national collections rather than being auctioned."
+      },
+      "explain": {
+        "styleZh": "科普媒体快讯：用“原定计划（未完成过去时）+ 最终反转（最近将来时）”制造叙事张力。",
+        "styleEn": "A science-magazine brief: it builds a quick reversal by contrasting the original plan (imparfait) with the final outcome (futur proche).",
+        "sentences": [
+          {
+            "fr": "Dubreuillosaurus valesdunensis, un dinosaure carnivore vieux de 167 millions d'années découvert en 1994 en France devait être vendu aux enchères.",
+            "zh": "迪布勒伊龙是一种距今1.67亿年、于1994年在法国发现的肉食恐龙，原本将被拍卖。",
+            "en": "Dubreuillosaurus valesdunensis, a 167-million-year-old carnivorous dinosaur discovered in France in 1994, was supposed to be sold at auction.",
+            "structureZh": "主语是 Dubreuillosaurus valesdunensis，后面 un dinosaure... en France 是长同位语（包含过去分词 découvert）；谓语 devait être vendu 用 devoir 的未完成过去时 + 被动不定式，表示“原本打算/原定要被拍卖”。",
+            "structureEn": "The subject Dubreuillosaurus valesdunensis is followed by a long appositive containing the past participle découvert; devait être vendu combines devoir in the imparfait with a passive infinitive to express what was originally scheduled to happen.",
+            "points": [
+              {
+                "fr": "vieux de + durée",
+                "zh": "有……年历史的",
+                "en": "... old (expressing age of an object or fossil)"
+              },
+              {
+                "fr": "devoir + infinitif",
+                "zh": "（未完成过去时 devait）原定要，本来应该",
+                "en": "in the imparfait (devait), was supposed to / was slated to"
+              },
+              {
+                "fr": "être vendu aux enchères",
+                "zh": "被拍卖（aux = à + les）",
+                "en": "to be sold at auction (aux = à + les)"
+              }
+            ]
+          },
+          {
+            "fr": "Il va finalement faire partie des collections nationales !",
+            "zh": "它最终将成为国家馆藏的一部分！",
+            "en": "It will ultimately become part of the national collections!",
+            "structureZh": "主语 Il 指代该恐龙化石；va faire 是最近将来时（futur proche：aller 现在时 + 不定式），强调即将实现的确定结果；副词 finalement 放在助动词和不定式之间，突出与前句的转折；des = de + les。",
+            "structureEn": "Il refers to the dinosaur; va faire is the futur proche (aller + infinitive) for an imminent outcome; finalement sits between the auxiliary and infinitive to highlight the reversal, and des contracts de + les.",
+            "points": [
+              {
+                "fr": "aller + infinitif",
+                "zh": "最近将来时：将要，即将",
+                "en": "futur proche: going to + verb"
+              },
+              {
+                "fr": "finalement",
+                "zh": "最终，结果还是",
+                "en": "in the end, ultimately"
+              },
+              {
+                "fr": "faire partie de qch",
+                "zh": "属于……，成为……的一部分",
+                "en": "to be part of something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135799206723903689",
+      "url": "https://x.com/CNES/status/2135799206723903689",
+      "author": "CNES",
+      "postedAt": "2026-12-23T18:06:26Z",
+      "excerpt": "Allô Idefix ? Allô MIRS ? Ici la Terre ! Les 1ers tests en vol des instruments de la mission MMX sont un succès ! Le rover nous offre même ses premières images depuis l’espace. Cap sur les lunes de Mars !",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "法国国家空间研究中心宣布，MMX火星卫星探测任务的仪器在轨首测成功，探测车Idefix传回了首批太空影像。",
+      "summaryEn": "CNES announces that the first in-flight instrument tests for the MMX mission succeeded, and the Idefix rover has even sent back its first images from space.",
+      "vocab": [
+        {
+          "fr": "en vol",
+          "zh": "在轨，飞行中",
+          "en": "in flight"
+        },
+        {
+          "fr": "un succès",
+          "zh": "成功",
+          "en": "a success"
+        },
+        {
+          "fr": "offrir",
+          "zh": "呈现，提供，送给",
+          "en": "to offer, to give"
+        },
+        {
+          "fr": "depuis l'espace",
+          "zh": "从太空",
+          "en": "from space"
+        },
+        {
+          "fr": "cap sur",
+          "zh": "向……进发，直奔……",
+          "en": "heading for, onward to"
+        }
+      ],
+      "question": {
+        "prompt": "Quelle bonne nouvelle le CNES annonce-t-il au sujet de la mission MMX ?",
+        "choices": [
+          "Le rover a déjà atterri sur la surface de Mars.",
+          "Les premiers tests en vol des instruments ont réussi et le rover a envoyé ses premières images.",
+          "La mission MMX a été reportée à l'année prochaine.",
+          "Les instruments ont perdu le contact avec la Terre."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原句指出仪器在轨首测成功（sont un succès），而且探测车还从太空发回了首批影像。",
+        "explanationEn": "The post says the first in-flight instrument tests are a success and the rover has sent its first images from space."
+      },
+      "explain": {
+        "styleZh": "航天机构轻松活泼的社交媒体报喜帖：用模拟无线电呼叫开场，短句感叹收尾，节奏明快。",
+        "styleEn": "An upbeat space-agency social post: it opens like a radio call to the spacecraft and closes with a punchy nautical-style exclamation.",
+        "sentences": [
+          {
+            "fr": "Allô Idefix ? Allô MIRS ? Ici la Terre !",
+            "zh": "喂，Idefix？喂，MIRS？这里是地球！",
+            "en": "Hello Idefix? Hello MIRS? Earth calling!",
+            "structureZh": "三句拟人化的省略感叹/疑问句，模仿无线电通话口吻，向探测车 Idefix 和仪器 MIRS 喊话；Ici + 名词是法语电话或广播中的固定自我介绍说法。",
+            "structureEn": "Three playful verbless sentences mimicking a radio check to the Idefix rover and the MIRS instrument; Ici + noun is the standard French way to identify oneself on radio or phone.",
+            "points": [
+              {
+                "fr": "Allô",
+                "zh": "喂（打电话或无线电呼叫时的开场语）",
+                "en": "hello (used on the phone or radio)"
+              },
+              {
+                "fr": "Ici + nom",
+                "zh": "这里是……（电话、广播或无线电自报身份）",
+                "en": "this is ... speaking / ... calling"
+              }
+            ]
+          },
+          {
+            "fr": "Les 1ers tests en vol des instruments de la mission MMX sont un succès !",
+            "zh": "MMX任务仪器的首次在轨飞行测试取得成功！",
+            "en": "The first in-flight tests of the MMX mission's instruments are a success!",
+            "structureZh": "主语是 Les 1ers tests（1ers = premiers 的缩写），后接 en vol 和 des instruments de la mission MMX 两层定语；谓语 sont un succès 用直陈式现在时宣布结果。",
+            "structureEn": "The subject is Les 1ers tests (1ers abbreviates premiers), qualified by en vol and des instruments de la mission MMX; sont un succès states the result in the present indicative.",
+            "points": [
+              {
+                "fr": "les tests en vol",
+                "zh": "飞行测试，在轨测试",
+                "en": "in-flight tests"
+              },
+              {
+                "fr": "être un succès",
+                "zh": "取得成功",
+                "en": "to be a success"
+              }
+            ]
+          },
+          {
+            "fr": "Le rover nous offre même ses premières images depuis l’espace.",
+            "zh": "探测车甚至还从太空为我们传回了它的首批影像。",
+            "en": "The rover even treats us to its first images from space.",
+            "structureZh": "主语 Le rover，间接宾语代词 nous 放在动词 offre 前面（offrir qch à qn）；副词 même 表示递进“甚至”；depuis l'espace 在这里表示空间起点“从太空”，而非时间。",
+            "structureEn": "The indirect object pronoun nous precedes offre (offrir qch à qn); même adds emphasis ('even'), and depuis l'espace marks spatial origin ('from space') rather than time.",
+            "points": [
+              {
+                "fr": "offrir qch à qn",
+                "zh": "向某人提供/呈现某物（nous 为间接宾语代词）",
+                "en": "to offer / treat someone to something (nous is the indirect object)"
+              },
+              {
+                "fr": "même",
+                "zh": "甚至（副词，表示程度递进）",
+                "en": "even (adverb adding emphasis)"
+              },
+              {
+                "fr": "depuis + lieu",
+                "zh": "从某地出发/传来（表空间起点）",
+                "en": "from + place (spatial origin)"
+              }
+            ]
+          },
+          {
+            "fr": "Cap sur les lunes de Mars !",
+            "zh": "向火星的卫星进发！",
+            "en": "Full speed ahead to the moons of Mars!",
+            "structureZh": "无动词感叹句，借用航海术语 cap（航向）表示“朝……进发，直奔……”。",
+            "structureEn": "A verbless exclamation borrowing the nautical term cap ('heading/course') to mean 'onward to' or 'heading for'.",
+            "points": [
+              {
+                "fr": "cap sur + lieu",
+                "zh": "向……进发，直奔……（源自航海用语）",
+                "en": "heading for / onward to (originally a nautical expression)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135725110996729926",
+      "url": "https://x.com/MinistereCC/status/2135725110996729926",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-23T13:12:00Z",
+      "excerpt": "À l'occasion du Cinquantenaire de la disparition d'André Malraux, la Fondation Vincent van Gogh Arles propose « MOISSONS, Le Musée Imaginaire c’est l’esprit des artistes », inspirée des images et livres réunis par Vincent van Gogh.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "值安德烈·马尔罗逝世五十周年之际，阿尔勒梵高基金会推出灵感源自梵高收藏的图文书画的专题展览。",
+      "summaryEn": "To mark the 50th anniversary of André Malraux's death, the Fondation Vincent van Gogh Arles presents an exhibition inspired by images and books gathered by Van Gogh.",
+      "vocab": [
+        {
+          "fr": "à l'occasion de",
+          "zh": "值……之际，借……之机",
+          "en": "on the occasion of"
+        },
+        {
+          "fr": "un cinquantenaire",
+          "zh": "五十周年纪念",
+          "en": "a 50th anniversary"
+        },
+        {
+          "fr": "la disparition",
+          "zh": "逝世，离世（委婉说法）",
+          "en": "passing, death (euphemistic)"
+        },
+        {
+          "fr": "inspiré de",
+          "zh": "灵感源自……的",
+          "en": "inspired by"
+        },
+        {
+          "fr": "réunir",
+          "zh": "汇集，收集",
+          "en": "to gather, to assemble"
+        }
+      ],
+      "question": {
+        "prompt": "De quoi l'exposition présentée à la Fondation Vincent van Gogh Arles s'inspire-t-elle ?",
+        "choices": [
+          "Des lettres officielles écrites par le ministère de la Culture.",
+          "Des peintures réalisées par André Malraux à Arles.",
+          "Des images et des livres rassemblés par Vincent van Gogh.",
+          "Des photographies contemporaines de la ville d'Arles."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "句末说明该展览 inspirée des images et livres réunis par Vincent van Gogh，即灵感源自梵高收集的图像和书籍。",
+        "explanationEn": "The end of the sentence specifies that the exhibition is inspirée des images et livres réunis par Vincent van Gogh."
+      },
+      "explain": {
+        "styleZh": "法国文化部推出的文化出行推荐：一句长句依次交代纪念契机、主办机构、展览名称及策展灵感来源。",
+        "styleEn": "A cultural outing recommendation from the French Ministry of Culture: one rich sentence giving the anniversary occasion, the venue, the exhibition title, and its inspiration.",
+        "sentences": [
+          {
+            "fr": "À l'occasion du Cinquantenaire de la disparition d'André Malraux, la Fondation Vincent van Gogh Arles propose « MOISSONS, Le Musée Imaginaire c’est l’esprit des artistes », inspirée des images et livres réunis par Vincent van Gogh.",
+            "zh": "值安德烈·马尔罗逝世五十周年之际，阿尔勒梵高基金会推出《丰收：想象博物馆即艺术家精神》展览，其灵感源自文森特·梵高收集的图像与书籍。",
+            "en": "On the occasion of the 50th anniversary of André Malraux's passing, the Fondation Vincent van Gogh Arles presents 'MOISSONS, Le Musée Imaginaire c’est l’esprit des artistes', inspired by the images and books gathered by Vincent van Gogh.",
+            "structureZh": "句首 À l'occasion du... 作时间背景状语（du = de + le）；主干是 la Fondation Vincent van Gogh Arles propose « ... »（直陈式现在时）；逗号后 inspirée（阴性，与隐含的 une exposition 或复数词 MOISSONS 呼应）与 réunis 均为过去分词作定语，par 引出施动者。",
+            "structureEn": "The opening À l'occasion du... sets the commemorative occasion (du = de + le); the main clause is la Fondation... propose « ... » in the present tense, and the past participles inspirée and réunis add descriptive detail, with par introducing the agent.",
+            "points": [
+              {
+                "fr": "à l'occasion de + nom",
+                "zh": "值……之际，趁……的机会",
+                "en": "on the occasion of"
+              },
+              {
+                "fr": "la disparition de qn",
+                "zh": "某人的逝世（法语中正式且委婉的说法，不一定是“失踪”）",
+                "en": "someone's passing / death (formal euphemism, not only 'disappearance')"
+              },
+              {
+                "fr": "inspirée de qch",
+                "zh": "灵感来自某事物（s'inspirer de）",
+                "en": "inspired by something (from s'inspirer de)"
+              },
+              {
+                "fr": "réunis par qn",
+                "zh": "由某人收集/汇集的（réunir 的过去分词）",
+                "en": "gathered / assembled by someone (past participle of réunir)"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135813943557795970",
+      "url": "https://x.com/ONU_fr/status/2135813943557795970",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-23T19:05:00Z",
+      "excerpt": "La dépression : peut toucher n'importe qui, est une maladie, pas un signe de faiblesse, peut être traitée. En cette période de fêtes de fin d’année, l'OMS partage des conseils pour accompagner les personnes présentant des signes de dépression.",
+      "level": "A2",
+      "topic": "santé",
+      "summaryZh": "岁末节日期间，联合国与世卫组织科普抑郁症：它是可治疗的疾病而非软弱表现，并分享陪伴支持建议。",
+      "summaryEn": "During the year-end holiday season, the UN and WHO remind the public that depression is a treatable illness—not a weakness—and share advice for supporting others.",
+      "vocab": [
+        {
+          "fr": "n'importe qui",
+          "zh": "任何人",
+          "en": "anyone"
+        },
+        {
+          "fr": "un signe de faiblesse",
+          "zh": "软弱的表现",
+          "en": "a sign of weakness"
+        },
+        {
+          "fr": "traiter une maladie",
+          "zh": "治疗疾病",
+          "en": "to treat an illness"
+        },
+        {
+          "fr": "les fêtes de fin d'année",
+          "zh": "岁末节日（圣诞、新年等）",
+          "en": "the year-end holidays"
+        },
+        {
+          "fr": "accompagner qn",
+          "zh": "陪伴，支持某人",
+          "en": "to support, to accompany someone"
+        }
+      ],
+      "question": {
+        "prompt": "Que rappelle ce message au sujet de la dépression ?",
+        "choices": [
+          "Elle ne concerne que certaines personnes âgées.",
+          "Elle est un signe de faiblesse qu'on doit cacher.",
+          "Elle ne peut pas être soignée pendant les fêtes.",
+          "Elle est une maladie qui peut toucher tout le monde et être traitée."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原句列出三点：抑郁症可能影响任何人（peut toucher n'importe qui）、是一种疾病而非软弱、并且可以得到治疗（peut être traitée）。",
+        "explanationEn": "The post lists three facts: depression can affect anyone, is an illness rather than a weakness, and can be treated."
+      },
+      "explain": {
+        "styleZh": "公共卫生科普帖：第一句用并列短语快速破除误解，第二句结合节日背景引出实用建议。",
+        "styleEn": "A public-health awareness post: the first sentence uses quick parallel points to dispel myths, and the second ties in practical holiday guidance.",
+        "sentences": [
+          {
+            "fr": "La dépression : peut toucher n'importe qui, est une maladie, pas un signe de faiblesse, peut être traitée.",
+            "zh": "抑郁症：可能影响任何人，是一种疾病而非软弱的表现，是可以治疗的。",
+            "en": "Depression: can affect anyone, is an illness, not a sign of weakness, and can be treated.",
+            "structureZh": "主语 La dépression 后用冒号引出三个并列谓语（省略重复主语 elle），均用直陈式现在时陈述客观医学事实；peut être traitée 是情态动词 + 被动不定式，traitée 为阴性单数与 la dépression 配合。",
+            "structureEn": "The subject La dépression is followed by a colon and three parallel predicates in the present indicative; peut être traitée pairs a modal with a passive infinitive, with traitée agreeing with feminine singular la dépression.",
+            "points": [
+              {
+                "fr": "n'importe qui",
+                "zh": "任何人，无论谁",
+                "en": "anyone, anybody"
+              },
+              {
+                "fr": "un signe de faiblesse",
+                "zh": "软弱的标志/表现",
+                "en": "a sign of weakness"
+              },
+              {
+                "fr": "pouvoir + être + participe passé",
+                "zh": "可以被……（情态动词 + 被动语态）",
+                "en": "can be + past participle (modal + passive)"
+              }
+            ]
+          },
+          {
+            "fr": "En cette période de fêtes de fin d’année, l'OMS partage des conseils pour accompagner les personnes présentant des signes de dépression.",
+            "zh": "在这个岁末节日期间，世界卫生组织分享了一些建议，以陪伴和支持出现抑郁症状的人。",
+            "en": "During this year-end holiday period, the WHO shares advice on supporting people showing signs of depression.",
+            "structureZh": "句首 En cette période... 作时间状语；主干是 l'OMS partage des conseils（直陈式现在时）；pour accompagner... 表示目的；présentant 是现在分词（相当于 qui présentent），修饰 les personnes。",
+            "structureEn": "En cette période... sets the seasonal timeframe; the main clause is l'OMS partage des conseils in the present tense, pour accompagner... gives the purpose, and the present participle présentant (equivalent to qui présentent) modifies les personnes.",
+            "points": [
+              {
+                "fr": "les fêtes de fin d'année",
+                "zh": "岁末节日（指圣诞与新年期间）",
+                "en": "the year-end holiday season"
+              },
+              {
+                "fr": "accompagner qn",
+                "zh": "陪伴、扶持、引导某人",
+                "en": "to support / accompany someone"
+              },
+              {
+                "fr": "présentant",
+                "zh": "现在分词（présenter），意为“表现出（症状）的”",
+                "en": "present participle of présenter, meaning 'showing (symptoms)'"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135785052818600400",
+      "url": "https://x.com/PMcanadien/status/2135785052818600400",
+      "author": "PMcanadien",
+      "postedAt": "2026-12-23T17:10:12Z",
+      "excerpt": "À l’heure où les Canadiennes et les Canadiens se réunissent pour les Fêtes, beaucoup restent au travail pour assurer la sécurité, la santé et le bien-être de nos communautés. Au personnel de première ligne : merci pour votre dévouement, votre compassion et votre engagement.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "加拿大总理向节日期间坚守岗位的医疗、安保等一线人员致谢，赞扬他们的奉献与担当。",
+      "summaryEn": "The Canadian Prime Minister thanks frontline workers staying on duty over the holidays to ensure community safety, health, and well-being.",
+      "vocab": [
+        {
+          "fr": "à l'heure où",
+          "zh": "正当……之时",
+          "en": "at a time when, as"
+        },
+        {
+          "fr": "se réunir",
+          "zh": "团聚，相聚",
+          "en": "to gather, to come together"
+        },
+        {
+          "fr": "assurer la sécurité",
+          "zh": "保障安全",
+          "en": "to ensure safety"
+        },
+        {
+          "fr": "le personnel de première ligne",
+          "zh": "一线人员",
+          "en": "frontline staff / workers"
+        },
+        {
+          "fr": "le dévouement",
+          "zh": "奉献精神，敬业",
+          "en": "dedication, devotion"
+        }
+      ],
+      "question": {
+        "prompt": "À qui ce message des Fêtes rend-il particulièrement hommage ?",
+        "choices": [
+          "Aux membres du personnel de première ligne qui travaillent pendant les Fêtes.",
+          "Aux voyageurs qui quittent le Canada en décembre.",
+          "Aux commerçants qui ferment leurs magasins pour l'hiver.",
+          "Aux étudiants qui préparent leurs examens de fin d'année."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "第二句直接致敬 Au personnel de première ligne（一线人员），感谢他们在节日期间继续工作。",
+        "explanationEn": "The second sentence directly addresses Au personnel de première ligne (frontline staff), thanking them for working during the holidays."
+      },
+      "explain": {
+        "styleZh": "加拿大官方节日致谢辞：先对比民众团聚与一线值守，再以礼貌庄重的并列名词致敬。",
+        "styleEn": "An official Canadian holiday tribute: it first contrasts families gathering with those staying on duty, then closes with a formal thank-you using parallel nouns.",
+        "sentences": [
+          {
+            "fr": "À l’heure où les Canadiennes et les Canadiens se réunissent pour les Fêtes, beaucoup restent au travail pour assurer la sécurité, la santé et le bien-être de nos communautés.",
+            "zh": "正当加拿大民众欢聚一堂共度佳节之际，仍有许多人坚守岗位，保障我们社区的安全、健康与福祉。",
+            "en": "At a time when Canadians are gathering for the holidays, many remain at work to ensure the safety, health, and well-being of our communities.",
+            "structureZh": "À l'heure où... 是时间状语从句，从句用代动词 se réunissent（现在时）；主句主语是不定代词 beaucoup（作复数，指“很多人”），谓语 restent（现在时）；pour assurer... 表示工作目的。",
+            "structureEn": "À l'heure où... introduces a temporal clause with the reflexive verb se réunissent; the main clause has the indefinite pronoun beaucoup (plural) + restent in the present, and pour assurer... states the purpose.",
+            "points": [
+              {
+                "fr": "à l'heure où + proposition",
+                "zh": "正当……的时候（较书面语，相当于 au moment où）",
+                "en": "at a time when / as + clause (formal equivalent of au moment où)"
+              },
+              {
+                "fr": "se réunir",
+                "zh": "相聚，团聚（代动词）",
+                "en": "to gather, to get together (reflexive verb)"
+              },
+              {
+                "fr": "assurer qch",
+                "zh": "保障，确保（安全、服务等）",
+                "en": "to ensure, to maintain (safety, services)"
+              },
+              {
+                "fr": "le bien-être",
+                "zh": "福祉，身心健康（复合阳性名词）",
+                "en": "well-being"
+              }
+            ]
+          },
+          {
+            "fr": "Au personnel de première ligne : merci pour votre dévouement, votre compassion et votre engagement.",
+            "zh": "致一线工作人员：感谢你们的奉献、仁爱与担当。",
+            "en": "To frontline staff: thank you for your dedication, your compassion, and your commitment.",
+            "structureZh": "无动词致谢句：冒号前 Au personnel de première ligne 点明致谢对象（Au = à + le）；冒号后 merci pour + 三个由 votre 引导的抽象名词构成排比，语气诚挚庄重。",
+            "structureEn": "A verbless thank-you sentence: Au personnel de première ligne names the recipients (Au = à + le), and merci pour introduces three parallel abstract nouns with votre for a warm, formal tone.",
+            "points": [
+              {
+                "fr": "le personnel de première ligne",
+                "zh": "一线人员（如医护、警消等）",
+                "en": "frontline staff / workers"
+              },
+              {
+                "fr": "merci pour + nom",
+                "zh": "感谢……（后接名词；接动词时常用 merci de + infinitif）",
+                "en": "thank you for + noun"
+              },
+              {
+                "fr": "le dévouement",
+                "zh": "奉献，忘我投入",
+                "en": "dedication, devotion"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135863212906082644",
+      "url": "https://x.com/EmmanuelMacron/status/2135863212906082644",
+      "author": "EmmanuelMacron",
+      "postedAt": "2026-12-23T22:20:47Z",
+      "excerpt": "Merci, cher António Guterres, pour ces dix ans à la tête des Nations unies. Nous avons mené ensemble de nombreux combats et connu de belles victoires au service des générations futures : le traité décisif sur la protection de la haute mer, l’accélération de l’action climatique, la réforme des Nations unies. Vous pouvez compter sur la détermination de la France à agir pour permettre à l’ONU de jouer tout son rôle pour la paix, la sécurité et la prospérité.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "马克龙感谢古特雷斯担任联合国秘书长十年来在公海保护、气候行动与联合国改革方面的合作，并重申法国支持。",
+      "summaryEn": "Emmanuel Macron thanks António Guterres for ten years leading the UN—citing the high seas treaty, climate action, and UN reform—and reaffirms France's support.",
+      "vocab": [
+        {
+          "fr": "à la tête de",
+          "zh": "执掌，领导",
+          "en": "at the head of, leading"
+        },
+        {
+          "fr": "mener un combat",
+          "zh": "开展斗争，推进事业",
+          "en": "to lead a fight / effort"
+        },
+        {
+          "fr": "la haute mer",
+          "zh": "公海",
+          "en": "the high seas"
+        },
+        {
+          "fr": "compter sur",
+          "zh": "指望，信赖",
+          "en": "to count on"
+        },
+        {
+          "fr": "jouer tout son rôle",
+          "zh": "充分发挥自身作用",
+          "en": "to play its full role"
+        }
+      ],
+      "question": {
+        "prompt": "Lequel de ces domaines est cité parmi les victoires communes mentionnées dans le message ?",
+        "choices": [
+          "La création d'une monnaie unique mondiale.",
+          "La suppression du Conseil de sécurité.",
+          "Le traité sur la protection de la haute mer.",
+          "L'ouverture d'un nouveau siège de l'ONU à Paris."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "第二句冒号后列举了三项成果：公海保护条约（le traité décisif sur la protection de la haute mer）、气候行动加速和联合国改革。",
+        "explanationEn": "After the colon in the second sentence, the post lists three achievements: the high seas protection treaty, accelerated climate action, and UN reform."
+      },
+      "explain": {
+        "styleZh": "外交告别致敬辞：用第一人称复数回顾十年合作成果，再以正式外交辞令表达持续承诺。",
+        "styleEn": "A diplomatic farewell tribute: it uses the first-person plural to review ten years of joint work, then closes with a formal pledge of ongoing support.",
+        "sentences": [
+          {
+            "fr": "Merci, cher António Guterres, pour ces dix ans à la tête des Nations unies.",
+            "zh": "亲爱的安东尼奥·古特雷斯，感谢您执掌联合国这十年。",
+            "en": "Thank you, dear António Guterres, for these ten years at the head of the United Nations.",
+            "structureZh": "无动词致谢句：两个逗号隔开称呼语 cher António Guterres；pour 引出感谢原因；des = de + les，修饰复数专有名词 les Nations unies。",
+            "structureEn": "A verbless thank-you sentence with cher António Guterres set off in commas; pour introduces the reason for thanks, and des contracts de + les before plural Nations unies.",
+            "points": [
+              {
+                "fr": "à la tête de + nom",
+                "zh": "担任……的领导，执掌……",
+                "en": "at the head of, leading"
+              }
+            ]
+          },
+          {
+            "fr": "Nous avons mené ensemble de nombreux combats et connu de belles victoires au service des générations futures : le traité décisif sur la protection de la haute mer, l’accélération de l’action climatique, la réforme des Nations unies.",
+            "zh": "我们共同开展了许多奋斗，为子孙后代赢得了美好胜利：具有决定意义的公海保护条约、加快气候行动以及联合国改革。",
+            "en": "Together we have waged many battles and achieved great victories for future generations: the decisive treaty on protecting the high seas, the acceleration of climate action, and UN reform.",
+            "structureZh": "主干是 Nous avons mené... et (avons) connu...（复合过去时，共用助动词 avons）；注意复数形容词位于名词前时，不定冠词 des 变为 de（de nombreux combats、de belles victoires）；冒号后列举三项具体成果。",
+            "structureEn": "The main clause uses the passé composé (avons mené ... et connu, sharing avons); notice that des becomes de before a plural adjective preceding a noun (de nombreux combats, de belles victoires), and the colon introduces three concrete achievements.",
+            "points": [
+              {
+                "fr": "mener un combat",
+                "zh": "开展一场奋斗/努力（固定搭配）",
+                "en": "to wage a battle / lead a cause"
+              },
+              {
+                "fr": "de + adjectif pluriel + nom",
+                "zh": "复数名词前有形容词时，des 变为 de（如 de belles victoires）",
+                "en": "des changes to de before a plural adjective + noun (e.g., de belles victoires)"
+              },
+              {
+                "fr": "au service de + nom",
+                "zh": "服务于……，造福于……",
+                "en": "in the service of, for the benefit of"
+              },
+              {
+                "fr": "la haute mer",
+                "zh": "公海",
+                "en": "the high seas"
+              }
+            ]
+          },
+          {
+            "fr": "Vous pouvez compter sur la détermination de la France à agir pour permettre à l’ONU de jouer tout son rôle pour la paix, la sécurité et la prospérité.",
+            "zh": "您可以信赖法国采取行动的决心，使联合国能够充分发挥其促进和平、安全与繁荣的全部作用。",
+            "en": "You can count on France's determination to act so that the UN can play its full role for peace, security, and prosperity.",
+            "structureZh": "主干是 Vous pouvez compter sur la détermination（直陈式现在时）；détermination à + 不定式（agir）表示“做某事的决心”；pour permettre à l'ONU de jouer... 是多层不定式目的结构，son 指代 l'ONU。",
+            "structureEn": "The main clause is Vous pouvez compter sur la détermination in the present tense; détermination à + infinitive expresses resolve, and pour permettre à l'ONU de jouer... chains purpose and enablement (son refers to l'ONU).",
+            "points": [
+              {
+                "fr": "compter sur qch",
+                "zh": "信赖、依靠某事物",
+                "en": "to count on / rely on something"
+              },
+              {
+                "fr": "la détermination à + infinitif",
+                "zh": "做某事的决心",
+                "en": "the determination to + infinitive"
+              },
+              {
+                "fr": "permettre à qn de + infinitif",
+                "zh": "使某人/某机构能够做某事",
+                "en": "to enable someone / something to + infinitive"
+              },
+              {
+                "fr": "jouer tout son rôle",
+                "zh": "充分发挥自身作用",
+                "en": "to play its full role"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135978784830406884",
+      "url": "https://x.com/tv5mondeinfo/status/2135978784830406884",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-24T06:00:01Z",
+      "excerpt": "Des jeux de société africains se développent pour proposer aux jeunes des univers qui leur ressemblent davantage. À Dakar, au Sénégal, le jeu Daaj Xaalis permet de s'immerger dans l'univers de la ville.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "在塞内加尔达喀尔，本土桌游和非洲品牌玩具正在兴起，让当地孩子能在熟悉的文化与日常生活中找到认同感。",
+      "summaryEn": "In Dakar, Senegal, locally made board games like Daaj Xaalis and African toy brands are growing so children can recognize their own culture and daily life.",
+      "vocab": [
+        {
+          "fr": "un jeu de société",
+          "zh": "桌面游戏，桌游",
+          "en": "a board game"
+        },
+        {
+          "fr": "arpenter",
+          "zh": "漫步穿梭，大步走过",
+          "en": "to walk along, to stroll through"
+        },
+        {
+          "fr": "au quotidien",
+          "zh": "在日常生活中",
+          "en": "in everyday life"
+        },
+        {
+          "fr": "s'affirmer",
+          "zh": "展现自我，建立自信",
+          "en": "to assert oneself"
+        },
+        {
+          "fr": "à l'effigie de",
+          "zh": "印有……肖像的，以……为形象的",
+          "en": "bearing the likeness of"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi la créatrice de la marque de jouets a-t-elle lancé ses propres produits au Sénégal ?",
+        "choices": [
+          "Parce que les jeux de société étaient interdits dans les marchés de Dakar.",
+          "Pour que ses enfants puissent se reconnaître dans les jouets qu'ils utilisent au quotidien.",
+          "Pour exporter uniquement des jouets occidentaux vers l'Europe.",
+          "Parce que 90 % des jouets vendus au Sénégal étaient déjà fabriqués localement."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频中提到塞内加尔90%的玩具依赖进口，她创办本土品牌是为了让孩子在日常玩具中找到自我认同（se reconnaître）。",
+        "explanationEn": "The report explains that 90% of toys in Senegal are imported, so she created her own brand so her children could see themselves reflected in what they play with every day."
+      },
+      "explain": {
+        "styleZh": "法语国际媒体视频帖导语：先概括非洲本土桌游兴起的趋势，再举达喀尔具体游戏为例。",
+        "styleEn": "An international-media video caption: it first states the broader trend of African board games, then illustrates it with a concrete Dakar example.",
+        "sentences": [
+          {
+            "fr": "Des jeux de société africains se développent pour proposer aux jeunes des univers qui leur ressemblent davantage.",
+            "zh": "非洲桌游正在兴起，旨在为年轻人提供更贴近他们自身的世界。",
+            "en": "African board games are growing to offer young people worlds that look more like their own.",
+            "structureZh": "主干是 Des jeux de société africains se développent（代动词直陈式现在时，表示趋势）；pour proposer... 是目的状语；qui leur ressemblent davantage 是关系从句修饰 des univers，leur 是间接宾语代词指代 aux jeunes（ressembler à qn）。",
+            "structureEn": "The main clause uses the reflexive verb se développent in the present indicative for an ongoing trend; pour proposer... gives the purpose, and qui leur ressemblent davantage is a relative clause modifying des univers (leur = aux jeunes).",
+            "points": [
+              {
+                "fr": "un jeu de société",
+                "zh": "桌面游戏，桌游",
+                "en": "a board game"
+              },
+              {
+                "fr": "se développer",
+                "zh": "发展，兴起（代动词）",
+                "en": "to grow, to expand (reflexive verb)"
+              },
+              {
+                "fr": "ressembler à qn",
+                "zh": "与某人相似，贴近某人（用间接宾语代词 leur）",
+                "en": "to resemble someone (takes indirect object pronoun leur)"
+              },
+              {
+                "fr": "davantage",
+                "zh": "更多地，更加（比 plus 更书面）",
+                "en": "more, further (more formal than plus)"
+              }
+            ]
+          },
+          {
+            "fr": "À Dakar, au Sénégal, le jeu Daaj Xaalis permet de s'immerger dans l'univers de la ville.",
+            "zh": "在塞内加尔达喀尔，《Daaj Xaalis》这款游戏让玩家沉浸在这座城市的氛围之中。",
+            "en": "In Dakar, Senegal, the game Daaj Xaalis lets players immerse themselves in the city's world.",
+            "structureZh": "句首 À Dakar, au Sénégal 点明地点（城市用 à，阳性国名用 au）；主干是 le jeu Daaj Xaalis permet de s'immerger...（现在时）；permettre de + 不定式表示“使能够……”。",
+            "structureEn": "À Dakar, au Sénégal sets the location (à for a city, au for a masculine country); the main verb permet de + infinitive means 'makes it possible to'.",
+            "points": [
+              {
+                "fr": "permettre de + infinitif",
+                "zh": "使能够做某事，让人得以……",
+                "en": "to allow / make it possible to + infinitive"
+              },
+              {
+                "fr": "s'immerger dans qch",
+                "zh": "沉浸在某环境/氛围中",
+                "en": "to immerse oneself in something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136029246107631982",
+      "url": "https://x.com/tv5mondeinfo/status/2136029246107631982",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-24T09:20:32Z",
+      "excerpt": "Au Gabon, la protection sociale s'ouvre aux travailleurs du secteur informel. Retraite, allocations familiales, couverture maladie : encore faut-il convaincre ces travailleurs indépendants de cotiser.",
+      "level": "B2",
+      "topic": "travail",
+      "summaryZh": "加蓬将社保体系向非正规部门劳动者开放，提供养老、医疗和家庭津贴，但仍需说服心存疑虑的个体从业者参保缴费。",
+      "summaryEn": "Gabon is opening social security—pensions, family allowances, and health coverage—to informal-sector workers, though persuading independent workers to contribute remains a challenge.",
+      "vocab": [
+        {
+          "fr": "le secteur informel",
+          "zh": "非正规部门，非正式经济",
+          "en": "the informal sector"
+        },
+        {
+          "fr": "cotiser",
+          "zh": "缴纳社保费/会费",
+          "en": "to pay social contributions"
+        },
+        {
+          "fr": "être réfractaire",
+          "zh": "抗拒的，不愿配合的",
+          "en": "to be reluctant, resistant"
+        },
+        {
+          "fr": "un plancher et un plafond",
+          "zh": "下限与上限",
+          "en": "a floor and a ceiling"
+        },
+        {
+          "fr": "l'assiette de cotisation",
+          "zh": "缴费基数",
+          "en": "the contribution base"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi certains travailleurs indépendants au Gabon hésitent-ils à adhérer au nouveau régime de la CNSS ?",
+        "choices": [
+          "Parce que le régime est réservé uniquement aux fonctionnaires de Libreville.",
+          "Parce que les travailleurs étrangers n'ont pas le droit d'y participer.",
+          "Parce qu'ils doutent de la CNSS et craignent qu'elle ne verse pas les pensions.",
+          "Parce que les soins hospitaliers sont déjà entièrement gratuits pour eux."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "报道指出许多劳动者心存抗拒，是因为他们认为社保局（CNSS）过去常不发放养老金，对机构缺乏信任。",
+        "explanationEn": "The report explains that many workers are reluctant because they believe the CNSS has a habit of not paying pensions and mistrust it."
+      },
+      "explain": {
+        "styleZh": "新闻报道视频导语：第一句交代政策利好，第二句用冒号列举福利后以 encore faut-il 引出实施难点。",
+        "styleEn": "A news-report video caption: the first sentence announces the policy opening, and the second lists benefits before introducing the challenge with encore faut-il.",
+        "sentences": [
+          {
+            "fr": "Au Gabon, la protection sociale s'ouvre aux travailleurs du secteur informel.",
+            "zh": "在加蓬，社会保障体系正向非正规部门劳动者开放。",
+            "en": "In Gabon, social protection is opening up to workers in the informal sector.",
+            "structureZh": "主干是 la protection sociale s'ouvre aux travailleurs（代动词 s'ouvrir à qn 的直陈式现在时，aux = à + les）；du secteur informel 中 du = de + le。",
+            "structureEn": "The main clause uses the reflexive verb s'ouvre (s'ouvrir à qn) in the present indicative, with aux contracting à + les and du contracting de + le.",
+            "points": [
+              {
+                "fr": "la protection sociale",
+                "zh": "社会保障（体系）",
+                "en": "social protection / social security"
+              },
+              {
+                "fr": "s'ouvrir à qn",
+                "zh": "向某群体开放",
+                "en": "to open up to someone"
+              },
+              {
+                "fr": "le secteur informel",
+                "zh": "非正规部门，非正式经济",
+                "en": "the informal sector"
+              }
+            ]
+          },
+          {
+            "fr": "Retraite, allocations familiales, couverture maladie : encore faut-il convaincre ces travailleurs indépendants de cotiser.",
+            "zh": "养老金、家庭津贴、医疗保险：但仍需说服这些个体劳动者参保缴费。",
+            "en": "Pensions, family allowances, health coverage: still, these independent workers have to be convinced to contribute.",
+            "structureZh": "冒号前是三个并列名词概括社保项目；冒号后 encore faut-il + 不定式是法语高频倒装句型，表示“不过还得……”，带有转折与条件意味；convaincre qn de + 不定式表示“说服某人做某事”。",
+            "structureEn": "Three parallel nouns before the colon list the benefits; after it, encore faut-il + infinitive uses subject-verb inversion to mean 'even so, one still has to ...', and convaincre qn de + infinitive means 'to convince someone to'.",
+            "points": [
+              {
+                "fr": "encore faut-il + infinitif",
+                "zh": "但还得……，前提是要……（固定倒装表达转折或难点）",
+                "en": "still, one has to ... (inverted phrase introducing a condition or hurdle)"
+              },
+              {
+                "fr": "convaincre qn de + infinitif",
+                "zh": "说服某人做某事",
+                "en": "to convince someone to + infinitive"
+              },
+              {
+                "fr": "cotiser",
+                "zh": "缴纳社保费或会费",
+                "en": "to pay social contributions / dues"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135963901783122046",
+      "url": "https://x.com/franceinfo/status/2135963901783122046",
+      "author": "franceinfo",
+      "postedAt": "2026-12-24T05:00:53Z",
+      "excerpt": "En Guadeloupe, des animaux d’élevage créoles sont menacés d’abandon. À cause de la manière dont ils sont élevés, ils ne sont pas assez rentables pour leurs propriétaires. Pourtant, les espèces créoles résistent mieux aux chaleurs extrêmes.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "瓜德罗普的克里奥尔本土畜禽品种虽更耐高温，但因产肉量低、效益不足面临被弃养风险，当地正探索如何兼顾粮食主权与品种保护。",
+      "summaryEn": "In Guadeloupe, Creole livestock breeds resist extreme heat better but yield less meat and lower profits, threatening their survival as the island weighs food sovereignty.",
+      "vocab": [
+        {
+          "fr": "un élevage",
+          "zh": "畜牧业，养殖场",
+          "en": "livestock farming, a farm"
+        },
+        {
+          "fr": "rentable",
+          "zh": "盈利的，划算的",
+          "en": "profitable"
+        },
+        {
+          "fr": "la souveraineté alimentaire",
+          "zh": "粮食主权，食品自给能力",
+          "en": "food sovereignty"
+        },
+        {
+          "fr": "croiser des races",
+          "zh": "让不同品种杂交",
+          "en": "to crossbreed"
+        },
+        {
+          "fr": "en recul",
+          "zh": "呈下降趋势的，减少中的",
+          "en": "in decline, falling"
+        }
+      ],
+      "question": {
+        "prompt": "Quel est le principal avantage des races d'élevage créoles en Guadeloupe selon ce reportage ?",
+        "choices": [
+          "Elles produisent beaucoup plus de viande que les races étrangères.",
+          "Elles permettent déjà à l'archipel de ne plus importer de viande.",
+          "Elles sont mieux adaptées au climat tropical et plus résistantes au réchauffement climatique.",
+          "Elles nécessitent d'immenses surfaces séparées de toute culture végétale."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "视频指出克里奥尔品种的优势在于更适应热带环境，且更能抵御气候变暖（plus résistantes au réchauffement climatique）。",
+        "explanationEn": "The report states that Creole breeds are better adapted to the tropical environment and more resilient to global warming."
+      },
+      "explain": {
+        "styleZh": "短新闻视频配文：三句话按“现状—原因—转折优势”递进，逻辑清晰紧凑。",
+        "styleEn": "A short news-video caption: three sentences move cleanly from the problem, to its economic cause, to a contrasting advantage.",
+        "sentences": [
+          {
+            "fr": "En Guadeloupe, des animaux d’élevage créoles sont menacés d’abandon.",
+            "zh": "在瓜德罗普，克里奥尔本土养殖动物面临被弃养的威胁。",
+            "en": "In Guadeloupe, Creole livestock animals are threatened with abandonment.",
+            "structureZh": "被动语态现在时：sont menacés（être 现在时 + 过去分词 menacés，与阳性复数主语 des animaux 配合）；d'élevage 和 d'abandon 中的 d' 均为 de 的省音。",
+            "structureEn": "Present passive voice: sont menacés (être + past participle agreeing with masculine plural des animaux); d' is elided de in both d'élevage and d'abandon.",
+            "points": [
+              {
+                "fr": "un animal d'élevage",
+                "zh": "养殖动物，家畜",
+                "en": "a livestock / farm animal"
+              },
+              {
+                "fr": "être menacé de + nom",
+                "zh": "面临……的威胁（被动结构）",
+                "en": "to be threatened with + noun"
+              }
+            ]
+          },
+          {
+            "fr": "À cause de la manière dont ils sont élevés, ils ne sont pas assez rentables pour leurs propriétaires.",
+            "zh": "由于饲养方式的原因，它们对养殖户来说不够盈利。",
+            "en": "Because of the way they are raised, they are not profitable enough for their owners.",
+            "structureZh": "À cause de... 引出负面原因；关系代词 dont 替代 de cette manière（引导被动从句 ils sont élevés）；主句 ils ne sont pas assez rentables 为否定判断，两个 ils 均指前句的动物。",
+            "structureEn": "À cause de... introduces a negative cause; the relative pronoun dont stands for de cette manière before the passive clause ils sont élevés, and the main clause negates assez rentables (both ils refer to the animals).",
+            "points": [
+              {
+                "fr": "à cause de + nom",
+                "zh": "由于……（通常引出负面原因）",
+                "en": "because of + noun (usually for a negative cause)"
+              },
+              {
+                "fr": "la manière dont + proposition",
+                "zh": "……的方式（dont 代替 de + 先行词）",
+                "en": "the way in which + clause"
+              },
+              {
+                "fr": "rentable",
+                "zh": "盈利的，有经济效益的",
+                "en": "profitable, cost-effective"
+              }
+            ]
+          },
+          {
+            "fr": "Pourtant, les espèces créoles résistent mieux aux chaleurs extrêmes.",
+            "zh": "然而，克里奥尔品种更能抵御极端高温。",
+            "en": "Yet Creole species are better at withstanding extreme heat.",
+            "structureZh": "句首连词 Pourtant 表示强转折；动词 résistent 用直陈式现在时，后接间接宾语 aux chaleurs extrêmes（résister à qch，aux = à + les）；mieux 是 bien 的比较级副词。",
+            "structureEn": "Pourtant introduces a strong contrast; résistent is in the present indicative taking à (aux chaleurs extrêmes, aux = à + les), and mieux is the comparative of bien.",
+            "points": [
+              {
+                "fr": "pourtant",
+                "zh": "然而，可是（表转折）",
+                "en": "yet, however (introduces contrast)"
+              },
+              {
+                "fr": "résister à qch",
+                "zh": "抵御、经受住某事物",
+                "en": "to withstand / resist something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136024082680562121",
+      "url": "https://x.com/CEA_Officiel/status/2136024082680562121",
+      "author": "CEA_Officiel",
+      "postedAt": "2026-12-24T09:00:01Z",
+      "excerpt": "40, 60, 80 ans… voire 100 ans ? À l’heure où se dessine l’avenir du nucléaire en France, jusqu’à quand peut-on prolonger le fonctionnement des centrales ? Stéphane Sarrade, directeur des programmes énergies au CEA, nous donne des clés pour comprendre.",
+      "level": "B2",
+      "topic": "actualité",
+      "summaryZh": "法国原子能委员会专家解析核电站延寿：法国机组最初获批40年，但通过十年一度的安全复审和改造，可延长至60年甚至更久。",
+      "summaryEn": "A CEA energy director explains how nuclear plants initially approved for 40 years can be extended to 60 years or beyond through ten-year safety reviews and upgrades.",
+      "vocab": [
+        {
+          "fr": "prolonger la durée de vie",
+          "zh": "延长使用寿命",
+          "en": "to extend the lifespan"
+        },
+        {
+          "fr": "démanteler",
+          "zh": "拆除，退役拆解",
+          "en": "to dismantle, to decommission"
+        },
+        {
+          "fr": "un réexamen décennal",
+          "zh": "十年一次的复审",
+          "en": "a ten-year review"
+        },
+        {
+          "fr": "moyennant",
+          "zh": "通过，以……为条件",
+          "en": "in exchange for, subject to"
+        },
+        {
+          "fr": "la cuve du réacteur",
+          "zh": "反应堆压力容器",
+          "en": "the reactor vessel"
+        }
+      ],
+      "question": {
+        "prompt": "Selon l'expert du CEA, jusqu'à quelle condition peut-on prolonger le fonctionnement d'une centrale nucléaire ?",
+        "choices": [
+          "Tant qu'elle n'a pas encore atteint 40 ans de service.",
+          "Tant qu'il n'est pas nécessaire de remplacer des composants clés comme la cuve du réacteur.",
+          "Uniquement si la centrale se trouve aux États-Unis.",
+          "Sans aucun contrôle technique après la première homologation."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "视频最后明确说明，只要因老化而无需更换反应堆压力容器等关键部件（la cuve du réacteur），就可以继续延长核电站寿命。",
+        "explanationEn": "At the end of the video, the expert states plants can be extended as long as aging does not require replacing key components such as the reactor vessel."
+      },
+      "explain": {
+        "styleZh": "科研机构科普视频导语：先用数字递进设问吸引注意，再引出专家解读。",
+        "styleEn": "A research-agency explainer caption: it hooks readers with escalating numbers and a question, then introduces the expert.",
+        "sentences": [
+          {
+            "fr": "40, 60, 80 ans… voire 100 ans ?",
+            "zh": "40年、60年、80年……甚至100年？",
+            "en": "40, 60, 80 years... or even 100 years?",
+            "structureZh": "无动词省略疑问句，用递增的数字制造悬念；副词 voire 表示程度进一步递进“甚至”。",
+            "structureEn": "A verbless elliptical question using rising numbers to create intrigue; the adverb voire adds escalation ('or even').",
+            "points": [
+              {
+                "fr": "voire",
+                "zh": "甚至，乃至（注意不要与动词 voir“看见”混淆）",
+                "en": "or even, indeed (not to be confused with the verb voir)"
+              }
+            ]
+          },
+          {
+            "fr": "À l’heure où se dessine l’avenir du nucléaire en France, jusqu’à quand peut-on prolonger le fonctionnement des centrales ?",
+            "zh": "正当法国核能的未来逐步明朗之际，核电站的运行寿命究竟可以延长到何时？",
+            "en": "At a time when the future of nuclear energy in France is taking shape, how long can the operation of power plants be extended?",
+            "structureZh": "À l'heure où... 引导时间从句，其中代动词 se dessine 置于主语 l'avenir 之前（书面倒装）；主句为疑问句，peut-on 是主谓倒装，jusqu'à quand 询问时间上限。",
+            "structureEn": "À l'heure où... opens a temporal clause with formal verb-subject inversion (se dessine l'avenir); the main question uses inversion (peut-on) with jusqu'à quand asking for the time limit.",
+            "points": [
+              {
+                "fr": "se dessiner",
+                "zh": "逐渐显现，初见轮廓（比喻用法）",
+                "en": "to take shape, to emerge (figurative)"
+              },
+              {
+                "fr": "jusqu'à quand",
+                "zh": "直到什么时候",
+                "en": "until when, for how long"
+              },
+              {
+                "fr": "prolonger qch",
+                "zh": "延长某事物的期限",
+                "en": "to extend something"
+              }
+            ]
+          },
+          {
+            "fr": "Stéphane Sarrade, directeur des programmes énergies au CEA, nous donne des clés pour comprendre.",
+            "zh": "法国原子能委员会能源项目主任斯特凡纳·萨拉德为我们提供了理解这一问题的关键线索。",
+            "en": "Stéphane Sarrade, Director of Energy Programs at the CEA, gives us key insights to understand.",
+            "structureZh": "主语 Stéphane Sarrade 后接同位语交代头衔；间接宾语代词 nous 位于动词 donne 前；des clés pour comprendre 是常见比喻“理解的钥匙/要点”。",
+            "structureEn": "The subject Stéphane Sarrade is followed by an appositive title; indirect object nous precedes donne, and des clés pour comprendre is a common idiom for key takeaways.",
+            "points": [
+              {
+                "fr": "donner des clés pour + infinitif",
+                "zh": "提供理解某事的关键线索/要点",
+                "en": "to provide key insights to + infinitive"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2135752572593938923",
+      "url": "https://x.com/UNESCO_fr/status/2135752572593938923",
+      "author": "UNESCO_fr",
+      "postedAt": "2026-12-23T15:01:08Z",
+      "excerpt": "Comment la science peut-elle nous aider à bâtir un avenir plus durable, juste et résilient ? Dans le cadre de la Décennie internationale des sciences au service du développement durable (2024-2033), portée par l'UNESCO, Dr Fadji Z. Maina rappelle que la science est un bien commun : un levier d'innovation, d'inclusion et de coopération internationale au service d'un avenir plus juste et résilient. Plus que jamais, la science doit être à la portée de tous.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "尼日尔水文科学家法吉·迈纳博士在联合国教科文组织“国际科学十年”倡议中强调，科学是人类共同财富，非洲需要更多本土科研投入。",
+      "summaryEn": "In UNESCO's International Decade of Sciences for Sustainable Development, Nigerien water scientist Dr. Fadji Z. Maina argues science is a common good and urges greater African research.",
+      "vocab": [
+        {
+          "fr": "primordial",
+          "zh": "至关重要的，首要的",
+          "en": "essential, paramount"
+        },
+        {
+          "fr": "une décennie",
+          "zh": "十年",
+          "en": "a decade"
+        },
+        {
+          "fr": "les inondations",
+          "zh": "洪水，涝灾",
+          "en": "floods"
+        },
+        {
+          "fr": "subir qch",
+          "zh": "被动承受某事",
+          "en": "to undergo, to be subjected to"
+        },
+        {
+          "fr": "investir dans",
+          "zh": "投资于，投入",
+          "en": "to invest in"
+        }
+      ],
+      "question": {
+        "prompt": "Quel rôle la scientifique estime-t-elle que l'UNESCO peut jouer pour l'Afrique ?",
+        "choices": [
+          "Remplacer tous les laboratoires africains par des centres en Occident.",
+          "Réduire le nombre de jeunes chercheurs sur le continent africain.",
+          "Limiter les recherches scientifiques uniquement au domaine des médicaments.",
+          "Promouvoir les scientifiques africains et encourager les gouvernements à investir dans la science."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "视频后半段提到，联合国教科文组织可以推广非洲科学家和非洲科研，并带动各国政府通过相关倡议投资科学。",
+        "explanationEn": "In the second half of the video, she explains that UNESCO can promote African scientists and science in Africa, encouraging governments to invest in science."
+      },
+      "explain": {
+        "styleZh": "国际组织倡议视频配文：以设问开篇，中间用正式长句引述专家观点，末句以号召收尾。",
+        "styleEn": "An international-organization campaign caption: it opens with a guiding question, quotes an expert in a formal middle sentence, and closes with a call to action.",
+        "sentences": [
+          {
+            "fr": "Comment la science peut-elle nous aider à bâtir un avenir plus durable, juste et résilient ?",
+            "zh": "科学如何帮助我们建设一个更可持续、公正且具韧性的未来？",
+            "en": "How can science help us build a more sustainable, just, and resilient future?",
+            "structureZh": "正式复合倒装疑问句（名词主语 la science 保留在动词前，并用代词 elle 在动词后复指：peut-elle）；aider qn à + 不定式表示“帮助某人做某事”。",
+            "structureEn": "A formal complex-inversion question (la science ... peut-elle); aider qn à + infinitive means 'to help someone to do something'.",
+            "points": [
+              {
+                "fr": "aider qn à + infinitif",
+                "zh": "帮助某人做某事（注意介词 à）",
+                "en": "to help someone to + infinitive (takes à)"
+              },
+              {
+                "fr": "bâtir un avenir",
+                "zh": "建设未来（比 construire 更书面）",
+                "en": "to build a future (more formal than construire)"
+              },
+              {
+                "fr": "résilient",
+                "zh": "有韧性的，能抵御冲击并恢复的",
+                "en": "resilient"
+              }
+            ]
+          },
+          {
+            "fr": "Dans le cadre de la Décennie internationale des sciences au service du développement durable (2024-2033), portée par l'UNESCO, Dr Fadji Z. Maina rappelle que la science est un bien commun : un levier d'innovation, d'inclusion et de coopération internationale au service d'un avenir plus juste et résilient.",
+            "zh": "在联合国教科文组织推动的“国际科学促进可持续发展十年（2024-2033）”框架下，法吉·迈纳博士重申科学是公共财富：是促进创新、包容与国际合作的杠杆，服务于更公正、更具韧性的未来。",
+            "en": "Within the UNESCO-led International Decade of Sciences for Sustainable Development (2024-2033), Dr. Fadji Z. Maina reminds us that science is a common good: a lever for innovation, inclusion, and international cooperation toward a fairer, more resilient future.",
+            "structureZh": "句首 Dans le cadre de... 作背景状语，其中过去分词 portée（阴性）修饰 la Décennie；主干是 Dr Fadji Z. Maina rappelle que la science est un bien commun（直陈式现在时）；冒号后 un levier de... 作 bien commun 的同位语展开解释。",
+            "structureEn": "Dans le cadre de... sets the framework, with feminine past participle portée modifying la Décennie; the main clause is Dr Fadji Z. Maina rappelle que... in the present indicative, and the colon introduces an appositive explaining un bien commun.",
+            "points": [
+              {
+                "fr": "dans le cadre de + nom",
+                "zh": "在……框架内，在……范围内",
+                "en": "within the framework of, as part of"
+              },
+              {
+                "fr": "porter un projet",
+                "zh": "主导、推动某项目（句中 portée par 表示“由……推动”）",
+                "en": "to spearhead / lead an initiative (portée par = led by)"
+              },
+              {
+                "fr": "un bien commun",
+                "zh": "公共财富，共同福祉",
+                "en": "a common good"
+              },
+              {
+                "fr": "un levier de + nom",
+                "zh": "……的杠杆/推动力",
+                "en": "a lever / driver of"
+              }
+            ]
+          },
+          {
+            "fr": "Plus que jamais, la science doit être à la portée de tous.",
+            "zh": "如今比以往任何时候都更需要让科学触手可及。",
+            "en": "More than ever, science must be within everyone's reach.",
+            "structureZh": "句首 Plus que jamais 为固定强调短语；主干 la science doit être... 使用情态动词 devoir 的现在时表达呼吁与必要性；à la portée de tous 意为“所有人都能触及”。",
+            "structureEn": "Plus que jamais adds emphasis at the start; doit être uses devoir in the present indicative to express necessity, and à la portée de tous means 'within reach of all'.",
+            "points": [
+              {
+                "fr": "plus que jamais",
+                "zh": "比以往任何时候都更……",
+                "en": "more than ever"
+              },
+              {
+                "fr": "à la portée de tous",
+                "zh": "人人触手可及的，大众可及的",
+                "en": "within everyone's reach, accessible to all"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
