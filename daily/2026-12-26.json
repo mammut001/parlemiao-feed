@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-26T13:02:54Z",
+  "items": [
+    {
+      "postId": "2136794157137940947",
+      "url": "https://x.com/tv5mondeinfo/status/2136794157137940947",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-26T12:00:01Z",
+      "excerpt": "En Australie, les escargots sont mangés sous plusieurs formes et ont séduit les locaux et les touristes, mais ils sont pour le moment importés.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "在澳大利亚，蜗牛有多种吃法，受到当地人和游客喜爱，但目前仍依赖进口。",
+      "summaryEn": "In Australia, snails are eaten in several ways and have won over locals and tourists, but for now they are imported.",
+      "vocab": [
+        {
+          "fr": "sous plusieurs formes",
+          "zh": "以多种形式",
+          "en": "in several forms"
+        },
+        {
+          "fr": "séduire",
+          "zh": "吸引，使着迷",
+          "en": "to win over, to charm"
+        },
+        {
+          "fr": "pour le moment",
+          "zh": "目前，暂时",
+          "en": "for now, for the moment"
+        },
+        {
+          "fr": "importer",
+          "zh": "进口",
+          "en": "to import"
+        }
+      ],
+      "question": {
+        "prompt": "D'où viennent, pour le moment, les escargots mangés en Australie ?",
+        "choices": [
+          "Ils sont importés.",
+          "Ils sont produits dans des fermes australiennes.",
+          "Ils sont pêchés sur la côte.",
+          "Ils sont offerts par les touristes."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "帖子说蜗牛“sont pour le moment importés”，即目前是进口的。",
+        "explanationEn": "The post says the snails are imported for the moment."
+      },
+      "explain": {
+        "styleZh": "新闻导语：一句并列句介绍蜗牛在澳大利亚的受欢迎程度，再用转折说明供应仍靠进口。",
+        "styleEn": "A news lead: one coordinated sentence presents the popularity of snails in Australia, then a contrast says supply still depends on imports.",
+        "sentences": [
+          {
+            "fr": "En Australie, les escargots sont mangés sous plusieurs formes et ont séduit les locaux et les touristes, mais ils sont pour le moment importés.",
+            "zh": "在澳大利亚，蜗牛有多种吃法，已经吸引了当地人和游客，但目前它们是进口的。",
+            "en": "In Australia, snails are eaten in several forms and have won over locals and tourists, but for now they are imported.",
+            "structureZh": "地点状语 En Australie 开头。前两个谓语并列：sont mangés 是现在时被动态，ont séduit 是复合过去时。mais 引出转折，sont importés 再次使用现在时被动态。pour le moment 表示“目前”。",
+            "structureEn": "The sentence opens with the place phrase En Australie. Two predicates are coordinated: sont mangés is a present passive, and ont séduit is a passé composé. Mais introduces a contrast, and sont importés is again a present passive. Pour le moment means for now.",
+            "points": [
+              {
+                "fr": "sont mangés",
+                "zh": "被动态：être 加过去分词。",
+                "en": "Passive voice: être plus a past participle."
+              },
+              {
+                "fr": "sous plusieurs formes",
+                "zh": "以多种形式。",
+                "en": "In several forms."
+              },
+              {
+                "fr": "séduire",
+                "zh": "吸引，使喜爱。",
+                "en": "To win over, to appeal to."
+              },
+              {
+                "fr": "pour le moment",
+                "zh": "目前，暂时。",
+                "en": "For the moment, for now."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136567842778620007",
+      "url": "https://x.com/franceinfo/status/2136567842778620007",
+      "author": "franceinfo",
+      "postedAt": "2026-12-25T21:00:43Z",
+      "excerpt": "Un mois et demi après son ouverture, l’autoroute A69, qui relie Toulouse à Castres, reste peu fréquentée par les automobilistes. Certains la trouvent trop chère et d’autres l’évitent par conviction.",
+      "level": "B2",
+      "topic": "transport",
+      "summaryZh": "连接图卢兹与卡斯特尔的A69高速公路开通一个半月后仍车流稀少。有人嫌太贵，也有人出于信念避开它。",
+      "summaryEn": "A month and a half after opening, the A69 motorway linking Toulouse and Castres is still little used. Some find it too expensive, and others avoid it on principle.",
+      "vocab": [
+        {
+          "fr": "peu fréquentée",
+          "zh": "车流稀少的",
+          "en": "little used, not busy"
+        },
+        {
+          "fr": "un automobiliste",
+          "zh": "驾车者",
+          "en": "a motorist"
+        },
+        {
+          "fr": "par conviction",
+          "zh": "出于信念",
+          "en": "out of conviction"
+        },
+        {
+          "fr": "relier",
+          "zh": "连接",
+          "en": "to link"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi certains automobilistes évitent-ils l'A69, selon le texte ?",
+        "choices": [
+          "Parce qu'elle est fermée la nuit.",
+          "Parce qu'ils la trouvent trop chère ou par conviction.",
+          "Parce qu'elle est trop courte.",
+          "Parce qu'elle ne relie pas Toulouse."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文说有人觉得太贵，也有人出于信念避开它。",
+        "explanationEn": "The post says some find it too expensive and others avoid it out of conviction."
+      },
+      "explain": {
+        "styleZh": "新闻摘要：先交代开通后的使用情况，再说明驾车者少用这条路的两个原因。",
+        "styleEn": "A news summary: it first states how the motorway is used after opening, then gives two reasons why drivers stay away.",
+        "sentences": [
+          {
+            "fr": "Un mois et demi après son ouverture, l’autoroute A69, qui relie Toulouse à Castres, reste peu fréquentée par les automobilistes.",
+            "zh": "开通一个半月后，连接图卢兹和卡斯特尔的A69高速公路仍然很少有驾车者使用。",
+            "en": "A month and a half after its opening, the A69 motorway, which links Toulouse to Castres, is still little used by motorists.",
+            "structureZh": "时间状语 Un mois et demi après son ouverture 置于句首。主语 l’autoroute A69 后接关系从句 qui relie Toulouse à Castres，qui 作主语，现在时。主句谓语 reste peu fréquentée 是现在时，reste 表示持续状态；par les automobilistes 引出施动者。",
+            "structureEn": "The time phrase Un mois et demi après son ouverture comes first. The subject l’autoroute A69 is followed by the relative clause qui relie Toulouse à Castres, where qui is the subject and the verb is present. The main verb reste peu fréquentée is present, and reste marks a continuing state; par les automobilistes names the agent.",
+            "points": [
+              {
+                "fr": "après + nom",
+                "zh": "在……之后。",
+                "en": "After something."
+              },
+              {
+                "fr": "relier",
+                "zh": "连接。",
+                "en": "To link."
+              },
+              {
+                "fr": "rester + adjectif",
+                "zh": "仍然处于某种状态。",
+                "en": "To remain in a state."
+              },
+              {
+                "fr": "peu fréquenté",
+                "zh": "很少有人光顾的。",
+                "en": "Little used, not much frequented."
+              }
+            ]
+          },
+          {
+            "fr": "Certains la trouvent trop chère et d’autres l’évitent par conviction.",
+            "zh": "有些人觉得它太贵，另一些人则出于信念避开它。",
+            "en": "Some find it too expensive, and others avoid it out of conviction.",
+            "structureZh": "两个分句由 et 连接，谓语都是现在时。la 和 l’ 都是直接宾语代词，指 l’autoroute。trop chère 是宾语补语，chère 与阴性的 autoroute 配合。par conviction 表示原因。",
+            "structureEn": "Two clauses are joined by et, and both verbs are present. La and l’ are direct object pronouns referring to the motorway. Trop chère is an object complement, and chère agrees with the feminine noun autoroute. Par conviction gives the reason.",
+            "points": [
+              {
+                "fr": "trouver + adjectif",
+                "zh": "认为……怎么样。",
+                "en": "To find something to be a certain way."
+              },
+              {
+                "fr": "éviter",
+                "zh": "避开，避免。",
+                "en": "To avoid."
+              },
+              {
+                "fr": "par conviction",
+                "zh": "出于信念。",
+                "en": "Out of conviction."
+              },
+              {
+                "fr": "trop + adjectif",
+                "zh": "太……。",
+                "en": "Too, excessively."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136508043500109969",
+      "url": "https://x.com/franceinfo/status/2136508043500109969",
+      "author": "franceinfo",
+      "postedAt": "2026-12-25T17:03:06Z",
+      "excerpt": "Avoir 30 ans aujourd'hui et il y a 30 ans : qu'est-ce qui a changé ? Les trentenaires bénéficient aujourd’hui d’une situation professionnelle plus favorable qu’au milieu des années 1990.",
+      "level": "B2",
+      "topic": "logement",
+      "summaryZh": "帖子比较今天和30年前的三十岁人生。如今的三十岁人群职业处境比1990年代中期更有利。",
+      "summaryEn": "The post compares being 30 today with being 30 thirty years ago. People in their thirties now have a more favourable professional situation than in the mid-1990s.",
+      "vocab": [
+        {
+          "fr": "un trentenaire",
+          "zh": "三十多岁的人",
+          "en": "a person in their thirties"
+        },
+        {
+          "fr": "bénéficier de",
+          "zh": "受益于，享有",
+          "en": "to benefit from"
+        },
+        {
+          "fr": "favorable",
+          "zh": "有利的",
+          "en": "favourable"
+        },
+        {
+          "fr": "au milieu de",
+          "zh": "在……中期",
+          "en": "in the middle of"
+        }
+      ],
+      "question": {
+        "prompt": "Selon le texte, comment est la situation professionnelle des trentenaires aujourd'hui ?",
+        "choices": [
+          "Moins favorable qu'au milieu des années 1990.",
+          "Identique à celle des années 1990.",
+          "Plus favorable qu'au milieu des années 1990.",
+          "Le texte ne parle pas de travail."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文说如今的三十岁人群享有比1990年代中期更有利的职业处境。",
+        "explanationEn": "The post says people in their thirties now have a more favourable professional situation than in the mid-1990s."
+      },
+      "explain": {
+        "styleZh": "提问式导语：先用对比问句引出话题，再给出关于职业处境的判断。",
+        "styleEn": "A question-style lead: a comparative question introduces the topic, then a statement gives the finding about professional situations.",
+        "sentences": [
+          {
+            "fr": "Avoir 30 ans aujourd'hui et il y a 30 ans : qu'est-ce qui a changé ?",
+            "zh": "今天三十岁和30年前三十岁：有什么变化？",
+            "en": "Being 30 today and 30 years ago: what has changed?",
+            "structureZh": "冒号前是不定式短语 Avoir 30 ans，用作标题式主题，没有变位动词。il y a 30 ans 表示“30年前”。冒号后是疑问句，qu'est-ce qui 询问主语，a changé 是复合过去时。",
+            "structureEn": "Before the colon, the infinitive phrase Avoir 30 ans works as a headline-like topic, with no conjugated verb. Il y a 30 ans means 30 years ago. After the colon comes a question: qu'est-ce qui asks about the subject, and a changé is the passé composé.",
+            "points": [
+              {
+                "fr": "Avoir 30 ans",
+                "zh": "……以前。",
+                "en": "Ago, a period of time in the past."
+              },
+              {
+                "fr": "a changé",
+                "zh": "什么（作主语的疑问词）。",
+                "en": "What, used as the subject of a question."
+              },
+              {
+                "fr": "changer",
+                "zh": "改变，变化。",
+                "en": "To change."
+              }
+            ]
+          },
+          {
+            "fr": "Les trentenaires bénéficient aujourd’hui d’une situation professionnelle plus favorable qu’au milieu des années 1990.",
+            "zh": "如今的三十岁人群享有比1990年代中期更有利的职业处境。",
+            "en": "People in their thirties today benefit from a more favourable professional situation than in the mid-1990s.",
+            "structureZh": "主干是 Les trentenaires bénéficient（现在时）。bénéficier de 表示享有、受益于。plus favorable 是比较级，qu’ 引出比较对象。au milieu des années 1990 表示年代中期。",
+            "structureEn": "The main clause is Les trentenaires bénéficient, in the present. Bénéficier de means to benefit from. Plus favorable is a comparative, and qu’ introduces the second term of the comparison. Au milieu des années 1990 means in the middle of the 1990s.",
+            "points": [
+              {
+                "fr": "bénéficier de",
+                "zh": "享有，受益于。",
+                "en": "To benefit from."
+              },
+              {
+                "fr": "plus + adjectif + que",
+                "zh": "比……更……。",
+                "en": "More ... than."
+              },
+              {
+                "fr": "au milieu de",
+                "zh": "在……中间，在……中期。",
+                "en": "In the middle of."
+              },
+              {
+                "fr": "une situation professionnelle",
+                "zh": "职业处境。",
+                "en": "A professional situation."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136156245602029918",
+      "url": "https://x.com/PMcanadien/status/2136156245602029918",
+      "author": "PMcanadien",
+      "postedAt": "2026-12-24T17:45:11Z",
+      "excerpt": "Le temps des Fêtes nous donne l’occasion de ralentir, de profiter de moments en compagnie de personnes qui nous sont chères et de nous rappeler ce qui importe le plus. Le premier ministre Carney vous souhaite un Joyeux Noël.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "节日季让人放慢脚步，与亲近的人共度时光，并想起最重要的事。总理卡尼向大家致以圣诞祝福。",
+      "summaryEn": "The holiday season is a chance to slow down, spend time with loved ones and remember what matters most. Prime Minister Carney wishes everyone a merry Christmas.",
+      "vocab": [
+        {
+          "fr": "le temps des Fêtes",
+          "zh": "节日季",
+          "en": "the holiday season"
+        },
+        {
+          "fr": "ralentir",
+          "zh": "放慢",
+          "en": "to slow down"
+        },
+        {
+          "fr": "des personnes chères",
+          "zh": "亲近的人",
+          "en": "loved ones"
+        },
+        {
+          "fr": "souhaiter",
+          "zh": "祝愿",
+          "en": "to wish"
+        }
+      ],
+      "question": {
+        "prompt": "Que nous donne le temps des Fêtes, selon le texte ?",
+        "choices": [
+          "L'occasion de travailler davantage.",
+          "L'obligation de voyager.",
+          "Une nouvelle loi.",
+          "L'occasion de ralentir et de profiter de ses proches."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文说节日季给我们放慢脚步、与亲近的人共度时光的机会。",
+        "explanationEn": "The post says the holiday season gives us a chance to slow down and enjoy time with loved ones."
+      },
+      "explain": {
+        "styleZh": "节日祝福：第一句列举节日的意义，第二句是正式的圣诞祝愿。",
+        "styleEn": "A holiday greeting: the first sentence lists what the season is for, and the second is a formal Christmas wish.",
+        "sentences": [
+          {
+            "fr": "Le temps des Fêtes nous donne l’occasion de ralentir, de profiter de moments en compagnie de personnes qui nous sont chères et de nous rappeler ce qui importe le plus.",
+            "zh": "节日季让我们有机会放慢脚步，与亲近的人共度时光，并想起最重要的事情。",
+            "en": "The holiday season gives us the chance to slow down, to enjoy moments with people who are dear to us, and to remember what matters most.",
+            "structureZh": "主干是 Le temps des Fêtes nous donne l’occasion（现在时）。donner l’occasion de 后接三个并列不定式：ralentir、profiter、se rappeler。qui nous sont chères 是关系从句，chères 与 personnes 配合。ce qui importe 中 qui 作主语。",
+            "structureEn": "The main clause is Le temps des Fêtes nous donne l’occasion, in the present. Donner l’occasion de is followed by three coordinated infinitives: ralentir, profiter and se rappeler. Qui nous sont chères is a relative clause, and chères agrees with personnes. In ce qui importe, qui is the subject.",
+            "points": [
+              {
+                "fr": "donner l'occasion de + inf.",
+                "zh": "给某人做某事的机会。",
+                "en": "To give someone the chance to do something."
+              },
+              {
+                "fr": "profiter de",
+                "zh": "享受，利用。",
+                "en": "To enjoy, to take advantage of."
+              },
+              {
+                "fr": "en compagnie de",
+                "zh": "与……一起。",
+                "en": "In the company of."
+              },
+              {
+                "fr": "se rappeler",
+                "zh": "想起，记得。",
+                "en": "To remember."
+              }
+            ]
+          },
+          {
+            "fr": "Le premier ministre Carney vous souhaite un Joyeux Noël.",
+            "zh": "总理卡尼祝你们圣诞快乐。",
+            "en": "Prime Minister Carney wishes you a merry Christmas.",
+            "structureZh": "主干是 Le premier ministre Carney vous souhaite（现在时）。souhaiter à quelqu’un quelque chose：vous 是间接宾语。un Joyeux Noël 是祝愿内容。",
+            "structureEn": "The main clause is Le premier ministre Carney vous souhaite, in the present. In souhaiter something to someone, vous is the indirect object. Un Joyeux Noël is what is wished.",
+            "points": [
+              {
+                "fr": "souhaiter",
+                "zh": "祝愿。",
+                "en": "To wish."
+              },
+              {
+                "fr": "le premier ministre",
+                "zh": "总理，首相。",
+                "en": "The prime minister."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136125501953483249",
+      "url": "https://x.com/EmmanuelMacron/status/2136125501953483249",
+      "author": "EmmanuelMacron",
+      "postedAt": "2026-12-24T15:43:01Z",
+      "excerpt": "Chère Valérie Paecht, je vous en avais fait la promesse. C’est chose faite : l’engagement du laboratoire vient d’être obtenu pour un accès accéléré au Rasonque en France. Votre courage et votre détermination forcent le respect. Au-delà de votre combat personnel contre le cancer du pancréas, vous portez la voix de tant de patients et de familles qui partagent vos épreuves et vos espoirs. Pour vous, pour eux, nous sommes là. Mobilisés.",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "马克龙告诉瓦莱丽·佩希特，承诺已经兑现：实验室已同意让Rasonque在法国加快获得使用许可。他赞扬她的勇气，并表示与患者站在一起。",
+      "summaryEn": "Macron tells Valérie Paecht that a promise has been kept: the laboratory has agreed to accelerated access to Rasonque in France. He praises her courage and says patients are not alone.",
+      "vocab": [
+        {
+          "fr": "faire une promesse",
+          "zh": "许下承诺",
+          "en": "to make a promise"
+        },
+        {
+          "fr": "un engagement",
+          "zh": "承诺，保证",
+          "en": "a commitment"
+        },
+        {
+          "fr": "un accès accéléré",
+          "zh": "加快的准入",
+          "en": "accelerated access"
+        },
+        {
+          "fr": "forcer le respect",
+          "zh": "令人敬佩",
+          "en": "to command respect"
+        },
+        {
+          "fr": "le cancer du pancréas",
+          "zh": "胰腺癌",
+          "en": "pancreatic cancer"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'est-ce qui vient d'être obtenu, selon le texte ?",
+        "choices": [
+          "L'engagement du laboratoire pour un accès accéléré au Rasonque en France.",
+          "Un nouveau laboratoire à Paris.",
+          "La guérison immédiate de tous les patients.",
+          "Une baisse du prix des médicaments."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文说已经获得实验室的承诺，让Rasonque在法国加快准入。",
+        "explanationEn": "The post says the laboratory's commitment has just been obtained for accelerated access to Rasonque in France."
+      },
+      "explain": {
+        "styleZh": "公开信式的健康政策表态：先宣布承诺兑现，再赞扬当事人，最后表达支持。",
+        "styleEn": "An open-letter health announcement: it first says a promise has been kept, then praises the person addressed, and ends with a statement of support.",
+        "sentences": [
+          {
+            "fr": "Chère Valérie Paecht, je vous en avais fait la promesse.",
+            "zh": "亲爱的瓦莱丽·佩希特，我曾向您许下这个承诺。",
+            "en": "Dear Valérie Paecht, I had made you that promise.",
+            "structureZh": "呼语 Chère Valérie Paecht 开头。主句 je vous en avais fait la promesse 用愈过去时 avais fait，表示在后来的结果之前已经许诺。vous 是间接宾语，en 代替此前谈到的事情。",
+            "structureEn": "The sentence opens with the address Chère Valérie Paecht. The main clause je vous en avais fait la promesse uses the pluperfect avais fait, a promise made before the later result. Vous is the indirect object, and en stands for the matter previously discussed.",
+            "points": [
+              {
+                "fr": "faire une promesse",
+                "zh": "许下承诺。",
+                "en": "To make a promise."
+              },
+              {
+                "fr": "avais fait",
+                "zh": "愈过去时，表示过去的过去。",
+                "en": "The pluperfect, an action earlier than another past action."
+              }
+            ]
+          },
+          {
+            "fr": "C’est chose faite : l’engagement du laboratoire vient d’être obtenu pour un accès accéléré au Rasonque en France.",
+            "zh": "事情已经办成：已经获得实验室的承诺，让Rasonque在法国加快准入。",
+            "en": "It is done: the laboratory's commitment has just been obtained for accelerated access to Rasonque in France.",
+            "structureZh": "C’est chose faite 是现在时，表示事情已经完成。冒号后解释结果。vient d’être obtenu 是最近过去时的被动态：venir de 加不定式，être obtenu 是被动不定式。",
+            "structureEn": "C’est chose faite is present and means it is done. The colon explains the result. Vient d’être obtenu is a recent-past passive: venir de plus an infinitive, and être obtenu is a passive infinitive.",
+            "points": [
+              {
+                "fr": "chose faite",
+                "zh": "事情已经办成。",
+                "en": "Done, accomplished."
+              },
+              {
+                "fr": "vient d'être obtenu",
+                "zh": "刚刚做某事。",
+                "en": "To have just done something."
+              },
+              {
+                "fr": "un accès accéléré",
+                "zh": "加快的准入。",
+                "en": "Accelerated access."
+              },
+              {
+                "fr": "un engagement",
+                "zh": "承诺，保证。",
+                "en": "A commitment."
+              }
+            ]
+          },
+          {
+            "fr": "Votre courage et votre détermination forcent le respect.",
+            "zh": "您的勇气和决心令人敬佩。",
+            "en": "Your courage and your determination command respect.",
+            "structureZh": "并列主语 Votre courage et votre détermination 要求动词用复数 forcent，现在时。forcer le respect 是固定表达，意为令人敬佩。",
+            "structureEn": "The coordinated subject Votre courage et votre détermination takes the plural verb forcent, in the present. Forcer le respect is a set phrase meaning to command respect.",
+            "points": [
+              {
+                "fr": "forcer le respect",
+                "zh": "令人敬佩。",
+                "en": "To command respect."
+              },
+              {
+                "fr": "la détermination",
+                "zh": "决心。",
+                "en": "Determination."
+              }
+            ]
+          },
+          {
+            "fr": "Au-delà de votre combat personnel contre le cancer du pancréas, vous portez la voix de tant de patients et de familles qui partagent vos épreuves et vos espoirs.",
+            "zh": "除了您个人与胰腺癌的斗争，您还代表许多经历同样考验、怀有同样希望的患者和家庭发声。",
+            "en": "Beyond your personal fight against pancreatic cancer, you give voice to so many patients and families who share your trials and your hopes.",
+            "structureZh": "Au-delà de 引出范围之外的补充。主句 vous portez la voix 是现在时，porter la voix de 表示替某人发声。qui partagent 是关系从句，现在时，先行词是 patients et familles。",
+            "structureEn": "Au-delà de introduces what lies beyond the personal fight. The main clause vous portez la voix is present; porter la voix de means to speak for someone. Qui partagent is a present relative clause whose antecedent is patients et familles.",
+            "points": [
+              {
+                "fr": "au-delà de",
+                "zh": "超出……，除……之外。",
+                "en": "Beyond."
+              },
+              {
+                "fr": "porter la voix de",
+                "zh": "代表……发声。",
+                "en": "To give voice to, to speak for."
+              },
+              {
+                "fr": "partager",
+                "zh": "分担，共享。",
+                "en": "To share."
+              },
+              {
+                "fr": "une épreuve",
+                "zh": "考验，磨难。",
+                "en": "A trial, an ordeal."
+              }
+            ]
+          },
+          {
+            "fr": "Pour vous, pour eux, nous sommes là.",
+            "zh": "为了您，为了他们，我们在这里。",
+            "en": "For you, for them, we are here.",
+            "structureZh": "两个介词短语 Pour vous, pour eux 强调对象。主句 nous sommes là 是现在时，表示陪伴和支持。",
+            "structureEn": "The two prepositional phrases Pour vous, pour eux stress who is concerned. The main clause nous sommes là is present and expresses presence and support.",
+            "points": [
+              {
+                "fr": "sommes là",
+                "zh": "在场，给予支持。",
+                "en": "To be there, to be present in support."
+              },
+              {
+                "fr": "pour + pronom",
+                "zh": "为了某人。",
+                "en": "For someone."
+              }
+            ]
+          },
+          {
+            "fr": "Mobilisés.",
+            "zh": "我们全力投入。",
+            "en": "Mobilised.",
+            "structureZh": "独立的过去分词 Mobilisés，省略主语和助动词，表示我们处于动员、投入的状态。",
+            "structureEn": "The past participle Mobilisés stands alone, with the subject and auxiliary omitted, and describes a state of being mobilised.",
+            "points": [
+              {
+                "fr": "mobilisé",
+                "zh": "被动员的，投入行动的。",
+                "en": "Mobilised, committed to action."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136689714157793499",
+      "url": "https://x.com/ONU_fr/status/2136689714157793499",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-26T05:05:00Z",
+      "excerpt": "#Rétrospective En 2026, l’Année internationale du volontariat a mis à l’honneur celles et ceux qui s’engagent pour les autres. Venus de tous horizons, les @UNVolunteers contribuent à changer les choses. Vous aussi, envie d’agir ? Découvrez comment :",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "2026年是国际志愿者年，表彰为他人付出的人。来自各界的联合国志愿者推动改变。帖子邀请大家了解如何参与。",
+      "summaryEn": "2026, the International Year of Volunteers, honoured people who commit themselves to others. UN Volunteers from all backgrounds help bring change, and the post invites readers to get involved.",
+      "vocab": [
+        {
+          "fr": "le volontariat",
+          "zh": "志愿服务",
+          "en": "volunteering"
+        },
+        {
+          "fr": "mettre à l’honneur",
+          "zh": "表彰，颂扬",
+          "en": "to honour, to highlight"
+        },
+        {
+          "fr": "s’engager",
+          "zh": "投入，参与",
+          "en": "to commit oneself"
+        },
+        {
+          "fr": "de tous horizons",
+          "zh": "来自各界",
+          "en": "from all backgrounds"
+        }
+      ],
+      "question": {
+        "prompt": "Qu'a mis à l'honneur l'Année internationale du volontariat en 2026 ?",
+        "choices": [
+          "Les entreprises technologiques.",
+          "Celles et ceux qui s'engagent pour les autres.",
+          "Les compétitions sportives.",
+          "Les voyages touristiques."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文说这一年表彰那些为他人付出的人。",
+        "explanationEn": "The post says the year honoured those who commit themselves to others."
+      },
+      "explain": {
+        "styleZh": "回顾式宣传帖：先点明主题，再介绍志愿者的贡献，最后用问句邀请读者行动。",
+        "styleEn": "A retrospective promotional post: it names the theme, describes the volunteers' contribution, and ends with a question inviting readers to act.",
+        "sentences": [
+          {
+            "fr": "#Rétrospective En 2026, l’Année internationale du volontariat a mis à l’honneur celles et ceux qui s’engagent pour les autres.",
+            "zh": "回顾：2026年，国际志愿者年表彰了那些为他人付出的人。",
+            "en": "Retrospective. In 2026, the International Year of Volunteering honoured those who commit themselves to others.",
+            "structureZh": "开头的回顾标签标明这是年度回顾。时间状语 En 2026 之后，主语是 l’Année internationale du volontariat。a mis à l’honneur 是复合过去时。qui s’engagent 是关系从句，现在时，代词式动词 s’engager。",
+            "structureEn": "The opening retrospective label marks a review of the year. After the time phrase En 2026, the subject is l’Année internationale du volontariat. A mis à l’honneur is the passé composé. Qui s’engagent is a present relative clause with the pronominal verb s’engager.",
+            "points": [
+              {
+                "fr": "mettre à l'honneur",
+                "zh": "表彰，突出颂扬。",
+                "en": "To honour, to put in the spotlight."
+              },
+              {
+                "fr": "s'engager pour",
+                "zh": "为……而投入。",
+                "en": "To commit oneself to a cause."
+              },
+              {
+                "fr": "le volontariat",
+                "zh": "志愿服务。",
+                "en": "Volunteering."
+              }
+            ]
+          },
+          {
+            "fr": "Venus de tous horizons, les @UNVolunteers contribuent à changer les choses.",
+            "zh": "来自各界的联合国志愿者为改变现状作出贡献。",
+            "en": "Coming from all backgrounds, the UN Volunteers help change things.",
+            "structureZh": "Venus de tous horizons 是过去分词短语，修饰主语，Venus 与复数主语配合。主句谓语 contribuent 是现在时。contribuer à 后接不定式 changer。",
+            "structureEn": "Venus de tous horizons is a past-participle phrase modifying the subject, and Venus agrees with the plural subject. The main verb contribuent is present. Contribuer à is followed by the infinitive changer.",
+            "points": [
+              {
+                "fr": "de tous horizons",
+                "zh": "来自各界，背景各异。",
+                "en": "From all backgrounds."
+              },
+              {
+                "fr": "contribuer à + inf.",
+                "zh": "有助于做某事。",
+                "en": "To help to do something, to contribute to doing something."
+              },
+              {
+                "fr": "changer les choses",
+                "zh": "改变现状。",
+                "en": "To change things."
+              }
+            ]
+          },
+          {
+            "fr": "Vous aussi, envie d’agir ?",
+            "zh": "您也想行动起来吗？",
+            "en": "Do you also feel like taking action?",
+            "structureZh": "省略句，没有变位动词。Vous aussi 表示“您也一样”。envie de 表示想要，agir 是不定式。问号表示邀请式提问。",
+            "structureEn": "This is an elliptical question with no conjugated verb. Vous aussi means you too. Envie de expresses a wish, and agir is an infinitive. The question mark makes it an invitation.",
+            "points": [
+              {
+                "fr": "avoir envie de + inf.",
+                "zh": "想要做某事。",
+                "en": "To feel like doing something."
+              },
+              {
+                "fr": "agir",
+                "zh": "行动。",
+                "en": "To act."
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez comment :",
+            "zh": "来看看如何参与：",
+            "en": "Find out how:",
+            "structureZh": "Découvrez 是命令式，对象是 vous，用于邀请。comment 引出方式，后面原本接链接，摘录在冒号处结束。",
+            "structureEn": "Découvrez is an imperative addressed to vous, used as an invitation. Comment introduces the manner; the excerpt ends at the colon.",
+            "points": [
+              {
+                "fr": "découvrir",
+                "zh": "发现，了解。",
+                "en": "To discover, to find out."
+              },
+              {
+                "fr": "Découvrez",
+                "zh": "命令式，用于邀请或建议。",
+                "en": "The imperative, used for an invitation or suggestion."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136176331507618146",
+      "url": "https://x.com/ONU_fr/status/2136176331507618146",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-24T19:05:00Z",
+      "excerpt": "« Je m'engage à m'acquitter de mes responsabilités avec indépendance, impartialité, intégrité et une fidélité sans faille à la Charte des Nations Unies. » Découvrez Catherine Pollard, la future Secrétaire générale par intérim de l'ONU.",
+      "level": "C1",
+      "topic": "actualité",
+      "summaryZh": "帖子引用一段就职承诺：以独立、公正、正直和对联合国宪章的忠诚履行职责。随后介绍即将担任联合国临时秘书长的凯瑟琳·波拉德。",
+      "summaryEn": "The post quotes a pledge to serve with independence, impartiality, integrity and loyalty to the UN Charter. It then introduces Catherine Pollard, the future acting Secretary-General.",
+      "vocab": [
+        {
+          "fr": "s'acquitter de",
+          "zh": "履行",
+          "en": "to carry out, to discharge"
+        },
+        {
+          "fr": "impartialité",
+          "zh": "公正，不偏不倚",
+          "en": "impartiality"
+        },
+        {
+          "fr": "sans faille",
+          "zh": "毫无缺陷的",
+          "en": "unfailing"
+        },
+        {
+          "fr": "par intérim",
+          "zh": "临时的，代理的",
+          "en": "acting, interim"
+        }
+      ],
+      "question": {
+        "prompt": "Qui est Catherine Pollard, selon le texte ?",
+        "choices": [
+          "La présidente d'une association sportive.",
+          "Une journaliste française.",
+          "La future Secrétaire générale par intérim de l'ONU.",
+          "La directrice d'un musée."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文称她是联合国未来的临时秘书长。",
+        "explanationEn": "The post calls her the future acting Secretary-General of the United Nations."
+      },
+      "explain": {
+        "styleZh": "引语加介绍：先引用正式承诺，再点出人物身份。",
+        "styleEn": "A quotation followed by an introduction: a formal pledge is quoted, then the person's role is named.",
+        "sentences": [
+          {
+            "fr": "« Je m'engage à m'acquitter de mes responsabilités avec indépendance, impartialité, intégrité et une fidélité sans faille à la Charte des Nations Unies. »",
+            "zh": "“我承诺以独立、公正、正直以及对联合国宪章始终不渝的忠诚履行我的职责。”",
+            "en": "I pledge to carry out my responsibilities with independence, impartiality, integrity and unfailing loyalty to the Charter of the United Nations.",
+            "structureZh": "直接引语。主干 Je m'engage（现在时）。s'engager à 后接不定式 m'acquitter。s'acquitter de 表示履行。avec 引出四个并列名词，说明履行职责的方式。sans faille 修饰 fidélité。",
+            "structureEn": "This is direct speech. The main clause is Je m'engage, in the present. S'engager à is followed by the infinitive m'acquitter. S'acquitter de means to discharge or carry out. Avec introduces four coordinated nouns describing how the duties are carried out. Sans faille modifies fidélité.",
+            "points": [
+              {
+                "fr": "s'engager à + inf.",
+                "zh": "承诺做某事。",
+                "en": "To pledge to do something."
+              },
+              {
+                "fr": "s'acquitter de",
+                "zh": "履行，完成。",
+                "en": "To carry out, to discharge."
+              },
+              {
+                "fr": "sans faille",
+                "zh": "毫无缺陷，始终不渝。",
+                "en": "Unfailing, without flaw."
+              },
+              {
+                "fr": "la fidélité",
+                "zh": "忠诚。",
+                "en": "Loyalty."
+              }
+            ]
+          },
+          {
+            "fr": "Découvrez Catherine Pollard, la future Secrétaire générale par intérim de l'ONU.",
+            "zh": "了解凯瑟琳·波拉德，她将担任联合国临时秘书长。",
+            "en": "Meet Catherine Pollard, the future acting Secretary-General of the United Nations.",
+            "structureZh": "Découvrez 是命令式。Catherine Pollard 是直接宾语。后面的名词短语是同位语，说明她的身份。future 表示尚未就任，par intérim 表示临时代理。",
+            "structureEn": "Découvrez is an imperative. Catherine Pollard is the direct object. The following noun phrase is an apposition naming her role. Future means she has not yet taken office, and par intérim means acting or interim.",
+            "points": [
+              {
+                "fr": "par intérim",
+                "zh": "临时代理。",
+                "en": "Acting, on an interim basis."
+              },
+              {
+                "fr": "la future Secrétaire générale",
+                "zh": "同位语，补充说明前面的名词。",
+                "en": "An apposition, a phrase that renames the preceding noun."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136767056565674218",
+      "url": "https://x.com/LeTemps/status/2136767056565674218",
+      "author": "LeTemps",
+      "postedAt": "2026-12-26T10:12:20Z",
+      "excerpt": "Retirés en 2022 pour cause de travaux à Uni Bastions, 21 bustes patientent dans un dépôt de la Praille. Des chercheurs ont retracé l’histoire de ces objets peu communs, pour nourrir la réflexion sur leur avenir.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "2022年因Uni Bastions施工，21尊胸像被移走，目前存放在Praille的仓库里。研究人员追溯了这些物件的历史，以便思考它们的未来。",
+      "summaryEn": "Removed in 2022 because of work at Uni Bastions, 21 busts are waiting in a depot at La Praille. Researchers have traced the history of these unusual objects to inform debate about their future.",
+      "vocab": [
+        {
+          "fr": "un buste",
+          "zh": "胸像",
+          "en": "a bust"
+        },
+        {
+          "fr": "patienter",
+          "zh": "等候",
+          "en": "to wait"
+        },
+        {
+          "fr": "un dépôt",
+          "zh": "仓库",
+          "en": "a depot, a storeroom"
+        },
+        {
+          "fr": "retracer",
+          "zh": "追溯",
+          "en": "to trace"
+        },
+        {
+          "fr": "peu commun",
+          "zh": "不常见的",
+          "en": "uncommon"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi les 21 bustes ont-ils été retirés en 2022 ?",
+        "choices": [
+          "Parce qu'ils étaient volés.",
+          "Parce qu'ils étaient vendus.",
+          "Pour une exposition à Paris.",
+          "Pour cause de travaux à Uni Bastions."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文说它们在2022年因Uni Bastions的施工被移走。",
+        "explanationEn": "The post says they were removed in 2022 because of work at Uni Bastions."
+      },
+      "explain": {
+        "styleZh": "文化新闻：第一句交代胸像被移走的原因和现状，第二句说明研究的目的。",
+        "styleEn": "A culture news item: the first sentence gives why the busts were removed and where they are, and the second states the aim of the research.",
+        "sentences": [
+          {
+            "fr": "Retirés en 2022 pour cause de travaux à Uni Bastions, 21 bustes patientent dans un dépôt de la Praille.",
+            "zh": "2022年因Uni Bastions施工而被移走的21尊胸像，目前存放在Praille的一个仓库里等候。",
+            "en": "Removed in 2022 because of work at Uni Bastions, 21 busts are waiting in a depot at La Praille.",
+            "structureZh": "句首 Retirés 是过去分词，作前置修饰，与主语 21 bustes 配合，含义接近被动。pour cause de 表示原因。主句谓语 patientent 是现在时，把胸像拟人化为“等候”。",
+            "structureEn": "At the start, Retirés is a past participle used as a fronted modifier; it agrees with the subject 21 bustes and has a passive sense. Pour cause de gives the reason. The main verb patientent is present and personifies the busts as waiting.",
+            "points": [
+              {
+                "fr": "retirer",
+                "zh": "移走，撤下。",
+                "en": "To remove, to take away."
+              },
+              {
+                "fr": "pour cause de",
+                "zh": "由于，因为。",
+                "en": "Because of, on account of."
+              },
+              {
+                "fr": "patienter",
+                "zh": "耐心等候。",
+                "en": "To wait patiently."
+              },
+              {
+                "fr": "un dépôt",
+                "zh": "仓库，存放处。",
+                "en": "A depot, a storage place."
+              }
+            ]
+          },
+          {
+            "fr": "Des chercheurs ont retracé l’histoire de ces objets peu communs, pour nourrir la réflexion sur leur avenir.",
+            "zh": "研究人员追溯了这些不常见物件的历史，以便为思考它们的未来提供材料。",
+            "en": "Researchers have traced the history of these uncommon objects, to inform reflection on their future.",
+            "structureZh": "主干 Des chercheurs ont retracé 是复合过去时。peu communs 修饰 objets。pour 加不定式 nourrir 表示目的。leur 指这些胸像。",
+            "structureEn": "The main clause Des chercheurs ont retracé is the passé composé. Peu communs modifies objets. Pour plus the infinitive nourrir expresses purpose. Leur refers to the busts.",
+            "points": [
+              {
+                "fr": "retracer",
+                "zh": "追溯，回顾。",
+                "en": "To trace, to recount."
+              },
+              {
+                "fr": "peu commun",
+                "zh": "不常见的。",
+                "en": "Uncommon."
+              },
+              {
+                "fr": "nourrir la réflexion",
+                "zh": "为思考提供内容。",
+                "en": "To feed, to inform reflection."
+              },
+              {
+                "fr": "pour + inf.",
+                "zh": "为了做某事。",
+                "en": "In order to do something."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136779063721103791",
+      "url": "https://x.com/MinistereCC/status/2136779063721103791",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-26T11:00:02Z",
+      "excerpt": "#IdeeDeSortie | Il est toujours l’heure de vous immerger dans l’univers de Claude Monet au Musée de l’Orangerie ! L'exposition \"Monet, peindre le temps\" explore une peinture qui capture l’instant. Jusqu’au 25 janvier 2027",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "帖子推荐去橘园美术馆沉浸在莫奈的世界里。展览“莫奈，描绘时间”探索捕捉瞬间的绘画，持续到2027年1月25日。",
+      "summaryEn": "The post suggests visiting the Musée de l'Orangerie to step into Claude Monet's world. The exhibition Monet, painting time explores painting that captures the moment, until 25 January 2027.",
+      "vocab": [
+        {
+          "fr": "s'immerger dans",
+          "zh": "沉浸于",
+          "en": "to immerse oneself in"
+        },
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "an exhibition"
+        },
+        {
+          "fr": "capturer l'instant",
+          "zh": "捕捉瞬间",
+          "en": "to capture the moment"
+        },
+        {
+          "fr": "jusqu'à",
+          "zh": "直到",
+          "en": "until"
+        }
+      ],
+      "question": {
+        "prompt": "Où peut-on voir l'exposition \"Monet, peindre le temps\" ?",
+        "choices": [
+          "Au Musée de l'Orangerie.",
+          "Au musée du Louvre.",
+          "À la Bibliothèque nationale.",
+          "Au Centre Pompidou."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文邀请人们去橘园美术馆了解莫奈的世界，并介绍该展览。",
+        "explanationEn": "The post invites readers to the Musée de l'Orangerie and presents this exhibition there."
+      },
+      "explain": {
+        "styleZh": "文化出行推荐：先发出邀请，再介绍展览内容，最后给出截止日期。",
+        "styleEn": "A cultural outing suggestion: it opens with an invitation, then describes the exhibition, and ends with the closing date.",
+        "sentences": [
+          {
+            "fr": "#IdeeDeSortie | Il est toujours l’heure de vous immerger dans l’univers de Claude Monet au Musée de l’Orangerie !",
+            "zh": "出行建议：现在仍然是时候去橘园美术馆，沉浸在克劳德·莫奈的世界里！",
+            "en": "Outing idea. It is still time to immerse yourself in the world of Claude Monet at the Musée de l'Orangerie!",
+            "structureZh": "标签和竖线之后是无人称结构 Il est l’heure de，现在时，后接不定式。vous immerger 是代词式不定式。toujours 表示“仍然”。感叹号加强推荐语气。",
+            "structureEn": "After the label and the vertical bar comes the impersonal structure Il est l’heure de, in the present, followed by an infinitive. Vous immerger is a pronominal infinitive. Toujours means still. The exclamation mark strengthens the recommendation.",
+            "points": [
+              {
+                "fr": "il est l'heure de + inf.",
+                "zh": "是做某事的时候了。",
+                "en": "It is time to do something."
+              },
+              {
+                "fr": "s'immerger dans",
+                "zh": "沉浸于。",
+                "en": "To immerse oneself in."
+              },
+              {
+                "fr": "toujours",
+                "zh": "仍然，一直。",
+                "en": "Still, always."
+              }
+            ]
+          },
+          {
+            "fr": "L'exposition \"Monet, peindre le temps\" explore une peinture qui capture l’instant.",
+            "zh": "展览“莫奈，描绘时间”探索一种捕捉瞬间的绘画。",
+            "en": "The exhibition \"Monet, painting time\" explores a kind of painting that captures the moment.",
+            "structureZh": "主干 L'exposition explore，现在时。引号内是展览名称，peindre 是不定式。qui capture 是关系从句，现在时，先行词是 peinture。",
+            "structureEn": "The main clause is L'exposition explore, in the present. The quotation marks contain the exhibition title, and peindre is an infinitive. Qui capture is a present relative clause whose antecedent is peinture.",
+            "points": [
+              {
+                "fr": "explorer",
+                "zh": "探索。",
+                "en": "To explore."
+              },
+              {
+                "fr": "capturer l'instant",
+                "zh": "捕捉瞬间。",
+                "en": "To capture the moment."
+              },
+              {
+                "fr": "une exposition",
+                "zh": "展览。",
+                "en": "An exhibition."
+              }
+            ]
+          },
+          {
+            "fr": "Jusqu’au 25 janvier 2027",
+            "zh": "持续到2027年1月25日。",
+            "en": "Until 25 January 2027.",
+            "structureZh": "没有动词的时间短语。jusqu’au 是 jusqu’à 与 le 的缩合，表示持续到某一天。",
+            "structureEn": "A time phrase with no verb. Jusqu’au is the contraction of jusqu’à and le, meaning until a given day.",
+            "points": [
+              {
+                "fr": "jusqu'à",
+                "zh": "直到。",
+                "en": "Until, up to."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136555600305926460",
+      "url": "https://x.com/Sciences_Avenir/status/2136555600305926460",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-25T20:12:05Z",
+      "excerpt": "L'objectif de 10.000 pas par jour est né d'une opération marketing pour un podomètre ! Mais une telle activité a bien un effet protecteur, en particulier sur les maladies cardiovasculaires. Voilà ce qu'on sait.",
+      "level": "B1",
+      "topic": "santé",
+      "summaryZh": "每天一万步的目标源于计步器的营销活动。但这种活动确实有保护作用，尤其是对心血管疾病。",
+      "summaryEn": "The goal of 10,000 steps a day began as a marketing campaign for a pedometer. But that level of activity does have a protective effect, especially against cardiovascular disease.",
+      "vocab": [
+        {
+          "fr": "un podomètre",
+          "zh": "计步器",
+          "en": "a pedometer"
+        },
+        {
+          "fr": "une opération marketing",
+          "zh": "营销活动",
+          "en": "a marketing campaign"
+        },
+        {
+          "fr": "un effet protecteur",
+          "zh": "保护作用",
+          "en": "a protective effect"
+        },
+        {
+          "fr": "cardiovasculaire",
+          "zh": "心血管的",
+          "en": "cardiovascular"
+        }
+      ],
+      "question": {
+        "prompt": "D'où vient l'objectif de 10.000 pas par jour ?",
+        "choices": [
+          "D'une loi sur le sport.",
+          "D'une opération marketing pour un podomètre.",
+          "D'une tradition ancienne.",
+          "D'une étude sur le sommeil."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文说这个目标源于为计步器做的一次营销活动。",
+        "explanationEn": "The post says the goal came from a marketing campaign for a pedometer."
+      },
+      "explain": {
+        "styleZh": "科普短帖：先揭示一个流行目标的来源，再用转折说明运动本身的健康作用。",
+        "styleEn": "A short science post: it first reveals the origin of a popular goal, then a contrast explains the health benefit of the activity itself.",
+        "sentences": [
+          {
+            "fr": "L'objectif de 10.000 pas par jour est né d'une opération marketing pour un podomètre !",
+            "zh": "每天一万步的目标源于一次为计步器开展的营销活动！",
+            "en": "The goal of 10,000 steps a day was born from a marketing campaign for a pedometer!",
+            "structureZh": "主干 est né 是复合过去时，助动词 être，né 与主语 objectif 配合。naître de 表示起源于。pour un podomètre 说明营销对象。感叹号表示出人意料。",
+            "structureEn": "The main verb est né is the passé composé with the auxiliary être, and né agrees with the subject objectif. Naître de means to originate from. Pour un podomètre names what was being marketed. The exclamation mark signals surprise.",
+            "points": [
+              {
+                "fr": "né d'une opération",
+                "zh": "起源于，由……产生。",
+                "en": "To be born from, to originate in."
+              },
+              {
+                "fr": "un podomètre",
+                "zh": "计步器。",
+                "en": "A pedometer."
+              },
+              {
+                "fr": "une opération marketing",
+                "zh": "营销活动。",
+                "en": "A marketing campaign."
+              }
+            ]
+          },
+          {
+            "fr": "Mais une telle activité a bien un effet protecteur, en particulier sur les maladies cardiovasculaires.",
+            "zh": "但这种活动确实有保护作用，尤其是对心血管疾病。",
+            "en": "But such activity does have a protective effect, particularly on cardiovascular diseases.",
+            "structureZh": "Mais 表示转折。主语 une telle activité，telle 表示“这样的”。谓语 a 是现在时。bien 加强肯定，意为“确实”。en particulier 引出特别相关的方面。",
+            "structureEn": "Mais marks a contrast. The subject is une telle activité, and telle means such. The verb a is present. Bien strengthens the statement and means indeed. En particulier introduces the area most concerned.",
+            "points": [
+              {
+                "fr": "une telle activité",
+                "zh": "这样一种活动。",
+                "en": "Such an activity."
+              },
+              {
+                "fr": "un effet protecteur",
+                "zh": "保护作用。",
+                "en": "A protective effect."
+              },
+              {
+                "fr": "en particulier",
+                "zh": "尤其，特别是。",
+                "en": "In particular."
+              },
+              {
+                "fr": "cardiovasculaire",
+                "zh": "心血管的。",
+                "en": "Cardiovascular."
+              }
+            ]
+          },
+          {
+            "fr": "Voilà ce qu'on sait.",
+            "zh": "这就是我们目前所知的。",
+            "en": "That is what we know.",
+            "structureZh": "Voilà 用于引出或总结。ce que 是关系代词，que 作 savoir 的直接宾语。sait 是现在时，on 表示泛指的人们。",
+            "structureEn": "Voilà introduces or sums up. Ce que is a relative pronoun, and que is the direct object of savoir. Sait is present, and on means people in general.",
+            "points": [
+              {
+                "fr": "voilà",
+                "zh": "这就是，瞧。",
+                "en": "Here is, that is."
+              },
+              {
+                "fr": "ce qu'on sait",
+                "zh": "……的事物（作宾语）。",
+                "en": "What, the thing that, used as an object."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136496072755388734",
+      "url": "https://x.com/Sciences_Avenir/status/2136496072755388734",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-25T16:15:32Z",
+      "excerpt": "BEST-OF. Cet article fait partie de ceux qui vous ont le plus intéressés en 2026 ! Stimuler le cerveau avec des impulsions magnétiques est un traitement déjà prouvé mais il prend du temps. Ce protocole accéléré parvient à des résultats en cinq jours",
+      "level": "B2",
+      "topic": "santé",
+      "summaryZh": "这篇年度热门文章介绍用磁脉冲刺激大脑的疗法。该疗法已被证明有效，但耗时较长；一种加速方案能在五天内取得效果。",
+      "summaryEn": "This popular article of the year presents brain stimulation with magnetic pulses. The treatment is proven but time-consuming, and an accelerated protocol achieves results in five days.",
+      "vocab": [
+        {
+          "fr": "stimuler",
+          "zh": "刺激",
+          "en": "to stimulate"
+        },
+        {
+          "fr": "une impulsion magnétique",
+          "zh": "磁脉冲",
+          "en": "a magnetic pulse"
+        },
+        {
+          "fr": "prouvé",
+          "zh": "已被证明的",
+          "en": "proven"
+        },
+        {
+          "fr": "un protocole accéléré",
+          "zh": "加速方案",
+          "en": "an accelerated protocol"
+        }
+      ],
+      "question": {
+        "prompt": "En combien de temps le protocole accéléré parvient-il à des résultats ?",
+        "choices": [
+          "En cinq mois.",
+          "En une heure.",
+          "En cinq jours.",
+          "En cinq ans."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文说这种加速方案能在五天内取得效果。",
+        "explanationEn": "The post says the accelerated protocol achieves results in five days."
+      },
+      "explain": {
+        "styleZh": "科普推荐：先说明文章受欢迎，再介绍疗法的限制，最后给出加速方案的结果。",
+        "styleEn": "A science recommendation: it notes the article's popularity, explains the treatment's limitation, and ends with the result of an accelerated protocol.",
+        "sentences": [
+          {
+            "fr": "BEST-OF.",
+            "zh": "年度精选。",
+            "en": "Best of.",
+            "structureZh": "独立的标签，没有动词，用来标明这是年度热门内容回顾。",
+            "structureEn": "A standalone label with no verb, marking a roundup of popular content from the year.",
+            "points": [
+              {
+                "fr": "best-of",
+                "zh": "精选，年度回顾。",
+                "en": "A best-of, a selection of highlights."
+              }
+            ]
+          },
+          {
+            "fr": "Cet article fait partie de ceux qui vous ont le plus intéressés en 2026 !",
+            "zh": "这篇文章是2026年最受你们关注的文章之一！",
+            "en": "This article is one of those that interested you most in 2026!",
+            "structureZh": "主干 Cet article fait partie de，现在时。faire partie de 表示属于。ceux 指代文章。qui vous ont intéressés 是复合过去时，过去分词与先行词 ceux 配合。le plus 表示最高程度。",
+            "structureEn": "The main clause is Cet article fait partie de, in the present. Faire partie de means to be one of. Ceux refers to articles. Qui vous ont intéressés is the passé composé, and the past participle agrees with the antecedent ceux. Le plus marks the highest degree.",
+            "points": [
+              {
+                "fr": "faire partie de",
+                "zh": "属于，是……的一部分。",
+                "en": "To be part of, to be one of."
+              },
+              {
+                "fr": "intéresser",
+                "zh": "使感兴趣。",
+                "en": "To interest."
+              },
+              {
+                "fr": "le plus",
+                "zh": "最……。",
+                "en": "The most."
+              }
+            ]
+          },
+          {
+            "fr": "Stimuler le cerveau avec des impulsions magnétiques est un traitement déjà prouvé mais il prend du temps.",
+            "zh": "用磁脉冲刺激大脑是一种已被证明有效的疗法，但它需要时间。",
+            "en": "Stimulating the brain with magnetic pulses is a treatment that is already proven, but it takes time.",
+            "structureZh": "不定式短语 Stimuler le cerveau 作主语，所以动词 est 用单数，现在时。déjà prouvé 修饰 traitement。mais 转折，il 指这种治疗，prend du temps 是现在时。",
+            "structureEn": "The infinitive phrase Stimuler le cerveau is the subject, so the verb est is singular and present. Déjà prouvé modifies traitement. Mais introduces a contrast; il refers to the treatment, and prend du temps is present.",
+            "points": [
+              {
+                "fr": "stimuler",
+                "zh": "刺激。",
+                "en": "To stimulate."
+              },
+              {
+                "fr": "une impulsion magnétique",
+                "zh": "磁脉冲。",
+                "en": "A magnetic pulse."
+              },
+              {
+                "fr": "prendre du temps",
+                "zh": "花费时间。",
+                "en": "To take time."
+              },
+              {
+                "fr": "prouvé",
+                "zh": "已被证明的。",
+                "en": "Proven."
+              }
+            ]
+          },
+          {
+            "fr": "Ce protocole accéléré parvient à des résultats en cinq jours",
+            "zh": "这种加速方案能在五天内取得效果。",
+            "en": "This accelerated protocol achieves results in five days.",
+            "structureZh": "主干 Ce protocole accéléré parvient，现在时。parvenir à 表示达到。en cinq jours 表示完成所需的时间。",
+            "structureEn": "The main clause is Ce protocole accéléré parvient, in the present. Parvenir à means to achieve or reach. En cinq jours gives the time needed to achieve it.",
+            "points": [
+              {
+                "fr": "parvenir à",
+                "zh": "达到，取得。",
+                "en": "To achieve, to reach."
+              },
+              {
+                "fr": "accéléré",
+                "zh": "加速的。",
+                "en": "Accelerated."
+              },
+              {
+                "fr": "en cinq jours",
+                "zh": "在……时间内完成。",
+                "en": "In, within a period of time."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136465424518668530",
+      "url": "https://x.com/CNES/status/2136465424518668530",
+      "author": "CNES",
+      "postedAt": "2026-12-25T14:13:45Z",
+      "excerpt": "Joyeux Noël et joyeux 5e anniversaire au télescope spatial James Webb ! Depuis son lancement, le #JWST nous dévoile un Univers jeune bousculant nos théories et ouvrant de nouvelles perspectives scientifiques.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "帖子祝贺圣诞，并庆祝詹姆斯·韦伯太空望远镜发射五周年。它让人们看到年轻的宇宙，冲击既有理论并带来新的科学视角。",
+      "summaryEn": "The post wishes a merry Christmas and marks five years of the James Webb Space Telescope. Since launch, it has revealed a young universe that challenges theories and opens new scientific views.",
+      "vocab": [
+        {
+          "fr": "un télescope spatial",
+          "zh": "太空望远镜",
+          "en": "a space telescope"
+        },
+        {
+          "fr": "un anniversaire",
+          "zh": "周年，生日",
+          "en": "an anniversary, a birthday"
+        },
+        {
+          "fr": "dévoiler",
+          "zh": "揭示，展现",
+          "en": "to reveal"
+        },
+        {
+          "fr": "bousculer",
+          "zh": "冲击，打乱",
+          "en": "to shake up, to challenge"
+        }
+      ],
+      "question": {
+        "prompt": "Quel anniversaire le télescope spatial James Webb fête-t-il ?",
+        "choices": [
+          "Son premier anniversaire.",
+          "Son dixième anniversaire.",
+          "Son vingtième anniversaire.",
+          "Son 5e anniversaire."
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文说这是詹姆斯·韦伯太空望远镜的五周年。",
+        "explanationEn": "The post says it is the fifth anniversary of the James Webb Space Telescope."
+      },
+      "explain": {
+        "styleZh": "节日祝贺兼科学介绍：先送上祝福和周年纪念，再概括望远镜的科学贡献。",
+        "styleEn": "A holiday greeting combined with a science note: it offers wishes and marks an anniversary, then sums up the telescope's scientific contribution.",
+        "sentences": [
+          {
+            "fr": "Joyeux Noël et joyeux 5e anniversaire au télescope spatial James Webb !",
+            "zh": "圣诞快乐，也祝詹姆斯·韦伯太空望远镜五周年快乐！",
+            "en": "Merry Christmas and happy fifth anniversary to the James Webb Space Telescope!",
+            "structureZh": "祝愿句，省略动词。Joyeux 重复使用，分别修饰 Noël 和 anniversaire。au 是 à 与 le 的缩合，引出祝福对象。",
+            "structureEn": "This is a wish with the verb omitted. Joyeux is repeated, modifying Noël and anniversaire. Au is the contraction of à and le, introducing the recipient of the wishes.",
+            "points": [
+              {
+                "fr": "joyeux anniversaire",
+                "zh": "生日快乐，周年快乐。",
+                "en": "Happy birthday, happy anniversary."
+              },
+              {
+                "fr": "un télescope spatial",
+                "zh": "太空望远镜。",
+                "en": "A space telescope."
+              }
+            ]
+          },
+          {
+            "fr": "Depuis son lancement, le #JWST nous dévoile un Univers jeune bousculant nos théories et ouvrant de nouvelles perspectives scientifiques.",
+            "zh": "自发射以来，詹姆斯·韦伯太空望远镜向我们展现了一个年轻的宇宙，它冲击我们的理论，并开启新的科学视角。",
+            "en": "Since its launch, the JWST has been revealing a young universe that shakes up our theories and opens new scientific perspectives.",
+            "structureZh": "Depuis son lancement 表示从发射持续到现在，主句 dévoile 用现在时。两个现在分词 bousculant 和 ouvrant 修饰 Univers，由 et 连接，表示伴随或结果。",
+            "structureEn": "Depuis son lancement means from the launch up to now, and the main verb dévoile is present. The two present participles bousculant and ouvrant modify Univers and are joined by et, expressing an accompanying effect or result.",
+            "points": [
+              {
+                "fr": "depuis + nom",
+                "zh": "自从……以来。",
+                "en": "Since a point in time."
+              },
+              {
+                "fr": "dévoiler",
+                "zh": "揭示，展现。",
+                "en": "To reveal."
+              },
+              {
+                "fr": "bousculer",
+                "zh": "冲击，打乱。",
+                "en": "To shake up."
+              },
+              {
+                "fr": "bousculant",
+                "zh": "现在分词，表示伴随或原因。",
+                "en": "The present participle, expressing an accompanying action or a cause."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136477279379222962",
+      "url": "https://x.com/StatCan_fra/status/2136477279379222962",
+      "author": "StatCan_fra",
+      "postedAt": "2026-12-25T15:00:51Z",
+      "excerpt": "#JoyeuxNoël à tous ceux et celles qui le célèbrent! Découvrons quelques-uns des endroits au pays ayant les noms les plus festifs. Consultez notre outil « Profil du recensement » pour en découvrir d’autres :",
+      "level": "A2",
+      "topic": "culture",
+      "summaryZh": "统计局向庆祝圣诞的人们致以节日问候，并介绍加拿大一些名字很有节日气氛的地方，邀请大家用人口普查概况工具发现更多。",
+      "summaryEn": "Statistics Canada wishes a merry Christmas to those who celebrate it and presents some places in the country with the most festive names, inviting readers to find more with the census profile tool.",
+      "vocab": [
+        {
+          "fr": "célébrer",
+          "zh": "庆祝",
+          "en": "to celebrate"
+        },
+        {
+          "fr": "festif",
+          "zh": "节日的，喜庆的",
+          "en": "festive"
+        },
+        {
+          "fr": "le recensement",
+          "zh": "人口普查",
+          "en": "the census"
+        },
+        {
+          "fr": "un outil",
+          "zh": "工具",
+          "en": "a tool"
+        }
+      ],
+      "question": {
+        "prompt": "Que propose de découvrir ce message ?",
+        "choices": [
+          "Des endroits aux noms festifs.",
+          "Des recettes de Noël.",
+          "Des horaires de train.",
+          "Des résultats sportifs."
+        ],
+        "answerIndex": 0,
+        "explanationZh": "原文邀请大家发现国内一些名字最有节日气氛的地方。",
+        "explanationEn": "The post invites readers to discover some places in the country with the most festive names."
+      },
+      "explain": {
+        "styleZh": "轻松的节日帖：先问候，再提出发现地点的邀请，最后推荐查询工具。",
+        "styleEn": "A light holiday post: it starts with a greeting, then invites readers to discover places, and finally recommends a lookup tool.",
+        "sentences": [
+          {
+            "fr": "#JoyeuxNoël à tous ceux et celles qui le célèbrent!",
+            "zh": "祝所有庆祝圣诞的人圣诞快乐！",
+            "en": "Merry Christmas to all those who celebrate it!",
+            "structureZh": "祝愿短语，没有变位动词。ceux et celles 包括男性和女性。qui le célèbrent 是关系从句，现在时，le 指 Noël。",
+            "structureEn": "A wishing phrase with no conjugated verb. Ceux et celles includes men and women. Qui le célèbrent is a present relative clause, and le refers to Christmas.",
+            "points": [
+              {
+                "fr": "ceux et celles",
+                "zh": "那些人（男性和女性）。",
+                "en": "Those people, men and women."
+              },
+              {
+                "fr": "célébrer",
+                "zh": "庆祝。",
+                "en": "To celebrate."
+              }
+            ]
+          },
+          {
+            "fr": "Découvrons quelques-uns des endroits au pays ayant les noms les plus festifs.",
+            "zh": "让我们来看看国内一些名字最有节日气氛的地方。",
+            "en": "Let us discover some of the places in the country with the most festive names.",
+            "structureZh": "Découvrons 是第一人称复数命令式，表示一起去做。quelques-uns de 表示其中一些。ayant 是 avoir 的现在分词，修饰 endroits。les plus festifs 是最高级。",
+            "structureEn": "Découvrons is a first-person plural imperative, suggesting doing something together. Quelques-uns de means some of them. Ayant is the present participle of avoir and modifies endroits. Les plus festifs is a superlative.",
+            "points": [
+              {
+                "fr": "découvrir",
+                "zh": "发现，了解。",
+                "en": "To discover."
+              },
+              {
+                "fr": "quelques-uns de",
+                "zh": "……中的一些。",
+                "en": "Some of."
+              },
+              {
+                "fr": "le plus + adjectif",
+                "zh": "最……的。",
+                "en": "The most, the superlative."
+              }
+            ]
+          },
+          {
+            "fr": "Consultez notre outil « Profil du recensement » pour en découvrir d’autres :",
+            "zh": "请查阅我们的“人口普查概况”工具，以发现更多这样的地方：",
+            "en": "Consult our tool \"Census Profile\" to discover more of them:",
+            "structureZh": "Consultez 是命令式，对象是 vous。pour 加不定式表示目的。en 代替 des endroits，d’autres 表示其他的。",
+            "structureEn": "Consultez is an imperative addressed to vous. Pour plus an infinitive expresses purpose. En stands for places, and d’autres means others.",
+            "points": [
+              {
+                "fr": "consulter",
+                "zh": "查阅，咨询。",
+                "en": "To consult, to look up."
+              },
+              {
+                "fr": "le recensement",
+                "zh": "人口普查。",
+                "en": "The census."
+              },
+              {
+                "fr": "en découvrir d'autres",
+                "zh": "再发现其他一些。",
+                "en": "To discover more of them."
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2136766847232168282",
+      "url": "https://x.com/franceinfo/status/2136766847232168282",
+      "author": "franceinfo",
+      "postedAt": "2026-12-26T10:11:30Z",
+      "excerpt": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes.",
+      "level": "B1",
+      "topic": "transport",
+      "summaryZh": "在阿尔卑斯山区的两个省份，装备不全的驾车者首次可能被罚款，原因是没有按规定使用雪地轮胎。",
+      "summaryEn": "For the first time, poorly equipped motorists can be fined in two departments of the Alps, in connection with winter tyre rules.",
+      "vocab": [
+        {
+          "fr": "un pneu neige",
+          "zh": "雪地轮胎",
+          "en": "a winter tyre, a snow tyre"
+        },
+        {
+          "fr": "mal équipé",
+          "zh": "装备不全的",
+          "en": "poorly equipped"
+        },
+        {
+          "fr": "verbaliser",
+          "zh": "开罚单",
+          "en": "to fine, to ticket"
+        },
+        {
+          "fr": "un département",
+          "zh": "省份（法国行政区）",
+          "en": "a department, a French administrative area"
+        }
+      ],
+      "question": {
+        "prompt": "Où des automobilistes mal équipés peuvent-ils être verbalisés ?",
+        "choices": [
+          "Dans toute la France.",
+          "Dans deux départements des Alpes.",
+          "Uniquement à Paris.",
+          "Dans les ports."
+        ],
+        "answerIndex": 1,
+        "explanationZh": "原文说这种情况发生在阿尔卑斯山区的两个省份。",
+        "explanationEn": "The post says this can happen in two departments of the Alps."
+      },
+      "explain": {
+        "styleZh": "交通新闻标题式短讯：先点出主题，再说明首次实施的处罚范围。",
+        "styleEn": "A short transport news item: it names the topic, then states where the penalty applies for the first time.",
+        "sentences": [
+          {
+            "fr": "Pneus neige : pour la première fois, des automobilistes mal équipés peuvent être verbalisés dans deux départements des Alpes.",
+            "zh": "雪地轮胎：装备不全的驾车者首次可能在阿尔卑斯山区的两个省份被罚款。",
+            "en": "Winter tyres: for the first time, poorly equipped motorists can be fined in two departments of the Alps.",
+            "structureZh": "冒号前 Pneus neige 是主题。pour la première fois 表示首次。peuvent être verbalisés 是情态动词加被动不定式，现在时。mal équipés 修饰 automobilistes。",
+            "structureEn": "Before the colon, Pneus neige is the topic. Pour la première fois means for the first time. Peuvent être verbalisés is a modal verb plus a passive infinitive, in the present. Mal équipés modifies automobilistes.",
+            "points": [
+              {
+                "fr": "pour la première fois",
+                "zh": "第一次，首次。",
+                "en": "For the first time."
+              },
+              {
+                "fr": "mal équipé",
+                "zh": "装备不足的。",
+                "en": "Poorly equipped."
+              },
+              {
+                "fr": "verbaliser",
+                "zh": "对……开罚单。",
+                "en": "To fine, to issue a ticket."
+              },
+              {
+                "fr": "peuvent être verbalisés",
+                "zh": "能够，可能。",
+                "en": "Can, may."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
