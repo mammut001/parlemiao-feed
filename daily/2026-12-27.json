@@ -1,0 +1,1485 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-27T12:55:10Z",
+ "items": [
+  {
+   "postId": "2137081303765774609",
+   "url": "https://x.com/franceinfo/status/2137081303765774609",
+   "author": "franceinfo",
+   "postedAt": "2026-12-27T07:01:02Z",
+   "excerpt": "La commune de Dieuze (Moselle) offre 1 000€ par famille à chaque naissance. Versée sous forme de bons d’achat à dépenser dans les commerces locaux, cette prime a pour but de relancer la natalité.",
+   "level": "B1",
+   "topic": "actualité",
+   "summaryZh": "摩泽尔省小城迪约兹出生人数下降，市政府向每个新生儿家庭发放1000欧元本地购物券，希望提高出生率并留住家庭。",
+   "summaryEn": "In Dieuze, a small town in Moselle where births have halved since 2020, the town hall gives families 1,000 euros in local shopping vouchers for each birth to boost the birth rate and keep families.",
+   "vocab": [
+    {
+     "fr": "la natalité",
+     "zh": "出生率",
+     "en": "the birth rate"
+    },
+    {
+     "fr": "un bon d'achat",
+     "zh": "购物券",
+     "en": "a shopping voucher"
+    },
+    {
+     "fr": "fidéliser",
+     "zh": "使…保持忠诚，留住",
+     "en": "to build loyalty, to retain"
+    },
+    {
+     "fr": "être contraint de + inf.",
+     "zh": "被迫做某事",
+     "en": "to be forced to do"
+    },
+    {
+     "fr": "inéluctable",
+     "zh": "不可避免的",
+     "en": "inevitable"
+    }
+   ],
+   "question": {
+    "prompt": "Sous quelle forme la prime de 1 000 euros est-elle versée ?",
+    "choices": [
+     "En espèces, en une seule fois",
+     "En réduction d'impôts",
+     "En bons d'achat à dépenser dans les commerces locaux",
+     "En places de crèche gratuites"
+    ],
+    "answerIndex": 2,
+    "explanationZh": "报道说这笔钱“sous forme de bons d'achat à dépenser dans les magasins locaux”，即以本地商店购物券的形式发放。",
+    "explanationEn": "The report says the money is paid as shopping vouchers to be spent in local shops."
+   },
+   "explain": {
+    "styleZh": "新闻导语：先说措施，再用过去分词补充发放方式，最后说明目的。",
+    "styleEn": "A news lead: it states the measure, adds how it is paid with a past participle, then gives the aim.",
+    "sentences": [
+     {
+      "fr": "La commune de Dieuze (Moselle) offre 1 000€ par famille à chaque naissance.",
+      "zh": "摩泽尔省的迪约兹镇每次有孩子出生，就给每个家庭提供1000欧元。",
+      "en": "The town of Dieuze (Moselle) gives 1,000 euros per family for each birth.",
+      "structureZh": "主语是 La commune de Dieuze，括号注明所在省份。offre 是 offrir 的现在时。par famille 表示每个家庭，à chaque naissance 表示每次出生。",
+      "structureEn": "The subject is La commune de Dieuze, with the department in brackets. offre is the present of offrir. par famille means per family, and à chaque naissance means for each birth.",
+      "points": [
+       {
+        "fr": "offrir",
+        "zh": "提供，赠送",
+        "en": "to give, to offer"
+       },
+       {
+        "fr": "par famille",
+        "zh": "每个家庭",
+        "en": "per family"
+       },
+       {
+        "fr": "à chaque naissance",
+        "zh": "每次出生时",
+        "en": "for each birth"
+       }
+      ]
+     },
+     {
+      "fr": "Versée sous forme de bons d’achat à dépenser dans les commerces locaux, cette prime a pour but de relancer la natalité.",
+      "zh": "这笔奖金以在本地商店使用的购物券形式发放，目的是提高出生率。",
+      "en": "Paid in the form of shopping vouchers to be spent in local shops, this bonus aims to boost the birth rate.",
+      "structureZh": "Versée 是过去分词，放在句首，说明这笔钱如何发放，并与阴性的 prime 配合。主句主语 cette prime，a pour but de + inf. 表示目的是。",
+      "structureEn": "Versée is a past participle placed first; it says how the money is paid and agrees with the feminine noun prime. The main subject is cette prime; avoir pour but de + infinitive means to aim to.",
+      "points": [
+       {
+        "fr": "verser",
+        "zh": "支付，发放",
+        "en": "to pay"
+       },
+       {
+        "fr": "sous forme de",
+        "zh": "以……的形式",
+        "en": "in the form of"
+       },
+       {
+        "fr": "avoir pour but de + inf.",
+        "zh": "目的是做某事",
+        "en": "to aim to"
+       },
+       {
+        "fr": "relancer la natalité",
+        "zh": "提高出生率",
+        "en": "to boost the birth rate"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137161503367213502",
+   "url": "https://x.com/franceinfo/status/2137161503367213502",
+   "author": "franceinfo",
+   "postedAt": "2026-12-27T12:19:43Z",
+   "excerpt": "Deux millions d'euros offerts à la mairie de Martigues dans les Bouches-du-Rhône. Le généreux donateur est un ancien concierge d'une école de la ville. Décédé il y a 2 ans, il a choisi de léguer toute sa fortune à la commune, faute d'héritier.",
+   "level": "B1",
+   "topic": "actualité",
+   "summaryZh": "罗讷河口省马蒂格市一名曾在学校当门房的老人没有继承人，去世后把约两百万欧元的全部财产遗赠给了市政府，居民们为此感到高兴。",
+   "summaryEn": "A former school caretaker in Martigues, near Marseille, who had no heirs, left his whole fortune, about two million euros, to the town, and residents welcome the gift.",
+   "vocab": [
+    {
+     "fr": "léguer",
+     "zh": "遗赠",
+     "en": "to bequeath"
+    },
+    {
+     "fr": "un héritier",
+     "zh": "继承人",
+     "en": "an heir"
+    },
+    {
+     "fr": "un donateur",
+     "zh": "捐赠者",
+     "en": "a donor"
+    },
+    {
+     "fr": "un concierge",
+     "zh": "门房，管理员",
+     "en": "a caretaker, a concierge"
+    },
+    {
+     "fr": "une plaque commémorative",
+     "zh": "纪念牌",
+     "en": "a commemorative plaque"
+    }
+   ],
+   "question": {
+    "prompt": "Pourquoi Dominique Mana a-t-il tout légué à la commune ?",
+    "choices": [
+     "La mairie le lui avait demandé.",
+     "Il n'avait pas d'héritier.",
+     "Il voulait payer moins d'impôts.",
+     "Ses enfants vivaient à l'étranger."
+    ],
+    "answerIndex": 1,
+    "explanationZh": "报道说他“n'avait pas d'héritier”，即没有继承人，帖子也说“faute d'héritier”。",
+    "explanationEn": "The report says he had no heir, and the post says faute d'héritier."
+   },
+   "explain": {
+    "styleZh": "新闻短讯：先说捐赠金额，再介绍捐赠者身份，最后用过去分词说明原因。",
+    "styleEn": "A short news item: it gives the amount, identifies the donor, then explains why with a past participle.",
+    "sentences": [
+     {
+      "fr": "Deux millions d'euros offerts à la mairie de Martigues dans les Bouches-du-Rhône.",
+      "zh": "两百万欧元被赠给罗讷河口省马蒂格市的市政府。",
+      "en": "Two million euros given to the town hall of Martigues in the Bouches-du-Rhône.",
+      "structureZh": "这是标题式省略句，没有动词。offerts 是过去分词，相当于 qui ont été offerts，与阳性复数 millions 配合。dans les Bouches-du-Rhône 说明地点。",
+      "structureEn": "This is a headline-style elliptical sentence with no conjugated verb. offerts is a past participle, equivalent to qui ont été offerts, agreeing with the masculine plural millions. dans les Bouches-du-Rhône gives the place.",
+      "points": [
+       {
+        "fr": "offerts",
+        "zh": "被赠送的（offrir 的过去分词）",
+        "en": "given (past participle of offrir)"
+       },
+       {
+        "fr": "la mairie",
+        "zh": "市政府",
+        "en": "the town hall"
+       },
+       {
+        "fr": "deux millions d'euros",
+        "zh": "两百万欧元",
+        "en": "two million euros"
+       }
+      ]
+     },
+     {
+      "fr": "Le généreux donateur est un ancien concierge d'une école de la ville.",
+      "zh": "这位慷慨的捐赠者曾是该市一所学校的门房。",
+      "en": "The generous donor is a former caretaker of a school in the town.",
+      "structureZh": "主语 Le généreux donateur，系动词 est，表语 un ancien concierge。ancien 放在名词前表示“以前的”，不是“古老的”。",
+      "structureEn": "The subject is Le généreux donateur, the verb is est, and the complement is un ancien concierge. ancien before the noun means former, not ancient.",
+      "points": [
+       {
+        "fr": "un donateur",
+        "zh": "捐赠者",
+        "en": "a donor"
+       },
+       {
+        "fr": "un ancien concierge",
+        "zh": "以前的门房",
+        "en": "a former caretaker"
+       },
+       {
+        "fr": "généreux",
+        "zh": "慷慨的",
+        "en": "generous"
+       }
+      ]
+     },
+     {
+      "fr": "Décédé il y a 2 ans, il a choisi de léguer toute sa fortune à la commune, faute d'héritier.",
+      "zh": "他两年前去世，因为没有继承人，他选择把全部财产遗赠给市镇。",
+      "en": "Having died 2 years ago, he chose to bequeath his whole fortune to the town, since he had no heir.",
+      "structureZh": "Décédé 是过去分词，作状语，相当于 étant décédé 或 après sa mort。主句 il a choisi 是复合过去时，choisir de + inf.。faute de 表示“因为缺少”。",
+      "structureEn": "Décédé is a past participle used as a clause, equivalent to having died. The main verb il a choisi is a passé composé, and choisir de + infinitive means to choose to. faute de means for lack of.",
+      "points": [
+       {
+        "fr": "décédé",
+        "zh": "去世的",
+        "en": "deceased"
+       },
+       {
+        "fr": "choisir de + inf.",
+        "zh": "选择做某事",
+        "en": "to choose to"
+       },
+       {
+        "fr": "léguer",
+        "zh": "遗赠",
+        "en": "to bequeath"
+       },
+       {
+        "fr": "faute de",
+        "zh": "由于缺少",
+        "en": "for lack of"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136875134497472974",
+   "url": "https://x.com/tv5mondeinfo/status/2136875134497472974",
+   "author": "tv5mondeinfo",
+   "postedAt": "2026-12-26T17:21:47Z",
+   "excerpt": "Le président américain Donald Trump a promulgué une vaste loi agricole afin de transformer 53 AOP européennes en simples noms génériques que les agriculteurs américains pourraient utiliser. En France les producteurs de fromages sont vent debout.",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "美国一项农业法拟把53个欧洲原产地保护名称变成普通通用名称，法国奶酪生产者强烈反对，担心出口市场被仿冒产品误导消费者。",
+   "summaryEn": "A US farm law aims to turn 53 European protected designations of origin into generic names. French cheese makers strongly object, fearing unfair competition on export markets.",
+   "vocab": [
+    {
+     "fr": "une appellation d'origine protégée",
+     "zh": "原产地保护名称",
+     "en": "a protected designation of origin"
+    },
+    {
+     "fr": "promulguer",
+     "zh": "颁布（法律）",
+     "en": "to enact, to promulgate"
+    },
+    {
+     "fr": "être vent debout",
+     "zh": "强烈反对",
+     "en": "to be up in arms"
+    },
+    {
+     "fr": "le cahier des charges",
+     "zh": "规格要求，生产规范",
+     "en": "specifications, production rules"
+    },
+    {
+     "fr": "une concurrence déloyale",
+     "zh": "不正当竞争",
+     "en": "unfair competition"
+    }
+   ],
+   "question": {
+    "prompt": "Selon le producteur, où la nouvelle loi risque-t-elle surtout de poser problème ?",
+    "choices": [
+     "Dans les fromageries françaises",
+     "Dans les cantines scolaires",
+     "Uniquement en Italie",
+     "Sur les marchés à l'export"
+    ],
+    "answerIndex": 3,
+    "explanationZh": "受访者说：“a priori ça ne concernerait pas trop l'Europe mais surtout nos marchés à l'export”，即主要影响出口市场。",
+    "explanationEn": "The producer says it would not affect Europe much, but mainly their export markets."
+   },
+   "explain": {
+    "styleZh": "新闻导语：先说明法律内容和目的，再用一句短句描述法国生产者的反应。",
+    "styleEn": "A news lead: it states the law and its aim, then a short sentence describes the reaction of French producers.",
+    "sentences": [
+     {
+      "fr": "Le président américain Donald Trump a promulgué une vaste loi agricole afin de transformer 53 AOP européennes en simples noms génériques que les agriculteurs américains pourraient utiliser.",
+      "zh": "美国总统唐纳德·特朗普颁布了一项庞大的农业法，目的是把53个欧洲原产地保护名称变成美国农业生产者可以使用的普通通用名称。",
+      "en": "US President Donald Trump enacted a sweeping farm law in order to turn 53 European protected designations of origin into simple generic names that American farmers could use.",
+      "structureZh": "主语 Le président américain Donald Trump。a promulgué 是复合过去时。afin de + inf. 表示目的。transformer A en B 表示把A变成B。que 引导关系从句，pourraient 是 pouvoir 的条件式，表示可能性。",
+      "structureEn": "The subject is Le président américain Donald Trump. a promulgué is a passé composé. afin de + infinitive expresses purpose. transformer A en B means to turn A into B. que introduces a relative clause; pourraient is the conditional of pouvoir, expressing possibility.",
+      "points": [
+       {
+        "fr": "promulguer",
+        "zh": "颁布",
+        "en": "to enact"
+       },
+       {
+        "fr": "afin de + inf.",
+        "zh": "为了做某事",
+        "en": "in order to"
+       },
+       {
+        "fr": "transformer qch en",
+        "zh": "把某物变成",
+        "en": "to turn something into"
+       },
+       {
+        "fr": "pourraient",
+        "zh": "pouvoir 的条件式：可能",
+        "en": "conditional of pouvoir: could"
+       }
+      ]
+     },
+     {
+      "fr": "En France les producteurs de fromages sont vent debout.",
+      "zh": "在法国，奶酪生产者强烈反对。",
+      "en": "In France, cheese producers are up in arms.",
+      "structureZh": "地点状语 En France 开头。主语 les producteurs de fromages。sont vent debout 是固定表达，意思是强烈反对，现在时。",
+      "structureEn": "The sentence starts with the place phrase En France. The subject is les producteurs de fromages. sont vent debout is a fixed expression meaning to be strongly opposed, in the present tense.",
+      "points": [
+       {
+        "fr": "être vent debout",
+        "zh": "强烈反对",
+        "en": "to be up in arms"
+       },
+       {
+        "fr": "les producteurs de fromages",
+        "zh": "奶酪生产者",
+        "en": "cheese producers"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2135737251803910454",
+   "url": "https://x.com/CitImmCanFR/status/2135737251803910454",
+   "author": "CitImmCanFR",
+   "postedAt": "2026-12-23T14:00:15Z",
+   "excerpt": "À regarder : Un message spécial des Fêtes de la ministre Metlege Diab",
+   "level": "B1",
+   "topic": "actualité",
+   "summaryZh": "加拿大移民、难民及公民部长梅特莱格·迪亚布发表节日致辞，祝愿大家圣诞快乐、新年快乐，并感谢帮助邻居的人，呼吁彼此照应。",
+   "summaryEn": "Canada's immigration minister sends a holiday message wishing everyone a merry Christmas and a happy new year, thanking those who helped their neighbours and urging people to look after one another.",
+   "vocab": [
+    {
+     "fr": "les proches",
+     "zh": "亲人，亲近的人",
+     "en": "loved ones"
+    },
+    {
+     "fr": "le temps des fêtes",
+     "zh": "节日季",
+     "en": "the holiday season"
+    },
+    {
+     "fr": "les vœux",
+     "zh": "祝愿",
+     "en": "wishes"
+    },
+    {
+     "fr": "la collectivité",
+     "zh": "社区",
+     "en": "community"
+    },
+    {
+     "fr": "veiller sur",
+     "zh": "照看，关心",
+     "en": "to watch over"
+    }
+   ],
+   "question": {
+    "prompt": "Que demande la ministre pour l'année qui vient ?",
+    "choices": [
+     "De continuer à veiller les uns sur les autres",
+     "De partir en vacances",
+     "De changer de travail",
+     "D'apprendre une nouvelle langue"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "她说：“Dans l'année qui vient, continuons à veiller les uns sur les autres”，即在新的一年继续彼此照应。",
+    "explanationEn": "She says: in the coming year, let us continue to look after one another."
+   },
+   "explain": {
+    "styleZh": "视频推荐语：一个名词短语，提示观看部长的节日致辞。",
+    "styleEn": "A video recommendation: a noun phrase inviting viewers to watch the minister's holiday message.",
+    "sentences": [
+     {
+      "fr": "À regarder : Un message spécial des Fêtes de la ministre Metlege Diab",
+      "zh": "值得一看：梅特莱格·迪亚布部长的节日特别致辞。",
+      "en": "To watch: a special holiday message from Minister Metlege Diab.",
+      "structureZh": "À regarder 是“值得看”的省略表达，à + 不定式表示建议。冒号后是名词短语，没有动词。des Fêtes 指圣诞新年节日季。de la ministre 说明致辞来自这位部长。",
+      "structureEn": "À regarder is an elliptical phrase meaning worth seeing; à + infinitive gives a recommendation. After the colon comes a noun phrase with no verb. des Fêtes refers to the holiday season. de la ministre says the message comes from the minister.",
+      "points": [
+       {
+        "fr": "à regarder",
+        "zh": "值得一看",
+        "en": "worth seeing"
+       },
+       {
+        "fr": "un message des Fêtes",
+        "zh": "节日致辞",
+        "en": "a holiday message"
+       },
+       {
+        "fr": "la ministre",
+        "zh": "女部长",
+        "en": "the minister (female)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136915011310092288",
+   "url": "https://x.com/CitImmCanFR/status/2136915011310092288",
+   "author": "CitImmCanFR",
+   "postedAt": "2026-12-26T20:00:15Z",
+   "excerpt": "Le Canada est à la recherche d’enseignantes et d’enseignants d’expression française ou bilingues ayant une formation et de l’expérience en enseignement ou en éducation de la petite enfance pour répondre aux besoins de main-d’œuvre et inspirer la prochaine génération de Canadiens!",
+   "level": "B1",
+   "topic": "immigration",
+   "summaryZh": "加拿大正在寻找会说法语或双语、具备教学或幼儿教育经验和培训的教师，以满足劳动力需求。",
+   "summaryEn": "Canada is looking for French-speaking or bilingual teachers with training and experience in education or early childhood education to meet labour needs.",
+   "vocab": [
+    {
+     "fr": "être à la recherche de",
+     "zh": "正在寻找",
+     "en": "to be looking for"
+    },
+    {
+     "fr": "d'expression française",
+     "zh": "法语的，讲法语的",
+     "en": "French-speaking"
+    },
+    {
+     "fr": "la main-d'œuvre",
+     "zh": "劳动力",
+     "en": "labour, workforce"
+    },
+    {
+     "fr": "la petite enfance",
+     "zh": "幼儿期",
+     "en": "early childhood"
+    }
+   ],
+   "question": {
+    "prompt": "Qui le Canada recherche-t-il ?",
+    "choices": [
+     "Des médecins bilingues",
+     "Des enseignantes et enseignants d'expression française ou bilingues",
+     "Des ingénieurs",
+     "Des agriculteurs"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "帖子开头说“Le Canada est à la recherche d'enseignantes et d'enseignants d'expression française ou bilingues”。",
+    "explanationEn": "The post begins by saying Canada is looking for French-speaking or bilingual teachers."
+   },
+   "explain": {
+    "styleZh": "招聘宣传式的一句话长句：先说明寻找的对象和条件，再用目的状语说明原因。",
+    "styleEn": "A one-sentence recruitment announcement: it names who is sought and the requirements, then gives the purpose.",
+    "sentences": [
+     {
+      "fr": "Le Canada est à la recherche d’enseignantes et d’enseignants d’expression française ou bilingues ayant une formation et de l’expérience en enseignement ou en éducation de la petite enfance pour répondre aux besoins de main-d’œuvre et inspirer la prochaine génération de Canadiens!",
+      "zh": "加拿大正在寻找会说法语或双语、在教学或幼儿教育方面受过培训并有经验的女教师和男教师，以满足劳动力需求，并激励下一代加拿大人！",
+      "en": "Canada is looking for French-speaking or bilingual teachers with training and experience in education or early childhood education, to meet labour needs and inspire the next generation of Canadians!",
+      "structureZh": "主干是 Le Canada est à la recherche de…（正在寻找）。d'expression française ou bilingues 修饰 enseignantes et enseignants；ayant 是 avoir 的现在分词，引出“具备培训和经验”这一条件。pour répondre… et inspirer… 是两个并列的目的不定式。全句是现在时。",
+      "structureEn": "The core is Le Canada est à la recherche de… (is looking for). d'expression française ou bilingues modifies the teachers; ayant is the present participle of avoir and adds the condition of having training and experience. pour répondre… et inspirer… are two coordinated infinitives of purpose. The sentence is in the present tense.",
+      "points": [
+       {
+        "fr": "être à la recherche de",
+        "zh": "正在寻找",
+        "en": "to be looking for"
+       },
+       {
+        "fr": "d'expression française",
+        "zh": "讲法语的",
+        "en": "French-speaking"
+       },
+       {
+        "fr": "la petite enfance",
+        "zh": "幼儿期，幼儿教育阶段",
+        "en": "early childhood"
+       },
+       {
+        "fr": "pour + infinitif",
+        "zh": "表示为了……（目的）",
+        "en": "in order to (purpose)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136824449433326014",
+   "url": "https://x.com/CitImmCanFR/status/2136824449433326014",
+   "author": "CitImmCanFR",
+   "postedAt": "2026-12-26T14:00:23Z",
+   "excerpt": "Vous vous demandez si vous pourrez travailler dans votre domaine au Canada? L’Outil de reconnaissance des titres de compétences étrangers peut vous aider à comprendre les professions réglementées! Vous n’avez qu’à répondre à quelques questions :",
+   "level": "B1",
+   "topic": "travail",
+   "summaryZh": "加拿大移民部门介绍一个工具，帮助人们了解受监管职业，判断自己能否在加拿大从事本专业。",
+   "summaryEn": "A Canadian tool on recognizing foreign credentials can help newcomers understand regulated professions and see whether they can work in their field in Canada.",
+   "vocab": [
+    {
+     "fr": "un titre de compétences",
+     "zh": "资格证书",
+     "en": "a credential, a qualification"
+    },
+    {
+     "fr": "une profession réglementée",
+     "zh": "受监管的职业",
+     "en": "a regulated profession"
+    },
+    {
+     "fr": "reconnaître",
+     "zh": "承认，认可",
+     "en": "to recognize"
+    },
+    {
+     "fr": "n'avoir qu'à + inf.",
+     "zh": "只需……",
+     "en": "only have to"
+    }
+   ],
+   "question": {
+    "prompt": "À quoi sert l'outil présenté dans le message ?",
+    "choices": [
+     "À réserver un vol pour le Canada",
+     "À comprendre les professions réglementées",
+     "À apprendre le français",
+     "À trouver un logement"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "帖子说这个工具“peut vous aider à comprendre les professions réglementées”，即帮助了解受监管职业。",
+    "explanationEn": "The post says the tool can help you understand regulated professions."
+   },
+   "explain": {
+    "styleZh": "面向新移民的说明性短文：先用问句引起兴趣，再介绍工具的作用，最后给出使用方法。",
+    "styleEn": "A short informational message for newcomers: a question draws interest, then the tool's purpose and how to use it are given.",
+    "sentences": [
+     {
+      "fr": "Vous vous demandez si vous pourrez travailler dans votre domaine au Canada?",
+      "zh": "您想知道自己将来能否在加拿大从事本专业吗？",
+      "en": "Are you wondering whether you will be able to work in your field in Canada?",
+      "structureZh": "Vous vous demandez 是代动词 se demander（想知道）的现在时。si 引导间接疑问句，表示“是否”；pourrez 是 pouvoir 的简单将来时，因为问的是将来能否工作。句末问号表示这是一个疑问句，但语序没有倒装。",
+      "structureEn": "Vous vous demandez is the present of the pronominal verb se demander (to wonder). si introduces an indirect question meaning whether; pourrez is the futur simple of pouvoir, because the question is about the future. The question mark shows a question, without inversion.",
+      "points": [
+       {
+        "fr": "se demander si",
+        "zh": "想知道是否",
+        "en": "to wonder whether"
+       },
+       {
+        "fr": "pourrez",
+        "zh": "pouvoir 的简单将来时：将能够",
+        "en": "futur simple of pouvoir: will be able"
+       },
+       {
+        "fr": "dans votre domaine",
+        "zh": "在您的专业领域",
+        "en": "in your field"
+       }
+      ]
+     },
+     {
+      "fr": "L’Outil de reconnaissance des titres de compétences étrangers peut vous aider à comprendre les professions réglementées!",
+      "zh": "外国资格证书认可工具可以帮助您了解受监管的职业！",
+      "en": "The Foreign Credential Recognition Tool can help you understand regulated professions!",
+      "structureZh": "主语是 L'Outil de reconnaissance des titres de compétences étrangers。peut 是 pouvoir 的现在时，后接 aider qn à + inf.：aider à comprendre。titres de compétences 指资格证书，étrangers 修饰 titres。",
+      "structureEn": "The subject is L'Outil de reconnaissance des titres de compétences étrangers. peut is the present of pouvoir, followed by aider quelqu'un à + infinitive. titres de compétences means credentials, and étrangers modifies titres.",
+      "points": [
+       {
+        "fr": "aider qn à + inf.",
+        "zh": "帮助某人做某事",
+        "en": "to help someone do something"
+       },
+       {
+        "fr": "la reconnaissance des titres",
+        "zh": "对资格证书的认可",
+        "en": "recognition of credentials"
+       },
+       {
+        "fr": "réglementées",
+        "zh": "受监管的（réglementer 的过去分词作形容词）",
+        "en": "regulated"
+       }
+      ]
+     },
+     {
+      "fr": "Vous n’avez qu’à répondre à quelques questions :",
+      "zh": "您只需要回答几个问题：",
+      "en": "All you have to do is answer a few questions:",
+      "structureZh": "ne… que 是限定结构，意思是“只”。n'avez qu'à + inf. 是固定说法“只需……”。répondre à 后接间接宾语 quelques questions。冒号引出后面的链接，链接已从摘录中删除。",
+      "structureEn": "ne… que is a restrictive structure meaning only. n'avoir qu'à + infinitive is the fixed phrase all you have to do is. répondre à takes the indirect object quelques questions. The colon introduced a link, removed from the excerpt.",
+      "points": [
+       {
+        "fr": "vous n'avez qu'à + inf.",
+        "zh": "您只需……",
+        "en": "all you have to do is"
+       },
+       {
+        "fr": "répondre à",
+        "zh": "回答，答复",
+        "en": "to answer, to reply to"
+       },
+       {
+        "fr": "n'avez qu'à",
+        "zh": "只需（ne… que 表示“只”）",
+        "en": "only have to (ne… que means only)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137142196298289461",
+   "url": "https://x.com/ONU_fr/status/2137142196298289461",
+   "author": "ONU_fr",
+   "postedAt": "2026-12-27T11:03:00Z",
+   "excerpt": "Les grandes maladies infectieuses et les épidémies ont des conséquences dévastatrices sur les populations. Pour éviter de futures pandémies, nous devons privilégier la prévention. Dimanche est la Journée internationale de la préparation aux épidémies.",
+   "level": "B1",
+   "topic": "santé",
+   "summaryZh": "联合国指出传染病和疫情对人们造成严重后果，呼吁重视预防以避免未来的大流行，并提到当天是国际流行病防范日。",
+   "summaryEn": "The United Nations notes that infectious diseases and epidemics have devastating effects, calls for prevention to avoid future pandemics, and marks the International Day of Epidemic Preparedness.",
+   "vocab": [
+    {
+     "fr": "une épidémie",
+     "zh": "流行病，疫情",
+     "en": "an epidemic"
+    },
+    {
+     "fr": "dévastateur",
+     "zh": "毁灭性的",
+     "en": "devastating"
+    },
+    {
+     "fr": "une pandémie",
+     "zh": "大流行病",
+     "en": "a pandemic"
+    },
+    {
+     "fr": "privilégier",
+     "zh": "优先考虑",
+     "en": "to prioritize"
+    },
+    {
+     "fr": "la préparation",
+     "zh": "准备，防范",
+     "en": "preparedness"
+    }
+   ],
+   "question": {
+    "prompt": "Que devons-nous privilégier pour éviter de futures pandémies ?",
+    "choices": [
+     "La prévention",
+     "Les voyages",
+     "La publicité",
+     "Les frontières fermées"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "帖子说“nous devons privilégier la prévention”，即必须优先重视预防。",
+    "explanationEn": "The post says we must prioritize prevention."
+   },
+   "explain": {
+    "styleZh": "国际组织的纪念日宣传短文：先陈述问题，再提出应对办法，最后点明纪念日。",
+    "styleEn": "A short awareness message from an international organization: it states the problem, proposes a response, then names the commemorative day.",
+    "sentences": [
+     {
+      "fr": "Les grandes maladies infectieuses et les épidémies ont des conséquences dévastatrices sur les populations.",
+      "zh": "重大传染病和流行病给民众带来毁灭性的后果。",
+      "en": "Major infectious diseases and epidemics have devastating consequences for populations.",
+      "structureZh": "主语是并列的 Les grandes maladies infectieuses et les épidémies。ont 是 avoir 的现在时。sur les populations 表示后果影响到的对象。dévastatrices 是 dévastateur 的阴性复数，与 conséquences 配合。",
+      "structureEn": "The subject coordinates Les grandes maladies infectieuses and les épidémies. ont is the present of avoir. sur les populations names who is affected. dévastatrices is the feminine plural of dévastateur, agreeing with conséquences.",
+      "points": [
+       {
+        "fr": "avoir des conséquences sur",
+        "zh": "对……产生影响",
+        "en": "to have consequences for"
+       },
+       {
+        "fr": "infectieuses",
+        "zh": "传染性的（infectieux 的阴性复数）",
+        "en": "infectious"
+       },
+       {
+        "fr": "dévastatrices",
+        "zh": "毁灭性的",
+        "en": "devastating"
+       }
+      ]
+     },
+     {
+      "fr": "Pour éviter de futures pandémies, nous devons privilégier la prévention.",
+      "zh": "为了避免未来的大流行病，我们必须优先重视预防。",
+      "en": "To avoid future pandemics, we must prioritize prevention.",
+      "structureZh": "Pour éviter 是目的状语，pour + 不定式。主句主语 nous，devons 是 devoir 的现在时，后接不定式 privilégier。情态动词 devoir 表示必要性。",
+      "structureEn": "Pour éviter is a purpose phrase, pour + infinitive. The main subject is nous; devons is the present of devoir followed by the infinitive privilégier. devoir expresses necessity.",
+      "points": [
+       {
+        "fr": "pour + inf.",
+        "zh": "为了做某事",
+        "en": "in order to"
+       },
+       {
+        "fr": "devoir + inf.",
+        "zh": "必须做某事",
+        "en": "must, to have to"
+       },
+       {
+        "fr": "privilégier",
+        "zh": "优先考虑，重视",
+        "en": "to prioritize"
+       }
+      ]
+     },
+     {
+      "fr": "Dimanche est la Journée internationale de la préparation aux épidémies.",
+      "zh": "星期日是国际流行病防范日。",
+      "en": "Sunday is the International Day of Epidemic Preparedness.",
+      "structureZh": "主语 Dimanche，系动词 est，表语是 la Journée internationale de la préparation aux épidémies。préparation à 表示“为……做准备”，aux 是 à les 的缩合。现在时用于说明当天。",
+      "structureEn": "The subject is Dimanche, the verb is est, and the complement is la Journée internationale de la préparation aux épidémies. préparation à means preparation for; aux is the contraction of à les. The present tense identifies the day.",
+      "points": [
+       {
+        "fr": "la préparation à",
+        "zh": "为……做的准备",
+        "en": "preparation for"
+       },
+       {
+        "fr": "la Journée internationale",
+        "zh": "国际日",
+        "en": "international day"
+       },
+       {
+        "fr": "aux épidémies",
+        "zh": "对流行病的（aux 是 à + les 的缩合）",
+        "en": "for epidemics (aux is the contraction of à + les)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136870656826315244",
+   "url": "https://x.com/ONU_fr/status/2136870656826315244",
+   "author": "ONU_fr",
+   "postedAt": "2026-12-26T17:04:00Z",
+   "excerpt": "#Rétrospective Alors que le monde célébrait le foot, nous sommes revenus sur cette séance photo @UNICEF où, il y a 18 ans, Lamine Yamal, encore bébé, rencontrait Messi. Aujourd'hui, tous deux s'engagent pour les droits de l'enfant comme Ambassadeurs de bonne volonté de l'UNICEF.",
+   "level": "B1",
+   "topic": "culture",
+   "summaryZh": "联合国回顾18年前婴儿时期的亚马尔与梅西的合影，如今两人都作为联合国儿童基金会亲善大使致力于儿童权利。",
+   "summaryEn": "The UN looks back at a photo session 18 years ago when baby Lamine Yamal met Messi. Today both are UNICEF Goodwill Ambassadors working for children's rights.",
+   "vocab": [
+    {
+     "fr": "une séance photo",
+     "zh": "拍照，摄影活动",
+     "en": "a photo shoot"
+    },
+    {
+     "fr": "revenir sur",
+     "zh": "回顾",
+     "en": "to look back on"
+    },
+    {
+     "fr": "s'engager pour",
+     "zh": "致力于",
+     "en": "to commit oneself to"
+    },
+    {
+     "fr": "un ambassadeur de bonne volonté",
+     "zh": "亲善大使",
+     "en": "a goodwill ambassador"
+    }
+   ],
+   "question": {
+    "prompt": "Que font aujourd'hui Lamine Yamal et Messi ?",
+    "choices": [
+     "Ils entraînent une équipe de football",
+     "Ils s'engagent pour les droits de l'enfant",
+     "Ils organisent une séance photo",
+     "Ils écrivent un livre"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "帖子说“tous deux s'engagent pour les droits de l'enfant”，即两人都致力于儿童权利。",
+    "explanationEn": "The post says both are committed to children's rights."
+   },
+   "explain": {
+    "styleZh": "回顾类短文：用时间对比，把过去的一张照片和两人今天的公益身份联系起来。",
+    "styleEn": "A retrospective note: a time contrast links a past photo with the two players' present humanitarian role.",
+    "sentences": [
+     {
+      "fr": "#Rétrospective Alors que le monde célébrait le foot, nous sommes revenus sur cette séance photo @UNICEF où, il y a 18 ans, Lamine Yamal, encore bébé, rencontrait Messi.",
+      "zh": "回顾：当全世界在庆祝足球时，我们回顾了联合国儿童基金会的这次拍照活动。18年前，还是婴儿的拉明·亚马尔在那里见到了梅西。",
+      "en": "Retrospective: while the world was celebrating football, we looked back at this UNICEF photo session where, 18 years ago, Lamine Yamal, still a baby, met Messi.",
+      "structureZh": "Alors que 引导时间从句，célébrait 是未完成过去时，表示背景。主句 sommes revenus 是复合过去时，revenir sur 意为回顾。où 引导关系从句，rencontrait 用未完成过去时描述过去的场景。encore bébé 是插入的同位语，说明当时的亚马尔。",
+      "structureEn": "Alors que introduces a time clause; célébrait is the imparfait, setting the background. The main verb sommes revenus is a passé composé, and revenir sur means to look back on. où introduces a relative clause; rencontrait is imparfait, describing a past scene. encore bébé is an inserted apposition describing Yamal at the time.",
+      "points": [
+       {
+        "fr": "alors que",
+        "zh": "当……的时候；而",
+        "en": "while, whereas"
+       },
+       {
+        "fr": "revenir sur",
+        "zh": "回顾",
+        "en": "to look back on"
+       },
+       {
+        "fr": "il y a 18 ans, rencontrait Messi",
+        "zh": "18年前",
+        "en": "18 years ago"
+       },
+       {
+        "fr": "une séance photo",
+        "zh": "拍照活动",
+        "en": "a photo shoot"
+       }
+      ]
+     },
+     {
+      "fr": "Aujourd'hui, tous deux s'engagent pour les droits de l'enfant comme Ambassadeurs de bonne volonté de l'UNICEF.",
+      "zh": "今天，两人都作为联合国儿童基金会亲善大使，致力于儿童权利。",
+      "en": "Today, both are committed to children's rights as UNICEF Goodwill Ambassadors.",
+      "structureZh": "Aujourd'hui 与前一句的过去时间形成对比。主语 tous deux 指亚马尔和梅西。s'engagent 是代动词 s'engager 的现在时。s'engager pour 表示致力于。comme 表示身份“作为”。",
+      "structureEn": "Aujourd'hui contrasts with the past time of the previous sentence. The subject tous deux refers to Yamal and Messi. s'engagent is the present of the pronominal verb s'engager. s'engager pour means to commit oneself to. comme marks a role, as.",
+      "points": [
+       {
+        "fr": "tous deux",
+        "zh": "两者都，两人",
+        "en": "both"
+       },
+       {
+        "fr": "s'engager pour",
+        "zh": "致力于",
+        "en": "to commit oneself to"
+       },
+       {
+        "fr": "les droits de l'enfant",
+        "zh": "儿童权利",
+        "en": "children's rights"
+       },
+       {
+        "fr": "comme + nom",
+        "zh": "作为……",
+        "en": "as, in the role of"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137155158219899277",
+   "url": "https://x.com/Sciences_Avenir/status/2137155158219899277",
+   "author": "Sciences_Avenir",
+   "postedAt": "2026-12-27T11:54:30Z",
+   "excerpt": "Avoir un rhume, c'est avoir attrapé un des nombreux virus responsables de cette infection. Mais pourquoi a-t-on alors le nez qui coule ?",
+   "level": "B1",
+   "topic": "santé",
+   "summaryZh": "感冒是感染了多种相关病毒之一，文章进一步提出问题：为什么感冒时会流鼻涕？",
+   "summaryEn": "Having a cold means getting one of the many viruses responsible for this infection. The post then asks why a cold makes your nose run.",
+   "vocab": [
+    {
+     "fr": "un rhume",
+     "zh": "感冒",
+     "en": "a cold"
+    },
+    {
+     "fr": "attraper",
+     "zh": "感染，染上",
+     "en": "to catch"
+    },
+    {
+     "fr": "responsable de",
+     "zh": "对……负有责任的，引起……的",
+     "en": "responsible for"
+    },
+    {
+     "fr": "le nez qui coule",
+     "zh": "流鼻涕",
+     "en": "a runny nose"
+    }
+   ],
+   "question": {
+    "prompt": "Selon le texte, qu'est-ce qu'avoir un rhume ?",
+    "choices": [
+     "Avoir attrapé un virus responsable de cette infection",
+     "Avoir trop froid",
+     "Avoir une allergie au pollen",
+     "Avoir mangé quelque chose de froid"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "第一句说感冒就是“avoir attrapé un des nombreux virus responsables de cette infection”。",
+    "explanationEn": "The first sentence says a cold means having caught one of the viruses responsible for this infection."
+   },
+   "explain": {
+    "styleZh": "科普提问式短文：先给定义，再用转折疑问句引出原因。",
+    "styleEn": "A short science teaser: it gives a definition, then a contrasting question asks for the cause.",
+    "sentences": [
+     {
+      "fr": "Avoir un rhume, c'est avoir attrapé un des nombreux virus responsables de cette infection.",
+      "zh": "感冒，就是感染了引起这种疾病的众多病毒之一。",
+      "en": "Having a cold means having caught one of the many viruses responsible for this infection.",
+      "structureZh": "主语是不定式短语 Avoir un rhume。c'est 用来下定义，后面再接不定式 avoir attrapé，这是不定式的过去形式，表示已经发生的感染。responsables de 修饰 virus。",
+      "structureEn": "The subject is the infinitive phrase Avoir un rhume. c'est gives a definition, followed by the past infinitive avoir attrapé, which presents the infection as already happened. responsables de modifies virus.",
+      "points": [
+       {
+        "fr": "avoir un rhume",
+        "zh": "感冒",
+        "en": "to have a cold"
+       },
+       {
+        "fr": "avoir attrapé",
+        "zh": "不定式过去时：已经感染",
+        "en": "past infinitive: to have caught"
+       },
+       {
+        "fr": "responsable de",
+        "zh": "引起……的，对……负责的",
+        "en": "responsible for"
+       }
+      ]
+     },
+     {
+      "fr": "Mais pourquoi a-t-on alors le nez qui coule ?",
+      "zh": "但是，那么为什么会流鼻涕呢？",
+      "en": "But why, then, does one's nose run?",
+      "structureZh": "Mais 表示转折。pourquoi 引导疑问句，a-t-on 是主谓倒装，-t- 是为了发音加上的字母。alors 意为“那么”。le nez qui coule 是“流鼻涕”，qui 引导关系从句。",
+      "structureEn": "Mais marks a contrast. pourquoi introduces the question; a-t-on is subject-verb inversion, and the -t- is added for pronunciation. alors means then. le nez qui coule means a runny nose; qui introduces a relative clause.",
+      "points": [
+       {
+        "fr": "pourquoi",
+        "zh": "为什么",
+        "en": "why"
+       },
+       {
+        "fr": "a-t-on alors",
+        "zh": "那么人们有……吗（倒装疑问，-t- 便于发音）",
+        "en": "does one then have (inverted question, with euphonic -t-)"
+       },
+       {
+        "fr": "le nez qui coule",
+        "zh": "流鼻涕",
+        "en": "a runny nose"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136538583028597058",
+   "url": "https://x.com/Sciences_Avenir/status/2136538583028597058",
+   "author": "Sciences_Avenir",
+   "postedAt": "2026-12-25T19:04:27Z",
+   "excerpt": "On n'attrape pas froid, on attrape des virus (ou des bactéries). Mais alors, pourquoi les attrape-t-on surtout en hiver ?",
+   "level": "B1",
+   "topic": "santé",
+   "summaryZh": "人们不是“着凉”，而是感染了病毒或细菌；文章接着问为什么这些感染多发生在冬天。",
+   "summaryEn": "People do not catch a chill; they catch viruses or bacteria. The post then asks why these infections happen mostly in winter.",
+   "vocab": [
+    {
+     "fr": "attraper froid",
+     "zh": "着凉",
+     "en": "to catch a chill"
+    },
+    {
+     "fr": "une bactérie",
+     "zh": "细菌",
+     "en": "a bacterium"
+    },
+    {
+     "fr": "surtout",
+     "zh": "尤其，主要",
+     "en": "mostly, especially"
+    },
+    {
+     "fr": "en hiver",
+     "zh": "在冬天",
+     "en": "in winter"
+    }
+   ],
+   "question": {
+    "prompt": "Selon le texte, qu'est-ce qu'on attrape vraiment ?",
+    "choices": [
+     "Du froid",
+     "Des virus ou des bactéries",
+     "De la neige",
+     "Du vent"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "第一句说“On n'attrape pas froid, on attrape des virus (ou des bactéries)”。",
+    "explanationEn": "The first sentence says we do not catch cold; we catch viruses or bacteria."
+   },
+   "explain": {
+    "styleZh": "科普短文：先纠正一个常见说法，再用疑问句提出原因。",
+    "styleEn": "A short science note: it corrects a common idea, then asks why.",
+    "sentences": [
+     {
+      "fr": "On n'attrape pas froid, on attrape des virus (ou des bactéries).",
+      "zh": "人不会“着凉”，而是感染病毒（或细菌）。",
+      "en": "We do not catch a chill; we catch viruses (or bacteria).",
+      "structureZh": "前半句用 ne… pas 否定 attraper froid 这个固定说法。逗号后重复动词 attrape，形成对比。括号补充另一种可能：细菌。主语 on 泛指人们。",
+      "structureEn": "The first half uses ne… pas to deny the fixed phrase attraper froid. After the comma, attrape is repeated for contrast. The brackets add another possibility: bacteria. The subject on means people in general.",
+      "points": [
+       {
+        "fr": "attraper froid",
+        "zh": "着凉",
+        "en": "to catch a chill"
+       },
+       {
+        "fr": "n'attrape pas",
+        "zh": "不感染，不“着凉”（否定结构）",
+        "en": "does not catch (negation)"
+       },
+       {
+        "fr": "une bactérie",
+        "zh": "细菌",
+        "en": "a bacterium"
+       }
+      ]
+     },
+     {
+      "fr": "Mais alors, pourquoi les attrape-t-on surtout en hiver ?",
+      "zh": "但是，那么为什么人们主要在冬天感染它们呢？",
+      "en": "But then, why do we catch them mostly in winter?",
+      "structureZh": "Mais alors 引出进一步的问题。les 是直接宾语代词，指前一句的 virus 或 bactéries，放在动词前。attrape-t-on 是倒装疑问，-t- 为了发音。surtout 表示“主要”。",
+      "structureEn": "Mais alors introduces a further question. les is a direct object pronoun referring to the viruses or bacteria, placed before the verb. attrape-t-on is inversion, with euphonic -t-. surtout means mostly.",
+      "points": [
+       {
+        "fr": "les attrape-t-on",
+        "zh": "人们感染它们吗（les 代替前面的病毒或细菌）",
+        "en": "do we catch them (les replaces the viruses or bacteria)"
+       },
+       {
+        "fr": "attrape-t-on",
+        "zh": "倒装疑问形式",
+        "en": "inverted question form"
+       },
+       {
+        "fr": "surtout",
+        "zh": "尤其，主要",
+        "en": "mostly"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136518432250085415",
+   "url": "https://x.com/LeTemps/status/2136518432250085415",
+   "author": "LeTemps",
+   "postedAt": "2026-12-25T17:44:23Z",
+   "excerpt": "Nous utilisons de moins en moins de mots dans l’espace d’une journée, établit une longue recherche. Les conséquences de cette baisse des conversations sont nombreuses, mais pas irréversibles. Décryptage",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "一项长期研究发现，人们一天中使用的词语越来越少；这种交流减少带来许多后果，但并非不可逆转。",
+   "summaryEn": "A long study finds that people use fewer and fewer words in a day. The consequences of this decline in conversation are numerous, but not irreversible.",
+   "vocab": [
+    {
+     "fr": "de moins en moins",
+     "zh": "越来越少",
+     "en": "fewer and fewer"
+    },
+    {
+     "fr": "une baisse",
+     "zh": "下降，减少",
+     "en": "a decline"
+    },
+    {
+     "fr": "irréversible",
+     "zh": "不可逆转的",
+     "en": "irreversible"
+    },
+    {
+     "fr": "un décryptage",
+     "zh": "解读，解析",
+     "en": "an analysis, a breakdown"
+    }
+   ],
+   "question": {
+    "prompt": "Que dit la recherche sur les mots utilisés dans une journée ?",
+    "choices": [
+     "Nous en utilisons de plus en plus",
+     "Nous en utilisons de moins en moins",
+     "Le nombre reste stable",
+     "Les mots sont plus longs"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "第一句说“Nous utilisons de moins en moins de mots”，即使用的词越来越少。",
+    "explanationEn": "The first sentence says we use fewer and fewer words."
+   },
+   "explain": {
+    "styleZh": "新闻导语：先给出研究结果，再评价后果，最后用一个名词提示文章是解读。",
+    "styleEn": "A news lead: it gives the finding, comments on the consequences, and ends with a noun announcing an analysis.",
+    "sentences": [
+     {
+      "fr": "Nous utilisons de moins en moins de mots dans l’espace d’une journée, établit une longue recherche.",
+      "zh": "一项长期研究表明，我们在一天之内使用的词语越来越少。",
+      "en": "We use fewer and fewer words over the course of a day, a long study finds.",
+      "structureZh": "前面是研究内容，主语 Nous，utilisons 是现在时。de moins en moins de 表示越来越少。dans l'espace d'une journée 意为在一天的时间里。逗号后 établit une longue recherche 是引述语，主语后置，这是新闻常见写法。",
+      "structureEn": "The first part reports the finding: subject Nous, present utilisons. de moins en moins de means fewer and fewer. dans l'espace d'une journée means over a day. After the comma, établit une longue recherche is a reporting clause with the subject placed after the verb, common in news style.",
+      "points": [
+       {
+        "fr": "de moins en moins de",
+        "zh": "越来越少的",
+        "en": "fewer and fewer"
+       },
+       {
+        "fr": "dans l'espace de",
+        "zh": "在……的时间范围内",
+        "en": "within the space of"
+       },
+       {
+        "fr": "établir",
+        "zh": "确定，表明（此处为研究得出结论）",
+        "en": "to establish, to find"
+       }
+      ]
+     },
+     {
+      "fr": "Les conséquences de cette baisse des conversations sont nombreuses, mais pas irréversibles.",
+      "zh": "这种交谈减少带来的后果很多，但并非不可逆转。",
+      "en": "The consequences of this decline in conversations are numerous, but not irreversible.",
+      "structureZh": "主语是 Les conséquences de cette baisse des conversations。sont 是 être 的现在时，表语 nombreuses。mais 引出转折，pas irréversibles 省略了主语和动词，相当于 mais elles ne sont pas irréversibles。",
+      "structureEn": "The subject is Les conséquences de cette baisse des conversations. sont is the present of être, with the complement nombreuses. mais introduces a contrast; pas irréversibles leaves out the subject and verb, equivalent to mais elles ne sont pas irréversibles.",
+      "points": [
+       {
+        "fr": "une baisse",
+        "zh": "下降，减少",
+        "en": "a decline"
+       },
+       {
+        "fr": "nombreuses",
+        "zh": "众多的（nombreux 的阴性复数）",
+        "en": "numerous"
+       },
+       {
+        "fr": "irréversibles",
+        "zh": "不可逆转的",
+        "en": "irreversible"
+       }
+      ]
+     },
+     {
+      "fr": "Décryptage",
+      "zh": "解读。",
+      "en": "Analysis.",
+      "structureZh": "这是一个省略句，只有名词 Décryptage，新闻标题常用这种写法，意思是“下面是解读”。没有动词。",
+      "structureEn": "This is an elliptical sentence made of the noun Décryptage alone, common in news headlines. It means an analysis follows. There is no verb.",
+      "points": [
+       {
+        "fr": "un décryptage",
+        "zh": "解读，解析",
+        "en": "an analysis, a breakdown"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137149389454094747",
+   "url": "https://x.com/LeTemps/status/2137149389454094747",
+   "author": "LeTemps",
+   "postedAt": "2026-12-27T11:31:35Z",
+   "excerpt": "Les deux sites du Bazar de l’Hôtel de Ville, dont le siège historique au Marais, ferment ce dimanche soir, pour ne plus rouvrir. L’institution datait de 1856. Des choix discutables et une accumulation de dettes l'ont coulée",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "巴黎老牌百货公司 BHV 的两处门店周日晚上关门，不再重新开业。这家始于1856年的商店因有争议的决策和债务累积而倒闭。",
+   "summaryEn": "The two BHV sites, including the historic store in the Marais, close on Sunday evening for good. The store dated from 1856 and fell because of questionable choices and debt.",
+   "vocab": [
+    {
+     "fr": "fermer",
+     "zh": "关门，关闭",
+     "en": "to close"
+    },
+    {
+     "fr": "le siège",
+     "zh": "总部，总店",
+     "en": "headquarters, main store"
+    },
+    {
+     "fr": "une accumulation",
+     "zh": "累积",
+     "en": "an accumulation"
+    },
+    {
+     "fr": "couler",
+     "zh": "使破产，使沉没",
+     "en": "to sink, to bring down"
+    },
+    {
+     "fr": "discutable",
+     "zh": "有争议的",
+     "en": "questionable"
+    }
+   ],
+   "question": {
+    "prompt": "Depuis quand l'institution existait-elle ?",
+    "choices": [
+     "Depuis 1856",
+     "Depuis 1956",
+     "Depuis 1900",
+     "Depuis 2000"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "帖子说“L'institution datait de 1856”，即始于1856年。",
+    "explanationEn": "The post says the institution dated from 1856."
+   },
+   "explain": {
+    "styleZh": "新闻短讯：先报道关门，再补充历史，最后说明原因。",
+    "styleEn": "A short news item: it reports the closure, adds the history, then gives the causes.",
+    "sentences": [
+     {
+      "fr": "Les deux sites du Bazar de l’Hôtel de Ville, dont le siège historique au Marais, ferment ce dimanche soir, pour ne plus rouvrir.",
+      "zh": "巴黎市政厅百货公司的两处门店，其中包括位于玛黑区的历史总店，将于本周日晚上关门，并且不会再重新开业。",
+      "en": "The two sites of the Bazar de l'Hôtel de Ville, including its historic main store in the Marais, close this Sunday evening, never to reopen.",
+      "structureZh": "主语是 Les deux sites。dont 是关系代词，表示“其中包括”。ferment 是现在时，用来表示即将发生的事。pour ne plus rouvrir 是目的或结果，ne plus 表示不再。",
+      "structureEn": "The subject is Les deux sites. dont is a relative pronoun meaning including. ferment is present tense used for a near future event. pour ne plus rouvrir expresses result or purpose; ne plus means no longer.",
+      "points": [
+       {
+        "fr": "dont",
+        "zh": "其中的，其",
+        "en": "including, of which"
+       },
+       {
+        "fr": "ce dimanche soir",
+        "zh": "本周日晚上",
+        "en": "this Sunday evening"
+       },
+       {
+        "fr": "ne plus + inf.",
+        "zh": "不再……",
+        "en": "no longer"
+       }
+      ]
+     },
+     {
+      "fr": "L’institution datait de 1856.",
+      "zh": "这家老店始于1856年。",
+      "en": "The institution dated from 1856.",
+      "structureZh": "主语 L'institution 指这家百货公司。datait 是 dater 的未完成过去时，因为商店已经结束营业，叙述它过去的历史。dater de 表示始于某个时间。",
+      "structureEn": "The subject L'institution refers to the department store. datait is the imparfait of dater, because the store has now closed and its past is described. dater de means to date from.",
+      "points": [
+       {
+        "fr": "datait de",
+        "zh": "始于，追溯到（dater de 的未完成过去时）",
+        "en": "dated from (imparfait of dater de)"
+       },
+       {
+        "fr": "une institution",
+        "zh": "机构，老字号",
+        "en": "an institution"
+       }
+      ]
+     },
+     {
+      "fr": "Des choix discutables et une accumulation de dettes l'ont coulée",
+      "zh": "一些有争议的选择和债务的累积使它倒闭了。",
+      "en": "Questionable choices and an accumulation of debt brought it down.",
+      "structureZh": "主语是并列的 Des choix discutables et une accumulation de dettes。l'ont coulée 是复合过去时，l' 是直接宾语代词，指 L'institution。过去分词 coulée 与前置的直接宾语阴性单数配合，所以有 e。句末没有句号，保留原文。",
+      "structureEn": "The subject coordinates Des choix discutables and une accumulation de dettes. l'ont coulée is a passé composé; l' is a direct object pronoun referring to L'institution. The past participle coulée agrees with that preceding feminine singular object, hence the final e. The excerpt has no final full stop, as in the original.",
+      "points": [
+       {
+        "fr": "discutables",
+        "zh": "有争议的",
+        "en": "questionable"
+       },
+       {
+        "fr": "une accumulation de dettes",
+        "zh": "债务的累积",
+        "en": "an accumulation of debt"
+       },
+       {
+        "fr": "couler",
+        "zh": "使沉没，使破产",
+        "en": "to sink, to ruin"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137141474764447762",
+   "url": "https://x.com/MinistereCC/status/2137141474764447762",
+   "author": "MinistereCC",
+   "postedAt": "2026-12-27T11:00:08Z",
+   "excerpt": "#IdeeDeSortie Au musée des Amériques, remontez le temps vers le monde précolombien ! L'exposition d'intérêt national \"Pérou précolombien, un autre regard sur le monde\" se penche sur ses cultures avant l’arrivée des Européens.",
+   "level": "B1",
+   "topic": "culture",
+   "summaryZh": "法国文化部推荐美洲博物馆的展览，邀请观众回到前哥伦布时期，了解欧洲人到来之前的秘鲁文化。",
+   "summaryEn": "The French culture ministry recommends an exhibition at the musée des Amériques that looks at pre-Columbian Peru and its cultures before the arrival of Europeans.",
+   "vocab": [
+    {
+     "fr": "remonter le temps",
+     "zh": "回到过去",
+     "en": "to go back in time"
+    },
+    {
+     "fr": "précolombien",
+     "zh": "前哥伦布时期的",
+     "en": "pre-Columbian"
+    },
+    {
+     "fr": "se pencher sur",
+     "zh": "仔细研究，关注",
+     "en": "to look into"
+    },
+    {
+     "fr": "une exposition",
+     "zh": "展览",
+     "en": "an exhibition"
+    }
+   ],
+   "question": {
+    "prompt": "Sur quelle période l'exposition se penche-t-elle ?",
+    "choices": [
+     "Sur les cultures avant l'arrivée des Européens",
+     "Sur le XXe siècle",
+     "Sur la Révolution française",
+     "Sur l'art contemporain"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "帖子说展览关注“ses cultures avant l'arrivée des Européens”，即欧洲人到来之前的文化。",
+    "explanationEn": "The post says the exhibition looks at its cultures before the arrival of the Europeans."
+   },
+   "explain": {
+    "styleZh": "文化活动推荐：先用命令式邀请读者，再介绍展览内容。",
+    "styleEn": "A cultural outing recommendation: an imperative invites the reader, then the exhibition is described.",
+    "sentences": [
+     {
+      "fr": "#IdeeDeSortie Au musée des Amériques, remontez le temps vers le monde précolombien !",
+      "zh": "出行建议：在美洲博物馆，回到前哥伦布时期的世界吧！",
+      "en": "Outing idea: at the musée des Amériques, go back in time to the pre-Columbian world!",
+      "structureZh": "标签 IdeeDeSortie 是栏目标签。地点状语 Au musée des Amériques 提前。remontez 是命令式，对象是 vous，表示邀请。remonter le temps 是固定表达“回到过去”。",
+      "structureEn": "The label IdeeDeSortie is a section label. The place phrase Au musée des Amériques comes first. remontez is an imperative addressed to vous, used as an invitation. remonter le temps is a fixed expression meaning to go back in time.",
+      "points": [
+       {
+        "fr": "remonter le temps",
+        "zh": "回到过去",
+        "en": "to go back in time"
+       },
+       {
+        "fr": "précolombien",
+        "zh": "前哥伦布时期的",
+        "en": "pre-Columbian"
+       },
+       {
+        "fr": "remontez",
+        "zh": "命令式，表示邀请",
+        "en": "imperative, used as an invitation"
+       }
+      ]
+     },
+     {
+      "fr": "L'exposition d'intérêt national \"Pérou précolombien, un autre regard sur le monde\" se penche sur ses cultures avant l’arrivée des Européens.",
+      "zh": "国家级展览“前哥伦布时期的秘鲁，另一种世界观”关注欧洲人到来之前的当地文化。",
+      "en": "The exhibition of national interest \"Pre-Columbian Peru, another view of the world\" looks at its cultures before the arrival of the Europeans.",
+      "structureZh": "主语是 L'exposition，d'intérêt national 说明展览级别。引号内是展览名称。se penche 是代动词 se pencher 的现在时，se pencher sur 意为关注、研究。ses 指秘鲁的。avant 引出时间。",
+      "structureEn": "The subject is L'exposition; d'intérêt national gives its status. The quotation marks contain the exhibition title. se penche is the present of the pronominal verb se pencher; se pencher sur means to look into. ses refers to Peru. avant introduces a time.",
+      "points": [
+       {
+        "fr": "se pencher sur",
+        "zh": "关注，深入研究",
+        "en": "to look into"
+       },
+       {
+        "fr": "d'intérêt national",
+        "zh": "国家级的，具有全国意义的",
+        "en": "of national interest"
+       },
+       {
+        "fr": "l'arrivée des Européens",
+        "zh": "欧洲人的到来",
+        "en": "the arrival of the Europeans"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136793469612097905",
+   "url": "https://x.com/franceinfo/status/2136793469612097905",
+   "author": "franceinfo",
+   "postedAt": "2026-12-26T11:57:17Z",
+   "excerpt": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+   "level": "B1",
+   "topic": "actualité",
+   "summaryZh": "两名宇航员将在周日再次进行太空行走，以修复国际空间站的一处故障。",
+   "summaryEn": "Two astronauts will go out into space again on Sunday to repair a breakdown on the International Space Station.",
+   "vocab": [
+    {
+     "fr": "un astronaute",
+     "zh": "宇航员",
+     "en": "an astronaut"
+    },
+    {
+     "fr": "à nouveau",
+     "zh": "再次",
+     "en": "again"
+    },
+    {
+     "fr": "une panne",
+     "zh": "故障",
+     "en": "a breakdown"
+    },
+    {
+     "fr": "réparer",
+     "zh": "修理",
+     "en": "to repair"
+    }
+   ],
+   "question": {
+    "prompt": "Pourquoi les astronautes vont-ils sortir dans l'espace ?",
+    "choices": [
+     "Pour prendre des photos",
+     "Pour réparer une panne",
+     "Pour rentrer sur Terre",
+     "Pour livrer de la nourriture"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "帖子说“pour réparer une panne”，即为了修复故障。",
+    "explanationEn": "The post says they will go out to repair a breakdown."
+   },
+   "explain": {
+    "styleZh": "一句话新闻：交代人物、动作、时间和目的。",
+    "styleEn": "A one-sentence news brief giving who, what, when and why.",
+    "sentences": [
+     {
+      "fr": "Deux astronautes vont à nouveau sortir dans l'espace, dimanche, pour réparer une panne sur la Station spatiale internationale",
+      "zh": "两名宇航员将于周日再次进入太空，修复国际空间站的一处故障。",
+      "en": "Two astronauts will go out into space again on Sunday to repair a breakdown on the International Space Station.",
+      "structureZh": "主语 Deux astronautes。vont sortir 是最近将来时：aller 的现在时 + 不定式，表示即将发生。à nouveau 意为再次。dimanche 是时间状语。pour réparer 表示目的。原文末尾没有句号。",
+      "structureEn": "The subject is Deux astronautes. vont sortir is the futur proche: present of aller + infinitive, for a near future. à nouveau means again. dimanche is a time phrase. pour réparer expresses purpose. The original has no final full stop.",
+      "points": [
+       {
+        "fr": "vont sortir",
+        "zh": "将要出去（最近将来时：aller 的现在时 + 不定式）",
+        "en": "are going to go out (near future: aller + infinitive)"
+       },
+       {
+        "fr": "à nouveau",
+        "zh": "再次",
+        "en": "again"
+       },
+       {
+        "fr": "une panne",
+        "zh": "故障",
+        "en": "a breakdown"
+       },
+       {
+        "fr": "pour + inf.",
+        "zh": "为了……",
+        "en": "in order to"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
