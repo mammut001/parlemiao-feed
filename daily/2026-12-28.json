@@ -1,0 +1,1165 @@
+{
+ "version": 1,
+ "generatedAt": "2026-12-28T12:44:02Z",
+ "items": [
+  {
+   "postId": "2137217016981344421",
+   "url": "https://x.com/CitImmCanFR/status/2137217016981344421",
+   "author": "CitImmCanFR",
+   "postedAt": "2026-12-27T16:00:19Z",
+   "excerpt": "Fraude liée au mariage : Méfiez-vous de ces signaux d'alerte\n\nRéfléchissez-y bien avant de vous marier avec une personne et de la parrainer pour qu’elle vienne au Canada, surtout si :\nvous venez de vous rencontrer;\ncette personne souhaite se marier rapidement;\ncette personne a déjà été mariée ou dans une union de fait plusieurs fois;\ncette personne ne vous a pas donné beaucoup d’information sur son passé ou sa famille.",
+   "level": "B1",
+   "topic": "immigration",
+   "summaryZh": "加拿大移民部门提醒防范婚姻欺诈，列出几个警示信号，例如刚认识就想尽快结婚、对方多次结婚等。",
+   "summaryEn": "Canada's immigration department warns about marriage fraud and lists warning signs, such as having just met or wanting to marry quickly.",
+   "vocab": [
+    {
+     "fr": "la fraude",
+     "zh": "欺诈",
+     "en": "fraud"
+    },
+    {
+     "fr": "parrainer",
+     "zh": "担保，赞助",
+     "en": "to sponsor"
+    },
+    {
+     "fr": "un signal d'alerte",
+     "zh": "警示信号",
+     "en": "warning sign"
+    },
+    {
+     "fr": "une union de fait",
+     "zh": "事实婚姻，同居伴侣关系",
+     "en": "common-law union"
+    }
+   ],
+   "question": {
+    "prompt": "Quel est un signal d'alerte mentionné dans le message ?",
+    "choices": [
+     "La personne parle plusieurs langues",
+     "La personne veut se marier rapidement",
+     "La personne a un emploi stable",
+     "La personne habite au Canada depuis longtemps"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "文中列出的警示之一是：cette personne souhaite se marier rapidement，即对方想尽快结婚。",
+    "explanationEn": "One warning listed is: cette personne souhaite se marier rapidement, meaning the person wants to marry quickly."
+   },
+   "explain": {
+    "styleZh": "政府公告：标题点明主题，然后用命令式提醒，再用 surtout si 引出一系列警示条件。",
+    "styleEn": "A government notice: the title names the topic, an imperative gives a warning, and surtout si introduces a list of warning conditions.",
+    "sentences": [
+     {
+      "fr": "Fraude liée au mariage : Méfiez-vous de ces signaux d'alerte",
+      "zh": "婚姻欺诈：请警惕这些警示信号",
+      "en": "Marriage fraud: beware of these warning signs",
+      "structureZh": "冒号前是标题式名词短语，liée 是 lier 的过去分词，作形容词，与阴性的 fraude 配合。冒号后是命令式 Méfiez-vous，来自 se méfier de，vous 表示对读者的称呼。",
+      "structureEn": "Before the colon is a headline-style noun phrase; liée is the past participle of lier used as an adjective and agrees with the feminine noun fraude. After the colon, Méfiez-vous is an imperative of se méfier de, addressing the reader as vous.",
+      "points": [
+       {
+        "fr": "se méfier de qch",
+        "zh": "提防，警惕某事",
+        "en": "to be wary of something"
+       },
+       {
+        "fr": "liée au mariage",
+        "zh": "与……相关的",
+        "en": "linked to, related to"
+       },
+       {
+        "fr": "un signal d'alerte",
+        "zh": "警示信号",
+        "en": "a warning sign"
+       }
+      ]
+     },
+     {
+      "fr": "Réfléchissez-y bien avant de vous marier avec une personne et de la parrainer pour qu’elle vienne au Canada, surtout si :",
+      "zh": "在与某人结婚并担保其来加拿大之前，请仔细考虑，尤其是在以下情况下：",
+      "en": "Think carefully about it before marrying someone and sponsoring them to come to Canada, especially if:",
+      "structureZh": "Réfléchissez-y 是命令式，y 代替 à cela，指这件事。avant de + 不定式表示“在……之前”，两个不定式 vous marier 和 parrainer 并列。la 指 une personne。pour qu’elle vienne 中 pour que 表示目的，所以后面用虚拟式 vienne（venir）。surtout si 引出条件，冒号后是列举。",
+      "structureEn": "Réfléchissez-y is an imperative; y stands for à cela, about this. avant de + infinitive means before doing something, and the two infinitives vous marier and parrainer are coordinated. la refers to une personne. In pour qu’elle vienne, pour que expresses purpose, so the subjunctive vienne (venir) follows. surtout si introduces conditions, and the colon opens the list.",
+      "points": [
+       {
+        "fr": "réfléchir à qch",
+        "zh": "考虑某事；y 代替 à + 事情",
+        "en": "to think about something; y replaces à + thing"
+       },
+       {
+        "fr": "avant de + inf.",
+        "zh": "在做某事之前",
+        "en": "before doing something"
+       },
+       {
+        "fr": "pour que + subjonctif",
+        "zh": "为了让……（后接虚拟式）",
+        "en": "so that (followed by the subjunctive)"
+       },
+       {
+        "fr": "parrainer qn",
+        "zh": "担保某人，赞助某人",
+        "en": "to sponsor someone"
+       }
+      ]
+     },
+     {
+      "fr": "vous venez de vous rencontrer;",
+      "zh": "你们刚刚认识；",
+      "en": "you have just met;",
+      "structureZh": "venir de + 不定式表示刚刚发生的动作，是最近过去。vous 既是主语，也出现在自反不定式 vous rencontrer 中。分号分隔列举的各项。",
+      "structureEn": "venir de + infinitive expresses an action that has just happened, the recent past. vous is the subject and also appears in the reflexive infinitive vous rencontrer. The semicolon separates the items in the list.",
+      "points": [
+       {
+        "fr": "venez de vous rencontrer",
+        "zh": "刚刚做了某事",
+        "en": "to have just done something"
+       },
+       {
+        "fr": "se rencontrer",
+        "zh": "相识，相遇",
+        "en": "to meet each other"
+       }
+      ]
+     },
+     {
+      "fr": "cette personne souhaite se marier rapidement;",
+      "zh": "这个人希望尽快结婚；",
+      "en": "this person wants to get married quickly;",
+      "structureZh": "主语是 cette personne，谓语 souhaite 是 souhaiter 的现在时，后接不定式 se marier。rapidement 是方式副词。",
+      "structureEn": "The subject is cette personne. The verb souhaite is the present of souhaiter, followed by the infinitive se marier. rapidement is an adverb of manner.",
+      "points": [
+       {
+        "fr": "souhaiter + inf.",
+        "zh": "希望做某事",
+        "en": "to wish to do something"
+       },
+       {
+        "fr": "se marier",
+        "zh": "结婚",
+        "en": "to get married"
+       }
+      ]
+     },
+     {
+      "fr": "cette personne a déjà été mariée ou dans une union de fait plusieurs fois;",
+      "zh": "这个人已经多次结婚或有过事实婚姻关系；",
+      "en": "this person has already been married or in a common-law union several times;",
+      "structureZh": "a été 是 être 的复合过去时，表示过去经历。mariée 与阴性主语配合。déjà 表示“已经”，plusieurs fois 表示“多次”。ou 连接两种情况。",
+      "structureEn": "a été is the passé composé of être, referring to past experience. mariée agrees with the feminine subject. déjà means already, and plusieurs fois means several times. ou links the two situations.",
+      "points": [
+       {
+        "fr": "une union de fait",
+        "zh": "事实婚姻，同居伴侣关系（加拿大用法）",
+        "en": "a common-law union (Canadian usage)"
+       },
+       {
+        "fr": "plusieurs fois",
+        "zh": "多次",
+        "en": "several times"
+       }
+      ]
+     },
+     {
+      "fr": "cette personne ne vous a pas donné beaucoup d’information sur son passé ou sa famille.",
+      "zh": "这个人对自己的过去或家庭没有向您透露多少信息。",
+      "en": "this person has not given you much information about their past or family.",
+      "structureZh": "这是否定句 ne...pas，谓语 a donné 是 donner 的复合过去时。vous 是间接宾语。beaucoup d’information 中 de 在数量副词后用单数 information。sur 表示“关于”。",
+      "structureEn": "This is a negative sentence with ne...pas. The verb a donné is the passé composé of donner. vous is the indirect object. In beaucoup d’information, de follows the expression of quantity, and information is singular. sur means about.",
+      "points": [
+       {
+        "fr": "ne pas donner beaucoup d'information",
+        "zh": "没有提供多少信息",
+        "en": "not to give much information"
+       },
+       {
+        "fr": "le passé",
+        "zh": "过去，经历",
+        "en": "the past"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137428571094216832",
+   "url": "https://x.com/Sciences_Avenir/status/2137428571094216832",
+   "author": "Sciences_Avenir",
+   "postedAt": "2026-12-28T06:00:57Z",
+   "excerpt": "Quelle est la meilleure façon d'apprendre ? Il y a quelques années, cinq chercheurs américains ont tenté de répondre à cette question en évaluant l'efficacité de 10 techniques d'apprentissage parmi les plus utilisées ou réputées",
+   "level": "B1",
+   "topic": "culture",
+   "summaryZh": "几年前，五位美国研究人员评估了10种最常用或最有名的学习方法的效果，试图回答怎样学习最有效。",
+   "summaryEn": "A few years ago, five American researchers tried to answer what the best way to learn is by assessing the effectiveness of 10 of the most used or best-known learning techniques.",
+   "vocab": [
+    {
+     "fr": "une façon",
+     "zh": "方式",
+     "en": "a way"
+    },
+    {
+     "fr": "l'efficacité",
+     "zh": "效果，效率",
+     "en": "effectiveness"
+    },
+    {
+     "fr": "réputé",
+     "zh": "有名的",
+     "en": "renowned"
+    },
+    {
+     "fr": "évaluer",
+     "zh": "评估",
+     "en": "to assess"
+    }
+   ],
+   "question": {
+    "prompt": "Qu'ont fait les cinq chercheurs américains ?",
+    "choices": [
+     "Ils ont interdit les devoirs",
+     "Ils ont ouvert une école",
+     "Ils ont écrit un roman",
+     "Ils ont évalué l'efficacité de 10 techniques d'apprentissage"
+    ],
+    "answerIndex": 3,
+    "explanationZh": "原文说他们评估了10种学习方法的效果。",
+    "explanationEn": "The post says they assessed the effectiveness of 10 learning techniques."
+   },
+   "explain": {
+    "styleZh": "科普介绍：先用问句提出问题，再说明研究者如何尝试回答。",
+    "styleEn": "A science introduction: a question raises the issue, then the text says how researchers tried to answer it.",
+    "sentences": [
+     {
+      "fr": "Quelle est la meilleure façon d'apprendre ?",
+      "zh": "什么是最好的学习方式？",
+      "en": "What is the best way to learn?",
+      "structureZh": "Quelle 是疑问形容词，与阴性的 façon 配合。meilleure 是 bon 的最高级阴性形式。d'apprendre 是 de + 不定式，说明是哪方面的方式。",
+      "structureEn": "Quelle is an interrogative adjective agreeing with the feminine noun façon. meilleure is the feminine superlative of bon. d'apprendre is de + infinitive, specifying the kind of way.",
+      "points": [
+       {
+        "fr": "la meilleure façon de + inf.",
+        "zh": "做某事的最好方式",
+        "en": "the best way to do something"
+       }
+      ]
+     },
+     {
+      "fr": "Il y a quelques années, cinq chercheurs américains ont tenté de répondre à cette question en évaluant l'efficacité de 10 techniques d'apprentissage parmi les plus utilisées ou réputées",
+      "zh": "几年前，五位美国研究人员通过评估10种最常用或最有名的学习方法的效果，试图回答这个问题。",
+      "en": "A few years ago, five American researchers tried to answer this question by assessing the effectiveness of 10 of the most used or best-known learning techniques.",
+      "structureZh": "Il y a quelques années 表示“几年前”。主语是 cinq chercheurs américains，谓语 ont tenté 是复合过去时，tenter de + 不定式。répondre à 要求介词 à。en évaluant 是副动词，表示方式：“通过评估”。parmi les plus... 表示“在最……之中”。句末无句号，原文如此。",
+      "structureEn": "Il y a quelques années means a few years ago. The subject is cinq chercheurs américains. ont tenté is the passé composé, and tenter de + infinitive means to try to. répondre takes the preposition à. en évaluant is a gerund expressing means: by assessing. parmi les plus... means among the most.... There is no final full stop, as in the original.",
+      "points": [
+       {
+        "fr": "tenter de + inf.",
+        "zh": "试图做某事",
+        "en": "to try to do something"
+       },
+       {
+        "fr": "répondre à une question",
+        "zh": "回答问题",
+        "en": "to answer a question"
+       },
+       {
+        "fr": "en évaluant",
+        "zh": "副动词，表示方式或同时发生",
+        "en": "gerund, expressing means or simultaneity"
+       },
+       {
+        "fr": "parmi les plus + adjectif",
+        "zh": "在最……的之中",
+        "en": "among the most ..."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137269481198215379",
+   "url": "https://x.com/Sciences_Avenir/status/2137269481198215379",
+   "author": "Sciences_Avenir",
+   "postedAt": "2026-12-27T19:28:47Z",
+   "excerpt": "Des chercheurs ont épluché 136 études, avec plus de 11.000 personnes, pour évaluer les effets de la méditation de pleine conscience sur le stress, l'anxiété ou la dépression. \nBonne résolution 2027 ?",
+   "level": "B2",
+   "topic": "santé",
+   "summaryZh": "研究人员梳理了136项、涉及一万一千多人的研究，评估正念冥想对压力、焦虑或抑郁的影响。",
+   "summaryEn": "Researchers reviewed 136 studies involving more than 11,000 people to assess the effects of mindfulness meditation on stress, anxiety or depression.",
+   "vocab": [
+    {
+     "fr": "éplucher",
+     "zh": "仔细研究，梳理",
+     "en": "to scrutinise, to go through"
+    },
+    {
+     "fr": "la pleine conscience",
+     "zh": "正念",
+     "en": "mindfulness"
+    },
+    {
+     "fr": "l'anxiété",
+     "zh": "焦虑",
+     "en": "anxiety"
+    },
+    {
+     "fr": "une résolution",
+     "zh": "决心，新年计划",
+     "en": "resolution"
+    }
+   ],
+   "question": {
+    "prompt": "Qu'ont évalué les chercheurs ?",
+    "choices": [
+     "La qualité de l'eau",
+     "Le prix des cours de sport",
+     "Les effets de la méditation de pleine conscience",
+     "Le nombre de médecins"
+    ],
+    "answerIndex": 2,
+    "explanationZh": "原文说他们评估正念冥想对压力、焦虑或抑郁的影响。",
+    "explanationEn": "The post says they assessed the effects of mindfulness meditation on stress, anxiety or depression."
+   },
+   "explain": {
+    "styleZh": "科普短讯：先报告研究结果，再用一个问句邀请读者把冥想当作新年计划。",
+    "styleEn": "A short science news item: it reports a research result, then a question invites readers to make meditation a New Year resolution.",
+    "sentences": [
+     {
+      "fr": "Des chercheurs ont épluché 136 études, avec plus de 11.000 personnes, pour évaluer les effets de la méditation de pleine conscience sur le stress, l'anxiété ou la dépression.",
+      "zh": "研究人员梳理了136项研究，涉及一万一千多人，以评估正念冥想对压力、焦虑或抑郁的影响。",
+      "en": "Researchers went through 136 studies, involving more than 11,000 people, to assess the effects of mindfulness meditation on stress, anxiety or depression.",
+      "structureZh": "主语是 Des chercheurs，谓语 ont épluché 是复合过去时。éplucher 本义是“削皮”，这里是比喻用法，表示仔细查阅。插入语 avec plus de 11.000 personnes 说明研究对象规模。pour évaluer 表示目的。les effets de... sur... 表示“……对……的影响”。",
+      "structureEn": "The subject is Des chercheurs, and ont épluché is the passé composé. éplucher literally means to peel, but here it is figurative: to examine carefully. The insertion avec plus de 11.000 personnes gives the size of the sample. pour évaluer expresses purpose. les effets de... sur... means the effects of... on....",
+      "points": [
+       {
+        "fr": "éplucher",
+        "zh": "仔细研究，逐一查阅（比喻义）",
+        "en": "to scrutinise, to go through carefully (figurative)"
+       },
+       {
+        "fr": "la méditation de pleine conscience",
+        "zh": "正念冥想",
+        "en": "mindfulness meditation"
+       },
+       {
+        "fr": "les effets de qch sur qch",
+        "zh": "某事对某事的影响",
+        "en": "the effects of something on something"
+       }
+      ]
+     },
+     {
+      "fr": "Bonne résolution 2027 ?",
+      "zh": "作为2027年的新年决心？",
+      "en": "A good resolution for 2027?",
+      "structureZh": "这是省略句，没有动词。Bonne résolution 指新年决心，2027 指新年。问号表示向读者提议。",
+      "structureEn": "This is an elliptical sentence with no verb. Bonne résolution means a New Year resolution, and 2027 names the new year. The question mark turns it into a suggestion to the reader.",
+      "points": [
+       {
+        "fr": "une bonne résolution",
+        "zh": "新年决心，好的打算",
+        "en": "a New Year resolution"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137307723771597007",
+   "url": "https://x.com/Sciences_Avenir/status/2137307723771597007",
+   "author": "Sciences_Avenir",
+   "postedAt": "2026-12-27T22:00:45Z",
+   "excerpt": "Si c'est votre anniversaire aujourd'hui, vous le partagez avec Louis Pasteur, savant hors normes, défricheur de nouvelles disciplines comme la microbiologie et l'immunologie, et as de la vulgarisation scientifique !\n\n(Et joyeux anniversaire !)",
+   "level": "B2",
+   "topic": "culture",
+   "summaryZh": "如果今天是你的生日，你和路易·巴斯德同一天生日。他是杰出的学者，开创了微生物学和免疫学等学科，也擅长科学普及。",
+   "summaryEn": "If today is your birthday, you share it with Louis Pasteur, an exceptional scientist who opened up new fields such as microbiology and immunology and was a master of science popularisation.",
+   "vocab": [
+    {
+     "fr": "un savant",
+     "zh": "学者，科学家",
+     "en": "a scientist, a scholar"
+    },
+    {
+     "fr": "hors normes",
+     "zh": "非凡的，不同寻常的",
+     "en": "exceptional"
+    },
+    {
+     "fr": "un défricheur",
+     "zh": "开拓者",
+     "en": "a pioneer"
+    },
+    {
+     "fr": "la vulgarisation",
+     "zh": "普及",
+     "en": "popularisation"
+    }
+   ],
+   "question": {
+    "prompt": "Avec qui partagez-vous votre anniversaire si c'est aujourd'hui ?",
+    "choices": [
+     "Avec Louis Pasteur",
+     "Avec Pierre et Marie Curie",
+     "Avec un chanteur",
+     "Avec un astronaute"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "原文说如果今天是你的生日，你和路易·巴斯德同一天生日。",
+    "explanationEn": "The post says that if today is your birthday, you share it with Louis Pasteur."
+   },
+   "explain": {
+    "styleZh": "纪念日介绍：用条件句吸引读者，再用一连串同位语介绍巴斯德。",
+    "styleEn": "An anniversary note: a conditional clause draws the reader in, then a series of appositions describes Pasteur.",
+    "sentences": [
+     {
+      "fr": "Si c'est votre anniversaire aujourd'hui, vous le partagez avec Louis Pasteur, savant hors normes, défricheur de nouvelles disciplines comme la microbiologie et l'immunologie, et as de la vulgarisation scientifique !",
+      "zh": "如果今天是你的生日，你和路易·巴斯德同一天生日。他是一位非凡的学者，是微生物学和免疫学等新学科的开拓者，也是科学普及的高手！",
+      "en": "If today is your birthday, you share it with Louis Pasteur, an exceptional scientist, a pioneer of new fields such as microbiology and immunology, and a master of science popularisation!",
+      "structureZh": "Si + 现在时 c'est 表示真实条件，主句也用现在时 partagez。le 指 votre anniversaire。Louis Pasteur 后面的三个名词短语是同位语，用逗号和 et 连接，补充介绍他。hors normes 是固定短语，作形容词。",
+      "structureEn": "Si + present c'est states a real condition, and the main clause also uses the present, partagez. le refers to votre anniversaire. The three noun phrases after Louis Pasteur are appositions, linked by commas and et, adding information about him. hors normes is a set phrase used as an adjective.",
+      "points": [
+       {
+        "fr": "partager qch avec qn",
+        "zh": "与某人分享某事；这里指同一天生日",
+        "en": "to share something with someone; here, to have the same birthday"
+       },
+       {
+        "fr": "hors normes",
+        "zh": "非凡的，超出常规的",
+        "en": "exceptional, out of the ordinary"
+       },
+       {
+        "fr": "as de la vulgarisation",
+        "zh": "……的高手，能手",
+        "en": "an ace at, a master of"
+       },
+       {
+        "fr": "la vulgarisation scientifique",
+        "zh": "科学普及",
+        "en": "science popularisation"
+       }
+      ]
+     },
+     {
+      "fr": "(Et joyeux anniversaire !)",
+      "zh": "（也祝你生日快乐！）",
+      "en": "(And happy birthday!)",
+      "structureZh": "括号里是附加的祝愿。Et 把这句祝愿和前面的内容连接起来。joyeux anniversaire 是固定祝语，没有动词。",
+      "structureEn": "The brackets contain an added wish. Et links this wish to what comes before. joyeux anniversaire is a set greeting with no verb.",
+      "points": [
+       {
+        "fr": "joyeux anniversaire",
+        "zh": "生日快乐",
+        "en": "happy birthday"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137464588358566171",
+   "url": "https://x.com/franceinfo/status/2137464588358566171",
+   "author": "franceinfo",
+   "postedAt": "2026-12-28T08:24:04Z",
+   "excerpt": "À l'issue de négociations menées sous l'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif fabriqué en France, afin de garantir des débouchés à la production nationale. La production sera faite à Roussillon, en Isère, par le fabricant français Seqens.",
+   "level": "B2",
+   "topic": "santé",
+   "summaryZh": "在政府主持的谈判后，UPSA和Opella实验室承诺在五年内购买法国生产的扑热息痛原料药，以保证国内生产的销路。生产将由法国制造商Seqens在伊泽尔省的鲁西永进行。",
+   "summaryEn": "After government-led negotiations, UPSA and Opella agreed to buy the active ingredient made in France for five years, to secure outlets for national production in Roussillon.",
+   "vocab": [
+    {
+     "fr": "à l'issue de",
+     "zh": "在……结束时",
+     "en": "at the end of"
+    },
+    {
+     "fr": "s'engager à",
+     "zh": "承诺",
+     "en": "to commit to"
+    },
+    {
+     "fr": "le principe actif",
+     "zh": "原料药，有效成分",
+     "en": "active ingredient"
+    },
+    {
+     "fr": "un débouché",
+     "zh": "销路，出路",
+     "en": "outlet"
+    }
+   ],
+   "question": {
+    "prompt": "À quoi les laboratoires se sont-ils engagés ?",
+    "choices": [
+     "À fermer leurs usines",
+     "À baisser le prix des médicaments",
+     "À acheter pendant cinq ans le principe actif fabriqué en France",
+     "À produire à l'étranger"
+    ],
+    "answerIndex": 2,
+    "explanationZh": "原文说他们承诺在五年内购买法国生产的有效成分。",
+    "explanationEn": "The post says they committed to buying the active ingredient made in France for five years."
+   },
+   "explain": {
+    "styleZh": "新闻导语：先交代背景，再说明承诺内容及目的，最后补充生产地点。",
+    "styleEn": "A news lead: it gives the background, states the commitment and its aim, then adds where production will take place.",
+    "sentences": [
+     {
+      "fr": "À l'issue de négociations menées sous l'autorité du gouvernement, les laboratoires UPSA et Opella se sont engagés à acheter pendant cinq ans le principe actif fabriqué en France, afin de garantir des débouchés à la production nationale.",
+      "zh": "在政府主持的谈判结束后，UPSA和Opella实验室承诺在五年内购买法国生产的有效成分，以保证国内生产的销路。",
+      "en": "At the end of negotiations conducted under the authority of the government, the laboratories UPSA and Opella committed to buying for five years the active ingredient made in France, in order to secure outlets for national production.",
+      "structureZh": "À l'issue de 是时间状语，表示“在……结束之后”。menées 是过去分词，修饰 négociations。主语是 les laboratoires UPSA et Opella。se sont engagés 是复合过去时，s'engager à + 不定式表示承诺做某事。fabriqué 是过去分词，修饰 principe actif。afin de + 不定式表示目的。",
+      "structureEn": "À l'issue de is a time phrase meaning at the end of. menées is a past participle modifying négociations. The subject is les laboratoires UPSA et Opella. se sont engagés is the passé composé, and s'engager à + infinitive means to commit to doing something. fabriqué is a past participle modifying principe actif. afin de + infinitive expresses purpose.",
+      "points": [
+       {
+        "fr": "à l'issue de",
+        "zh": "在……结束时，在……之后",
+        "en": "at the end of, following"
+       },
+       {
+        "fr": "s'engager à + inf.",
+        "zh": "承诺做某事",
+        "en": "to commit to doing something"
+       },
+       {
+        "fr": "afin de + inf.",
+        "zh": "为了，以便",
+        "en": "in order to"
+       },
+       {
+        "fr": "un débouché",
+        "zh": "销路，出路",
+        "en": "an outlet, a market"
+       }
+      ]
+     },
+     {
+      "fr": "La production sera faite à Roussillon, en Isère, par le fabricant français Seqens.",
+      "zh": "生产将由法国制造商Seqens在伊泽尔省的鲁西永进行。",
+      "en": "Production will be carried out in Roussillon, in Isère, by the French manufacturer Seqens.",
+      "structureZh": "sera faite 是被动语态的简单将来时：être 的将来时 sera + 过去分词 faite，与阴性主语 production 配合。par 引出施动者。en Isère 表示所在省份。",
+      "structureEn": "sera faite is a passive in the futur simple: the future of être, sera, plus the past participle faite, which agrees with the feminine subject production. par introduces the agent. en Isère gives the department.",
+      "points": [
+       {
+        "fr": "sera faite",
+        "zh": "被动语态",
+        "en": "passive voice"
+       },
+       {
+        "fr": "le fabricant",
+        "zh": "制造商",
+        "en": "manufacturer"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137462687076376738",
+   "url": "https://x.com/LeTemps/status/2137462687076376738",
+   "author": "LeTemps",
+   "postedAt": "2026-12-28T08:16:31Z",
+   "excerpt": "A l'heure de son rapport annuel sur la faune, le WWF relève que les espèces appréciant la chaleur ont profité des températures élevées cette année. A l'inverse, les poissons, notamment, ont souffert",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "世界自然基金会在年度野生动物报告中指出，喜热的物种今年受益于高温，而鱼类等则受到了影响。",
+   "summaryEn": "In its annual wildlife report, WWF notes that species that like warmth benefited from high temperatures this year, while fish in particular suffered.",
+   "vocab": [
+    {
+     "fr": "relever",
+     "zh": "指出，注意到",
+     "en": "to note, to point out"
+    },
+    {
+     "fr": "la faune",
+     "zh": "动物群，野生动物",
+     "en": "wildlife"
+    },
+    {
+     "fr": "profiter de",
+     "zh": "受益于",
+     "en": "to benefit from"
+    },
+    {
+     "fr": "à l'inverse",
+     "zh": "相反",
+     "en": "conversely"
+    }
+   ],
+   "question": {
+    "prompt": "Qu'est-ce qui a souffert cette année, selon le WWF ?",
+    "choices": [
+     "Les espèces qui aiment la chaleur",
+     "Les poissons, notamment",
+     "Les oiseaux migrateurs seulement",
+     "Les forêts"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "原文说相反，尤其是鱼类受到了影响。",
+    "explanationEn": "The post says that, conversely, fish in particular suffered."
+   },
+   "explain": {
+    "styleZh": "新闻短讯：先交代报告背景，再对比两类物种的不同处境。",
+    "styleEn": "A short news item: it gives the context of the report, then contrasts how two kinds of species fared.",
+    "sentences": [
+     {
+      "fr": "A l'heure de son rapport annuel sur la faune, le WWF relève que les espèces appréciant la chaleur ont profité des températures élevées cette année.",
+      "zh": "在发布年度野生动物报告之际，世界自然基金会指出，喜热的物种今年受益于高温。",
+      "en": "As it releases its annual wildlife report, WWF notes that species that like warmth benefited from high temperatures this year.",
+      "structureZh": "A l'heure de 表示“在……之际”。son 指 WWF 的。主语是 le WWF，谓语 relève 是现在时，后接 que 引导的宾语从句。appréciant 是现在分词，修饰 espèces，相当于 qui apprécient。从句谓语 ont profité 是复合过去时，profiter de 表示受益于。",
+      "structureEn": "A l'heure de means at the time of. son refers to WWF. The subject is le WWF, and relève is in the present, followed by a que-clause. appréciant is a present participle modifying espèces, equivalent to qui apprécient. The clause verb ont profité is the passé composé, and profiter de means to benefit from.",
+      "points": [
+       {
+        "fr": "à l'heure de",
+        "zh": "在……之际",
+        "en": "at the time of"
+       },
+       {
+        "fr": "relever que",
+        "zh": "指出，注意到",
+        "en": "to note that"
+       },
+       {
+        "fr": "profiter de",
+        "zh": "受益于，利用",
+        "en": "to benefit from"
+       },
+       {
+        "fr": "la faune",
+        "zh": "动物群，野生动物",
+        "en": "wildlife"
+       }
+      ]
+     },
+     {
+      "fr": "A l'inverse, les poissons, notamment, ont souffert",
+      "zh": "相反，尤其是鱼类受到了影响。",
+      "en": "Conversely, fish, in particular, suffered.",
+      "structureZh": "A l'inverse 表示对比。主语是 les poissons，notamment 插入其中，表示“尤其”。ont souffert 是复合过去时。句末没有句号，原文如此。",
+      "structureEn": "A l'inverse marks a contrast. The subject is les poissons, and notamment is inserted to mean in particular. ont souffert is the passé composé. There is no final full stop, as in the original.",
+      "points": [
+       {
+        "fr": "à l'inverse",
+        "zh": "相反",
+        "en": "conversely"
+       },
+       {
+        "fr": "notamment",
+        "zh": "尤其，特别是",
+        "en": "in particular"
+       },
+       {
+        "fr": "souffrir",
+        "zh": "受苦，受到损害",
+        "en": "to suffer"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137424784711676195",
+   "url": "https://x.com/LeTemps/status/2137424784711676195",
+   "author": "LeTemps",
+   "postedAt": "2026-12-28T05:45:54Z",
+   "excerpt": "CHRONIQUE. La justice néerlandaise vient d’interdire la commercialisation de ces appareils permettant de filmer des inconnus à leur insu. Une décision salutaire",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "荷兰司法部门刚刚禁止销售那些能在陌生人不知情的情况下拍摄他们的设备。文章认为这是一个有益的决定。",
+   "summaryEn": "The Dutch courts have just banned the sale of devices that can film strangers without their knowledge. The column calls it a welcome decision.",
+   "vocab": [
+    {
+     "fr": "interdire",
+     "zh": "禁止",
+     "en": "to ban"
+    },
+    {
+     "fr": "la commercialisation",
+     "zh": "销售，上市",
+     "en": "marketing, sale"
+    },
+    {
+     "fr": "à l'insu de",
+     "zh": "在……不知情的情况下",
+     "en": "without someone's knowledge"
+    },
+    {
+     "fr": "salutaire",
+     "zh": "有益的",
+     "en": "beneficial, welcome"
+    }
+   ],
+   "question": {
+    "prompt": "Qu'a interdit la justice néerlandaise ?",
+    "choices": [
+     "Les réseaux sociaux",
+     "L'usage des vélos",
+     "La vente de livres",
+     "La vente d'appareils permettant de filmer des inconnus à leur insu"
+    ],
+    "answerIndex": 3,
+    "explanationZh": "原文说荷兰司法部门禁止销售能在陌生人不知情时拍摄他们的设备。",
+    "explanationEn": "The post says the Dutch courts banned the sale of devices that film strangers without their knowledge."
+   },
+   "explain": {
+    "styleZh": "专栏导语：先标明体裁，再报道决定，最后用一个名词句作出评价。",
+    "styleEn": "A column lead: it labels the genre, reports the decision, then gives an opinion in a noun phrase.",
+    "sentences": [
+     {
+      "fr": "CHRONIQUE.",
+      "zh": "专栏。",
+      "en": "Column.",
+      "structureZh": "这是标明文章体裁的标签，只有一个名词，没有动词。",
+      "structureEn": "This is a label naming the type of article: a single noun with no verb.",
+      "points": [
+       {
+        "fr": "une chronique",
+        "zh": "专栏文章",
+        "en": "a column, an opinion piece"
+       }
+      ]
+     },
+     {
+      "fr": "La justice néerlandaise vient d’interdire la commercialisation de ces appareils permettant de filmer des inconnus à leur insu.",
+      "zh": "荷兰司法部门刚刚禁止销售这些能在陌生人不知情的情况下拍摄他们的设备。",
+      "en": "The Dutch courts have just banned the sale of these devices that make it possible to film strangers without their knowledge.",
+      "structureZh": "vient d’interdire 是 venir de + 不定式，表示刚刚发生。主语是 La justice néerlandaise。permettant 是现在分词，修饰 appareils，相当于 qui permettent。permettre de + 不定式。à leur insu 是固定短语，leur 指 des inconnus。",
+      "structureEn": "vient d’interdire is venir de + infinitive, meaning has just done something. The subject is La justice néerlandaise. permettant is a present participle modifying appareils, equivalent to qui permettent. permettre de + infinitive. à leur insu is a set phrase, and leur refers to des inconnus.",
+      "points": [
+       {
+        "fr": "vient d’interdire",
+        "zh": "刚刚做了某事",
+        "en": "to have just done something"
+       },
+       {
+        "fr": "permettre de + inf.",
+        "zh": "使得能够做某事",
+        "en": "to make it possible to do something"
+       },
+       {
+        "fr": "à l'insu de qn",
+        "zh": "在某人不知情的情况下",
+        "en": "without someone's knowledge"
+       },
+       {
+        "fr": "un inconnu",
+        "zh": "陌生人",
+        "en": "a stranger"
+       }
+      ]
+     },
+     {
+      "fr": "Une décision salutaire",
+      "zh": "一个有益的决定",
+      "en": "A welcome decision",
+      "structureZh": "这是没有动词的名词句，用来评价前面的禁令。salutaire 表示有益的、及时的。句末没有句号，原文如此。",
+      "structureEn": "This is a noun phrase with no verb, used to comment on the ban. salutaire means beneficial or welcome. There is no final full stop, as in the original.",
+      "points": [
+       {
+        "fr": "salutaire",
+        "zh": "有益的，有好处的",
+        "en": "beneficial, salutary"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137414489872187429",
+   "url": "https://x.com/ONU_fr/status/2137414489872187429",
+   "author": "ONU_fr",
+   "postedAt": "2026-12-28T05:05:00Z",
+   "excerpt": "#Rétrospective\n\nEn 2026, notre collègue Navi Pillay a reçu le #PrixNobel de la paix pour ses efforts inlassables pour la paix et le respect du droit international.\n\nSon engagement en faveur de la justice et des droits humains continue d'inspirer les gens partout dans le monde.",
+   "level": "B1",
+   "topic": "actualité",
+   "summaryZh": "联合国回顾：2026年，纳维·皮莱因不懈努力促进和平和尊重国际法而获得诺贝尔和平奖，她对正义和人权的投入继续激励世界各地的人们。",
+   "summaryEn": "A UN look back: in 2026, Navi Pillay received the Nobel Peace Prize for her tireless efforts for peace and international law, and her commitment continues to inspire people worldwide.",
+   "vocab": [
+    {
+     "fr": "inlassable",
+     "zh": "不懈的",
+     "en": "tireless"
+    },
+    {
+     "fr": "le droit international",
+     "zh": "国际法",
+     "en": "international law"
+    },
+    {
+     "fr": "l'engagement",
+     "zh": "投入，承诺",
+     "en": "commitment"
+    },
+    {
+     "fr": "en faveur de",
+     "zh": "支持，为了",
+     "en": "in favour of"
+    }
+   ],
+   "question": {
+    "prompt": "Quel prix Navi Pillay a-t-elle reçu en 2026 ?",
+    "choices": [
+     "Le prix Nobel de la paix",
+     "Un prix de littérature",
+     "Une médaille sportive",
+     "Un prix de cinéma"
+    ],
+    "answerIndex": 0,
+    "explanationZh": "原文说她获得了诺贝尔和平奖。",
+    "explanationEn": "The post says she received the Nobel Peace Prize."
+   },
+   "explain": {
+    "styleZh": "机构回顾帖：先用标签说明这是回顾，再介绍获奖事实，最后评价其影响。",
+    "styleEn": "An institutional look-back post: a label marks it as a retrospective, then the award is stated, and finally its impact is described.",
+    "sentences": [
+     {
+      "fr": "#Rétrospective",
+      "zh": "回顾",
+      "en": "Look back",
+      "structureZh": "这是话题标签，用作标题，没有动词。",
+      "structureEn": "This is a hashtag used as a title, with no verb.",
+      "points": [
+       {
+        "fr": "une rétrospective",
+        "zh": "回顾，回顾展",
+        "en": "a retrospective, a look back"
+       }
+      ]
+     },
+     {
+      "fr": "En 2026, notre collègue Navi Pillay a reçu le #PrixNobel de la paix pour ses efforts inlassables pour la paix et le respect du droit international.",
+      "zh": "2026年，我们的同事纳维·皮莱因她为和平和尊重国际法所做的不懈努力而获得了诺贝尔和平奖。",
+      "en": "In 2026, our colleague Navi Pillay received the Nobel Peace Prize for her tireless efforts for peace and respect for international law.",
+      "structureZh": "En 2026 是时间状语。主语是 notre collègue Navi Pillay。a reçu 是 recevoir 的复合过去时。pour 表示原因：“因为”。两个 pour 作用不同：第一个表原因，第二个 pour la paix 表示努力的目标。",
+      "structureEn": "En 2026 is a time phrase. The subject is notre collègue Navi Pillay. a reçu is the passé composé of recevoir. pour gives the reason: because of. The two uses of pour differ: the first gives the reason, while pour la paix gives the goal of the efforts.",
+      "points": [
+       {
+        "fr": "recevoir un prix",
+        "zh": "获奖",
+        "en": "to receive a prize"
+       },
+       {
+        "fr": "inlassable",
+        "zh": "不懈的，不知疲倦的",
+        "en": "tireless"
+       },
+       {
+        "fr": "le droit international",
+        "zh": "国际法",
+        "en": "international law"
+       }
+      ]
+     },
+     {
+      "fr": "Son engagement en faveur de la justice et des droits humains continue d'inspirer les gens partout dans le monde.",
+      "zh": "她对正义和人权的投入继续激励着世界各地的人们。",
+      "en": "Her commitment to justice and human rights continues to inspire people all over the world.",
+      "structureZh": "主语是 Son engagement，son 指 Navi Pillay。en faveur de 表示“支持，为了”。谓语 continue 是现在时，continuer de + 不定式。partout dans le monde 表示“世界各地”。",
+      "structureEn": "The subject is Son engagement, and son refers to Navi Pillay. en faveur de means in favour of. The verb continue is in the present, and continuer de + infinitive means to continue to. partout dans le monde means all over the world.",
+      "points": [
+       {
+        "fr": "en faveur de",
+        "zh": "支持，为了",
+        "en": "in favour of"
+       },
+       {
+        "fr": "continuer de + inf.",
+        "zh": "继续做某事",
+        "en": "to continue to do something"
+       },
+       {
+        "fr": "les droits humains",
+        "zh": "人权",
+        "en": "human rights"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137473647195398651",
+   "url": "https://x.com/CEA_Officiel/status/2137473647195398651",
+   "author": "CEA_Officiel",
+   "postedAt": "2026-12-28T09:00:04Z",
+   "excerpt": "Et si l’intelligence artificielle reproduisait nos propres préjugés ? Comment les données d’apprentissage peuvent-elles biaiser ses décisions ? Angélique Loesch, experte en IA au CEA, nous donne des clés pour comprendre l’origine de ces biais",
+   "level": "B2",
+   "topic": "actualité",
+   "summaryZh": "CEA的人工智能专家昂热利克·洛施解释，人工智能会复制训练数据中的偏差，并说明如何通过多样、均衡的数据减少偏见。",
+   "summaryEn": "CEA AI expert Angélique Loesch explains how artificial intelligence can reproduce biases found in its training data, and why varied, balanced data matters.",
+   "vocab": [
+    {
+     "fr": "un préjugé",
+     "zh": "偏见",
+     "en": "a prejudice"
+    },
+    {
+     "fr": "biaiser",
+     "zh": "使产生偏差",
+     "en": "to bias"
+    },
+    {
+     "fr": "les données d'apprentissage",
+     "zh": "训练数据",
+     "en": "training data"
+    },
+    {
+     "fr": "un biais",
+     "zh": "偏差，偏见",
+     "en": "a bias"
+    }
+   ],
+   "question": {
+    "prompt": "De quoi parle cette vidéo ?",
+    "choices": [
+     "Des biais de l'intelligence artificielle",
+     "Du lancement d'une fusée",
+     "De la protection des œuvres d'art",
+     "De la durée de vie des centrales"
+    ],
+    "answerIndex": 2,
+    "explanationZh": "帖子问人工智能是否会复制我们的偏见，并讨论训练数据如何使它的决定产生偏差。",
+    "explanationEn": "The post asks whether AI reproduces our prejudices and how training data can bias its decisions."
+   },
+   "explain": {
+    "styleZh": "科普短视频的介绍文字：先用两个问句提出问题，再介绍专家将给出解释。",
+    "styleEn": "An introduction to a short science video: two questions raise the issue, then the expert who will explain it is introduced.",
+    "sentences": [
+     {
+      "fr": "Et si l’intelligence artificielle reproduisait nos propres préjugés ?",
+      "zh": "如果人工智能复制了我们自身的偏见呢？",
+      "en": "What if artificial intelligence reproduced our own prejudices?",
+      "structureZh": "Et si + 未完成过去时 reproduisait 用来提出假设或设想，意思是“如果……会怎样”。主语是 l’intelligence artificielle，直接宾语是 nos propres préjugés。句末问号表示这是一个引人思考的问题。",
+      "structureEn": "Et si + imperfect reproduisait introduces a hypothesis: what if...? The subject is l’intelligence artificielle and the direct object is nos propres préjugés. The question mark makes it a thought-provoking question.",
+      "points": [
+       {
+        "fr": "Et si l’intelligence artificielle reproduisait",
+        "zh": "如果……呢？（提出假设）",
+        "en": "what if ...? (introducing a hypothesis)"
+       },
+       {
+        "fr": "reproduire",
+        "zh": "复制，再现",
+        "en": "to reproduce"
+       },
+       {
+        "fr": "un préjugé",
+        "zh": "偏见",
+        "en": "a prejudice"
+       }
+      ]
+     },
+     {
+      "fr": "Comment les données d’apprentissage peuvent-elles biaiser ses décisions ?",
+      "zh": "训练数据怎样会使它的决定产生偏差？",
+      "en": "How can training data bias its decisions?",
+      "structureZh": "Comment 提问方式。主语 les données d’apprentissage 放在动词前，主语代词 elles 倒装到 peuvent 之后，这是书面语的复合倒装。peuvent 是 pouvoir 的现在时，后接不定式 biaiser。ses 指人工智能的。",
+      "structureEn": "Comment asks about the way something happens. The subject les données d’apprentissage comes before the verb, and the subject pronoun elles is inverted after peuvent, a formal complex inversion. peuvent is the present of pouvoir followed by the infinitive biaiser. ses refers to the AI.",
+      "points": [
+       {
+        "fr": "les données d'apprentissage",
+        "zh": "训练数据，学习数据",
+        "en": "training data"
+       },
+       {
+        "fr": "biaiser",
+        "zh": "使产生偏差，使有偏见",
+        "en": "to bias, to skew"
+       },
+       {
+        "fr": "peuvent-elles",
+        "zh": "主语倒装：peuvent-elles",
+        "en": "subject inversion: peuvent-elles"
+       }
+      ]
+     },
+     {
+      "fr": "Angélique Loesch, experte en IA au CEA, nous donne des clés pour comprendre l’origine de ces biais",
+      "zh": "法国原子能与替代能源委员会（CEA）的人工智能专家昂热利克·洛施为我们提供理解这些偏差来源的线索。",
+      "en": "Angélique Loesch, an AI expert at the CEA, gives us keys to understanding the origin of these biases.",
+      "structureZh": "主语是 Angélique Loesch，两个逗号之间的 experte en IA au CEA 是同位语，介绍她的身份。谓语 donne 是 donner 的现在时，nous 是间接宾语。pour comprendre 表示目的。句末没有句号，因为原文如此。",
+      "structureEn": "The subject is Angélique Loesch. Between the two commas, experte en IA au CEA is an apposition giving her role. The verb donne is the present of donner, and nous is the indirect object. pour comprendre expresses purpose. There is no final full stop, as in the original post.",
+      "points": [
+       {
+        "fr": "donner des clés pour + inf.",
+        "zh": "提供理解……的线索或方法",
+        "en": "to give keys to understanding something"
+       },
+       {
+        "fr": "l'origine de",
+        "zh": "……的起源，来源",
+        "en": "the origin of"
+       },
+       {
+        "fr": "experte en + domaine",
+        "zh": "某领域的专家（阴性）",
+        "en": "an expert in a field (feminine)"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2136900550142923090",
+   "url": "https://x.com/franceinfo/status/2136900550142923090",
+   "author": "franceinfo",
+   "postedAt": "2026-12-26T19:02:47Z",
+   "excerpt": "Bill et Tom Kaulitz, les jumeaux du groupe Tokio Hotel, racontent leur adolescence sous le feu des projecteurs et l'impact de la célébrité dans leur vie.",
+   "level": "B1",
+   "topic": "culture",
+   "summaryZh": "Tokio Hotel乐队的双胞胎比尔和汤姆·考利茨讲述在聚光灯下度过的青春期，以及成名对他们生活的影响。",
+   "summaryEn": "Bill and Tom Kaulitz, the twins of the band Tokio Hotel, talk about their teenage years in the spotlight and the impact of fame on their lives.",
+   "vocab": [
+    {
+     "fr": "les jumeaux",
+     "zh": "双胞胎",
+     "en": "twins"
+    },
+    {
+     "fr": "l'adolescence",
+     "zh": "青春期",
+     "en": "teenage years"
+    },
+    {
+     "fr": "sous le feu des projecteurs",
+     "zh": "在聚光灯下，备受关注",
+     "en": "in the spotlight"
+    },
+    {
+     "fr": "la célébrité",
+     "zh": "名声，成名",
+     "en": "fame"
+    }
+   ],
+   "question": {
+    "prompt": "De quoi parlent Bill et Tom Kaulitz ?",
+    "choices": [
+     "De leur prochain album",
+     "De leur adolescence sous le feu des projecteurs",
+     "De leur enfance à l'école",
+     "De leur déménagement au Canada"
+    ],
+    "answerIndex": 1,
+    "explanationZh": "帖子说他们讲述自己在聚光灯下的青春期，以及成名对他们生活的影响。",
+    "explanationEn": "The post says they talk about their teenage years in the spotlight and the impact of fame on their lives."
+   },
+   "explain": {
+    "styleZh": "新闻导语式的一句话：先点出人物，再用同位语说明身份，最后说明他们讲述的内容。",
+    "styleEn": "A one-sentence news lead: it names the people, adds their identity in an apposition, then says what they talk about.",
+    "sentences": [
+     {
+      "fr": "Bill et Tom Kaulitz, les jumeaux du groupe Tokio Hotel, racontent leur adolescence sous le feu des projecteurs et l'impact de la célébrité dans leur vie.",
+      "zh": "Tokio Hotel乐队的双胞胎比尔和汤姆·考利茨讲述了他们在聚光灯下度过的青春期，以及成名对他们生活的影响。",
+      "en": "Bill and Tom Kaulitz, the twins of the band Tokio Hotel, talk about their teenage years in the spotlight and the impact of fame on their lives.",
+      "structureZh": "主语是 Bill et Tom Kaulitz。两个逗号之间的 les jumeaux du groupe Tokio Hotel 是同位语，说明他们是谁。谓语 racontent 是 raconter 的现在时，后面有两个并列的直接宾语：leur adolescence... 和 l'impact de la célébrité...，由 et 连接。",
+      "structureEn": "The subject is Bill et Tom Kaulitz. Between the commas, les jumeaux du groupe Tokio Hotel is an apposition saying who they are. The verb racontent is the present of raconter, followed by two coordinated direct objects, leur adolescence... and l'impact de la célébrité..., linked by et.",
+      "points": [
+       {
+        "fr": "sous le feu des projecteurs",
+        "zh": "在聚光灯下，受到公众高度关注",
+        "en": "in the spotlight, under intense public attention"
+       },
+       {
+        "fr": "l'impact de qch sur/dans",
+        "zh": "某事对……的影响",
+        "en": "the impact of something on"
+       },
+       {
+        "fr": "raconter",
+        "zh": "讲述",
+        "en": "to tell, to recount"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "postId": "2137262562018574531",
+   "url": "https://x.com/franceinfo/status/2137262562018574531",
+   "author": "franceinfo",
+   "postedAt": "2026-12-27T19:01:17Z",
+   "excerpt": "Peter Gabriel, le mythique chanteur du groupe Genesis raconte sa vision de la musique mais aussi comment il envisage l’évolution de la création artistique, alors que l’IA occupe de plus en plus de place.",
+   "level": "B2",
+   "topic": "culture",
+   "summaryZh": "Genesis乐队的传奇歌手彼得·加布里埃尔谈他对音乐的看法，以及在人工智能日益重要的背景下，他如何看待艺术创作的未来。",
+   "summaryEn": "Peter Gabriel, the legendary singer of Genesis, shares his vision of music and how he sees the future of artistic creation as AI takes up more and more space.",
+   "vocab": [
+    {
+     "fr": "mythique",
+     "zh": "传奇的",
+     "en": "legendary"
+    },
+    {
+     "fr": "envisager",
+     "zh": "考虑，设想",
+     "en": "to envisage"
+    },
+    {
+     "fr": "la création artistique",
+     "zh": "艺术创作",
+     "en": "artistic creation"
+    },
+    {
+     "fr": "occuper de la place",
+     "zh": "占据空间，占有位置",
+     "en": "to take up space"
+    }
+   ],
+   "question": {
+    "prompt": "De quoi parle Peter Gabriel dans cette vidéo ?",
+    "choices": [
+     "D'une élection présidentielle",
+     "De la fermeture d'un grand magasin",
+     "D'une compétition de natation",
+     "De sa vision de la musique et de la création artistique"
+    ],
+    "answerIndex": 3,
+    "explanationZh": "帖子说他谈自己对音乐的看法，以及他如何看待艺术创作的演变。",
+    "explanationEn": "The post says he talks about his vision of music and how he sees the evolution of artistic creation."
+   },
+   "explain": {
+    "styleZh": "新闻导语式的一句话：介绍人物，说明他谈论的两个方面，再用 alors que 补充背景。",
+    "styleEn": "A one-sentence news lead: it introduces the person, gives the two things he talks about, then adds context with alors que.",
+    "sentences": [
+     {
+      "fr": "Peter Gabriel, le mythique chanteur du groupe Genesis raconte sa vision de la musique mais aussi comment il envisage l’évolution de la création artistique, alors que l’IA occupe de plus en plus de place.",
+      "zh": "Genesis乐队的传奇歌手彼得·加布里埃尔讲述了他对音乐的看法，以及在人工智能占据越来越多空间的情况下，他如何看待艺术创作的演变。",
+      "en": "Peter Gabriel, the legendary singer of the band Genesis, talks about his vision of music and also how he sees the evolution of artistic creation, as AI takes up more and more space.",
+      "structureZh": "主语是 Peter Gabriel，逗号后的 le mythique chanteur du groupe Genesis 是同位语。谓语 raconte 是现在时，宾语有两个：sa vision de la musique，以及由 mais aussi 引出的间接疑问句 comment il envisage...。句末 alors que l’IA occupe... 是背景状语从句，alors que 在这里表示“而此时，在……的背景下”。",
+      "structureEn": "The subject is Peter Gabriel; le mythique chanteur du groupe Genesis after the comma is an apposition. The verb raconte is in the present and has two objects: sa vision de la musique, and the indirect question comment il envisage..., introduced by mais aussi. The final clause alors que l’IA occupe... gives the background; here alors que means while, in a context where.",
+      "points": [
+       {
+        "fr": "mais aussi",
+        "zh": "而且也，同时也",
+        "en": "but also"
+       },
+       {
+        "fr": "envisager",
+        "zh": "考虑，设想，看待（未来）",
+        "en": "to envisage, to contemplate"
+       },
+       {
+        "fr": "alors que + indicatif",
+        "zh": "而，在……的时候（表示背景或对比）",
+        "en": "while, whereas (background or contrast)"
+       },
+       {
+        "fr": "de plus en plus de + nom",
+        "zh": "越来越多的……",
+        "en": "more and more"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
