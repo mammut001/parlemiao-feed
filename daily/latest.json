@@ -1,714 +1,100 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T12:45:43Z",
+  "generatedAt": "2026-12-31T12:45:34Z",
   "items": [
     {
-      "postId": "2137926736071332309",
-      "url": "https://x.com/CitImmCanFR/status/2137926736071332309",
-      "author": "CitImmCanFR",
-      "postedAt": "2026-12-29T15:00:29Z",
-      "excerpt": "Ne payez pas plus que nécessaire pour votre demande d’immigration. Vous pouvez consulter directement sur le site Web d’IRCC les renseignements officiels sur les frais de demande et les modes de paiement. Vous n’avez pas besoin d’engager un représentant. Vous ne savez pas par où commencer? Répondez à quelques questions pour obtenir les instructions de paiement dont vous avez besoin.",
-      "level": "B1",
-      "topic": "immigration",
-      "summaryZh": "加拿大移民局提醒申请人，可直接在其官网查询申请费用和付款方式，不必聘请代理。",
-      "summaryEn": "Canada's immigration department says applicants can find official fees and payment methods on its website without hiring a representative.",
-      "vocab": [
-        {
-          "fr": "une demande d’immigration",
-          "zh": "移民申请",
-          "en": "immigration application"
-        },
-        {
-          "fr": "les frais",
-          "zh": "费用",
-          "en": "fees"
-        },
-        {
-          "fr": "engager un représentant",
-          "zh": "聘请代理",
-          "en": "to hire a representative"
-        }
-      ],
-      "question": {
-        "prompt": "Où peut-on trouver les renseignements officiels sur les frais ?",
-        "choices": [
-          "Dans les journaux",
-          "Uniquement auprès d’un représentant",
-          "Sur le site Web d’IRCC",
-          "Dans un message sur les réseaux sociaux"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "原文说可以直接在 IRCC 网站查询有关申请费用和付款方式的官方信息。",
-        "explanationEn": "The post says official information on fees and payment methods is directly available on the IRCC website."
-      },
-      "explain": {
-        "styleZh": "公共服务提示：先提出建议，再说明可用途径，最后指导读者如何操作。",
-        "styleEn": "Public-service advice: it opens with a recommendation, explains the available route, and ends by guiding the reader.",
-        "sentences": [
-          {
-            "fr": "Ne payez pas plus que nécessaire pour votre demande d’immigration.",
-            "zh": "不要为您的移民申请支付超过必要金额的费用。",
-            "en": "Don't pay more than necessary for your immigration application.",
-            "structureZh": "这是否定命令式 Ne payez pas，主语 vous 被省略，用来直接提醒或建议读者。plus que nécessaire 是比较结构，省略了 ce qui est；pour votre demande 说明付款的用途。",
-            "structureEn": "A negative imperative, Ne payez pas, gives direct advice; the subject vous is omitted. plus que nécessaire is a condensed comparison, and pour votre demande states what the payment is for.",
-            "points": [
-              {
-                "fr": "ne payez pas (impératif négatif)",
-                "zh": "否定命令式：ne … pas 包住变位动词",
-                "en": "negative imperative: ne and pas surround the conjugated verb"
-              },
-              {
-                "fr": "plus que nécessaire",
-                "zh": "超过必要的程度",
-                "en": "more than necessary"
-              }
-            ]
-          },
-          {
-            "fr": "Vous pouvez consulter directement sur le site Web d’IRCC les renseignements officiels sur les frais de demande et les modes de paiement.",
-            "zh": "您可以直接在 IRCC 网站上查阅有关申请费用和付款方式的官方信息。",
-            "en": "You can check the official information on application fees and payment methods directly on the IRCC website.",
-            "structureZh": "主干是 Vous pouvez consulter les renseignements。pouvoir 用直陈式现在时，说明目前具备的可能性；地点状语 sur le site Web d’IRCC 插在动词和较长的宾语之间。宾语后的 sur 表示“关于”。d’IRCC 是 de 的省音。",
-            "structureEn": "The core is Vous pouvez consulter les renseignements. The present tense of pouvoir describes a current possibility. The location sur le site Web d’IRCC comes before the long object; the second sur means 'about'. d’IRCC is an elision of de.",
-            "points": [
-              {
-                "fr": "consulter qch",
-                "zh": "查阅，查询某物；也可指咨询某人",
-                "en": "to consult or look up something; also to consult a person"
-              },
-              {
-                "fr": "les renseignements",
-                "zh": "信息，资料；加拿大法语中常用，相当于 informations",
-                "en": "information; common in Canadian French, equivalent to informations"
-              },
-              {
-                "fr": "un mode de paiement",
-                "zh": "付款方式；mode 在这里不是“时尚”",
-                "en": "method of payment; mode does not mean fashion here"
-              }
-            ]
-          },
-          {
-            "fr": "Vous n’avez pas besoin d’engager un représentant.",
-            "zh": "您不需要聘请代理。",
-            "en": "You do not need to hire a representative.",
-            "structureZh": "主干是 vous n’avez pas besoin，现在时陈述一般情况。ne … pas 中间是 avoir，并对接 n’，因为 avez 以元音开头。avoir besoin 后接 de + 不定式。",
-            "structureEn": "The subject Vous and verb avez describe a general rule in the present tense. ne becomes n’ before the vowel of avez. avoir besoin takes de followed by an infinitive.",
-            "points": [
-              {
-                "fr": "avoir besoin de + inf.",
-                "zh": "需要做某事",
-                "en": "to need to do something"
-              },
-              {
-                "fr": "engager qn",
-                "zh": "雇用，聘请某人",
-                "en": "to hire someone"
-              }
-            ]
-          },
-          {
-            "fr": "Vous ne savez pas par où commencer?",
-            "zh": "您不知道从何开始吗？",
-            "en": "Don't you know where to start?",
-            "structureZh": "形式上是直陈式现在时的陈述句，依靠末尾问号和语调构成疑问，没有倒装。par où commencer 是间接疑问，用不定式表示该怎么做。",
-            "structureEn": "This is a present-tense statement turned into a question only by intonation and the question mark, without inversion. par où commencer is an indirect question with an infinitive.",
-            "points": [
-              {
-                "fr": "par où commencer",
-                "zh": "从哪里开始",
-                "en": "where to start"
-              }
-            ]
-          },
-          {
-            "fr": "Répondez à quelques questions pour obtenir les instructions de paiement dont vous avez besoin.",
-            "zh": "请回答几个问题，以获取您所需的付款说明。",
-            "en": "Answer a few questions to get the payment instructions you need.",
-            "structureZh": "主句是肯定命令式 Répondez，邀请读者采取行动。pour obtenir 表示目的。dont vous avez besoin 是关系从句，修饰 les instructions；dont 代替 de + 先行词，因为 avoir besoin 要求接 de。",
-            "structureEn": "The main clause uses the imperative Répondez to invite action. pour obtenir expresses purpose. dont vous avez besoin is a relative clause modifying instructions; dont stands for de + the antecedent because avoir besoin requires de.",
-            "points": [
-              {
-                "fr": "répondre à qch",
-                "zh": "回答，回复某事",
-                "en": "to answer something"
-              },
-              {
-                "fr": "dont",
-                "zh": "关系代词，代替 de + 先行词",
-                "en": "relative pronoun replacing de + antecedent"
-              },
-              {
-                "fr": "obtenir qch",
-                "zh": "获得某物",
-                "en": "to obtain something"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2137930391587569715",
-      "url": "https://x.com/StatCan_fra/status/2137930391587569715",
-      "author": "StatCan_fra",
-      "postedAt": "2026-12-29T15:15:00Z",
-      "excerpt": "Les premiers résultats du Recensement de la population de 2026 seront publiés le 10 février 2027. Préparez-vous à découvrir un portrait statistique actualisé des communautés partout au Canada!",
-      "level": "A2",
-      "topic": "actualité",
-      "summaryZh": "加拿大2026年人口普查的首批结果将于2027年2月10日公布。",
-      "summaryEn": "The first results of Canada's 2026 Census of Population will be published on 10 February 2027.",
-      "vocab": [
-        {
-          "fr": "le recensement",
-          "zh": "人口普查",
-          "en": "census"
-        },
-        {
-          "fr": "publier",
-          "zh": "公布，发布",
-          "en": "to publish"
-        },
-        {
-          "fr": "actualisé",
-          "zh": "更新的",
-          "en": "updated"
-        }
-      ],
-      "question": {
-        "prompt": "Quand les premiers résultats du Recensement de 2026 seront-ils publiés ?",
-        "choices": [
-          "Le 1er janvier 2027",
-          "Le 10 février 2026",
-          "Le 30 décembre 2026",
-          "Le 10 février 2027"
-        ],
-        "answerIndex": 3,
-        "explanationZh": "原文明确说首批结果将于2027年2月10日公布。",
-        "explanationEn": "The first sentence says the initial results will be published on 10 February 2027."
-      },
-      "explain": {
-        "styleZh": "官方公告：公布发布时间，邀请公众关注，并指向完整日程。",
-        "styleEn": "Official announcement giving a release date, inviting the public to follow it, and pointing to the full schedule.",
-        "sentences": [
-          {
-            "fr": "Les premiers résultats du Recensement de la population de 2026 seront publiés le 10 février 2027.",
-            "zh": "2026年人口普查的首批结果将于2027年2月10日公布。",
-            "en": "The first results of the 2026 Census of Population will be published on 10 February 2027.",
-            "structureZh": "主语是 Les premiers résultats，后面两个 de 结构分别说明是人口普查以及2026年。seront publiés 是被动语态的简单将来时，因为发布时间在未来；重点是结果本身，所以没有指出发布者。",
-            "structureEn": "The subject is Les premiers résultats, expanded by two phrases with de. seront publiés is the passive futur simple because the release lies ahead; the passive keeps the focus on the results rather than on who publishes them.",
-            "points": [
-              {
-                "fr": "le recensement",
-                "zh": "人口普查，统计人口",
-                "en": "census"
-              },
-              {
-                "fr": "seront publiés : être + participe passé",
-                "zh": "被动语态；过去分词与主语性数配合",
-                "en": "passive voice; the past participle agrees with the subject"
-              }
-            ]
-          },
-          {
-            "fr": "Préparez-vous à découvrir un portrait statistique actualisé des communautés partout au Canada!",
-            "zh": "请做好准备，了解加拿大各地社区的最新统计概况！",
-            "en": "Get ready to discover an up-to-date statistical portrait of communities across Canada!",
-            "structureZh": "这是代词式动词 se préparer 的肯定命令式，动词和代词之间用连字符连接。à découvrir 引出准备去做的事，句末感叹号表达邀请和热情。",
-            "structureEn": "An affirmative imperative of the reflexive verb se préparer: the pronoun follows the verb and is joined by a hyphen. à découvrir introduces what readers should prepare for, and the exclamation mark adds enthusiasm.",
-            "points": [
-              {
-                "fr": "se préparer à + inf.",
-                "zh": "准备做某事",
-                "en": "to get ready to do something"
-              },
-              {
-                "fr": "un portrait statistique",
-                "zh": "统计概况；portrait 这里不是人物肖像",
-                "en": "statistical portrait; a figurative use of portrait"
-              },
-              {
-                "fr": "actualisé",
-                "zh": "已更新的；不是“真实的”或“现在的”",
-                "en": "updated; not to be confused with 'actual' in the sense of real"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2137917847259283495",
-      "url": "https://x.com/Sciences_Avenir/status/2137917847259283495",
-      "author": "Sciences_Avenir",
-      "postedAt": "2026-12-29T14:25:10Z",
-      "excerpt": "Les rendez-vous de 2027 Pour protéger les dauphins de captures accidentelles, le golfe de Gascogne, \"de la pointe du Finistère jusqu'à la côte basque\", sera fermé à la pêche pendant 4 semaines, entre janvier et février.",
-      "level": "B1",
-      "topic": "actualité",
-      "summaryZh": "为保护海豚免遭意外捕获，比斯开湾将在1月至2月期间禁渔4周。",
-      "summaryEn": "The Bay of Biscay will be closed to fishing for 4 weeks between January and February to protect dolphins from accidental capture.",
-      "vocab": [
-        {
-          "fr": "le dauphin",
-          "zh": "海豚",
-          "en": "dolphin"
-        },
-        {
-          "fr": "accidentel",
-          "zh": "意外的",
-          "en": "accidental"
-        },
-        {
-          "fr": "la pêche",
-          "zh": "捕鱼，渔业",
-          "en": "fishing"
-        }
-      ],
-      "question": {
-        "prompt": "Pourquoi le golfe de Gascogne sera-t-il fermé à la pêche ?",
-        "choices": [
-          "Pour protéger les dauphins",
-          "Pour permettre aux touristes de nager",
-          "Pour célébrer une fête",
-          "Pour nettoyer les plages"
-        ],
-        "answerIndex": 0,
-        "explanationZh": "句首的目的状语说明，禁渔是为了保护海豚，避免它们被意外捕获。",
-        "explanationEn": "The opening purpose phrase says the closure is meant to protect dolphins from accidental capture."
-      },
-      "explain": {
-        "styleZh": "新闻式预告：一个小标题后接一句完整的说明，交代目的、地点、措施和时长。",
-        "styleEn": "A short preview: a heading followed by one sentence giving the purpose, place, measure and duration.",
-        "sentences": [
-          {
-            "fr": "Les rendez-vous de 2027",
-            "zh": "2027年值得关注的事件",
-            "en": "Dates to watch in 2027",
-            "structureZh": "这是没有动词的名词性标题，省略了 Voici 之类的引介成分。rendez-vous 在这里指预定或值得关注的事件，不只是两人之间的约会。",
-            "structureEn": "A noun-only heading with no verb, standing for something like Voici les rendez-vous. Here rendez-vous means events to look out for, rather than an appointment between two people.",
-            "points": [
-              {
-                "fr": "un rendez-vous",
-                "zh": "约会；在媒体中也可指重要日程或活动",
-                "en": "appointment; in the media, a scheduled event to watch"
-              }
-            ]
-          },
-          {
-            "fr": "Pour protéger les dauphins de captures accidentelles, le golfe de Gascogne, \"de la pointe du Finistère jusqu'à la côte basque\", sera fermé à la pêche pendant 4 semaines, entre janvier et février.",
-            "zh": "为了保护海豚免遭意外捕获，比斯开湾“从菲尼斯泰尔角到巴斯克海岸”将在1月至2月期间禁渔4周。",
-            "en": "To protect dolphins from accidental capture, the Bay of Biscay, \"from the tip of Finistère to the Basque coast\", will be closed to fishing for 4 weeks, between January and February.",
-            "structureZh": "句首 Pour protéger 表示目的。主干是 le golfe sera fermé，被动语态的简单将来时，表示将来实施的措施。两个逗号之间的引语补充说明地理范围。pendant 表示持续时长，entre … et … 限定时间区间。",
-            "structureEn": "The opening Pour protéger gives the purpose. The core le golfe sera fermé is a passive futur simple describing a future measure. The quotation between commas specifies the area. pendant gives the duration, while entre … et … gives the time window.",
-            "points": [
-              {
-                "fr": "protéger qn de qch",
-                "zh": "保护某人（或动物）免受某事伤害",
-                "en": "to protect someone or something from something"
-              },
-              {
-                "fr": "de … jusqu’à …",
-                "zh": "从……一直到……",
-                "en": "from ... all the way to ..."
-              },
-              {
-                "fr": "fermé à qch",
-                "zh": "不对某项活动开放",
-                "en": "closed to a given activity"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2137549236036075916",
-      "url": "https://x.com/OIFrancophonie/status/2137549236036075916",
-      "author": "OIFrancophonie",
-      "postedAt": "2026-12-28T14:00:26Z",
-      "excerpt": "De nouvelles perspectives professionnelles pour les jeunes et les femmes. En 2026, l’OIF et la Banque africaine de développement ont scellé un partenariat stratégique en faveur des compétences numériques, de l’emploi et de l’entrepreneuriat.",
-      "level": "B1",
-      "topic": "travail",
-      "summaryZh": "2026年，法语国家国际组织与非洲开发银行建立战略合作伙伴关系，支持年轻人及女性的数字技能、就业和创业。",
-      "summaryEn": "In 2026, the OIF and the African Development Bank formed a strategic partnership for digital skills, employment and entrepreneurship, benefiting young people and women.",
-      "vocab": [
-        {
-          "fr": "les perspectives professionnelles",
-          "zh": "职业前景",
-          "en": "career prospects"
-        },
-        {
-          "fr": "sceller un partenariat",
-          "zh": "缔结合作伙伴关系",
-          "en": "to seal a partnership"
-        },
-        {
-          "fr": "l’entrepreneuriat",
-          "zh": "创业",
-          "en": "entrepreneurship"
-        }
-      ],
-      "question": {
-        "prompt": "Avec qui l’OIF a-t-elle scellé un partenariat en 2026 ?",
-        "choices": [
-          "L’UNESCO",
-          "Le CNES",
-          "Statistique Canada",
-          "La Banque africaine de développement"
-        ],
-        "answerIndex": 3,
-        "explanationZh": "原文说2026年 OIF 与非洲开发银行缔结了战略合作伙伴关系。",
-        "explanationEn": "The post says the OIF sealed a strategic partnership with the African Development Bank in 2026."
-      },
-      "explain": {
-        "styleZh": "回顾性公告：先用名词短语概括受益对象，再用一句话说明合作双方和合作领域。",
-        "styleEn": "A retrospective announcement: a noun phrase names the beneficiaries, then one sentence gives the partners and the areas of cooperation.",
-        "sentences": [
-          {
-            "fr": "De nouvelles perspectives professionnelles pour les jeunes et les femmes.",
-            "zh": "为年轻人和女性带来新的职业前景。",
-            "en": "New career prospects for young people and women.",
-            "structureZh": "这是一个没有动词的标题式省略句，概括下一句的内容。pour les jeunes et les femmes 指明受益者。形容词 plural 放在名词前时，通常用 de 而不是 des，所以是 De nouvelles perspectives。",
-            "structureEn": "A headline-like fragment without a verb, summarizing the next sentence. pour les jeunes et les femmes names the beneficiaries. The plural indefinite article des normally becomes de when an adjective precedes the noun, giving De nouvelles perspectives.",
-            "points": [
-              {
-                "fr": "de nouvelles + nom pluriel",
-                "zh": "形容词前置的复数名词前，des 通常变为 de",
-                "en": "before an adjective and a plural noun, des usually becomes de"
-              },
-              {
-                "fr": "les perspectives professionnelles",
-                "zh": "职业前景，职业发展机会",
-                "en": "career prospects"
-              }
-            ]
-          },
-          {
-            "fr": "En 2026, l’OIF et la Banque africaine de développement ont scellé un partenariat stratégique en faveur des compétences numériques, de l’emploi et de l’entrepreneuriat.",
-            "zh": "2026年，法语国家国际组织（OIF）与非洲开发银行缔结了战略合作伙伴关系，以促进数字技能、就业和创业。",
-            "en": "In 2026, the OIF and the African Development Bank sealed a strategic partnership to promote digital skills, employment and entrepreneurship.",
-            "structureZh": "En 2026 是时间状语。主语由两个机构用 et 连接，是复数，所以复合过去时用 ont scellé，陈述过去已经完成的事实。en faveur de 说明合作支持的三个领域；des 是 de + les 的缩合，l’emploi 和 l’entrepreneuriat 中的 le 发生省音。",
-            "structureEn": "En 2026 sets the time. The two institutions joined by et form a plural subject, so the passé composé is ont scellé, reporting a completed past event. en faveur de introduces three goals; des contracts de + les, and le is elided before emploi and entrepreneuriat.",
-            "points": [
-              {
-                "fr": "sceller un partenariat",
-                "zh": "正式缔结合作关系",
-                "en": "to seal a partnership"
-              },
-              {
-                "fr": "en faveur de + nom",
-                "zh": "为了支持……，有利于……",
-                "en": "in favour of; in support of"
-              },
-              {
-                "fr": "les compétences numériques",
-                "zh": "数字技能",
-                "en": "digital skills"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2138011620458832229",
-      "url": "https://x.com/CNES/status/2138011620458832229",
-      "author": "CNES",
-      "postedAt": "2026-12-29T20:37:47Z",
-      "excerpt": "Existe-t-il d’autres mondes habitables ? Avec ses 26 caméras, le télescope spatial PLATO partira en 2027 à la recherche d’exoplanètes semblables à la Terre. Une nouvelle étape dans notre exploration de l’Univers, à découvrir dans @FR_Conversation.",
-      "level": "B1",
-      "topic": "actualité",
-      "summaryZh": "装有26台相机的PLATO空间望远镜将于2027年出发，寻找类似地球的系外行星。",
-      "summaryEn": "The PLATO space telescope, equipped with 26 cameras, will set off in 2027 to search for Earth-like exoplanets.",
-      "vocab": [
-        {
-          "fr": "habitable",
-          "zh": "宜居的",
-          "en": "habitable"
-        },
-        {
-          "fr": "le télescope spatial",
-          "zh": "空间望远镜",
-          "en": "space telescope"
-        },
-        {
-          "fr": "une exoplanète",
-          "zh": "系外行星",
-          "en": "exoplanet"
-        }
-      ],
-      "question": {
-        "prompt": "Que va chercher le télescope PLATO ?",
-        "choices": [
-          "Des traces d’anciens volcans sur la Lune",
-          "Des satellites perdus",
-          "Des exoplanètes semblables à la Terre",
-          "De nouvelles étoiles à proximité du Soleil"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "原文说 PLATO 将去寻找类似地球的系外行星。",
-        "explanationEn": "The post says PLATO will search for exoplanets similar to Earth."
-      },
-      "explain": {
-        "styleZh": "科普短讯：以设问开头，接着介绍任务，最后评价其意义并引导读者查看相关内容。",
-        "styleEn": "A short science post: a question opens it, the mission is then described, and the ending points to further content.",
-        "sentences": [
-          {
-            "fr": "Existe-t-il d’autres mondes habitables ?",
-            "zh": "还存在其他宜居世界吗？",
-            "en": "Do other habitable worlds exist?",
-            "structureZh": "这是倒装疑问句，现在时用来提出一个普遍性问题。il 是无人称主语，真正谈论的存在物是 d’autres mondes habitables。-t- 只是为了避免两个元音相连而加入的谐音字母。",
-            "structureEn": "An inverted question in the present tense asks a general question. il is an impersonal subject; d’autres mondes habitables names what may exist. The -t- is inserted only to make the pronunciation between Existe and il easier.",
-            "points": [
-              {
-                "fr": "exister",
-                "zh": "存在",
-                "en": "to exist"
-              },
-              {
-                "fr": "d’autres + nom pluriel",
-                "zh": "其他的……；autres 前用 d’ 而不用 des",
-                "en": "other ...; autres takes d’ rather than des"
-              }
-            ]
-          },
-          {
-            "fr": "Avec ses 26 caméras, le télescope spatial PLATO partira en 2027 à la recherche d’exoplanètes semblables à la Terre.",
-            "zh": "PLATO空间望远镜将携带其26台相机，于2027年出发寻找类似地球的系外行星。",
-            "en": "With its 26 cameras, the PLATO space telescope will set off in 2027 in search of exoplanets similar to Earth.",
-            "structureZh": "主干是 le télescope spatial PLATO partira。简单将来时表示计划中的未来事件。Avec ses 26 caméras 说明设备，ses 指望远镜。à la recherche de 表示出发的目的；semblables 与阴性复数 exoplanètes 配合。",
-            "structureEn": "The core is le télescope spatial PLATO partira, in the futur simple for a planned event. Avec ses 26 caméras describes its equipment, and ses refers to the telescope. à la recherche de expresses purpose; semblables agrees with the plural exoplanètes.",
-            "points": [
-              {
-                "fr": "partir à la recherche de qch",
-                "zh": "出发寻找某物",
-                "en": "to set off in search of something"
-              },
-              {
-                "fr": "semblable à qch",
-                "zh": "与某物相似的",
-                "en": "similar to something"
-              }
-            ]
-          },
-          {
-            "fr": "Une nouvelle étape dans notre exploration de l’Univers, à découvrir dans @FR_Conversation.",
-            "zh": "这是我们探索宇宙的新阶段，可在 @FR_Conversation 中了解。",
-            "en": "A new step in our exploration of the Universe, to discover on @FR_Conversation.",
-            "structureZh": "这是省略了 C’est 的名词句，评价前面介绍的任务。逗号后的 à découvrir 修饰这一内容，意思是“可以在……了解”，相当于邀请读者查看。",
-            "structureEn": "A verbless phrase, with an implied C’est, commenting on the mission. The part after the comma, à découvrir, invites readers to find out more.",
-            "points": [
-              {
-                "fr": "une nouvelle étape",
-                "zh": "新阶段",
-                "en": "a new step"
-              },
-              {
-                "fr": "à découvrir (à + infinitif)",
-                "zh": "放在名词后，表示“可以做”或“需要做”",
-                "en": "after a noun, indicates something that can or should be done"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2137642297793884607",
-      "url": "https://x.com/LeTemps/status/2137642297793884607",
+      "postId": "2138612876340514910",
+      "url": "https://x.com/LeTemps/status/2138612876340514910",
       "author": "LeTemps",
-      "postedAt": "2026-12-28T20:10:13Z",
-      "excerpt": "Une jeune chercheuse de Harvard vient d’être récompensée par la revue «Science». Elle consacre ses recherches à une famille de plantes étonnantes, les cycadales.",
-      "level": "B1",
-      "topic": "actualité",
-      "summaryZh": "哈佛大学一位年轻研究人员因研究苏铁科植物而获得《科学》杂志的奖励。",
-      "summaryEn": "A young Harvard researcher has been honoured by the journal Science; she studies a family of plants called cycads.",
-      "vocab": [
-        {
-          "fr": "une chercheuse",
-          "zh": "女研究人员",
-          "en": "female researcher"
-        },
-        {
-          "fr": "récompenser",
-          "zh": "奖励，表彰",
-          "en": "to reward or honour"
-        },
-        {
-          "fr": "consacrer qch à qch",
-          "zh": "把……用于……",
-          "en": "to devote something to something"
-        }
-      ],
-      "question": {
-        "prompt": "Qui a récompensé la jeune chercheuse de Harvard ?",
-        "choices": [
-          "Le CNES",
-          "La revue Science",
-          "Le journal Le Temps",
-          "L’Université de Genève"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "第一句说她刚刚获得了《科学》（Science）杂志的奖励。",
-        "explanationEn": "The first sentence says she has just been honoured by the journal Science."
-      },
-      "explain": {
-        "styleZh": "新闻导语：第一句交代人物和获奖消息，第二句介绍研究对象。",
-        "styleEn": "News lead: the first sentence introduces the person and the award, and the second describes her research.",
-        "sentences": [
-          {
-            "fr": "Une jeune chercheuse de Harvard vient d’être récompensée par la revue «Science».",
-            "zh": "哈佛大学一位年轻女研究人员刚刚获得了《科学》杂志的奖励。",
-            "en": "A young researcher from Harvard has just been honoured by the journal Science.",
-            "structureZh": "主干是 Une jeune chercheuse vient d’être récompensée。venir de + 不定式是最近过去时，表示刚刚发生。être récompensée 是被动语态，par 引出施动者；récompensée 与阴性单数主语配合。",
-            "structureEn": "The core is Une jeune chercheuse vient d’être récompensée. venir de + infinitive is the passé récent, marking a very recent event. être récompensée is passive, agrees with the feminine singular subject, and par names the agent.",
-            "points": [
-              {
-                "fr": "vient de + infinitif (venir de)",
-                "zh": "刚刚做完某事",
-                "en": "to have just done something"
-              },
-              {
-                "fr": "récompenser qn",
-                "zh": "奖励或表彰某人",
-                "en": "to reward or honour someone"
-              },
-              {
-                "fr": "une revue",
-                "zh": "期刊，杂志",
-                "en": "journal or magazine"
-              }
-            ]
-          },
-          {
-            "fr": "Elle consacre ses recherches à une famille de plantes étonnantes, les cycadales.",
-            "zh": "她致力于研究一个令人惊叹的植物类群——苏铁植物。",
-            "en": "She devotes her research to a surprising family of plants, the cycads.",
-            "structureZh": "Elle 指上一句的女研究人员。主干是 Elle consacre ses recherches，直陈式现在时描述她目前持续进行的研究。逗号后的 les cycadales 是同位语，点明这类植物的名称。",
-            "structureEn": "Elle refers to the researcher in the previous sentence. The core Elle consacre ses recherches uses the present tense for her ongoing work. After the comma, les cycadales is an apposition naming the group of plants.",
-            "points": [
-              {
-                "fr": "consacrer qch à qch",
-                "zh": "把时间、精力或研究用于某事",
-                "en": "to devote something to something"
-              },
-              {
-                "fr": "étonnant",
-                "zh": "令人惊讶的，奇妙的",
-                "en": "surprising, astonishing"
-              },
-              {
-                "fr": "les cycadales",
-                "zh": "苏铁目植物",
-                "en": "cycads"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2138183315072962569",
-      "url": "https://x.com/ONUinfo/status/2138183315072962569",
-      "author": "ONUinfo",
-      "postedAt": "2026-12-30T08:00:02Z",
-      "excerpt": "Produits forestiers : le commerce mondial se stabilise, les équilibres régionaux évoluent @FAOenFrancais Record pour le papier et le carton en 2025 L'Afrique produit les 2/3 du charbon de bois mondial",
+      "postedAt": "2026-12-31T12:26:57Z",
+      "excerpt": "A quelques mois de souffler ses 100 bougies, le deuxième transformateur laitier du pays joue sa survie. L’entreprise fribourgeoise, plombée par des années de sous-investissement, doit se réinventer au prix d’une restructuration...",
       "level": "B2",
-      "topic": "actualité",
-      "summaryZh": "联合国新闻报道，全球林产品贸易趋于稳定，各地区格局有所变化；非洲生产了全球三分之二的木炭。",
-      "summaryEn": "UN News reports that global trade in forest products is stabilizing while regional balances shift; Africa produces two-thirds of the world's charcoal.",
+      "topic": "travail",
+      "summaryZh": "瑞士弗里堡的一家乳品加工企业即将迎来百年，因长期投资不足而面临生存危机，必须重组。",
+      "summaryEn": "A dairy processor in Fribourg, Switzerland, nearing its centenary is fighting for survival after years of underinvestment and must restructure.",
       "vocab": [
         {
-          "fr": "les produits forestiers",
-          "zh": "林产品",
-          "en": "forest products"
+          "fr": "un transformateur laitier",
+          "zh": "乳制品加工企业",
+          "en": "dairy processor"
         },
         {
-          "fr": "se stabiliser",
-          "zh": "趋于稳定",
-          "en": "to stabilize"
+          "fr": "jouer sa survie",
+          "zh": "事关自身存亡",
+          "en": "to be fighting for one's survival"
         },
         {
-          "fr": "le charbon de bois",
-          "zh": "木炭",
-          "en": "charcoal"
+          "fr": "le sous-investissement",
+          "zh": "投资不足",
+          "en": "underinvestment"
+        },
+        {
+          "fr": "une restructuration",
+          "zh": "重组",
+          "en": "restructuring"
         }
       ],
       "question": {
-        "prompt": "Quelle part du charbon de bois mondial l’Afrique produit-elle ?",
+        "prompt": "Pourquoi l’entreprise doit-elle se réinventer ?",
         "choices": [
-          "Un quart",
-          "Un tiers",
-          "La moitié",
-          "Les deux tiers"
+          "Elle veut abandonner entièrement le lait.",
+          "Elle a ouvert une nouvelle usine.",
+          "Elle vient de fêter ses 100 ans.",
+          "Elle a souffert d’années de sous-investissement."
         ],
         "answerIndex": 3,
-        "explanationZh": "最后一句说，非洲生产了全球三分之二的木炭。",
-        "explanationEn": "The last sentence says Africa produces two-thirds of the world's charcoal."
+        "explanationZh": "第二句说明企业深受多年投资不足的拖累，因此必须以重组为代价重塑自身。",
+        "explanationEn": "The second sentence says years of underinvestment have weighed on the company, which must now reinvent itself through restructuring."
       },
       "explain": {
-        "styleZh": "数据快讯：冒号引出主题，随后用并列短句和省略句列出几个关键数据。",
-        "styleEn": "Data brief: a colon introduces the topic, followed by short parallel statements and an elliptical phrase presenting key figures.",
+        "styleZh": "新闻导语：先点出企业面临的危机，再说明原因和转型方式；文末省略号表示内容延续到原文。",
+        "styleEn": "News lead: it introduces the company's crisis, then gives the cause and the planned change; the final ellipsis indicates that the text continues.",
         "sentences": [
           {
-            "fr": "Produits forestiers : le commerce mondial se stabilise, les équilibres régionaux évoluent @FAOenFrancais",
-            "zh": "林产品：全球贸易趋于稳定，各地区间的格局正在变化 @FAOenFrancais",
-            "en": "Forest products: global trade is stabilizing and regional balances are shifting @FAOenFrancais",
-            "structureZh": "冒号前的 Produits forestiers 是主题标签。冒号后两个分句用逗号并列：前者说贸易趋于稳定，后者说地区格局仍在变化，形成对照。两个动词都用直陈式现在时描述当前趋势。",
-            "structureEn": "Produits forestiers before the colon is a topic label. The two clauses after it are joined by a comma, contrasting stabilizing trade with continuing regional change. Both verbs are in the present tense to describe current trends.",
+            "fr": "A quelques mois de souffler ses 100 bougies, le deuxième transformateur laitier du pays joue sa survie.",
+            "zh": "再过几个月就满一百年的这家全国第二大乳品加工企业，正面临生死存亡。",
+            "en": "Just a few months before its 100th birthday, the country's second-largest dairy processor is fighting for its survival.",
+            "structureZh": "主干是 le deuxième transformateur laitier joue sa survie。开头的 A quelques mois de + 不定式是时间状语；原文 A 没有写重音符号，标准写法为 À。直陈式现在时 joue 描述当前处境，souffler ses 100 bougies 字面是“吹灭100根蜡烛”。",
+            "structureEn": "The core is le deuxième transformateur laitier joue sa survie. The opening A quelques mois de + infinitive gives the timing; standard spelling writes the preposition À with an accent. The present tense describes the current situation. souffler ses 100 bougies literally means blowing out 100 candles.",
             "points": [
               {
-                "fr": "se stabiliser",
-                "zh": "稳定下来，趋于稳定",
-                "en": "to stabilize"
+                "fr": "souffler ses bougies",
+                "zh": "吹蜡烛，意为过生日",
+                "en": "to blow out one's candles, to celebrate a birthday"
               },
               {
-                "fr": "un équilibre régional",
-                "zh": "地区间的平衡或格局",
-                "en": "regional balance"
+                "fr": "jouer sa survie",
+                "zh": "生死攸关",
+                "en": "to be fighting for survival"
               },
               {
-                "fr": "évoluer",
-                "zh": "演变，发展",
-                "en": "to evolve, to change"
+                "fr": "le pays",
+                "zh": "国家；源账号是瑞士媒体，这里指瑞士",
+                "en": "the country; given the Swiss source, Switzerland"
               }
             ]
           },
           {
-            "fr": "Record pour le papier et le carton en 2025",
-            "zh": "2025年纸张和纸板创下纪录",
-            "en": "Record for paper and cardboard in 2025",
-            "structureZh": "这是标题式省略句，没有变位动词，省略了类似 On a enregistré un 的成分。Record 是中心名词，pour le papier et le carton 说明涉及的产品，en 2025 说明时间。",
-            "structureEn": "A headline fragment with no conjugated verb; an introduction such as On a enregistré un is omitted. Record is the main noun, pour le papier et le carton names the products, and en 2025 gives the time.",
+            "fr": "L’entreprise fribourgeoise, plombée par des années de sous-investissement, doit se réinventer au prix d’une restructuration...",
+            "zh": "这家弗里堡企业因多年投资不足而负担沉重，必须以重组为代价重塑自己……",
+            "en": "The Fribourg company, weighed down by years of underinvestment, must reinvent itself at the cost of a restructuring...",
+            "structureZh": "主干是 L’entreprise doit se réinventer。两个逗号之间的 plombée par… 是过去分词构成的同位语，与阴性单数 entreprise 配合。直陈式现在时 doit 表示当前的必要性。au prix de 引导付出的代价；L’ 和 d’ 是省音。",
+            "structureEn": "The core is L’entreprise doit se réinventer. Between the commas, plombée par… is a past-participle phrase agreeing with the feminine singular entreprise. The present tense doit expresses a current necessity. au prix de introduces the cost; L’ and d’ are elisions.",
             "points": [
               {
-                "fr": "un record",
-                "zh": "纪录；这里指达到的最高水平",
-                "en": "record; a highest recorded level"
+                "fr": "plombé par qch",
+                "zh": "被某事拖累；plombée 原义与铅有关",
+                "en": "weighed down by something; related to the word for lead"
               },
               {
-                "fr": "le carton",
-                "zh": "纸板；也可指纸箱",
-                "en": "cardboard; also a cardboard box"
-              }
-            ]
-          },
-          {
-            "fr": "L'Afrique produit les 2/3 du charbon de bois mondial",
-            "zh": "非洲生产了全球三分之二的木炭",
-            "en": "Africa produces 2/3 of the world's charcoal",
-            "structureZh": "主语 L'Afrique，谓语 produit（produire 的直陈式现在时），宾语 les 2/3 du charbon de bois mondial。现在时用来陈述统计事实。du 是 de + le 的缩合，表示部分与整体的关系。",
-            "structureEn": "The subject is L'Afrique, the verb produit is the present tense of produire, and the object is les 2/3 du charbon de bois mondial. The present states a statistical fact. du contracts de + le to relate the fraction to the whole.",
-            "points": [
-              {
-                "fr": "les 2/3 du charbon",
-                "zh": "三分之二",
-                "en": "two thirds"
+                "fr": "se réinventer",
+                "zh": "重塑自己，自我革新",
+                "en": "to reinvent oneself"
               },
               {
-                "fr": "produire qch",
-                "zh": "生产某物",
-                "en": "to produce something"
+                "fr": "au prix d’une restructuration",
+                "zh": "以重组为代价",
+                "en": "at the cost of restructuring"
               }
             ]
           }
@@ -716,98 +102,187 @@
       }
     },
     {
-      "postId": "2138207968093225237",
-      "url": "https://x.com/CEA_Officiel/status/2138207968093225237",
-      "author": "CEA_Officiel",
-      "postedAt": "2026-12-30T09:38:00Z",
-      "excerpt": "Et si la cocotte-minute de Mamie nous aidait à comprendre le vieillissement des matériaux ? Découvrez avec Clémentine comment les scientifiques du CEA accélèrent les effets du temps pour anticiper l’évolution des matériaux et garantir leur durabilité.",
+      "postId": "2138592504958103966",
+      "url": "https://x.com/MinistereCC/status/2138592504958103966",
+      "author": "MinistereCC",
+      "postedAt": "2026-12-31T11:06:00Z",
+      "excerpt": "L'exposition « Miroirs octographiques » célèbre les 80 ans de la départementalisation de La Réunion et réunit une vingtaine de photographes pour offrir une traversée de l'histoire de l'île. Jusqu'au 29 août 2027.",
+      "level": "B1",
+      "topic": "culture",
+      "summaryZh": "“Miroirs octographiques”摄影展汇集约二十位摄影师，纪念留尼汪成为法国海外省80周年，展期至2027年8月29日。",
+      "summaryEn": "The photo exhibition « Miroirs octographiques » brings together about twenty photographers to mark 80 years since Réunion became a French department; it runs until 29 August 2027.",
+      "vocab": [
+        {
+          "fr": "une exposition",
+          "zh": "展览",
+          "en": "exhibition"
+        },
+        {
+          "fr": "une vingtaine de",
+          "zh": "大约二十",
+          "en": "about twenty"
+        },
+        {
+          "fr": "une île",
+          "zh": "岛屿",
+          "en": "island"
+        }
+      ],
+      "question": {
+        "prompt": "Combien de photographes participent à l’exposition ?",
+        "choices": [
+          "Exactement 80",
+          "Plus de cent",
+          "Une vingtaine",
+          "Deux"
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文说展览 réunit une vingtaine de photographes，即汇集大约二十位摄影师。80指的是年限。",
+        "explanationEn": "The post says the exhibition brings together about twenty photographers. The number 80 refers to the anniversary."
+      },
+      "explain": {
+        "styleZh": "文化资讯：首句介绍展览主题和内容，第二句用省略主语和动词的短语补充结束日期。",
+        "styleEn": "Cultural announcement: the first sentence introduces the exhibition, and the second gives its end date in an elliptical phrase.",
+        "sentences": [
+          {
+            "fr": "L'exposition « Miroirs octographiques » célèbre les 80 ans de la départementalisation de La Réunion et réunit une vingtaine de photographes pour offrir une traversée de l'histoire de l'île.",
+            "zh": "“Miroirs octographiques”展览纪念留尼汪成为法国海外省份80周年，汇集约二十位摄影师，带观众回顾这座岛屿的历史。",
+            "en": "The exhibition « Miroirs octographiques » celebrates 80 years since La Réunion became a French department and brings together about twenty photographers to offer a journey through the island's history.",
+            "structureZh": "主干是 L'exposition célèbre … et réunit …，由 et 连接的两个动词共用主语 L'exposition，用直陈式现在时介绍正在举办或近期的展览。pour offrir 表示目的。« » 是法语引号，标出展览名称。l' 是 la 或 le 的省音。",
+            "structureEn": "The core is L'exposition célèbre … et réunit …: both verbs share the subject L'exposition and use the present tense to describe a current or upcoming event. pour offrir expresses purpose. French quotation marks « » enclose the exhibition's title, and l' is an elision.",
+            "points": [
+              {
+                "fr": "célèbre les 80 ans de",
+                "zh": "纪念……80周年",
+                "en": "celebrates the 80th anniversary of"
+              },
+              {
+                "fr": "une vingtaine de",
+                "zh": "大约二十个",
+                "en": "about twenty"
+              },
+              {
+                "fr": "une traversée de",
+                "zh": "穿越；此处指回顾一段历史",
+                "en": "a crossing; here, a journey through a period of history"
+              },
+              {
+                "fr": "réunir une vingtaine de photographes",
+                "zh": "汇集约二十位摄影师",
+                "en": "to bring together about twenty photographers"
+              }
+            ]
+          },
+          {
+            "fr": "Jusqu'au 29 août 2027.",
+            "zh": "展期截至2027年8月29日。",
+            "en": "Until 29 August 2027.",
+            "structureZh": "这是公告式省略句，没有单独的主语和变位动词，可理解为展览持续到这一天。au 是 à 和 le 的缩合；Jusqu' 是 jusque 在 au 前的省音。",
+            "structureEn": "An elliptical announcement with no subject or conjugated verb; it means the exhibition remains open until this date. au contracts à and le, and Jusqu' is jusque elided before a vowel.",
+            "points": [
+              {
+                "fr": "jusqu'au + date",
+                "zh": "直到某个日期",
+                "en": "until a given date"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138319483001298993",
+      "url": "https://x.com/Sciences_Avenir/status/2138319483001298993",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-30T17:01:07Z",
+      "excerpt": "Le Royaume-Uni veut interdire les réseaux sociaux aux moins de 16 ans dès mai 2027. Jusqu’à 200 plateformes pourraient être concernées, sauf si elles suppriment leurs fonctionnalités jugées nocives pour les enfants.",
       "level": "B1",
       "topic": "actualité",
-      "summaryZh": "CEA以家里的高压锅为例，介绍科学家如何加速材料老化，以预测材料变化并确保其耐久性。",
-      "summaryEn": "Using a household pressure cooker as an example, the CEA explains how scientists accelerate material ageing to predict changes and ensure durability.",
+      "summaryZh": "英国计划从2027年5月起禁止16岁以下未成年人使用社交媒体，最多200个平台可能受到影响。",
+      "summaryEn": "The UK wants to ban social media for under-16s from May 2027; up to 200 platforms could be affected.",
       "vocab": [
         {
-          "fr": "la cocotte-minute",
-          "zh": "高压锅",
-          "en": "pressure cooker"
+          "fr": "interdire qch à qn",
+          "zh": "禁止某人做某事",
+          "en": "to ban something for someone"
         },
         {
-          "fr": "le vieillissement",
-          "zh": "老化",
-          "en": "ageing"
+          "fr": "les réseaux sociaux",
+          "zh": "社交媒体",
+          "en": "social media"
         },
         {
-          "fr": "l’enceinte de vieillissement",
-          "zh": "老化试验箱",
-          "en": "ageing chamber"
-        },
-        {
-          "fr": "la durabilité",
-          "zh": "耐久性",
-          "en": "durability"
+          "fr": "nocif",
+          "zh": "有害的",
+          "en": "harmful"
         }
       ],
       "question": {
-        "prompt": "Comment les scientifiques accélèrent-ils le vieillissement des matériaux dans la vidéo ?",
+        "prompt": "Dans quel cas les plateformes pourraient-elles éviter d’être concernées ?",
         "choices": [
-          "En congelant toute la cocotte",
-          "En plaçant des morceaux dans une enceinte chauffée et humide",
-          "En la peignant plusieurs fois",
-          "En utilisant la cocotte tous les jours"
+          "Si elles recrutent davantage d’adolescents",
+          "Si elles deviennent payantes",
+          "Si elles suppriment leurs fonctionnalités jugées nocives pour les enfants",
+          "Si elles changent de nom"
         ],
-        "answerIndex": 1,
-        "explanationZh": "视频中，研究者把材料小块放进高温且湿度受控的老化试验箱。",
-        "explanationEn": "In the video, samples are placed in an ageing chamber with high temperature and controlled humidity."
+        "answerIndex": 2,
+        "explanationZh": "原文用 sauf si 引出例外：如果平台删除被认为对儿童有害的功能，就可能不受影响。",
+        "explanationEn": "The post introduces an exception with sauf si: platforms may avoid the measure if they remove features considered harmful to children."
       },
       "explain": {
-        "styleZh": "科普帖子：先用假设性问句引起兴趣，再邀请读者观看解释。",
-        "styleEn": "Science post: a hypothetical question arouses curiosity, followed by an invitation to watch the explanation.",
+        "styleZh": "新闻简讯：先说明英国政府的计划，再用条件式说明可能受影响的范围及例外。",
+        "styleEn": "News brief: the first sentence reports the UK's plan; the second uses the conditional for its possible scope and states an exception.",
         "sentences": [
           {
-            "fr": "Et si la cocotte-minute de Mamie nous aidait à comprendre le vieillissement des matériaux ?",
-            "zh": "要是奶奶的高压锅能帮助我们理解材料的老化呢？",
-            "en": "What if Grandma's pressure cooker could help us understand the ageing of materials?",
-            "structureZh": "Et si + 未完成过去时是一个省略主句的假设句，用来提出设想或引起读者思考。aidait 是 aider 的未完成过去时，不是条件式，因为 si 引导的条件从句不用条件式。nous 是 aider 的直接宾语代词，指“我们”。",
-            "structureEn": "Et si + imparfait introduces a hypothetical idea without a main clause, prompting the reader to think. aidait is the imparfait of aider: a conditional clause with si does not use the conditional. nous is the direct object of aider.",
+            "fr": "Le Royaume-Uni veut interdire les réseaux sociaux aux moins de 16 ans dès mai 2027.",
+            "zh": "英国希望从2027年5月起禁止16岁以下的人使用社交媒体。",
+            "en": "The United Kingdom wants to ban social media for anyone under 16 starting in May 2027.",
+            "structureZh": "主干是 Le Royaume-Uni veut interdire les réseaux sociaux，国家名称在这里指代其政府。vouloir 用直陈式现在时，表示当前意愿，并不代表禁令已经实施。aux 是 à + les 的缩合，引出受禁令约束的人群；dès 强调起始时间。",
+            "structureEn": "The core is Le Royaume-Uni veut interdire les réseaux sociaux; the country stands for its government. The present tense veut describes a current intention, not a ban already in force. aux contracts à and les and introduces the people affected; dès marks the starting point.",
             "points": [
               {
-                "fr": "et si + imparfait (aidait)",
-                "zh": "要是……会怎样？用来提出设想",
-                "en": "what if ...? Used to suggest an idea"
+                "fr": "interdire qch à qn",
+                "zh": "禁止某人使用或做某事",
+                "en": "to forbid something to someone"
               },
               {
-                "fr": "aidait à + infinitif (aider qn)",
-                "zh": "帮助某人做某事",
-                "en": "to help someone do something"
+                "fr": "les moins de 16 ans",
+                "zh": "16岁以下的人",
+                "en": "people under 16"
               },
               {
-                "fr": "le vieillissement",
-                "zh": "老化过程",
-                "en": "ageing"
+                "fr": "les réseaux sociaux",
+                "zh": "社交媒体；在句中是 interdire 的直接宾语",
+                "en": "social media; here the direct object of interdire"
               }
             ]
           },
           {
-            "fr": "Découvrez avec Clémentine comment les scientifiques du CEA accélèrent les effets du temps pour anticiper l’évolution des matériaux et garantir leur durabilité.",
-            "zh": "请和克莱蒙蒂娜一起了解，CEA的科学家如何加速时间的影响，以预测材料的变化并确保其耐久性。",
-            "en": "Discover with Clémentine how CEA scientists speed up the effects of time to anticipate changes in materials and ensure their durability.",
-            "structureZh": "主句 Découvrez 是命令式，这里表示邀请而不是命令。comment 引导间接疑问从句，作 Découvrez 的宾语；从句用直陈式现在时描述科学家通常的做法。pour 同时引出 anticiper 和 garantir 两个不定式，表示目的。leur 指 matériaux。",
-            "structureEn": "The imperative Découvrez is an invitation here. comment introduces an indirect question serving as its object; the present tense describes what the scientists generally do. pour introduces two infinitives of purpose, anticiper and garantir. leur refers to matériaux.",
+            "fr": "Jusqu’à 200 plateformes pourraient être concernées, sauf si elles suppriment leurs fonctionnalités jugées nocives pour les enfants.",
+            "zh": "最多可能有200个平台受到影响，除非它们删除被认为对儿童有害的功能。",
+            "en": "Up to 200 platforms could be affected, unless they remove features considered harmful to children.",
+            "structureZh": "主干是 200 plateformes pourraient être concernées，前面 Jusqu’à 表示上限。条件式现在时 pourraient 表示推测，被动式 être concernées 与阴性复数主语配合。sauf si 引导例外条件从句，elles 指平台；si 后用直陈式现在时，表示可能发生的未来条件。jugées nocives 修饰 fonctionnalités。",
+            "structureEn": "The core is 200 plateformes pourraient être concernées, with Jusqu’à setting an upper limit. The present conditional pourraient expresses a possibility, and the passive concernées agrees with the feminine plural subject. sauf si introduces an exception; elles refers to the platforms. si takes the present indicative for a possible future condition, and jugées nocives modifies fonctionnalités.",
             "points": [
               {
-                "fr": "anticiper qch",
-                "zh": "预判，预测某事",
-                "en": "to anticipate something"
+                "fr": "être concerné",
+                "zh": "受到影响，涉及",
+                "en": "to be affected, to be concerned"
               },
               {
-                "fr": "pour + inf.",
-                "zh": "为了做某事，表示目的",
-                "en": "in order to do something"
+                "fr": "sauf si + proposition",
+                "zh": "除非",
+                "en": "unless"
               },
               {
-                "fr": "la durabilité",
-                "zh": "耐久性",
-                "en": "durability"
+                "fr": "supprimer qch",
+                "zh": "删除某物",
+                "en": "to remove or delete something"
+              },
+              {
+                "fr": "nocif pour qn",
+                "zh": "对某人有害",
+                "en": "harmful to someone"
               }
             ]
           }
@@ -815,126 +290,93 @@
       }
     },
     {
-      "postId": "2137963555425017955",
-      "url": "https://x.com/tv5mondeinfo/status/2137963555425017955",
-      "author": "tv5mondeinfo",
-      "postedAt": "2026-12-29T17:26:47Z",
-      "excerpt": "Deuxième étape de notre série sur les projets qui rendent les villes plus belles. Direction le Maroc et les nombreux joyaux Art déco de Casablanca. L'association Casamémoire veut restaurer et préserver ces bâtiments abimés et parfois menacés. Reportage de Maud Ninauve.",
-      "level": "B2",
-      "topic": "culture",
-      "summaryZh": "卡萨布兰卡拥有众多装饰艺术建筑，Casamémoire协会希望修复并保护这些受损或面临威胁的建筑。",
-      "summaryEn": "Casablanca has many Art Deco treasures, and the association Casamémoire wants to restore and preserve buildings that are damaged or threatened.",
+      "postId": "2138281506644561984",
+      "url": "https://x.com/OIFrancophonie/status/2138281506644561984",
+      "author": "OIFrancophonie",
+      "postedAt": "2026-12-30T14:30:13Z",
+      "excerpt": "Pour la première fois de son histoire, le Cambodge a accueilli le SommetDeLaFrancophonie. Cette 20ᵉ édition a réuni à Phnom Penh des délégations venues des cinq continents et marqué une nouvelle étape dans la coopération francophone en faveur de la paix et de la prospérité partagée.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "柬埔寨首次主办第20届法语国家及地区国际组织首脑会议，来自五大洲的代表团齐聚金边。",
+      "summaryEn": "Cambodia hosted the Francophonie Summit for the first time; the 20th edition brought delegations from five continents to Phnom Penh.",
       "vocab": [
         {
-          "fr": "le patrimoine",
-          "zh": "遗产，文化遗产",
-          "en": "heritage"
+          "fr": "un sommet",
+          "zh": "峰会",
+          "en": "summit"
         },
         {
-          "fr": "une façade",
-          "zh": "建筑立面，正面",
-          "en": "façade"
+          "fr": "une délégation",
+          "zh": "代表团",
+          "en": "delegation"
         },
         {
-          "fr": "restaurer",
-          "zh": "修复",
-          "en": "to restore"
-        },
-        {
-          "fr": "préserver",
-          "zh": "保护",
-          "en": "to preserve"
+          "fr": "marquer une nouvelle étape",
+          "zh": "标志着新阶段",
+          "en": "to mark a new stage"
         }
       ],
       "question": {
-        "prompt": "Quel est le nom du boulevard présenté au début du reportage ?",
+        "prompt": "Où s’est tenu le 20e Sommet de la Francophonie ?",
         "choices": [
-          "Le boulevard Mohammed V",
-          "Le boulevard Hassan II",
-          "Le boulevard Zerktouni",
-          "Le boulevard Saint-Michel"
+          "À Phnom Penh",
+          "À Dakar",
+          "À Montréal",
+          "À Paris"
         ],
         "answerIndex": 0,
-        "explanationZh": "报道一开始说，这条长约一公里的大道是穆罕默德五世大道。",
-        "explanationEn": "At the start of the report, the boulevard of about one kilometre is named as Mohammed V Boulevard."
+        "explanationZh": "第二句说这一届峰会在金边 Phnom Penh 汇集了来自五大洲的代表团。",
+        "explanationEn": "The second sentence says this edition brought together delegations from five continents in Phnom Penh."
       },
       "explain": {
-        "styleZh": "系列报道预告：一连串标题式短句引出地点，随后说明报道的核心问题，最后标注记者。",
-        "styleEn": "Introduction to a series report: headline-like phrases set the scene, a full sentence states the issue, and the reporter is credited.",
+        "styleZh": "机构回顾性消息：两句都用复合过去时，先报告历史性的首次举办，再概括会议规模和意义。",
+        "styleEn": "Institutional retrospective: both sentences use the past tense, first reporting a historic first and then summarizing the event's scale and significance.",
         "sentences": [
           {
-            "fr": "Deuxième étape de notre série sur les projets qui rendent les villes plus belles.",
-            "zh": "这是我们介绍美化城市项目系列报道的第二站。",
-            "en": "Second stop in our series on projects that make cities more beautiful.",
-            "structureZh": "这是省略了 Voici 或 C’est la 的名词性标题句。qui rendent les villes plus belles 是关系从句，修饰 les projets；现在时描述这些项目的作用。rendre + 形容词表示“使……变得”。",
-            "structureEn": "A noun phrase with an omitted Voici or C’est la. The relative clause qui rendent les villes plus belles modifies les projets, using the present tense for what these projects do. rendre + adjective means 'to make'.",
+            "fr": "Pour la première fois de son histoire, le Cambodge a accueilli le SommetDeLaFrancophonie.",
+            "zh": "柬埔寨历史上首次承办了法语国家及地区国际组织首脑会议。",
+            "en": "For the first time in its history, Cambodia hosted the Francophonie Summit.",
+            "structureZh": "主干是 le Cambodge a accueilli le Sommet。复合过去时 a accueilli 讲述已经完成的过去事件。开头 Pour la première fois de son histoire 强调这是首次，son 指柬埔寨。SommetDeLaFrancophonie 来自原文的话题标签。",
+            "structureEn": "The core is le Cambodge a accueilli le Sommet. The passé composé a accueilli reports a completed past event. The opening phrase stresses that this happened for the first time, and son refers to Cambodia. SommetDeLaFrancophonie comes from a hashtag in the original post.",
             "points": [
               {
-                "fr": "rendre qch + adjectif",
-                "zh": "使某物变得……",
-                "en": "to make something + adjective"
+                "fr": "pour la première fois",
+                "zh": "第一次",
+                "en": "for the first time"
               },
               {
-                "fr": "une étape",
-                "zh": "阶段，站点",
-                "en": "stage, stop"
+                "fr": "accueillir qch",
+                "zh": "主办，承办某项活动；接待",
+                "en": "to host something; to welcome"
               }
             ]
           },
           {
-            "fr": "Direction le Maroc et les nombreux joyaux Art déco de Casablanca.",
-            "zh": "下一站是摩洛哥，去看看卡萨布兰卡众多的装饰艺术珍宝。",
-            "en": "Next stop: Morocco and the many Art Deco treasures of Casablanca.",
-            "structureZh": "Direction + 地点是媒体中常见的省略表达，没有变位动词，意思是“前往”。joyaux 本义是珠宝，这里比喻珍贵的建筑；Art déco 放在名词后作修饰语，不变复数。",
-            "structureEn": "Direction + place is a common journalistic ellipsis without a conjugated verb, meaning 'let's head to'. joyaux literally means jewels and here refers to precious buildings. Art déco follows the noun as an invariable modifier.",
+            "fr": "Cette 20ᵉ édition a réuni à Phnom Penh des délégations venues des cinq continents et marqué une nouvelle étape dans la coopération francophone en faveur de la paix et de la prospérité partagée.",
+            "zh": "第20届峰会在金边汇集了来自五大洲的代表团，标志着法语国家为和平与共同繁荣开展合作进入了新阶段。",
+            "en": "This 20th edition brought together delegations from five continents in Phnom Penh and marked a new stage in Francophone cooperation for peace and shared prosperity.",
+            "structureZh": "主干是 Cette édition a réuni des délégations … et [a] marqué une étape。两个复合过去时共用助动词 a，第二个 a 被省略。venues des cinq continents 是修饰 délégations 的过去分词短语，阴性复数配合；des 是 de + les。en faveur de 表示目的。",
+            "structureEn": "The core is Cette édition a réuni des délégations … et [a] marqué une étape. The two passé composé verbs share the auxiliary a, which is omitted before the second. venues des cinq continents is a past-participle phrase modifying délégations in the feminine plural; des contracts de and les. en faveur de expresses purpose.",
             "points": [
               {
-                "fr": "direction + lieu",
-                "zh": "前往某地",
-                "en": "heading to a place"
+                "fr": "réunir qn",
+                "zh": "汇集，使某人聚在一起",
+                "en": "to bring people together"
               },
               {
-                "fr": "un joyau",
-                "zh": "珠宝；比喻珍贵之物",
-                "en": "jewel; figuratively, a treasure"
-              }
-            ]
-          },
-          {
-            "fr": "L'association Casamémoire veut restaurer et préserver ces bâtiments abimés et parfois menacés.",
-            "zh": "Casamémoire协会希望修复并保护这些受损、有时还面临威胁的建筑。",
-            "en": "The association Casamémoire wants to restore and preserve these buildings, which are damaged and sometimes under threat.",
-            "structureZh": "主语是 L'association Casamémoire，Casamémoire 是协会名称。veut 是 vouloir 的直陈式现在时，表达当前的意愿，后接两个并列不定式。ces 回指上一句提到的建筑；abimés 和 menacés 是过去分词作形容词，与阳性复数 bâtiments 配合。原文 abimés 没有写重音符号，规范写法是 abîmés。",
-            "structureEn": "The subject is L'association Casamémoire. veut, the present tense of vouloir, expresses a current aim and takes two coordinated infinitives. ces refers back to the buildings just mentioned. abimés and menacés are past participles agreeing with masculine plural bâtiments; the original omits the accent in abîmés.",
-            "points": [
-              {
-                "fr": "préserver qch",
-                "zh": "保护、保存某物",
-                "en": "to preserve something"
+                "fr": "venu des cinq continents",
+                "zh": "来自五大洲",
+                "en": "coming from five continents"
               },
               {
-                "fr": "abîmé",
-                "zh": "损坏的",
-                "en": "damaged"
+                "fr": "marquer une nouvelle étape",
+                "zh": "标志着新阶段",
+                "en": "to mark a new stage"
               },
               {
-                "fr": "menacé",
-                "zh": "受到威胁的",
-                "en": "threatened"
-              }
-            ]
-          },
-          {
-            "fr": "Reportage de Maud Ninauve.",
-            "zh": "报道记者：莫德·尼诺沃。",
-            "en": "Report by Maud Ninauve.",
-            "structureZh": "这是报道署名，省略句，没有动词。de 引出报道作者。",
-            "structureEn": "This is a credit line, an elliptical phrase without a verb. de introduces the author of the report.",
-            "points": [
-              {
-                "fr": "un reportage",
-                "zh": "（新闻）报道",
-                "en": "news report"
+                "fr": "en faveur de",
+                "zh": "为了，有利于",
+                "en": "in favour of, for the benefit of"
               }
             ]
           }
@@ -942,272 +384,759 @@
       }
     },
     {
-      "postId": "2137906507987517457",
-      "url": "https://x.com/franceinfo/status/2137906507987517457",
-      "author": "franceinfo",
-      "postedAt": "2026-12-29T13:40:06Z",
-      "excerpt": "Face à l’afflux de patients, certains services d’urgences ont décidé de filtrer leur accès, notamment dans le Lot-et-Garonne. Depuis lundi 28 décembre, les patients doivent systématiquement appeler le 15 avant de se rendre dans les services concernés.",
+      "postId": "2138614325250290023",
+      "url": "https://x.com/Sciences_Avenir/status/2138614325250290023",
+      "author": "Sciences_Avenir",
+      "postedAt": "2026-12-31T12:32:43Z",
+      "excerpt": "Saviez-vous que, à n'importe quel âge, votre cerveau a le pouvoir de fabriquer en permanence de nouveaux neurones ? A condition de respecter quelques principes. Voici 6 règles d'or, ou 6 bonnes résolutions pour prendre soin de votre cerveau en 2027",
       "level": "B1",
       "topic": "santé",
-      "summaryZh": "由于患者大量涌入，洛特-加龙省等地的部分急诊科要求患者先拨打15，再前往就诊。",
-      "summaryEn": "Faced with a rush of patients, some emergency departments, notably in Lot-et-Garonne, now require patients to call 15 before coming in.",
+      "summaryZh": "大脑在任何年龄都能不断生成新神经元，前提是遵循一些基本原则；帖子预告了2027年保养大脑的六条建议。",
+      "summaryEn": "The brain can keep producing new neurons at any age if certain principles are followed; the post introduces six tips for brain health in 2027.",
       "vocab": [
         {
-          "fr": "les urgences",
-          "zh": "急诊科",
-          "en": "emergency department"
+          "fr": "le cerveau",
+          "zh": "大脑",
+          "en": "brain"
         },
         {
-          "fr": "le SAMU",
-          "zh": "法国紧急医疗救护服务",
-          "en": "French emergency medical service"
+          "fr": "un neurone",
+          "zh": "神经元",
+          "en": "neuron"
         },
         {
-          "fr": "orienter qn vers",
-          "zh": "引导某人前往",
-          "en": "to direct someone to"
+          "fr": "une règle d’or",
+          "zh": "黄金法则",
+          "en": "golden rule"
         },
         {
-          "fr": "un médecin généraliste",
-          "zh": "全科医生",
-          "en": "general practitioner"
+          "fr": "une résolution",
+          "zh": "决心，新年计划",
+          "en": "resolution"
         }
       ],
       "question": {
-        "prompt": "Vers qui les patients peuvent-ils être orientés par les assistants de régulation ?",
+        "prompt": "À quel âge le cerveau peut-il fabriquer de nouveaux neurones, selon le texte ?",
         "choices": [
-          "L’hôpital ou un médecin généraliste",
-          "Une pharmacie ou un vétérinaire",
-          "Un dentiste uniquement",
-          "La police ou les pompiers"
+          "Seulement après 65 ans",
+          "À n’importe quel âge",
+          "Seulement avant 30 ans",
+          "Seulement pendant l’enfance"
         ],
-        "answerIndex": 0,
-        "explanationZh": "视频中提到，调度助理会把患者引导到医院或全科医生那里。",
-        "explanationEn": "The report says dispatch assistants direct patients to the hospital or a general practitioner."
+        "answerIndex": 1,
+        "explanationZh": "原文第一句说 à n'importe quel âge，即在任何年龄，大脑都能生成新的神经元。",
+        "explanationEn": "The first sentence says à n'importe quel âge: the brain can produce new neurons at any age."
       },
       "explain": {
-        "styleZh": "新闻导语：先说明原因和决定，再具体说明措施从何时开始以及患者该怎么做。",
-        "styleEn": "News lead: the cause and the decision come first, then the start date and what patients must do.",
+        "styleZh": "科普帖：以设问吸引读者，再给出条件，最后预告六条建议。",
+        "styleEn": "Popular-science post: it opens with a question to engage readers, adds a condition, and then previews six tips.",
         "sentences": [
           {
-            "fr": "Face à l’afflux de patients, certains services d’urgences ont décidé de filtrer leur accès, notamment dans le Lot-et-Garonne.",
-            "zh": "面对大量涌入的患者，一些急诊科决定限制进入，尤其是在洛特-加龙省。",
-            "en": "Faced with an influx of patients, some emergency departments have decided to restrict access, particularly in Lot-et-Garonne.",
-            "structureZh": "Face à l’afflux de patients 说明这一决定的背景和原因。主干是 certains services ont décidé de filtrer，复合过去时陈述已经作出的决定。leur 指急诊科。notamment 引出其中一个例子。",
-            "structureEn": "Face à l’afflux de patients gives the context and cause. The core certains services ont décidé de filtrer uses the passé composé for a decision already made. leur refers to the emergency departments, and notamment introduces one example.",
+            "fr": "Saviez-vous que, à n'importe quel âge, votre cerveau a le pouvoir de fabriquer en permanence de nouveaux neurones ?",
+            "zh": "您知道吗，无论年龄多大，您的大脑都能持续不断地生成新的神经元？",
+            "en": "Did you know that, at any age, your brain has the ability to continuously produce new neurons?",
+            "structureZh": "主干是 Saviez-vous que …，主谓倒装构成疑问句，vous 指读者。未完成过去时 Saviez 常用于这种介绍冷知识的问句。que 引导宾语从句，a le pouvoir 用现在时陈述一般事实；两个逗号之间插入的 à n'importe quel âge 表示在任何年龄。n'importe 中的 n' 是 ne 的省音。",
+            "structureEn": "The core is Saviez-vous que …, with inversion to form a question; votre addresses the reader. The imperfect Saviez is typical of questions introducing a surprising fact. que introduces the object clause, where the present tense a le pouvoir states a general fact. The phrase between commas means at any age.",
             "points": [
               {
-                "fr": "face à + nom",
-                "zh": "面对……",
-                "en": "faced with ..."
+                "fr": "Saviez-vous que + proposition",
+                "zh": "您知道……吗",
+                "en": "did you know that..."
               },
               {
-                "fr": "un afflux de + nom",
-                "zh": "大量涌入的……",
-                "en": "an influx of"
+                "fr": "à n'importe quel âge",
+                "zh": "在任何年龄",
+                "en": "at any age"
               },
               {
-                "fr": "décider de + inf.",
-                "zh": "决定做某事",
-                "en": "to decide to do something"
+                "fr": "avoir le pouvoir de + inf.",
+                "zh": "有能力做某事",
+                "en": "to have the ability to do something"
               },
               {
-                "fr": "notamment",
-                "zh": "尤其，特别是",
-                "en": "in particular"
+                "fr": "en permanence",
+                "zh": "持续不断地",
+                "en": "continuously"
               }
             ]
           },
           {
-            "fr": "Depuis lundi 28 décembre, les patients doivent systématiquement appeler le 15 avant de se rendre dans les services concernés.",
-            "zh": "从12月28日星期一开始，患者必须一律先拨打15，然后再前往相关科室。",
-            "en": "Since Monday 28 December, patients must systematically call 15 before going to the departments concerned.",
-            "structureZh": "Depuis 表示从过去某时开始、至今仍然有效，所以主句用直陈式现在时 doivent。avant de + 不定式表示先后顺序，两个动作的主语都是患者。le 15 是法国的紧急医疗电话。",
-            "structureEn": "Depuis marks a starting point for a rule that still applies, so the main verb doivent is in the present tense. avant de + infinitive gives the order of actions, with patients as the subject of both. Le 15 is France's emergency medical number.",
+            "fr": "A condition de respecter quelques principes.",
+            "zh": "前提是要遵守一些原则。",
+            "en": "Provided that you follow a few principles.",
+            "structureZh": "这是承接上一句的省略表达，本身没有变位动词，相当于补充上一句成立的条件。原文 A 缺少重音符号，标准写法是 À condition de，后面接不定式 respecter。",
+            "structureEn": "This elliptical phrase continues the previous sentence without a conjugated verb and adds the condition on which it depends. The standard spelling is À condition de, followed here by the infinitive respecter; the original omits the accent on A.",
             "points": [
               {
-                "fr": "depuis + date",
-                "zh": "从某一时间起直到现在",
-                "en": "since a given time"
+                "fr": "à condition de + inf.",
+                "zh": "条件是，只要做某事",
+                "en": "on condition of doing something"
+              },
+              {
+                "fr": "respecter un principe",
+                "zh": "遵守一项原则",
+                "en": "to follow a principle"
+              }
+            ]
+          },
+          {
+            "fr": "Voici 6 règles d'or, ou 6 bonnes résolutions pour prendre soin de votre cerveau en 2027",
+            "zh": "以下是2027年关爱大脑的6条黄金法则，也可以说是6个好的新年决定",
+            "en": "Here are 6 golden rules, or 6 good resolutions, for taking care of your brain in 2027",
+            "structureZh": "Voici 是呈现词，直接引出后面的名词短语 6 règles d'or，整句没有变位动词。ou 引出另一种称呼 6 bonnes résolutions。pour prendre soin 说明这些建议的目的；d'or 是 de 的省音，这里是比喻义。",
+            "structureEn": "Voici introduces the noun phrase 6 règles d'or; the sentence has no conjugated verb. ou offers an alternative description, 6 bonnes résolutions. pour prendre soin gives the purpose. d'or elides de and is used figuratively.",
+            "points": [
+              {
+                "fr": "une règle d'or",
+                "zh": "黄金法则",
+                "en": "a golden rule"
+              },
+              {
+                "fr": "une bonne résolution",
+                "zh": "好的决心或新年计划",
+                "en": "a good resolution"
+              },
+              {
+                "fr": "prendre soin de qch",
+                "zh": "照顾，保养某物",
+                "en": "to take care of something"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138198470150246723",
+      "url": "https://x.com/CitImmCanFR/status/2138198470150246723",
+      "author": "CitImmCanFR",
+      "postedAt": "2026-12-30T09:00:15Z",
+      "excerpt": "Nous cherchons à attirer les chercheurs et les étudiants aux cycles supérieurs les plus talentueux au monde! Le Canada compte des établissements de renommée mondiale et offre des voies claires aux étudiants étrangers qui souhaitent poursuivre des études de maîtrise ou de doctorat.",
+      "level": "B1",
+      "topic": "immigration",
+      "summaryZh": "加拿大希望吸引世界各地优秀的研究人员和研究生，并为外国硕士和博士生提供明确的途径。",
+      "summaryEn": "Canada wants to attract talented researchers and graduate students from around the world and offers clear pathways for foreign master's and doctoral students.",
+      "vocab": [
+        {
+          "fr": "un chercheur",
+          "zh": "研究人员",
+          "en": "researcher"
+        },
+        {
+          "fr": "les cycles supérieurs",
+          "zh": "研究生阶段",
+          "en": "graduate studies"
+        },
+        {
+          "fr": "de renommée mondiale",
+          "zh": "享誉世界的",
+          "en": "world-renowned"
+        },
+        {
+          "fr": "une maîtrise",
+          "zh": "硕士学位",
+          "en": "master's degree"
+        }
+      ],
+      "question": {
+        "prompt": "Quels profils le Canada cherche-t-il à attirer ?",
+        "choices": [
+          "Des chercheurs et des étudiants aux cycles supérieurs",
+          "Des travailleurs saisonniers agricoles",
+          "Des retraités",
+          "Uniquement des touristes"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "第一句明确说 Nous cherchons à attirer les chercheurs et les étudiants aux cycles supérieurs。",
+        "explanationEn": "The first sentence says the government is seeking to attract researchers and graduate students."
+      },
+      "explain": {
+        "styleZh": "政府信息：第一人称复数代表加拿大移民部门，先说明目标，再介绍加拿大的优势。",
+        "styleEn": "Government information: the first-person plural speaks for Canada's immigration department, first stating its goal and then describing what Canada offers.",
+        "sentences": [
+          {
+            "fr": "Nous cherchons à attirer les chercheurs et les étudiants aux cycles supérieurs les plus talentueux au monde!",
+            "zh": "我们正在努力吸引世界上最有才华的研究人员和研究生！",
+            "en": "We are seeking to attract the most talented researchers and graduate students in the world!",
+            "structureZh": "主干是 Nous cherchons à attirer les chercheurs et les étudiants。Nous 指加拿大移民、难民及公民部。直陈式现在时表示当前正在进行的政策。les plus talentueux 是最高级；au monde 表示比较范围。",
+            "structureEn": "The core is Nous cherchons à attirer les chercheurs et les étudiants. Nous refers to Canada's immigration department. The present tense describes a current policy. les plus talentueux is a superlative, and au monde gives the scope of comparison.",
+            "points": [
+              {
+                "fr": "chercher à + inf.",
+                "zh": "努力做某事，试图",
+                "en": "to try to do something"
+              },
+              {
+                "fr": "les cycles supérieurs",
+                "zh": "研究生阶段；加拿大法语常用",
+                "en": "graduate studies; commonly used in Canadian French"
+              },
+              {
+                "fr": "les plus talentueux",
+                "zh": "最有才华的",
+                "en": "the most talented"
+              }
+            ]
+          },
+          {
+            "fr": "Le Canada compte des établissements de renommée mondiale et offre des voies claires aux étudiants étrangers qui souhaitent poursuivre des études de maîtrise ou de doctorat.",
+            "zh": "加拿大拥有享誉世界的院校，并为希望攻读硕士或博士学位的外国学生提供明确的途径。",
+            "en": "Canada has world-renowned institutions and offers clear pathways to foreign students who wish to pursue a master's degree or a doctorate.",
+            "structureZh": "主干是 Le Canada compte des établissements … et offre des voies …。两个动词共用主语，用直陈式现在时陈述事实；compte 在这里是“拥有”，不是“计算”。aux 是 à + les 的缩合，引出间接宾语。qui 引导定语从句修饰 étudiants étrangers，qui 在从句中作主语。",
+            "structureEn": "The core is Le Canada compte des établissements … et offre des voies …. Both verbs share the same subject and describe facts in the present tense; compte means 'has' here, not 'counts'. aux contracts à and les and introduces the indirect object. The relative clause qui souhaitent… modifies étudiants étrangers, with qui as its subject.",
+            "points": [
+              {
+                "fr": "compter des établissements",
+                "zh": "拥有一些院校",
+                "en": "to have institutions"
+              },
+              {
+                "fr": "de renommée mondiale",
+                "zh": "举世闻名的",
+                "en": "world-renowned"
+              },
+              {
+                "fr": "poursuivre des études",
+                "zh": "继续学业，攻读学位",
+                "en": "to pursue studies"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138320460500844790",
+      "url": "https://x.com/ONU_fr/status/2138320460500844790",
+      "author": "ONU_fr",
+      "postedAt": "2026-12-30T17:05:00Z",
+      "excerpt": "La pauvreté prive des millions de personnes d’opportunités, de leurs droits et de leur espoir. Redoublons d'efforts pour que chaque personne, partout dans le monde, puisse vivre dans la dignité et la prospérité.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "联合国法语账号指出贫困剥夺了数百万人的机会、权利和希望，呼吁加倍努力，让每个人都能有尊严地生活。",
+      "summaryEn": "The UN's French account says poverty deprives millions of people of opportunities, rights and hope, and calls for renewed efforts so everyone can live in dignity.",
+      "vocab": [
+        {
+          "fr": "la pauvreté",
+          "zh": "贫困",
+          "en": "poverty"
+        },
+        {
+          "fr": "priver qn de qch",
+          "zh": "剥夺某人的某物",
+          "en": "to deprive someone of something"
+        },
+        {
+          "fr": "la dignité",
+          "zh": "尊严",
+          "en": "dignity"
+        },
+        {
+          "fr": "la prospérité",
+          "zh": "繁荣",
+          "en": "prosperity"
+        }
+      ],
+      "question": {
+        "prompt": "De quoi la pauvreté prive-t-elle des millions de personnes ?",
+        "choices": [
+          "D’opportunités, de leurs droits et de leur espoir",
+          "De la parole dans une réunion",
+          "De leur nationalité uniquement",
+          "Seulement de leurs vacances"
+        ],
+        "answerIndex": 0,
+        "explanationZh": "第一句列出三项：opportunités、leurs droits 和 leur espoir。",
+        "explanationEn": "The first sentence lists three things: opportunities, their rights and their hope."
+      },
+      "explain": {
+        "styleZh": "倡导性短文：先陈述贫困造成的问题，再用第一人称复数命令式发出集体呼吁。",
+        "styleEn": "Advocacy post: it first describes the effects of poverty, then uses a first-person plural imperative to make a collective appeal.",
+        "sentences": [
+          {
+            "fr": "La pauvreté prive des millions de personnes d’opportunités, de leurs droits et de leur espoir.",
+            "zh": "贫困剥夺了数百万人的机会、权利和希望。",
+            "en": "Poverty deprives millions of people of opportunities, their rights and their hope.",
+            "structureZh": "主干是 La pauvreté prive des millions de personnes de …。des millions de personnes 是直接宾语，后面用逗号和 de 并列三项被剥夺的东西。现在时描述持续存在的普遍现象。d’ 是 de 的省音；leur 和 leurs 指 des millions de personnes。",
+            "structureEn": "The core is La pauvreté prive des millions de personnes de …. des millions de personnes is the direct object; commas and de list the three things taken away. The present tense describes an ongoing general situation. d’ elides de, and leurs and leur refer to the millions of people.",
+            "points": [
+              {
+                "fr": "priver qn de qch",
+                "zh": "剥夺某人的某物",
+                "en": "to deprive someone of something"
+              },
+              {
+                "fr": "des millions de",
+                "zh": "数百万",
+                "en": "millions of"
+              },
+              {
+                "fr": "une opportunité",
+                "zh": "机会",
+                "en": "an opportunity"
+              }
+            ]
+          },
+          {
+            "fr": "Redoublons d'efforts pour que chaque personne, partout dans le monde, puisse vivre dans la dignité et la prospérité.",
+            "zh": "让我们加倍努力，使世界各地的每一个人都能有尊严、富足地生活。",
+            "en": "Let us redouble our efforts so that every person, everywhere in the world, can live in dignity and prosperity.",
+            "structureZh": "主干是 Redoublons d'efforts，第一人称复数命令式，主语 nous 省略，用来号召包括说话者在内的所有人。pour que 引导目的从句，因此 puisse 用虚拟式现在时。两个逗号之间 partout dans le monde 是插入的地点状语。",
+            "structureEn": "The core is Redoublons d'efforts, a first-person plural imperative with the subject nous omitted, calling on everyone including the speaker. pour que introduces a purpose clause, which requires the present subjunctive puisse. The phrase between commas is an inserted indication of place.",
+            "points": [
+              {
+                "fr": "redoubler d'efforts",
+                "zh": "加倍努力",
+                "en": "to redouble one's efforts"
+              },
+              {
+                "fr": "pour que + subjonctif",
+                "zh": "为了使……；后接虚拟式",
+                "en": "so that; followed by the subjunctive"
+              },
+              {
+                "fr": "partout dans le monde",
+                "zh": "世界各地",
+                "en": "everywhere in the world"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138560795160035435",
+      "url": "https://x.com/tv5mondeinfo/status/2138560795160035435",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-31T09:00:00Z",
+      "excerpt": "Du Coulommiers made in the USA ? Ça pourrait bientôt être le cas avec la promulgation de la “Farm Bill” qui va transformer certaines Appellations d’Origine Protégés de fromages, de vins et de bières en noms communs.",
+      "level": "B2",
+      "topic": "culture",
+      "summaryZh": "美国颁布《农业法案》，可能使布里奶酪等一些受保护的食品名称变成通用名称，美国也可能生产库洛米耶奶酪。",
+      "summaryEn": "The US Farm Bill could turn some protected food names into generic terms, possibly allowing an American-made Coulommiers.",
+      "vocab": [
+        {
+          "fr": "la promulgation",
+          "zh": "颁布",
+          "en": "promulgation"
+        },
+        {
+          "fr": "une appellation d’origine protégée",
+          "zh": "受保护的原产地名称",
+          "en": "protected designation of origin"
+        },
+        {
+          "fr": "un nom commun",
+          "zh": "普通名词，通用名称",
+          "en": "common noun, generic name"
+        }
+      ],
+      "question": {
+        "prompt": "Que pourrait changer la “Farm Bill” ?",
+        "choices": [
+          "Tous les fromages américains seraient interdits.",
+          "La production de vin et de bière serait arrêtée.",
+          "Certaines appellations protégées deviendraient des noms communs.",
+          "Le Coulommiers ne pourrait plus être vendu en France."
+        ],
+        "answerIndex": 2,
+        "explanationZh": "原文说该法案将把某些奶酪、葡萄酒和啤酒的受保护原产地名称变成通用名称。",
+        "explanationEn": "The post says the bill will turn certain protected designations of origin for cheeses, wines and beers into common names."
+      },
+      "explain": {
+        "styleZh": "短新闻：先用一个引人注意的问句提出假设，再说明可能带来这一变化的法律。",
+        "styleEn": "Short news item: a catchy question raises a possibility, and the next sentence identifies the law that could cause the change.",
+        "sentences": [
+          {
+            "fr": "Du Coulommiers made in the USA ?",
+            "zh": "美国制造的库洛米耶奶酪？",
+            "en": "Coulommiers made in the USA?",
+            "structureZh": "这是省略了主语和变位动词的疑问标题，用简短提问引起读者注意。Du 是部分冠词，表示“一些”。made in the USA 是英语短语，修饰 Coulommiers，表示产地。",
+            "structureEn": "An elliptical question that works like a headline, with no expressed subject or conjugated verb; a verb such as 'could there be' is understood. Du is a partitive article meaning 'some'. made in the USA is an English phrase modifying Coulommiers and indicating its origin.",
+            "points": [
+              {
+                "fr": "du + nom : Du Coulommiers",
+                "zh": "部分冠词，表示不可数事物的一部分",
+                "en": "partitive article indicating an unspecified amount"
+              },
+              {
+                "fr": "Coulommiers",
+                "zh": "库洛米耶奶酪，法国的一种软奶酪",
+                "en": "Coulommiers, a soft French cheese"
+              }
+            ]
+          },
+          {
+            "fr": "Ça pourrait bientôt être le cas avec la promulgation de la “Farm Bill” qui va transformer certaines Appellations d’Origine Protégés de fromages, de vins et de bières en noms communs.",
+            "zh": "随着《农业法案》的颁布，这种情况很快可能成为现实；该法案将使某些奶酪、葡萄酒和啤酒的受保护原产地名称变成通用名称。",
+            "en": "This could soon be the case with the enactment of the “Farm Bill”, which will turn certain protected designations of origin for cheeses, wines and beers into common names.",
+            "structureZh": "主干是 Ça pourrait être le cas，Ça 指代上一句的假设。条件式现在时 pourrait 表示可能性。qui 引导定语从句，先行词是 Farm Bill；最近将来时 va transformer 表示即将发生的变化。transformer A en B 表示把 A 变成 B。原文 Protégés 为阳性复数，标准配合应与阴性复数 Appellations 一致，写为 Protégées。",
+            "structureEn": "The core is Ça pourrait être le cas, where Ça refers to the possibility in the previous question. The present conditional pourrait expresses possibility. qui introduces a relative clause referring to Farm Bill; the near future va transformer presents a forthcoming change. transformer A en B means to turn A into B. The original writes masculine plural Protégés; standard agreement with feminine plural Appellations would be Protégées.",
+            "points": [
+              {
+                "fr": "être le cas",
+                "zh": "情况属实",
+                "en": "to be the case"
+              },
+              {
+                "fr": "la promulgation de",
+                "zh": "颁布，公布（法律）",
+                "en": "the promulgation or enactment of"
+              },
+              {
+                "fr": "transformer A en B",
+                "zh": "把A变成B",
+                "en": "to transform A into B"
+              },
+              {
+                "fr": "un nom commun",
+                "zh": "普通名词，通用名称",
+                "en": "a common noun; a generic name"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138364646021329043",
+      "url": "https://x.com/franceinfo/status/2138364646021329043",
+      "author": "franceinfo",
+      "postedAt": "2026-12-30T20:00:35Z",
+      "excerpt": "Au Japon, des cafés un peu particuliers soulèvent l’inquiétude… Ils proposent de nourrir, caresser ou même de porter des animaux tout en sirotant une boisson. Risque de pandémie, trafic d’animaux, maltraitance : les autorités japonaises veulent réglementer ces cafés devenus très populaires.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "日本的动物咖啡馆允许顾客喂食、抚摸甚至抱动物，因疫情、动物贩卖和虐待等问题，日本当局希望加以监管。",
+      "summaryEn": "Japanese authorities want to regulate popular animal cafés, where customers can feed, pet or carry animals, because of concerns about pandemics, trafficking and abuse.",
+      "vocab": [
+        {
+          "fr": "soulever l’inquiétude",
+          "zh": "引起担忧",
+          "en": "to raise concern"
+        },
+        {
+          "fr": "caresser",
+          "zh": "抚摸",
+          "en": "to pet, to stroke"
+        },
+        {
+          "fr": "la maltraitance",
+          "zh": "虐待",
+          "en": "mistreatment, abuse"
+        },
+        {
+          "fr": "réglementer",
+          "zh": "用规章制度管理",
+          "en": "to regulate"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi les autorités japonaises veulent-elles réglementer ces cafés ?",
+        "choices": [
+          "Parce qu’elles veulent interdire toutes les boissons chaudes",
+          "À cause des risques sanitaires, du trafic d’animaux et de la maltraitance",
+          "Parce que ces cafés sont trop chers",
+          "Parce qu’ils refusent les touristes étrangers"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "最后一句先列出疫情风险、动物贩卖和虐待动物等问题，冒号后说明当局要监管这些咖啡馆。",
+        "explanationEn": "The final sentence lists the risk of a pandemic, animal trafficking and mistreatment; after the colon, it says the authorities want to regulate these cafés."
+      },
+      "explain": {
+        "styleZh": "新闻短文：先指出令人担忧的现象，再描述现象本身，最后列举原因并报道当局的打算。",
+        "styleEn": "Short news story: it first identifies a worrying trend, describes it, then lists the reasons and reports what the authorities intend to do.",
+        "sentences": [
+          {
+            "fr": "Au Japon, des cafés un peu particuliers soulèvent l’inquiétude…",
+            "zh": "在日本，一些有点特别的咖啡馆引起了人们的担忧……",
+            "en": "In Japan, some rather unusual cafés are causing concern…",
+            "structureZh": "主干是 des cafés soulèvent l’inquiétude。Au Japon 中 Au 是 à + le 的缩合，放在句首表示地点，用逗号与主干隔开。un peu particuliers 修饰 cafés。现在时描述当前现象，省略号留有悬念，引出下文。",
+            "structureEn": "The core is des cafés soulèvent l’inquiétude. In Au Japon, Au contracts à and le; the phrase opens the sentence to set the location and is separated by a comma. un peu particuliers describes cafés. The present tense describes a current situation, and the ellipsis creates suspense before what follows.",
+            "points": [
+              {
+                "fr": "soulever l’inquiétude",
+                "zh": "引起担忧",
+                "en": "to raise concern"
+              },
+              {
+                "fr": "un peu particulier",
+                "zh": "有点特别的",
+                "en": "somewhat unusual"
+              }
+            ]
+          },
+          {
+            "fr": "Ils proposent de nourrir, caresser ou même de porter des animaux tout en sirotant une boisson.",
+            "zh": "这些咖啡馆让顾客可以一边小口喝饮料，一边喂动物、抚摸动物，甚至抱着动物。",
+            "en": "They offer customers the chance to feed, pet or even carry animals while sipping a drink.",
+            "structureZh": "Ils 指上一句的动物咖啡馆，主干是 Ils proposent de nourrir…。三个不定式并列，动物 des animaux 是共同宾语。tout en sirotant 是副动词，表示同时进行的动作，逻辑主语是顾客。现在时描述一般情况。",
+            "structureEn": "Ils refers to the animal cafés, and the core is Ils proposent de nourrir…. Three infinitives are coordinated, with des animaux as their object. tout en sirotant is a gerund describing a simultaneous action performed by the customer. The present tense describes the usual offering.",
+            "points": [
+              {
+                "fr": "proposer de + inf.",
+                "zh": "提议或提供做某事的机会",
+                "en": "to offer to do something; to offer the opportunity to do something"
+              },
+              {
+                "fr": "tout en + participe présent",
+                "zh": "在……的同时",
+                "en": "while doing something at the same time"
+              },
+              {
+                "fr": "siroter une boisson",
+                "zh": "小口品尝饮料",
+                "en": "to sip a drink"
+              }
+            ]
+          },
+          {
+            "fr": "Risque de pandémie, trafic d’animaux, maltraitance : les autorités japonaises veulent réglementer ces cafés devenus très populaires.",
+            "zh": "疫情风险、动物贩卖、虐待动物：日本当局希望规范这些大受欢迎的咖啡馆。",
+            "en": "Risk of a pandemic, animal trafficking, mistreatment: the Japanese authorities want to regulate these cafés, which have become very popular.",
+            "structureZh": "冒号前是三个并列名词短语，概括担忧的原因；冒号后是主干 les autorités japonaises veulent réglementer ces cafés。 veulent 用直陈式现在时，表示目前的意愿。devenir 的过去分词 devenus 修饰 cafés，作阳性复数配合。d’animaux 是 de 的省音。",
+            "structureEn": "Before the colon, three noun phrases summarize the concerns; after it comes the core les autorités japonaises veulent réglementer ces cafés. The present tense veulent expresses a current intention. The past participle devenus modifies cafés and is masculine plural. d’animaux elides de.",
+            "points": [
+              {
+                "fr": "le trafic d’animaux",
+                "zh": "非法贩运动物",
+                "en": "animal trafficking"
+              },
+              {
+                "fr": "réglementer qch",
+                "zh": "对某事制定规章进行管理",
+                "en": "to regulate something"
+              },
+              {
+                "fr": "devenu populaire",
+                "zh": "变得受欢迎的",
+                "en": "having become popular"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138329398457545047",
+      "url": "https://x.com/tv5mondeinfo/status/2138329398457545047",
+      "author": "tv5mondeinfo",
+      "postedAt": "2026-12-30T17:40:31Z",
+      "excerpt": "L'Union européenne durcit ses règles contre la déforestation. Café, cacao, soja, bois... Les entreprises devront désormais prouver que leurs produits ne proviennent pas de terres récemment déboisées. Une mesure inédite pour lutter contre la déforestation importée.",
+      "level": "B1",
+      "topic": "actualité",
+      "summaryZh": "欧盟收紧反森林砍伐规定，企业今后必须证明咖啡、可可、大豆和木材等产品不来自近期砍伐的土地。",
+      "summaryEn": "The EU is tightening its anti-deforestation rules: companies must now prove that products such as coffee, cocoa, soy and wood do not come from recently deforested land.",
+      "vocab": [
+        {
+          "fr": "durcir",
+          "zh": "加强，使更严格",
+          "en": "to toughen"
+        },
+        {
+          "fr": "la déforestation",
+          "zh": "森林砍伐",
+          "en": "deforestation"
+        },
+        {
+          "fr": "provenir de",
+          "zh": "来自",
+          "en": "to come from"
+        },
+        {
+          "fr": "inédit",
+          "zh": "前所未有的",
+          "en": "unprecedented"
+        }
+      ],
+      "question": {
+        "prompt": "Que devront prouver les entreprises ?",
+        "choices": [
+          "Que leurs produits ne contiennent pas de sucre",
+          "Que leurs prix ont baissé",
+          "Que leurs produits sont tous fabriqués en Europe",
+          "Que leurs produits ne viennent pas de terres récemment déboisées"
+        ],
+        "answerIndex": 3,
+        "explanationZh": "原文说企业必须证明 leurs produits ne proviennent pas de terres récemment déboisées。",
+        "explanationEn": "The post says companies must prove that their products do not come from recently deforested land."
+      },
+      "explain": {
+        "styleZh": "新闻短文：首句概括措施，列举相关商品，说明企业的新义务，最后评价这项措施。",
+        "styleEn": "Short news item: the opening summarizes the measure, followed by a list of goods, the companies' new obligation, and an assessment of the measure.",
+        "sentences": [
+          {
+            "fr": "L'Union européenne durcit ses règles contre la déforestation.",
+            "zh": "欧盟正在收紧反森林砍伐的规定。",
+            "en": "The European Union is tightening its rules against deforestation.",
+            "structureZh": "主干是 L'Union européenne durcit ses règles。现在时报道当前新闻。ses 指欧盟的；contre la déforestation 补充说明这些规定针对什么。L' 是省音。durcir 本义是使变硬，这里指规定变得更严格。",
+            "structureEn": "The core is L'Union européenne durcit ses règles. The present tense reports current news. ses refers to the European Union, and contre la déforestation specifies what the rules address. L' is an elision. durcir literally means to harden; here it means making rules stricter.",
+            "points": [
+              {
+                "fr": "durcir des règles",
+                "zh": "收紧规定",
+                "en": "to toughen rules"
+              },
+              {
+                "fr": "la déforestation",
+                "zh": "森林砍伐",
+                "en": "deforestation"
+              }
+            ]
+          },
+          {
+            "fr": "Café, cacao, soja, bois... Les entreprises devront désormais prouver que leurs produits ne proviennent pas de terres récemment déboisées.",
+            "zh": "咖啡、可可、大豆、木材……企业今后必须证明，其产品并非来自近期被砍伐森林的土地。",
+            "en": "Coffee, cocoa, soy, wood... Companies will now have to prove that their products do not come from recently deforested land.",
+            "structureZh": "开头列举受影响的商品，没有冠词和动词，用省略号表示列举未尽。主干是 Les entreprises devront prouver…，简单将来时表示未来的义务。que 引导宾语从句；ne … pas 是否定。déboisées 是过去分词，与阴性复数 terres 配合。leurs 指企业。",
+            "structureEn": "The opening lists affected goods without articles or a verb, and the ellipsis shows that the list is incomplete. The core is Les entreprises devront prouver…; the simple future expresses a future obligation. que introduces the object clause, and ne … pas forms the negation. The participle déboisées agrees with feminine plural terres, and leurs refers to the companies.",
+            "points": [
+              {
+                "fr": "désormais",
+                "zh": "今后，从今以后",
+                "en": "from now on"
+              },
+              {
+                "fr": "prouver que + proposition",
+                "zh": "证明……",
+                "en": "to prove that..."
+              },
+              {
+                "fr": "provenir de",
+                "zh": "来自",
+                "en": "to come from"
+              },
+              {
+                "fr": "déboisé",
+                "zh": "被砍伐了森林的",
+                "en": "deforested"
+              }
+            ]
+          },
+          {
+            "fr": "Une mesure inédite pour lutter contre la déforestation importée.",
+            "zh": "这是一项前所未有的措施，旨在应对因进口而产生的森林砍伐。",
+            "en": "An unprecedented measure to combat imported deforestation.",
+            "structureZh": "这是新闻式的无动词省略句，补充评论前面提到的新规定，可理解为 C’est une mesure…。pour lutter contre 说明措施的目的。importée 修饰阴性名词 déforestation，表示境外为生产进口商品而造成的森林砍伐。",
+            "structureEn": "A verbless news-style phrase commenting on the new rules; it can be read as an implied C’est une mesure…. pour lutter contre gives the purpose. importée modifies the feminine noun déforestation and refers to deforestation abroad caused by goods that are then imported.",
+            "points": [
+              {
+                "fr": "une mesure inédite",
+                "zh": "前所未有的措施",
+                "en": "an unprecedented measure"
+              },
+              {
+                "fr": "lutter contre qch",
+                "zh": "与某事作斗争",
+                "en": "to fight against something"
+              },
+              {
+                "fr": "la déforestation importée",
+                "zh": "因进口商品而造成的境外森林砍伐",
+                "en": "deforestation abroad linked to imported goods"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "postId": "2138323902233256071",
+      "url": "https://x.com/franceinfo/status/2138323902233256071",
+      "author": "franceinfo",
+      "postedAt": "2026-12-30T17:18:41Z",
+      "excerpt": "Pendant six jours, Evelyne, 55 ans, est restée prisonnière de son appartement parisien à cause d’une serrure défectueuse. Malgré ses alertes auprès de son bailleur, elle a dû attendre et trouver le moyen de s'approvisionner, avant de pouvoir enfin sortir.",
+      "level": "B1",
+      "topic": "logement",
+      "summaryZh": "55岁的Evelyne因门锁故障被困在巴黎公寓里六天，尽管向房东求助，仍只能自行获取补给，最终才得以出门。",
+      "summaryEn": "Evelyne, 55, remained trapped in her Paris apartment for six days by a faulty lock; despite alerting her landlord, she had to find ways to get supplies before finally getting out.",
+      "vocab": [
+        {
+          "fr": "une serrure",
+          "zh": "门锁",
+          "en": "lock"
+        },
+        {
+          "fr": "défectueux",
+          "zh": "有故障的，有缺陷的",
+          "en": "faulty, defective"
+        },
+        {
+          "fr": "un bailleur",
+          "zh": "房东，出租人",
+          "en": "landlord"
+        },
+        {
+          "fr": "s’approvisionner",
+          "zh": "获取补给",
+          "en": "to get supplies"
+        }
+      ],
+      "question": {
+        "prompt": "Pourquoi Evelyne est-elle restée dans son appartement ?",
+        "choices": [
+          "Parce qu’elle était en vacances",
+          "À cause d’une serrure défectueuse",
+          "Parce qu’elle attendait un déménagement",
+          "À cause d’une tempête de neige"
+        ],
+        "answerIndex": 1,
+        "explanationZh": "第一句中 à cause d’une serrure défectueuse 明确说明了原因。",
+        "explanationEn": "In the first sentence, à cause d’une serrure défectueuse gives the reason."
+      },
+      "explain": {
+        "styleZh": "新闻叙事：按时间讲述一次被困事件，先交代原因和持续时间，再说她的求助与最终脱困。",
+        "styleEn": "News narrative: it recounts an incident chronologically, first giving the cause and duration, then her appeals for help and her eventual release.",
+        "sentences": [
+          {
+            "fr": "Pendant six jours, Evelyne, 55 ans, est restée prisonnière de son appartement parisien à cause d’une serrure défectueuse.",
+            "zh": "由于门锁出现故障，55岁的Evelyne在巴黎的公寓里被困了六天。",
+            "en": "For six days, Evelyne, 55, remained trapped in her Paris apartment because of a faulty lock.",
+            "structureZh": "主干是 Evelyne est restée prisonnière。两个逗号之间的 55 ans 是省略表达，相当于 âgée de 55 ans。复合过去时 est restée 用 être 作助动词，过去分词和 prisonnière 都与女性主语配合。Pendant six jours 表示持续时长，à cause de 说明原因。",
+            "structureEn": "The core is Evelyne est restée prisonnière. The age between commas is short for âgée de 55 ans. The passé composé est restée uses être as its auxiliary; both the participle and prisonnière agree with the female subject. Pendant six jours gives the duration, and à cause de gives the reason.",
+            "points": [
+              {
+                "fr": "rester prisonnier de",
+                "zh": "被困在……",
+                "en": "to remain trapped in"
+              },
+              {
+                "fr": "à cause de",
+                "zh": "由于，因为",
+                "en": "because of"
+              },
+              {
+                "fr": "une serrure défectueuse",
+                "zh": "有故障的锁",
+                "en": "a faulty lock"
+              }
+            ]
+          },
+          {
+            "fr": "Malgré ses alertes auprès de son bailleur, elle a dû attendre et trouver le moyen de s'approvisionner, avant de pouvoir enfin sortir.",
+            "zh": "尽管她向房东发出了求助，她仍然只能等待，并设法获取补给，最后终于能够出门。",
+            "en": "Despite her warnings to her landlord, she had to wait and find a way to get supplies before finally being able to get out.",
+            "structureZh": "主干是 elle a dû attendre et trouver le moyen…，elle 指 Evelyne。Malgré 表示让步，后面直接接名词短语。复合过去时 a dû 叙述过去被迫做的事，后面两个不定式共用这个助动词结构。avant de + 不定式表示后来才发生的动作，逗号把这一时间状语分开。s'approvisionner 中 s' 是 se 的省音。",
+            "structureEn": "The core is elle a dû attendre et trouver le moyen…, where elle is Evelyne. Malgré expresses concession and is followed directly by a noun phrase. The passé composé a dû describes what she was forced to do in the past and governs both infinitives. avant de + infinitive introduces the later action, separated by a comma. In s'approvisionner, s' elides se.",
+            "points": [
+              {
+                "fr": "malgré qch",
+                "zh": "尽管，不顾",
+                "en": "despite something"
+              },
+              {
+                "fr": "un bailleur",
+                "zh": "房东；不要与“bail”（租赁合同）混淆",
+                "en": "a landlord; distinct from bail, which means a lease"
+              },
+              {
+                "fr": "s'approvisionner",
+                "zh": "获取食物或补给",
+                "en": "to get supplies"
               },
               {
                 "fr": "avant de + inf.",
                 "zh": "在做某事之前",
                 "en": "before doing something"
-              },
-              {
-                "fr": "se rendre à / dans + lieu",
-                "zh": "前往某地",
-                "en": "to go to a place"
-              },
-              {
-                "fr": "systématiquement",
-                "zh": "一律，每次都",
-                "en": "systematically, in every case"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2136155878533333210",
-      "url": "https://x.com/tv5mondeinfo/status/2136155878533333210",
-      "author": "tv5mondeinfo",
-      "postedAt": "2026-12-24T17:43:43Z",
-      "excerpt": "\"All I Want for Christmas Is You\": la recette magique de Mariah Carey. Décryptage.",
-      "level": "B1",
-      "topic": "culture",
-      "summaryZh": "这段视频解析了玛丽娅·凯丽圣诞歌曲《All I Want for Christmas Is You》成功的原因。",
-      "summaryEn": "This video breaks down the reasons behind the success of Mariah Carey's Christmas song All I Want for Christmas Is You.",
-      "vocab": [
-        {
-          "fr": "entraînant",
-          "zh": "吸引人的，让人跟着动起来的",
-          "en": "catchy"
-        },
-        {
-          "fr": "rétro",
-          "zh": "复古的",
-          "en": "retro"
-        },
-        {
-          "fr": "un message universel",
-          "zh": "普遍共情的信息",
-          "en": "universal message"
-        },
-        {
-          "fr": "le classement",
-          "zh": "排行榜",
-          "en": "chart, ranking"
-        }
-      ],
-      "question": {
-        "prompt": "Quand la chanson a-t-elle atteint la première place aux États-Unis ?",
-        "choices": [
-          "En janvier 2020",
-          "En décembre 2019",
-          "En décembre 1994",
-          "En décembre 2024"
-        ],
-        "answerIndex": 1,
-        "explanationZh": "视频说，这首歌直到2019年12月才首次登上美国排行榜第一名。",
-        "explanationEn": "The video says the song first reached number one in the United States in December 2019."
-      },
-      "explain": {
-        "styleZh": "文化短视频标题：引用歌曲名，用比喻点出主题，最后用一个词说明内容形式。",
-        "styleEn": "Title for a short cultural video: it quotes the song title, uses a metaphor to announce the topic, and ends with a single word describing the format.",
-        "sentences": [
-          {
-            "fr": "\"All I Want for Christmas Is You\": la recette magique de Mariah Carey.",
-            "zh": "《All I Want for Christmas Is You》：玛丽娅·凯丽的神奇秘诀。",
-            "en": "\"All I Want for Christmas Is You\": Mariah Carey's magic recipe.",
-            "structureZh": "这是没有动词的标题式省略句。冒号前保留了英文歌名，冒号后说明这篇内容要讲什么。recette 原指食谱，这里比喻获得成功的方法。de Mariah Carey 表示“玛丽娅·凯丽的”。",
-            "structureEn": "A headline without a verb. The English song title comes before the colon, and the phrase after it announces the topic. recette literally means a cooking recipe and here refers to a formula for success.",
-            "points": [
-              {
-                "fr": "une recette magique",
-                "zh": "神奇秘诀；recette 原意为食谱",
-                "en": "magic formula; recette originally means a cooking recipe"
-              }
-            ]
-          },
-          {
-            "fr": "Décryptage.",
-            "zh": "解读。",
-            "en": "An analysis.",
-            "structureZh": "单个名词构成的句子，是媒体标签，省略了类似 Voici notre 的部分。它告诉读者，下面会详细分析这首歌。",
-            "structureEn": "A single noun serving as a media label, with something like Voici notre omitted. It tells readers that the song will be analysed.",
-            "points": [
-              {
-                "fr": "le décryptage",
-                "zh": "解读，深入分析；原义也指解密",
-                "en": "breakdown, analysis; originally also decryption"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "postId": "2138138263076401451",
-      "url": "https://x.com/franceinfo/status/2138138263076401451",
-      "author": "franceinfo",
-      "postedAt": "2026-12-30T05:01:01Z",
-      "excerpt": "Des mains, des pieds et même des têtes momifiées : une équipe de chercheurs de l’université du Staffordshire alerte sur les risques encourus par les personnes qui manipulent sans protection ces restes humains vendus en ligne plus ou moins clandestinement et dans lesquels peuvent se cacher des champignons dangereux et des produits chimiques particulièrement toxiques.",
-      "level": "B2",
-      "topic": "santé",
-      "summaryZh": "斯塔福德郡大学研究人员警告，网上出售的木乃伊化人体遗骸可能含有危险真菌和有毒化学物质。",
-      "summaryEn": "Staffordshire University researchers warn that mummified human remains sold online may contain dangerous fungi and toxic chemicals.",
-      "vocab": [
-        {
-          "fr": "les restes humains",
-          "zh": "人体遗骸",
-          "en": "human remains"
-        },
-        {
-          "fr": "les agents des douanes",
-          "zh": "海关人员",
-          "en": "customs officers"
-        },
-        {
-          "fr": "un encadrement",
-          "zh": "管理，监管",
-          "en": "regulation, supervision"
-        },
-        {
-          "fr": "réclamer",
-          "zh": "要求",
-          "en": "to demand"
-        }
-      ],
-      "question": {
-        "prompt": "Qui, d'après la vidéo, est aussi exposé au danger, en plus des acheteurs ?",
-        "choices": [
-          "Uniquement les étudiants en médecine",
-          "Les professeurs de musique",
-          "Les agents des douanes et les transporteurs",
-          "Les agriculteurs"
-        ],
-        "answerIndex": 2,
-        "explanationZh": "视频说，海关人员以及运输这些包裹的人也面临危险。",
-        "explanationEn": "The video says customs officers and people transporting these parcels are also at risk."
-      },
-      "explain": {
-        "styleZh": "新闻短讯：用冒号先列举具体例子，再介绍研究人员的警告及其原因。",
-        "styleEn": "News brief: a colon follows a list of concrete examples, then the sentence presents the researchers' warning and its reason.",
-        "sentences": [
-          {
-            "fr": "Des mains, des pieds et même des têtes momifiées : une équipe de chercheurs de l’université du Staffordshire alerte sur les risques encourus par les personnes qui manipulent sans protection ces restes humains vendus en ligne plus ou moins clandestinement et dans lesquels peuvent se cacher des champignons dangereux et des produits chimiques particulièrement toxiques.",
-            "zh": "双手、双脚，甚至头部的木乃伊化遗骸：斯塔福德郡大学的一组研究人员提醒，一些人以或多或少的秘密方式在网上买卖这些人体遗骸，而不加防护地接触它们会带来风险，因为其中可能藏有危险的真菌和剧毒化学物质。",
-            "en": "Mummified hands, feet and even heads: a team of researchers from Staffordshire University is warning about the risks faced by people who handle, without protection, these human remains sold online more or less clandestinely, which may conceal dangerous fungi and particularly toxic chemicals.",
-            "structureZh": "冒号前是列举的例子，冒号后是主句 une équipe de chercheurs … alerte sur les risques，直陈式现在时报道最新消息。encourus 和 vendus 是过去分词，分别修饰 risques 和 restes humains。qui manipulent 和 dans lesquels peuvent se cacher 是两个关系从句，分别修饰 personnes 和 restes humains；第二个从句主语较长，放在动词后面。",
-            "structureEn": "Before the colon are examples; after it, the main clause une équipe de chercheurs … alerte sur les risques reports the news in the present tense. encourus and vendus are past participles modifying risques and restes humains. The relative clauses qui manipulent and dans lesquels peuvent se cacher refer to personnes and restes humains respectively; the long subject of the second follows its verb.",
-            "points": [
-              {
-                "fr": "alerter sur qch",
-                "zh": "就某事发出警告",
-                "en": "to warn about something"
-              },
-              {
-                "fr": "encourir un risque",
-                "zh": "承担，面临风险",
-                "en": "to incur a risk"
-              },
-              {
-                "fr": "manipuler qch",
-                "zh": "用手操作，接触某物",
-                "en": "to handle something"
-              },
-              {
-                "fr": "clandestinement",
-                "zh": "秘密地，暗中地",
-                "en": "clandestinely"
-              },
-              {
-                "fr": "dans lesquels",
-                "zh": "在其中；复数阳性关系代词，这里指人体遗骸",
-                "en": "in which; masculine plural relative pronoun referring here to the remains"
               }
             ]
           }
